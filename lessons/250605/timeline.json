@@ -1,0 +1,6087 @@
+{
+  "lesson": "250605",
+  "audio": "6MinuteEnglish-20250605-HowImportantIsPoliteness.mp3",
+  "sentences": [
+    {
+      "id": 0,
+      "speaker": "片头片尾",
+      "start": 1.08,
+      "end": 5.56,
+      "text": "Six minutes English from BBC Learning English dot com.",
+      "words": [
+        {
+          "text": "Six",
+          "start": 1.08,
+          "end": 1.52
+        },
+        {
+          "text": "minutes",
+          "start": 1.52,
+          "end": 1.92
+        },
+        {
+          "text": "English",
+          "start": 1.92,
+          "end": 2.68
+        },
+        {
+          "text": "from",
+          "start": 2.68,
+          "end": 3.08
+        },
+        {
+          "text": "BBC",
+          "start": 3.08,
+          "end": 3.72
+        },
+        {
+          "text": "Learning",
+          "start": 3.72,
+          "end": 4.16
+        },
+        {
+          "text": "English",
+          "start": 4.16,
+          "end": 4.72
+        },
+        {
+          "text": "dot",
+          "start": 4.72,
+          "end": 4.96
+        },
+        {
+          "text": "com.",
+          "start": 4.96,
+          "end": 5.56
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "speaker": "Neil",
+      "start": 7.74,
+      "end": 11.36,
+      "text": "Hello, this is six Minute English from BBC Learning English.",
+      "words": [
+        {
+          "text": "Hello,",
+          "start": 8.03,
+          "end": 8.23
+        },
+        {
+          "text": "this",
+          "start": 8.35,
+          "end": 8.51
+        },
+        {
+          "text": "is",
+          "start": 8.51,
+          "end": 8.71
+        },
+        {
+          "text": "six",
+          "start": 8.71,
+          "end": 9.03
+        },
+        {
+          "text": "Minute",
+          "start": 9.03,
+          "end": 9.35
+        },
+        {
+          "text": "English",
+          "start": 9.35,
+          "end": 9.71
+        },
+        {
+          "text": "from",
+          "start": 9.71,
+          "end": 10.19
+        },
+        {
+          "text": "BBC",
+          "start": 10.19,
+          "end": 10.71
+        },
+        {
+          "text": "Learning",
+          "start": 10.71,
+          "end": 11.03
+        },
+        {
+          "text": "English.",
+          "start": 11.03,
+          "end": 11.39
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "speaker": "Neil",
+      "start": 11.4,
+      "end": 12.03,
+      "text": "I'm Neil.",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 11.51,
+          "end": 11.75
+        },
+        {
+          "text": "Neil.",
+          "start": 11.75,
+          "end": 11.99
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "speaker": "Beth",
+      "start": 12.1,
+      "end": 13.16,
+      "text": "And I'm Beth.",
+      "words": [
+        {
+          "text": "And",
+          "start": 12.23,
+          "end": 12.55
+        },
+        {
+          "text": "I'm",
+          "start": 12.55,
+          "end": 12.87
+        },
+        {
+          "text": "Beth.",
+          "start": 12.87,
+          "end": 13.27
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "speaker": "Beth",
+      "start": 13.57,
+      "end": 16.39,
+      "text": "In this program, we're talking about politeness.",
+      "words": [
+        {
+          "text": "In",
+          "start": 13.63,
+          "end": 13.79
+        },
+        {
+          "text": "this",
+          "start": 13.79,
+          "end": 14.11
+        },
+        {
+          "text": "program,",
+          "start": 14.11,
+          "end": 14.43
+        },
+        {
+          "text": "we're",
+          "start": 14.55,
+          "end": 14.83
+        },
+        {
+          "text": "talking",
+          "start": 14.83,
+          "end": 15.27
+        },
+        {
+          "text": "about",
+          "start": 15.27,
+          "end": 15.75
+        },
+        {
+          "text": "politeness.",
+          "start": 15.75,
+          "end": 16.43
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "speaker": "Beth",
+      "start": 16.73,
+      "end": 26.1,
+      "text": "Britain has a reputation for being a polite place where children are told to say please and thank you but in real life, that isn't always true.",
+      "words": [
+        {
+          "text": "Britain",
+          "start": 16.79,
+          "end": 17.27
+        },
+        {
+          "text": "has",
+          "start": 17.27,
+          "end": 17.47
+        },
+        {
+          "text": "a",
+          "start": 17.47,
+          "end": 17.71
+        },
+        {
+          "text": "reputation",
+          "start": 17.71,
+          "end": 18.35
+        },
+        {
+          "text": "for",
+          "start": 18.35,
+          "end": 18.51
+        },
+        {
+          "text": "being",
+          "start": 18.51,
+          "end": 18.79
+        },
+        {
+          "text": "a",
+          "start": 18.79,
+          "end": 19.11
+        },
+        {
+          "text": "polite",
+          "start": 19.11,
+          "end": 19.51
+        },
+        {
+          "text": "place",
+          "start": 19.51,
+          "end": 20.07
+        },
+        {
+          "text": "where",
+          "start": 20.07,
+          "end": 20.39
+        },
+        {
+          "text": "children",
+          "start": 20.39,
+          "end": 20.75
+        },
+        {
+          "text": "are",
+          "start": 20.75,
+          "end": 20.99
+        },
+        {
+          "text": "told",
+          "start": 20.99,
+          "end": 21.23
+        },
+        {
+          "text": "to",
+          "start": 21.23,
+          "end": 21.35
+        },
+        {
+          "text": "say",
+          "start": 21.35,
+          "end": 21.71
+        },
+        {
+          "text": "please",
+          "start": 21.71,
+          "end": 22.15
+        },
+        {
+          "text": "and",
+          "start": 22.15,
+          "end": 22.47
+        },
+        {
+          "text": "thank",
+          "start": 22.47,
+          "end": 22.67
+        },
+        {
+          "text": "you",
+          "start": 22.67,
+          "end": 22.99
+        },
+        {
+          "text": "but",
+          "start": 23.31,
+          "end": 23.59
+        },
+        {
+          "text": "in",
+          "start": 23.59,
+          "end": 23.83
+        },
+        {
+          "text": "real",
+          "start": 23.83,
+          "end": 24.11
+        },
+        {
+          "text": "life,",
+          "start": 24.11,
+          "end": 24.39
+        },
+        {
+          "text": "that",
+          "start": 24.55,
+          "end": 24.83
+        },
+        {
+          "text": "isn't",
+          "start": 24.83,
+          "end": 25.35
+        },
+        {
+          "text": "always",
+          "start": 25.35,
+          "end": 25.79
+        },
+        {
+          "text": "true.",
+          "start": 25.79,
+          "end": 26.15
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "speaker": "Beth",
+      "start": 26.44,
+      "end": 27.68,
+      "text": "You, give me that pen.",
+      "words": [
+        {
+          "text": "You,",
+          "start": 26.55,
+          "end": 26.83
+        },
+        {
+          "text": "give",
+          "start": 26.99,
+          "end": 27.11
+        },
+        {
+          "text": "me",
+          "start": 27.11,
+          "end": 27.23
+        },
+        {
+          "text": "that",
+          "start": 27.23,
+          "end": 27.43
+        },
+        {
+          "text": "pen.",
+          "start": 27.43,
+          "end": 27.79
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "speaker": "Neil",
+      "start": 27.89,
+      "end": 29.8,
+      "text": "I'm sorry, That was a bit rude.",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 28.27,
+          "end": 28.47
+        },
+        {
+          "text": "sorry,",
+          "start": 28.47,
+          "end": 28.79
+        },
+        {
+          "text": "That",
+          "start": 28.99,
+          "end": 29.11
+        },
+        {
+          "text": "was",
+          "start": 29.11,
+          "end": 29.23
+        },
+        {
+          "text": "a",
+          "start": 29.23,
+          "end": 29.31
+        },
+        {
+          "text": "bit",
+          "start": 29.31,
+          "end": 29.55
+        },
+        {
+          "text": "rude.",
+          "start": 29.55,
+          "end": 29.91
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "speaker": "Beth",
+      "start": 30.19,
+      "end": 31.23,
+      "text": "Well what should I have said?",
+      "words": [
+        {
+          "text": "Well",
+          "start": 30.23,
+          "end": 30.35
+        },
+        {
+          "text": "what",
+          "start": 30.39,
+          "end": 30.55
+        },
+        {
+          "text": "should",
+          "start": 30.55,
+          "end": 30.71
+        },
+        {
+          "text": "I",
+          "start": 30.71,
+          "end": 30.83
+        },
+        {
+          "text": "have",
+          "start": 30.83,
+          "end": 30.99
+        },
+        {
+          "text": "said?",
+          "start": 30.99,
+          "end": 31.31
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "speaker": "Neil",
+      "start": 31.43,
+      "end": 32.85,
+      "text": "How about.",
+      "words": [
+        {
+          "text": "How",
+          "start": 31.67,
+          "end": 31.91
+        },
+        {
+          "text": "about.",
+          "start": 31.91,
+          "end": 32.96
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "speaker": "Neil",
+      "start": 32.86,
+      "end": 34.79,
+      "text": "\"Neil, please could you pass me the pen?\"?",
+      "words": [
+        {
+          "text": "\"Neil,",
+          "start": 33.08,
+          "end": 33.28
+        },
+        {
+          "text": "please",
+          "start": 33.4,
+          "end": 33.68
+        },
+        {
+          "text": "could",
+          "start": 33.68,
+          "end": 33.8
+        },
+        {
+          "text": "you",
+          "start": 33.8,
+          "end": 33.96
+        },
+        {
+          "text": "pass",
+          "start": 33.96,
+          "end": 34.24
+        },
+        {
+          "text": "me",
+          "start": 34.24,
+          "end": 34.36
+        },
+        {
+          "text": "the",
+          "start": 34.36,
+          "end": 34.48
+        },
+        {
+          "text": "pen?\"?",
+          "start": 34.48,
+          "end": 34.8
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "speaker": "Beth",
+      "start": 34.95,
+      "end": 35.43,
+      "text": "Fine.",
+      "words": [
+        {
+          "text": "Fine.",
+          "start": 35.04,
+          "end": 35.4
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "speaker": "Beth",
+      "start": 35.46,
+      "end": 37.81,
+      "text": "Neil, could you please pass me the pen?",
+      "words": [
+        {
+          "text": "Neil,",
+          "start": 35.6,
+          "end": 35.96
+        },
+        {
+          "text": "could",
+          "start": 36.12,
+          "end": 36.32
+        },
+        {
+          "text": "you",
+          "start": 36.32,
+          "end": 36.48
+        },
+        {
+          "text": "please",
+          "start": 36.48,
+          "end": 36.8
+        },
+        {
+          "text": "pass",
+          "start": 36.8,
+          "end": 37.12
+        },
+        {
+          "text": "me",
+          "start": 37.12,
+          "end": 37.32
+        },
+        {
+          "text": "the",
+          "start": 37.32,
+          "end": 37.48
+        },
+        {
+          "text": "pen?",
+          "start": 37.48,
+          "end": 37.8
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "speaker": "Neil",
+      "start": 37.88,
+      "end": 38.4,
+      "text": "There you go.",
+      "words": [
+        {
+          "text": "There",
+          "start": 37.96,
+          "end": 38.12
+        },
+        {
+          "text": "you",
+          "start": 38.12,
+          "end": 38.24
+        },
+        {
+          "text": "go.",
+          "start": 38.24,
+          "end": 38.4
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "speaker": "Neil",
+      "start": 38.4,
+      "end": 39.16,
+      "text": "That's much better.",
+      "words": [
+        {
+          "text": "That's",
+          "start": 38.48,
+          "end": 38.68
+        },
+        {
+          "text": "much",
+          "start": 38.68,
+          "end": 38.96
+        },
+        {
+          "text": "better.",
+          "start": 38.96,
+          "end": 39.2
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "speaker": "Beth",
+      "start": 39.38,
+      "end": 49.14,
+      "text": "Now listen, as BBC Radio 4 presenter Michael Rosen, who is a well-known poet and children's author in Britain, describes what happened to him one day.",
+      "words": [
+        {
+          "text": "Now",
+          "start": 39.48,
+          "end": 39.96
+        },
+        {
+          "text": "listen,",
+          "start": 39.96,
+          "end": 40.16
+        },
+        {
+          "text": "as",
+          "start": 40.28,
+          "end": 40.72
+        },
+        {
+          "text": "BBC",
+          "start": 40.72,
+          "end": 41.28
+        },
+        {
+          "text": "Radio",
+          "start": 41.28,
+          "end": 41.6
+        },
+        {
+          "text": "4",
+          "start": 41.6,
+          "end": 41.92
+        },
+        {
+          "text": "presenter",
+          "start": 41.92,
+          "end": 42.56
+        },
+        {
+          "text": "Michael",
+          "start": 42.56,
+          "end": 43.0
+        },
+        {
+          "text": "Rosen,",
+          "start": 43.0,
+          "end": 43.28
+        },
+        {
+          "text": "who",
+          "start": 43.48,
+          "end": 43.64
+        },
+        {
+          "text": "is",
+          "start": 43.64,
+          "end": 43.84
+        },
+        {
+          "text": "a",
+          "start": 43.84,
+          "end": 44.0
+        },
+        {
+          "text": "well-known",
+          "start": 44.0,
+          "end": 44.72
+        },
+        {
+          "text": "poet",
+          "start": 44.72,
+          "end": 45.12
+        },
+        {
+          "text": "and",
+          "start": 45.12,
+          "end": 45.44
+        },
+        {
+          "text": "children's",
+          "start": 45.44,
+          "end": 45.96
+        },
+        {
+          "text": "author",
+          "start": 45.96,
+          "end": 46.28
+        },
+        {
+          "text": "in",
+          "start": 46.28,
+          "end": 46.52
+        },
+        {
+          "text": "Britain,",
+          "start": 46.52,
+          "end": 46.92
+        },
+        {
+          "text": "describes",
+          "start": 47.2,
+          "end": 47.68
+        },
+        {
+          "text": "what",
+          "start": 47.68,
+          "end": 48.0
+        },
+        {
+          "text": "happened",
+          "start": 48.0,
+          "end": 48.24
+        },
+        {
+          "text": "to",
+          "start": 48.24,
+          "end": 48.36
+        },
+        {
+          "text": "him",
+          "start": 48.36,
+          "end": 48.68
+        },
+        {
+          "text": "one",
+          "start": 48.68,
+          "end": 48.88
+        },
+        {
+          "text": "day.",
+          "start": 48.88,
+          "end": 49.24
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "speaker": "Beth",
+      "start": 49.4,
+      "end": 56.85,
+      "text": "Recently, this is how it went a boy was walking past me in the street, stopped and said, \"Hey, your thingy in it.",
+      "words": [
+        {
+          "text": "Recently,",
+          "start": 50.04,
+          "end": 50.4
+        },
+        {
+          "text": "this",
+          "start": 50.6,
+          "end": 50.76
+        },
+        {
+          "text": "is",
+          "start": 50.76,
+          "end": 50.92
+        },
+        {
+          "text": "how",
+          "start": 50.92,
+          "end": 51.08
+        },
+        {
+          "text": "it",
+          "start": 51.08,
+          "end": 51.24
+        },
+        {
+          "text": "went",
+          "start": 51.24,
+          "end": 51.4
+        },
+        {
+          "text": "a",
+          "start": 51.48,
+          "end": 51.56
+        },
+        {
+          "text": "boy",
+          "start": 51.56,
+          "end": 51.76
+        },
+        {
+          "text": "was",
+          "start": 51.76,
+          "end": 51.92
+        },
+        {
+          "text": "walking",
+          "start": 51.92,
+          "end": 52.2
+        },
+        {
+          "text": "past",
+          "start": 52.2,
+          "end": 52.44
+        },
+        {
+          "text": "me",
+          "start": 52.44,
+          "end": 52.56
+        },
+        {
+          "text": "in",
+          "start": 52.56,
+          "end": 52.68
+        },
+        {
+          "text": "the",
+          "start": 52.68,
+          "end": 52.84
+        },
+        {
+          "text": "street,",
+          "start": 52.84,
+          "end": 53.2
+        },
+        {
+          "text": "stopped",
+          "start": 53.6,
+          "end": 54.04
+        },
+        {
+          "text": "and",
+          "start": 54.04,
+          "end": 54.2
+        },
+        {
+          "text": "said,",
+          "start": 54.2,
+          "end": 54.56
+        },
+        {
+          "text": "\"Hey,",
+          "start": 54.92,
+          "end": 55.36
+        },
+        {
+          "text": "your",
+          "start": 55.92,
+          "end": 56.16
+        },
+        {
+          "text": "thingy",
+          "start": 56.16,
+          "end": 56.52
+        },
+        {
+          "text": "in",
+          "start": 56.52,
+          "end": 56.68
+        },
+        {
+          "text": "it.",
+          "start": 56.68,
+          "end": 56.96
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "speaker": "Beth",
+      "start": 57.24,
+      "end": 62.56,
+      "text": "Now that one seems to break all the rules, And because it broke the rules, it gave me a problem.",
+      "words": [
+        {
+          "text": "Now",
+          "start": 57.83,
+          "end": 58.11
+        },
+        {
+          "text": "that",
+          "start": 58.11,
+          "end": 58.27
+        },
+        {
+          "text": "one",
+          "start": 58.27,
+          "end": 58.55
+        },
+        {
+          "text": "seems",
+          "start": 58.55,
+          "end": 58.79
+        },
+        {
+          "text": "to",
+          "start": 58.79,
+          "end": 58.95
+        },
+        {
+          "text": "break",
+          "start": 58.95,
+          "end": 59.23
+        },
+        {
+          "text": "all",
+          "start": 59.23,
+          "end": 59.39
+        },
+        {
+          "text": "the",
+          "start": 59.39,
+          "end": 59.51
+        },
+        {
+          "text": "rules,",
+          "start": 59.51,
+          "end": 59.91
+        },
+        {
+          "text": "And",
+          "start": 60.19,
+          "end": 60.35
+        },
+        {
+          "text": "because",
+          "start": 60.35,
+          "end": 60.51
+        },
+        {
+          "text": "it",
+          "start": 60.51,
+          "end": 60.67
+        },
+        {
+          "text": "broke",
+          "start": 60.67,
+          "end": 60.87
+        },
+        {
+          "text": "the",
+          "start": 60.87,
+          "end": 60.99
+        },
+        {
+          "text": "rules,",
+          "start": 60.99,
+          "end": 61.39
+        },
+        {
+          "text": "it",
+          "start": 61.59,
+          "end": 61.75
+        },
+        {
+          "text": "gave",
+          "start": 61.75,
+          "end": 61.91
+        },
+        {
+          "text": "me",
+          "start": 61.91,
+          "end": 62.03
+        },
+        {
+          "text": "a",
+          "start": 62.03,
+          "end": 62.27
+        },
+        {
+          "text": "problem.",
+          "start": 62.27,
+          "end": 62.67
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "speaker": "Beth",
+      "start": 62.9,
+      "end": 64.16,
+      "text": "How do I answer it?",
+      "words": [
+        {
+          "text": "How",
+          "start": 63.11,
+          "end": 63.31
+        },
+        {
+          "text": "do",
+          "start": 63.31,
+          "end": 63.47
+        },
+        {
+          "text": "I",
+          "start": 63.47,
+          "end": 63.71
+        },
+        {
+          "text": "answer",
+          "start": 63.71,
+          "end": 63.95
+        },
+        {
+          "text": "it?",
+          "start": 63.95,
+          "end": 64.27
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "speaker": "Beth",
+      "start": 64.48,
+      "end": 69.0,
+      "text": "A boy saw Michael Rosen and said, \"Hey, your thingy in it.",
+      "words": [
+        {
+          "text": "A",
+          "start": 64.79,
+          "end": 64.99
+        },
+        {
+          "text": "boy",
+          "start": 64.99,
+          "end": 65.31
+        },
+        {
+          "text": "saw",
+          "start": 65.31,
+          "end": 65.75
+        },
+        {
+          "text": "Michael",
+          "start": 65.75,
+          "end": 66.15
+        },
+        {
+          "text": "Rosen",
+          "start": 66.15,
+          "end": 66.47
+        },
+        {
+          "text": "and",
+          "start": 66.47,
+          "end": 66.67
+        },
+        {
+          "text": "said,",
+          "start": 66.67,
+          "end": 66.95
+        },
+        {
+          "text": "\"Hey,",
+          "start": 67.15,
+          "end": 67.59
+        },
+        {
+          "text": "your",
+          "start": 67.75,
+          "end": 68.07
+        },
+        {
+          "text": "thingy",
+          "start": 68.07,
+          "end": 68.59
+        },
+        {
+          "text": "in",
+          "start": 68.59,
+          "end": 68.79
+        },
+        {
+          "text": "it.",
+          "start": 68.79,
+          "end": 69.11
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "speaker": "Beth",
+      "start": 69.39,
+      "end": 74.98,
+      "text": "\" He used the word thingy\" because although he recognized Michael, he couldn't remember his name.",
+      "words": [
+        {
+          "text": "\"",
+          "start": 69.29,
+          "end": 69.47
+        },
+        {
+          "text": "He",
+          "start": 69.47,
+          "end": 69.63
+        },
+        {
+          "text": "used",
+          "start": 69.63,
+          "end": 69.91
+        },
+        {
+          "text": "the",
+          "start": 69.91,
+          "end": 70.03
+        },
+        {
+          "text": "word",
+          "start": 70.03,
+          "end": 70.31
+        },
+        {
+          "text": "thingy\"",
+          "start": 70.31,
+          "end": 71.15
+        },
+        {
+          "text": "because",
+          "start": 71.15,
+          "end": 71.75
+        },
+        {
+          "text": "although",
+          "start": 71.75,
+          "end": 72.03
+        },
+        {
+          "text": "he",
+          "start": 72.03,
+          "end": 72.35
+        },
+        {
+          "text": "recognized",
+          "start": 72.35,
+          "end": 73.07
+        },
+        {
+          "text": "Michael,",
+          "start": 73.07,
+          "end": 73.35
+        },
+        {
+          "text": "he",
+          "start": 73.47,
+          "end": 73.67
+        },
+        {
+          "text": "couldn't",
+          "start": 73.67,
+          "end": 74.07
+        },
+        {
+          "text": "remember",
+          "start": 74.07,
+          "end": 74.43
+        },
+        {
+          "text": "his",
+          "start": 74.43,
+          "end": 74.63
+        },
+        {
+          "text": "name.",
+          "start": 74.63,
+          "end": 75.07
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "speaker": "Beth",
+      "start": 75.33,
+      "end": 80.43,
+      "text": "He also said \"in it,\" which is short for \"isn't it,\" to emphasize what he'd said.",
+      "words": [
+        {
+          "text": "He",
+          "start": 75.43,
+          "end": 75.67
+        },
+        {
+          "text": "also",
+          "start": 75.67,
+          "end": 75.91
+        },
+        {
+          "text": "said",
+          "start": 75.91,
+          "end": 76.35
+        },
+        {
+          "text": "\"in",
+          "start": 76.35,
+          "end": 76.59
+        },
+        {
+          "text": "it,\"",
+          "start": 76.59,
+          "end": 76.99
+        },
+        {
+          "text": "which",
+          "start": 76.99,
+          "end": 77.19
+        },
+        {
+          "text": "is",
+          "start": 77.19,
+          "end": 77.39
+        },
+        {
+          "text": "short",
+          "start": 77.39,
+          "end": 77.79
+        },
+        {
+          "text": "for",
+          "start": 77.79,
+          "end": 78.07
+        },
+        {
+          "text": "\"isn't",
+          "start": 78.07,
+          "end": 78.55
+        },
+        {
+          "text": "it,\"",
+          "start": 78.55,
+          "end": 78.87
+        },
+        {
+          "text": "to",
+          "start": 78.87,
+          "end": 79.19
+        },
+        {
+          "text": "emphasize",
+          "start": 79.19,
+          "end": 79.71
+        },
+        {
+          "text": "what",
+          "start": 79.71,
+          "end": 79.87
+        },
+        {
+          "text": "he'd",
+          "start": 79.87,
+          "end": 80.11
+        },
+        {
+          "text": "said.",
+          "start": 80.11,
+          "end": 80.51
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "speaker": "Neil",
+      "start": 80.68,
+      "end": 86.29,
+      "text": "So was the boy being impolite, or was he just happy meeting a famous person in the street?",
+      "words": [
+        {
+          "text": "So",
+          "start": 80.87,
+          "end": 81.23
+        },
+        {
+          "text": "was",
+          "start": 81.23,
+          "end": 81.47
+        },
+        {
+          "text": "the",
+          "start": 81.47,
+          "end": 81.55
+        },
+        {
+          "text": "boy",
+          "start": 81.55,
+          "end": 81.83
+        },
+        {
+          "text": "being",
+          "start": 81.83,
+          "end": 82.19
+        },
+        {
+          "text": "impolite,",
+          "start": 82.19,
+          "end": 82.83
+        },
+        {
+          "text": "or",
+          "start": 82.91,
+          "end": 83.11
+        },
+        {
+          "text": "was",
+          "start": 83.11,
+          "end": 83.31
+        },
+        {
+          "text": "he",
+          "start": 83.31,
+          "end": 83.43
+        },
+        {
+          "text": "just",
+          "start": 83.43,
+          "end": 83.99
+        },
+        {
+          "text": "happy",
+          "start": 83.99,
+          "end": 84.47
+        },
+        {
+          "text": "meeting",
+          "start": 84.47,
+          "end": 84.83
+        },
+        {
+          "text": "a",
+          "start": 84.83,
+          "end": 85.11
+        },
+        {
+          "text": "famous",
+          "start": 85.11,
+          "end": 85.51
+        },
+        {
+          "text": "person",
+          "start": 85.51,
+          "end": 85.71
+        },
+        {
+          "text": "in",
+          "start": 85.71,
+          "end": 85.87
+        },
+        {
+          "text": "the",
+          "start": 85.87,
+          "end": 85.99
+        },
+        {
+          "text": "street?",
+          "start": 85.99,
+          "end": 86.39
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "speaker": "Neil",
+      "start": 86.45,
+      "end": 89.36,
+      "text": "And why do we teach kids to be polite in the first place?",
+      "words": [
+        {
+          "text": "And",
+          "start": 86.69,
+          "end": 86.89
+        },
+        {
+          "text": "why",
+          "start": 86.89,
+          "end": 87.09
+        },
+        {
+          "text": "do",
+          "start": 87.09,
+          "end": 87.17
+        },
+        {
+          "text": "we",
+          "start": 87.17,
+          "end": 87.37
+        },
+        {
+          "text": "teach",
+          "start": 87.37,
+          "end": 87.65
+        },
+        {
+          "text": "kids",
+          "start": 87.65,
+          "end": 87.89
+        },
+        {
+          "text": "to",
+          "start": 87.89,
+          "end": 88.01
+        },
+        {
+          "text": "be",
+          "start": 88.01,
+          "end": 88.25
+        },
+        {
+          "text": "polite",
+          "start": 88.25,
+          "end": 88.53
+        },
+        {
+          "text": "in",
+          "start": 88.53,
+          "end": 88.65
+        },
+        {
+          "text": "the",
+          "start": 88.65,
+          "end": 88.81
+        },
+        {
+          "text": "first",
+          "start": 88.81,
+          "end": 89.05
+        },
+        {
+          "text": "place?",
+          "start": 89.05,
+          "end": 89.41
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "speaker": "Neil",
+      "start": 89.61,
+      "end": 93.93,
+      "text": "That's what we'll be discussing in this program using some useful new vocabulary.",
+      "words": [
+        {
+          "text": "That's",
+          "start": 89.69,
+          "end": 89.97
+        },
+        {
+          "text": "what",
+          "start": 89.97,
+          "end": 90.17
+        },
+        {
+          "text": "we'll",
+          "start": 90.17,
+          "end": 90.37
+        },
+        {
+          "text": "be",
+          "start": 90.37,
+          "end": 90.61
+        },
+        {
+          "text": "discussing",
+          "start": 90.61,
+          "end": 91.09
+        },
+        {
+          "text": "in",
+          "start": 91.09,
+          "end": 91.21
+        },
+        {
+          "text": "this",
+          "start": 91.21,
+          "end": 91.53
+        },
+        {
+          "text": "program",
+          "start": 91.53,
+          "end": 92.25
+        },
+        {
+          "text": "using",
+          "start": 92.25,
+          "end": 92.57
+        },
+        {
+          "text": "some",
+          "start": 92.57,
+          "end": 92.77
+        },
+        {
+          "text": "useful",
+          "start": 92.77,
+          "end": 93.17
+        },
+        {
+          "text": "new",
+          "start": 93.17,
+          "end": 93.49
+        },
+        {
+          "text": "vocabulary.",
+          "start": 93.49,
+          "end": 94.01
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "speaker": "Beth",
+      "start": 94.17,
+      "end": 96.51,
+      "text": "But first, I have a question for you, Neil.",
+      "words": [
+        {
+          "text": "But",
+          "start": 94.25,
+          "end": 94.61
+        },
+        {
+          "text": "first,",
+          "start": 94.61,
+          "end": 94.93
+        },
+        {
+          "text": "I",
+          "start": 95.01,
+          "end": 95.13
+        },
+        {
+          "text": "have",
+          "start": 95.13,
+          "end": 95.29
+        },
+        {
+          "text": "a",
+          "start": 95.29,
+          "end": 95.45
+        },
+        {
+          "text": "question",
+          "start": 95.45,
+          "end": 95.85
+        },
+        {
+          "text": "for",
+          "start": 95.85,
+          "end": 96.05
+        },
+        {
+          "text": "you,",
+          "start": 96.05,
+          "end": 96.13
+        },
+        {
+          "text": "Neil.",
+          "start": 96.25,
+          "end": 96.57
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "speaker": "Beth",
+      "start": 96.83,
+      "end": 107.02,
+      "text": "The British are well known for being polite, as we've said, and there's even an idiom we use in certain situations to remind someone to be especially polite.",
+      "words": [
+        {
+          "text": "The",
+          "start": 96.89,
+          "end": 97.05
+        },
+        {
+          "text": "British",
+          "start": 97.05,
+          "end": 97.45
+        },
+        {
+          "text": "are",
+          "start": 97.45,
+          "end": 97.69
+        },
+        {
+          "text": "well",
+          "start": 97.69,
+          "end": 97.97
+        },
+        {
+          "text": "known",
+          "start": 97.97,
+          "end": 98.29
+        },
+        {
+          "text": "for",
+          "start": 98.29,
+          "end": 98.45
+        },
+        {
+          "text": "being",
+          "start": 98.45,
+          "end": 98.81
+        },
+        {
+          "text": "polite,",
+          "start": 98.81,
+          "end": 99.17
+        },
+        {
+          "text": "as",
+          "start": 99.25,
+          "end": 99.45
+        },
+        {
+          "text": "we've",
+          "start": 99.45,
+          "end": 99.73
+        },
+        {
+          "text": "said,",
+          "start": 99.73,
+          "end": 100.05
+        },
+        {
+          "text": "and",
+          "start": 100.33,
+          "end": 100.49
+        },
+        {
+          "text": "there's",
+          "start": 100.49,
+          "end": 100.85
+        },
+        {
+          "text": "even",
+          "start": 100.85,
+          "end": 101.21
+        },
+        {
+          "text": "an",
+          "start": 101.21,
+          "end": 101.53
+        },
+        {
+          "text": "idiom",
+          "start": 101.53,
+          "end": 101.93
+        },
+        {
+          "text": "we",
+          "start": 101.93,
+          "end": 102.09
+        },
+        {
+          "text": "use",
+          "start": 102.09,
+          "end": 102.41
+        },
+        {
+          "text": "in",
+          "start": 102.41,
+          "end": 102.81
+        },
+        {
+          "text": "certain",
+          "start": 102.81,
+          "end": 103.17
+        },
+        {
+          "text": "situations",
+          "start": 103.17,
+          "end": 103.81
+        },
+        {
+          "text": "to",
+          "start": 103.81,
+          "end": 104.13
+        },
+        {
+          "text": "remind",
+          "start": 104.13,
+          "end": 104.61
+        },
+        {
+          "text": "someone",
+          "start": 104.61,
+          "end": 105.09
+        },
+        {
+          "text": "to",
+          "start": 105.09,
+          "end": 105.21
+        },
+        {
+          "text": "be",
+          "start": 105.21,
+          "end": 105.69
+        },
+        {
+          "text": "especially",
+          "start": 105.69,
+          "end": 106.49
+        },
+        {
+          "text": "polite.",
+          "start": 106.49,
+          "end": 107.01
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "speaker": "Beth",
+      "start": 107.09,
+      "end": 108.42,
+      "text": "But what is it?",
+      "words": [
+        {
+          "text": "But",
+          "start": 107.17,
+          "end": 107.53
+        },
+        {
+          "text": "what",
+          "start": 107.53,
+          "end": 107.89
+        },
+        {
+          "text": "is",
+          "start": 107.89,
+          "end": 108.09
+        },
+        {
+          "text": "it?",
+          "start": 108.09,
+          "end": 108.45
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "speaker": "Beth",
+      "start": 108.81,
+      "end": 111.46,
+      "text": "Is it a), mind your A's and B's?",
+      "words": [
+        {
+          "text": "Is",
+          "start": 108.85,
+          "end": 109.01
+        },
+        {
+          "text": "it",
+          "start": 109.01,
+          "end": 109.25
+        },
+        {
+          "text": "a),",
+          "start": 109.25,
+          "end": 109.65
+        },
+        {
+          "text": "mind",
+          "start": 109.97,
+          "end": 110.25
+        },
+        {
+          "text": "your",
+          "start": 110.25,
+          "end": 110.49
+        },
+        {
+          "text": "A's",
+          "start": 110.49,
+          "end": 110.81
+        },
+        {
+          "text": "and",
+          "start": 110.81,
+          "end": 110.93
+        },
+        {
+          "text": "B's?",
+          "start": 110.93,
+          "end": 111.57
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "speaker": "Beth",
+      "start": 111.9,
+      "end": 116.67,
+      "text": "。 b), mind your P's and Q's, or c), mind your X's and Y's.",
+      "words": [
+        {
+          "text": "。",
+          "start": 111.93,
+          "end": 111.96
+        },
+        {
+          "text": "b),",
+          "start": 112.04,
+          "end": 112.24
+        },
+        {
+          "text": "mind",
+          "start": 112.48,
+          "end": 112.72
+        },
+        {
+          "text": "your",
+          "start": 112.72,
+          "end": 112.88
+        },
+        {
+          "text": "P's",
+          "start": 112.88,
+          "end": 113.16
+        },
+        {
+          "text": "and",
+          "start": 113.16,
+          "end": 113.32
+        },
+        {
+          "text": "Q's,",
+          "start": 113.32,
+          "end": 113.88
+        },
+        {
+          "text": "or",
+          "start": 114.16,
+          "end": 114.44
+        },
+        {
+          "text": "c),",
+          "start": 114.44,
+          "end": 114.8
+        },
+        {
+          "text": "mind",
+          "start": 115.0,
+          "end": 115.24
+        },
+        {
+          "text": "your",
+          "start": 115.24,
+          "end": 115.52
+        },
+        {
+          "text": "X's",
+          "start": 115.52,
+          "end": 115.92
+        },
+        {
+          "text": "and",
+          "start": 115.92,
+          "end": 116.08
+        },
+        {
+          "text": "Y's.",
+          "start": 116.08,
+          "end": 116.68
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "speaker": "Neil",
+      "start": 116.77,
+      "end": 123.71,
+      "text": "Well, I know the answer to this, but I'm going to say c), mind your X's and Y's, because I think it's brilliant.",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 117.12,
+          "end": 117.76
+        },
+        {
+          "text": "I",
+          "start": 118.12,
+          "end": 118.32
+        },
+        {
+          "text": "know",
+          "start": 118.32,
+          "end": 118.52
+        },
+        {
+          "text": "the",
+          "start": 118.52,
+          "end": 118.76
+        },
+        {
+          "text": "answer",
+          "start": 118.76,
+          "end": 118.96
+        },
+        {
+          "text": "to",
+          "start": 118.96,
+          "end": 119.12
+        },
+        {
+          "text": "this,",
+          "start": 119.12,
+          "end": 119.32
+        },
+        {
+          "text": "but",
+          "start": 119.4,
+          "end": 119.6
+        },
+        {
+          "text": "I'm",
+          "start": 119.6,
+          "end": 119.84
+        },
+        {
+          "text": "going",
+          "start": 119.84,
+          "end": 120.0
+        },
+        {
+          "text": "to",
+          "start": 120.0,
+          "end": 120.12
+        },
+        {
+          "text": "say",
+          "start": 120.12,
+          "end": 120.36
+        },
+        {
+          "text": "c),",
+          "start": 120.36,
+          "end": 120.68
+        },
+        {
+          "text": "mind",
+          "start": 120.84,
+          "end": 121.08
+        },
+        {
+          "text": "your",
+          "start": 121.08,
+          "end": 121.24
+        },
+        {
+          "text": "X's",
+          "start": 121.24,
+          "end": 121.56
+        },
+        {
+          "text": "and",
+          "start": 121.56,
+          "end": 121.68
+        },
+        {
+          "text": "Y's,",
+          "start": 121.68,
+          "end": 122.0
+        },
+        {
+          "text": "because",
+          "start": 122.08,
+          "end": 122.28
+        },
+        {
+          "text": "I",
+          "start": 122.28,
+          "end": 122.4
+        },
+        {
+          "text": "think",
+          "start": 122.4,
+          "end": 122.64
+        },
+        {
+          "text": "it's",
+          "start": 122.64,
+          "end": 123.4
+        },
+        {
+          "text": "brilliant.",
+          "start": 123.4,
+          "end": 123.8
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "speaker": "Neil",
+      "start": 124.52,
+      "end": 125.28,
+      "text": "Okay,",
+      "words": [
+        {
+          "text": "Okay,",
+          "start": 124.76,
+          "end": 125.24
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "speaker": "Beth",
+      "start": 125.3,
+      "end": 126.09,
+      "text": "Interesting.",
+      "words": [
+        {
+          "text": "Interesting.",
+          "start": 125.52,
+          "end": 126.16
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "speaker": "Beth",
+      "start": 126.09,
+      "end": 129.86,
+      "text": "Well, we'll find out the correct answer later in the program.",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 126.6,
+          "end": 126.8
+        },
+        {
+          "text": "we'll",
+          "start": 126.88,
+          "end": 127.2
+        },
+        {
+          "text": "find",
+          "start": 127.2,
+          "end": 127.4
+        },
+        {
+          "text": "out",
+          "start": 127.4,
+          "end": 127.64
+        },
+        {
+          "text": "the",
+          "start": 127.64,
+          "end": 127.84
+        },
+        {
+          "text": "correct",
+          "start": 127.84,
+          "end": 128.4
+        },
+        {
+          "text": "answer",
+          "start": 128.4,
+          "end": 128.72
+        },
+        {
+          "text": "later",
+          "start": 128.72,
+          "end": 129.04
+        },
+        {
+          "text": "in",
+          "start": 129.04,
+          "end": 129.24
+        },
+        {
+          "text": "the",
+          "start": 129.24,
+          "end": 129.52
+        },
+        {
+          "text": "program.",
+          "start": 129.52,
+          "end": 129.92
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "speaker": "Beth",
+      "start": 130.06,
+      "end": 136.55,
+      "text": "So let's return to the boy who said, \"Hey, You're thingy in it, to famous poet Michael Rosen.",
+      "words": [
+        {
+          "text": "So",
+          "start": 130.16,
+          "end": 130.44
+        },
+        {
+          "text": "let's",
+          "start": 130.44,
+          "end": 130.8
+        },
+        {
+          "text": "return",
+          "start": 130.8,
+          "end": 131.08
+        },
+        {
+          "text": "to",
+          "start": 131.08,
+          "end": 131.2
+        },
+        {
+          "text": "the",
+          "start": 131.2,
+          "end": 131.32
+        },
+        {
+          "text": "boy",
+          "start": 131.32,
+          "end": 131.72
+        },
+        {
+          "text": "who",
+          "start": 131.72,
+          "end": 131.92
+        },
+        {
+          "text": "said,",
+          "start": 131.92,
+          "end": 132.24
+        },
+        {
+          "text": "\"Hey,",
+          "start": 132.44,
+          "end": 132.76
+        },
+        {
+          "text": "You're",
+          "start": 132.88,
+          "end": 133.2
+        },
+        {
+          "text": "thingy",
+          "start": 133.2,
+          "end": 133.64
+        },
+        {
+          "text": "in",
+          "start": 133.64,
+          "end": 133.84
+        },
+        {
+          "text": "it,",
+          "start": 133.84,
+          "end": 134.08
+        },
+        {
+          "text": "to",
+          "start": 134.32,
+          "end": 134.76
+        },
+        {
+          "text": "famous",
+          "start": 134.76,
+          "end": 135.16
+        },
+        {
+          "text": "poet",
+          "start": 135.16,
+          "end": 135.72
+        },
+        {
+          "text": "Michael",
+          "start": 135.72,
+          "end": 136.24
+        },
+        {
+          "text": "Rosen.",
+          "start": 136.24,
+          "end": 136.6
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "speaker": "Beth",
+      "start": 136.71,
+      "end": 138.77,
+      "text": "Was that impolite or not?",
+      "words": [
+        {
+          "text": "Was",
+          "start": 136.86,
+          "end": 137.02
+        },
+        {
+          "text": "that",
+          "start": 137.02,
+          "end": 137.22
+        },
+        {
+          "text": "impolite",
+          "start": 137.22,
+          "end": 138.06
+        },
+        {
+          "text": "or",
+          "start": 138.06,
+          "end": 138.34
+        },
+        {
+          "text": "not?",
+          "start": 138.34,
+          "end": 138.78
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "speaker": "Beth",
+      "start": 138.87,
+      "end": 143.82,
+      "text": "Professor Louise mullaney, who studies the language of politeness, has an answer.",
+      "words": [
+        {
+          "text": "Professor",
+          "start": 139.1,
+          "end": 139.5
+        },
+        {
+          "text": "Louise",
+          "start": 139.5,
+          "end": 139.9
+        },
+        {
+          "text": "mullaney,",
+          "start": 139.9,
+          "end": 140.42
+        },
+        {
+          "text": "who",
+          "start": 140.58,
+          "end": 140.9
+        },
+        {
+          "text": "studies",
+          "start": 140.9,
+          "end": 141.38
+        },
+        {
+          "text": "the",
+          "start": 141.38,
+          "end": 141.58
+        },
+        {
+          "text": "language",
+          "start": 141.58,
+          "end": 141.9
+        },
+        {
+          "text": "of",
+          "start": 141.9,
+          "end": 142.18
+        },
+        {
+          "text": "politeness,",
+          "start": 142.18,
+          "end": 142.74
+        },
+        {
+          "text": "has",
+          "start": 142.9,
+          "end": 143.18
+        },
+        {
+          "text": "an",
+          "start": 143.18,
+          "end": 143.5
+        },
+        {
+          "text": "answer.",
+          "start": 143.5,
+          "end": 143.86
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "speaker": "Beth",
+      "start": 143.97,
+      "end": 154.19,
+      "text": "She thinks that politeness is as much to do with the person being spoken to as the person speaking, as she explained to BBC Radio 4 programme Word of Mouth.",
+      "words": [
+        {
+          "text": "She",
+          "start": 144.1,
+          "end": 144.34
+        },
+        {
+          "text": "thinks",
+          "start": 144.34,
+          "end": 144.66
+        },
+        {
+          "text": "that",
+          "start": 144.66,
+          "end": 144.9
+        },
+        {
+          "text": "politeness",
+          "start": 144.9,
+          "end": 145.5
+        },
+        {
+          "text": "is",
+          "start": 145.5,
+          "end": 145.86
+        },
+        {
+          "text": "as",
+          "start": 145.86,
+          "end": 146.1
+        },
+        {
+          "text": "much",
+          "start": 146.1,
+          "end": 146.42
+        },
+        {
+          "text": "to",
+          "start": 146.42,
+          "end": 146.58
+        },
+        {
+          "text": "do",
+          "start": 146.58,
+          "end": 146.78
+        },
+        {
+          "text": "with",
+          "start": 146.78,
+          "end": 146.98
+        },
+        {
+          "text": "the",
+          "start": 146.98,
+          "end": 147.3
+        },
+        {
+          "text": "person",
+          "start": 147.3,
+          "end": 147.62
+        },
+        {
+          "text": "being",
+          "start": 147.62,
+          "end": 148.02
+        },
+        {
+          "text": "spoken",
+          "start": 148.02,
+          "end": 148.46
+        },
+        {
+          "text": "to",
+          "start": 148.46,
+          "end": 148.78
+        },
+        {
+          "text": "as",
+          "start": 148.78,
+          "end": 149.02
+        },
+        {
+          "text": "the",
+          "start": 149.02,
+          "end": 149.26
+        },
+        {
+          "text": "person",
+          "start": 149.26,
+          "end": 149.62
+        },
+        {
+          "text": "speaking,",
+          "start": 149.62,
+          "end": 150.14
+        },
+        {
+          "text": "as",
+          "start": 150.34,
+          "end": 150.46
+        },
+        {
+          "text": "she",
+          "start": 150.46,
+          "end": 150.74
+        },
+        {
+          "text": "explained",
+          "start": 150.74,
+          "end": 151.22
+        },
+        {
+          "text": "to",
+          "start": 151.22,
+          "end": 151.38
+        },
+        {
+          "text": "BBC",
+          "start": 151.38,
+          "end": 152.06
+        },
+        {
+          "text": "Radio",
+          "start": 152.06,
+          "end": 152.46
+        },
+        {
+          "text": "4",
+          "start": 152.46,
+          "end": 152.86
+        },
+        {
+          "text": "programme",
+          "start": 152.86,
+          "end": 153.42
+        },
+        {
+          "text": "Word",
+          "start": 153.42,
+          "end": 153.66
+        },
+        {
+          "text": "of",
+          "start": 153.66,
+          "end": 153.9
+        },
+        {
+          "text": "Mouth.",
+          "start": 153.9,
+          "end": 154.3
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "speaker": "Beth",
+      "start": 154.36,
+      "end": 157.59,
+      "text": "I think the crucial thing there is in how you've perceived it.",
+      "words": [
+        {
+          "text": "I",
+          "start": 154.66,
+          "end": 154.74
+        },
+        {
+          "text": "think",
+          "start": 154.74,
+          "end": 154.9
+        },
+        {
+          "text": "the",
+          "start": 154.9,
+          "end": 155.06
+        },
+        {
+          "text": "crucial",
+          "start": 155.06,
+          "end": 155.38
+        },
+        {
+          "text": "thing",
+          "start": 155.38,
+          "end": 155.62
+        },
+        {
+          "text": "there",
+          "start": 155.62,
+          "end": 156.02
+        },
+        {
+          "text": "is",
+          "start": 156.02,
+          "end": 156.22
+        },
+        {
+          "text": "in",
+          "start": 156.22,
+          "end": 156.38
+        },
+        {
+          "text": "how",
+          "start": 156.38,
+          "end": 156.54
+        },
+        {
+          "text": "you've",
+          "start": 156.54,
+          "end": 156.94
+        },
+        {
+          "text": "perceived",
+          "start": 156.94,
+          "end": 157.34
+        },
+        {
+          "text": "it.",
+          "start": 157.34,
+          "end": 157.58
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "speaker": "Beth",
+      "start": 157.62,
+      "end": 162.02,
+      "text": "So obviously he's not giving us the conventional, \"Oh, good afternoon, Mr.",
+      "words": [
+        {
+          "text": "So",
+          "start": 157.86,
+          "end": 158.46
+        },
+        {
+          "text": "obviously",
+          "start": 158.46,
+          "end": 158.86
+        },
+        {
+          "text": "he's",
+          "start": 158.86,
+          "end": 159.06
+        },
+        {
+          "text": "not",
+          "start": 159.06,
+          "end": 159.26
+        },
+        {
+          "text": "giving",
+          "start": 159.26,
+          "end": 159.46
+        },
+        {
+          "text": "us",
+          "start": 159.46,
+          "end": 159.62
+        },
+        {
+          "text": "the",
+          "start": 159.62,
+          "end": 159.86
+        },
+        {
+          "text": "conventional,",
+          "start": 159.86,
+          "end": 160.58
+        },
+        {
+          "text": "\"Oh,",
+          "start": 160.98,
+          "end": 161.1
+        },
+        {
+          "text": "good",
+          "start": 161.14,
+          "end": 161.38
+        },
+        {
+          "text": "afternoon,",
+          "start": 161.38,
+          "end": 161.74
+        },
+        {
+          "text": "Mr.",
+          "start": 161.94,
+          "end": 162.02
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "speaker": "Beth",
+      "start": 162.03,
+      "end": 163.53,
+      "text": "Rosen,\", or a more formal approach.",
+      "words": [
+        {
+          "text": "Rosen,\",",
+          "start": 162.14,
+          "end": 162.38
+        },
+        {
+          "text": "or",
+          "start": 162.46,
+          "end": 162.54
+        },
+        {
+          "text": "a",
+          "start": 162.54,
+          "end": 162.66
+        },
+        {
+          "text": "more",
+          "start": 162.66,
+          "end": 163.02
+        },
+        {
+          "text": "formal",
+          "start": 163.02,
+          "end": 163.3
+        },
+        {
+          "text": "approach.",
+          "start": 163.3,
+          "end": 163.58
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "speaker": "Beth",
+      "start": 163.63,
+      "end": 167.99,
+      "text": "It's very, very informal… and he can't remember your name, and he's saying in it.",
+      "words": [
+        {
+          "text": "It's",
+          "start": 163.66,
+          "end": 164.06
+        },
+        {
+          "text": "very,",
+          "start": 164.06,
+          "end": 164.22
+        },
+        {
+          "text": "very",
+          "start": 164.38,
+          "end": 164.78
+        },
+        {
+          "text": "informal…",
+          "start": 164.78,
+          "end": 165.34
+        },
+        {
+          "text": "and",
+          "start": 165.72,
+          "end": 165.92
+        },
+        {
+          "text": "he",
+          "start": 165.92,
+          "end": 166.04
+        },
+        {
+          "text": "can't",
+          "start": 166.04,
+          "end": 166.32
+        },
+        {
+          "text": "remember",
+          "start": 166.32,
+          "end": 166.6
+        },
+        {
+          "text": "your",
+          "start": 166.6,
+          "end": 166.76
+        },
+        {
+          "text": "name,",
+          "start": 166.76,
+          "end": 167.08
+        },
+        {
+          "text": "and",
+          "start": 167.2,
+          "end": 167.36
+        },
+        {
+          "text": "he's",
+          "start": 167.36,
+          "end": 167.52
+        },
+        {
+          "text": "saying",
+          "start": 167.52,
+          "end": 167.76
+        },
+        {
+          "text": "in",
+          "start": 167.76,
+          "end": 167.88
+        },
+        {
+          "text": "it.",
+          "start": 167.88,
+          "end": 168.08
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "speaker": "Beth",
+      "start": 168.06,
+      "end": 172.0,
+      "text": "Now, that has been interpreted by you as non-threatening to you.",
+      "words": [
+        {
+          "text": "Now,",
+          "start": 168.16,
+          "end": 168.32
+        },
+        {
+          "text": "that",
+          "start": 168.4,
+          "end": 169.16
+        },
+        {
+          "text": "has",
+          "start": 169.16,
+          "end": 169.32
+        },
+        {
+          "text": "been",
+          "start": 169.32,
+          "end": 169.76
+        },
+        {
+          "text": "interpreted",
+          "start": 169.76,
+          "end": 170.12
+        },
+        {
+          "text": "by",
+          "start": 170.12,
+          "end": 170.32
+        },
+        {
+          "text": "you",
+          "start": 170.32,
+          "end": 170.72
+        },
+        {
+          "text": "as",
+          "start": 170.72,
+          "end": 170.92
+        },
+        {
+          "text": "non-threatening",
+          "start": 170.92,
+          "end": 171.56
+        },
+        {
+          "text": "to",
+          "start": 171.56,
+          "end": 171.72
+        },
+        {
+          "text": "you.",
+          "start": 171.72,
+          "end": 172.04
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "speaker": "Beth",
+      "start": 172.25,
+      "end": 177.32,
+      "text": "You don't see him as insulting you, and you're actually quite kindly disposed to that person.",
+      "words": [
+        {
+          "text": "You",
+          "start": 172.36,
+          "end": 172.56
+        },
+        {
+          "text": "don't",
+          "start": 172.56,
+          "end": 172.8
+        },
+        {
+          "text": "see",
+          "start": 172.8,
+          "end": 173.0
+        },
+        {
+          "text": "him",
+          "start": 173.0,
+          "end": 173.16
+        },
+        {
+          "text": "as",
+          "start": 173.16,
+          "end": 173.4
+        },
+        {
+          "text": "insulting",
+          "start": 173.4,
+          "end": 173.96
+        },
+        {
+          "text": "you,",
+          "start": 173.96,
+          "end": 174.28
+        },
+        {
+          "text": "and",
+          "start": 174.64,
+          "end": 174.84
+        },
+        {
+          "text": "you're",
+          "start": 174.84,
+          "end": 175.12
+        },
+        {
+          "text": "actually",
+          "start": 175.12,
+          "end": 175.44
+        },
+        {
+          "text": "quite",
+          "start": 175.44,
+          "end": 175.84
+        },
+        {
+          "text": "kindly",
+          "start": 175.84,
+          "end": 176.36
+        },
+        {
+          "text": "disposed",
+          "start": 176.36,
+          "end": 176.68
+        },
+        {
+          "text": "to",
+          "start": 176.68,
+          "end": 176.84
+        },
+        {
+          "text": "that",
+          "start": 176.84,
+          "end": 177.16
+        },
+        {
+          "text": "person.",
+          "start": 177.16,
+          "end": 177.32
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "speaker": "Beth",
+      "start": 177.35,
+      "end": 180.2,
+      "text": "So you haven't interpreted it as offensive or aggressive.",
+      "words": [
+        {
+          "text": "So",
+          "start": 177.44,
+          "end": 177.6
+        },
+        {
+          "text": "you",
+          "start": 177.6,
+          "end": 177.8
+        },
+        {
+          "text": "haven't",
+          "start": 177.8,
+          "end": 178.4
+        },
+        {
+          "text": "interpreted",
+          "start": 178.4,
+          "end": 178.76
+        },
+        {
+          "text": "it",
+          "start": 178.76,
+          "end": 178.88
+        },
+        {
+          "text": "as",
+          "start": 178.88,
+          "end": 179.08
+        },
+        {
+          "text": "offensive",
+          "start": 179.08,
+          "end": 179.6
+        },
+        {
+          "text": "or",
+          "start": 179.6,
+          "end": 179.8
+        },
+        {
+          "text": "aggressive.",
+          "start": 179.8,
+          "end": 180.2
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "speaker": "Beth",
+      "start": 180.38,
+      "end": 182.93,
+      "text": "You said, I think you described it as being quite civil, actually.",
+      "words": [
+        {
+          "text": "You",
+          "start": 180.52,
+          "end": 180.64
+        },
+        {
+          "text": "said,",
+          "start": 180.64,
+          "end": 180.76
+        },
+        {
+          "text": "I",
+          "start": 180.8,
+          "end": 180.88
+        },
+        {
+          "text": "think",
+          "start": 180.88,
+          "end": 181.0
+        },
+        {
+          "text": "you",
+          "start": 181.0,
+          "end": 181.2
+        },
+        {
+          "text": "described",
+          "start": 181.2,
+          "end": 181.48
+        },
+        {
+          "text": "it",
+          "start": 181.48,
+          "end": 181.56
+        },
+        {
+          "text": "as",
+          "start": 181.56,
+          "end": 181.68
+        },
+        {
+          "text": "being",
+          "start": 181.68,
+          "end": 181.88
+        },
+        {
+          "text": "quite",
+          "start": 181.88,
+          "end": 182.24
+        },
+        {
+          "text": "civil,",
+          "start": 182.24,
+          "end": 182.4
+        },
+        {
+          "text": "actually.",
+          "start": 182.52,
+          "end": 183.0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "speaker": "Neil",
+      "start": 183.2,
+      "end": 186.11,
+      "text": "Michael Rosen didn't feel that the boy was insulting him.",
+      "words": [
+        {
+          "text": "Michael",
+          "start": 183.36,
+          "end": 183.76
+        },
+        {
+          "text": "Rosen",
+          "start": 183.76,
+          "end": 184.12
+        },
+        {
+          "text": "didn't",
+          "start": 184.12,
+          "end": 184.44
+        },
+        {
+          "text": "feel",
+          "start": 184.44,
+          "end": 184.68
+        },
+        {
+          "text": "that",
+          "start": 184.68,
+          "end": 184.8
+        },
+        {
+          "text": "the",
+          "start": 184.8,
+          "end": 184.92
+        },
+        {
+          "text": "boy",
+          "start": 184.92,
+          "end": 185.16
+        },
+        {
+          "text": "was",
+          "start": 185.16,
+          "end": 185.44
+        },
+        {
+          "text": "insulting",
+          "start": 185.44,
+          "end": 185.92
+        },
+        {
+          "text": "him.",
+          "start": 185.92,
+          "end": 186.2
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "speaker": "Neil",
+      "start": 186.47,
+      "end": 189.41,
+      "text": "To insult someone means to be rude or offensive to them.",
+      "words": [
+        {
+          "text": "To",
+          "start": 186.52,
+          "end": 186.76
+        },
+        {
+          "text": "insult",
+          "start": 186.76,
+          "end": 187.12
+        },
+        {
+          "text": "someone",
+          "start": 187.12,
+          "end": 187.52
+        },
+        {
+          "text": "means",
+          "start": 187.52,
+          "end": 187.76
+        },
+        {
+          "text": "to",
+          "start": 187.76,
+          "end": 187.88
+        },
+        {
+          "text": "be",
+          "start": 187.88,
+          "end": 188.08
+        },
+        {
+          "text": "rude",
+          "start": 188.08,
+          "end": 188.44
+        },
+        {
+          "text": "or",
+          "start": 188.44,
+          "end": 188.68
+        },
+        {
+          "text": "offensive",
+          "start": 188.68,
+          "end": 189.12
+        },
+        {
+          "text": "to",
+          "start": 189.12,
+          "end": 189.24
+        },
+        {
+          "text": "them.",
+          "start": 189.24,
+          "end": 189.52
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "speaker": "Beth",
+      "start": 189.71,
+      "end": 196.4,
+      "text": "Although his speech was very informal, Michael thought the boy was actually pleased to see him, not rude at all.",
+      "words": [
+        {
+          "text": "Although",
+          "start": 189.86,
+          "end": 190.3
+        },
+        {
+          "text": "his",
+          "start": 190.3,
+          "end": 190.54
+        },
+        {
+          "text": "speech",
+          "start": 190.54,
+          "end": 190.86
+        },
+        {
+          "text": "was",
+          "start": 190.86,
+          "end": 191.1
+        },
+        {
+          "text": "very",
+          "start": 191.1,
+          "end": 191.5
+        },
+        {
+          "text": "informal,",
+          "start": 191.5,
+          "end": 192.14
+        },
+        {
+          "text": "Michael",
+          "start": 192.62,
+          "end": 192.9
+        },
+        {
+          "text": "thought",
+          "start": 192.9,
+          "end": 193.1
+        },
+        {
+          "text": "the",
+          "start": 193.1,
+          "end": 193.22
+        },
+        {
+          "text": "boy",
+          "start": 193.22,
+          "end": 193.5
+        },
+        {
+          "text": "was",
+          "start": 193.5,
+          "end": 193.94
+        },
+        {
+          "text": "actually",
+          "start": 193.94,
+          "end": 194.38
+        },
+        {
+          "text": "pleased",
+          "start": 194.38,
+          "end": 194.74
+        },
+        {
+          "text": "to",
+          "start": 194.74,
+          "end": 194.9
+        },
+        {
+          "text": "see",
+          "start": 194.9,
+          "end": 195.14
+        },
+        {
+          "text": "him,",
+          "start": 195.14,
+          "end": 195.38
+        },
+        {
+          "text": "not",
+          "start": 195.54,
+          "end": 195.78
+        },
+        {
+          "text": "rude",
+          "start": 195.78,
+          "end": 196.02
+        },
+        {
+          "text": "at",
+          "start": 196.02,
+          "end": 196.18
+        },
+        {
+          "text": "all.",
+          "start": 196.18,
+          "end": 196.5
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "speaker": "Beth",
+      "start": 196.72,
+      "end": 201.02,
+      "text": "Michael was well disposed to the boy he liked and approved of him.",
+      "words": [
+        {
+          "text": "Michael",
+          "start": 196.94,
+          "end": 197.3
+        },
+        {
+          "text": "was",
+          "start": 197.3,
+          "end": 197.58
+        },
+        {
+          "text": "well",
+          "start": 197.58,
+          "end": 198.06
+        },
+        {
+          "text": "disposed",
+          "start": 198.06,
+          "end": 198.5
+        },
+        {
+          "text": "to",
+          "start": 198.5,
+          "end": 198.66
+        },
+        {
+          "text": "the",
+          "start": 198.66,
+          "end": 198.78
+        },
+        {
+          "text": "boy",
+          "start": 198.78,
+          "end": 199.14
+        },
+        {
+          "text": "he",
+          "start": 199.34,
+          "end": 199.58
+        },
+        {
+          "text": "liked",
+          "start": 199.58,
+          "end": 200.02
+        },
+        {
+          "text": "and",
+          "start": 200.02,
+          "end": 200.26
+        },
+        {
+          "text": "approved",
+          "start": 200.26,
+          "end": 200.62
+        },
+        {
+          "text": "of",
+          "start": 200.62,
+          "end": 200.74
+        },
+        {
+          "text": "him.",
+          "start": 200.74,
+          "end": 201.06
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "speaker": "Neil",
+      "start": 201.38,
+      "end": 207.93,
+      "text": "So you could say that politeness is subjective if Michael doesn't feel offended, then where is the offence?",
+      "words": [
+        {
+          "text": "So",
+          "start": 201.58,
+          "end": 202.02
+        },
+        {
+          "text": "you",
+          "start": 202.02,
+          "end": 202.22
+        },
+        {
+          "text": "could",
+          "start": 202.22,
+          "end": 202.42
+        },
+        {
+          "text": "say",
+          "start": 202.42,
+          "end": 202.66
+        },
+        {
+          "text": "that",
+          "start": 202.66,
+          "end": 202.9
+        },
+        {
+          "text": "politeness",
+          "start": 202.9,
+          "end": 203.5
+        },
+        {
+          "text": "is",
+          "start": 203.5,
+          "end": 203.94
+        },
+        {
+          "text": "subjective",
+          "start": 203.94,
+          "end": 204.54
+        },
+        {
+          "text": "if",
+          "start": 204.82,
+          "end": 205.1
+        },
+        {
+          "text": "Michael",
+          "start": 205.1,
+          "end": 205.38
+        },
+        {
+          "text": "doesn't",
+          "start": 205.38,
+          "end": 205.7
+        },
+        {
+          "text": "feel",
+          "start": 205.7,
+          "end": 206.02
+        },
+        {
+          "text": "offended,",
+          "start": 206.02,
+          "end": 206.46
+        },
+        {
+          "text": "then",
+          "start": 206.74,
+          "end": 206.94
+        },
+        {
+          "text": "where",
+          "start": 206.94,
+          "end": 207.14
+        },
+        {
+          "text": "is",
+          "start": 207.14,
+          "end": 207.3
+        },
+        {
+          "text": "the",
+          "start": 207.3,
+          "end": 207.38
+        },
+        {
+          "text": "offence?",
+          "start": 207.38,
+          "end": 207.94
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "speaker": "Neil",
+      "start": 208.03,
+      "end": 210.64,
+      "text": "Then why do we teach children to be polite at all?",
+      "words": [
+        {
+          "text": "Then",
+          "start": 208.26,
+          "end": 208.46
+        },
+        {
+          "text": "why",
+          "start": 208.46,
+          "end": 208.62
+        },
+        {
+          "text": "do",
+          "start": 208.62,
+          "end": 208.74
+        },
+        {
+          "text": "we",
+          "start": 208.74,
+          "end": 208.9
+        },
+        {
+          "text": "teach",
+          "start": 208.9,
+          "end": 209.26
+        },
+        {
+          "text": "children",
+          "start": 209.26,
+          "end": 209.58
+        },
+        {
+          "text": "to",
+          "start": 209.58,
+          "end": 209.7
+        },
+        {
+          "text": "be",
+          "start": 209.7,
+          "end": 209.94
+        },
+        {
+          "text": "polite",
+          "start": 209.94,
+          "end": 210.22
+        },
+        {
+          "text": "at",
+          "start": 210.22,
+          "end": 210.42
+        },
+        {
+          "text": "all?",
+          "start": 210.42,
+          "end": 210.74
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "speaker": "Neil",
+      "start": 210.95,
+      "end": 215.29,
+      "text": "Well, according to Professor Malaney, it's to do with the rules of society.",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 211.06,
+          "end": 211.34
+        },
+        {
+          "text": "according",
+          "start": 211.54,
+          "end": 211.9
+        },
+        {
+          "text": "to",
+          "start": 211.9,
+          "end": 212.18
+        },
+        {
+          "text": "Professor",
+          "start": 212.18,
+          "end": 212.54
+        },
+        {
+          "text": "Malaney,",
+          "start": 212.54,
+          "end": 213.06
+        },
+        {
+          "text": "it's",
+          "start": 213.3,
+          "end": 213.54
+        },
+        {
+          "text": "to",
+          "start": 213.54,
+          "end": 213.66
+        },
+        {
+          "text": "do",
+          "start": 213.66,
+          "end": 213.86
+        },
+        {
+          "text": "with",
+          "start": 213.86,
+          "end": 214.02
+        },
+        {
+          "text": "the",
+          "start": 214.02,
+          "end": 214.18
+        },
+        {
+          "text": "rules",
+          "start": 214.18,
+          "end": 214.54
+        },
+        {
+          "text": "of",
+          "start": 214.54,
+          "end": 214.78
+        },
+        {
+          "text": "society.",
+          "start": 214.78,
+          "end": 215.38
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "speaker": "Beth",
+      "start": 215.5,
+      "end": 216.29,
+      "text": "That's right.",
+      "words": [
+        {
+          "text": "That's",
+          "start": 215.7,
+          "end": 215.94
+        },
+        {
+          "text": "right.",
+          "start": 215.94,
+          "end": 216.34
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "speaker": "Beth",
+      "start": 216.62,
+      "end": 223.27,
+      "text": "Louise thinks that by teaching our kids politeness, they enjoy the benefits of being accepted in society.",
+      "words": [
+        {
+          "text": "Louise",
+          "start": 216.72,
+          "end": 217.16
+        },
+        {
+          "text": "thinks",
+          "start": 217.16,
+          "end": 217.52
+        },
+        {
+          "text": "that",
+          "start": 217.52,
+          "end": 217.72
+        },
+        {
+          "text": "by",
+          "start": 217.72,
+          "end": 218.08
+        },
+        {
+          "text": "teaching",
+          "start": 218.08,
+          "end": 218.44
+        },
+        {
+          "text": "our",
+          "start": 218.44,
+          "end": 218.64
+        },
+        {
+          "text": "kids",
+          "start": 218.64,
+          "end": 219.08
+        },
+        {
+          "text": "politeness,",
+          "start": 219.08,
+          "end": 219.6
+        },
+        {
+          "text": "they",
+          "start": 219.72,
+          "end": 220.0
+        },
+        {
+          "text": "enjoy",
+          "start": 220.0,
+          "end": 220.36
+        },
+        {
+          "text": "the",
+          "start": 220.36,
+          "end": 220.6
+        },
+        {
+          "text": "benefits",
+          "start": 220.6,
+          "end": 221.04
+        },
+        {
+          "text": "of",
+          "start": 221.04,
+          "end": 221.24
+        },
+        {
+          "text": "being",
+          "start": 221.24,
+          "end": 221.68
+        },
+        {
+          "text": "accepted",
+          "start": 221.68,
+          "end": 222.24
+        },
+        {
+          "text": "in",
+          "start": 222.24,
+          "end": 222.64
+        },
+        {
+          "text": "society.",
+          "start": 222.64,
+          "end": 223.36
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "speaker": "Beth",
+      "start": 223.56,
+      "end": 233.5,
+      "text": "So imagine how embarrassed she felt when her two-year-old daughter repeatedly ignored the cook at her nursery school and refused to say hello.",
+      "words": [
+        {
+          "text": "So",
+          "start": 223.72,
+          "end": 224.4
+        },
+        {
+          "text": "imagine",
+          "start": 224.4,
+          "end": 224.72
+        },
+        {
+          "text": "how",
+          "start": 224.72,
+          "end": 225.2
+        },
+        {
+          "text": "embarrassed",
+          "start": 225.2,
+          "end": 225.84
+        },
+        {
+          "text": "she",
+          "start": 225.84,
+          "end": 226.04
+        },
+        {
+          "text": "felt",
+          "start": 226.04,
+          "end": 226.36
+        },
+        {
+          "text": "when",
+          "start": 226.36,
+          "end": 226.56
+        },
+        {
+          "text": "her",
+          "start": 226.56,
+          "end": 226.84
+        },
+        {
+          "text": "two-year-old",
+          "start": 226.84,
+          "end": 227.48
+        },
+        {
+          "text": "daughter",
+          "start": 227.48,
+          "end": 228.16
+        },
+        {
+          "text": "repeatedly",
+          "start": 228.16,
+          "end": 229.12
+        },
+        {
+          "text": "ignored",
+          "start": 229.12,
+          "end": 229.4
+        },
+        {
+          "text": "the",
+          "start": 229.4,
+          "end": 229.6
+        },
+        {
+          "text": "cook",
+          "start": 229.6,
+          "end": 229.96
+        },
+        {
+          "text": "at",
+          "start": 229.96,
+          "end": 230.16
+        },
+        {
+          "text": "her",
+          "start": 230.16,
+          "end": 230.52
+        },
+        {
+          "text": "nursery",
+          "start": 230.52,
+          "end": 230.92
+        },
+        {
+          "text": "school",
+          "start": 230.92,
+          "end": 231.68
+        },
+        {
+          "text": "and",
+          "start": 231.68,
+          "end": 232.04
+        },
+        {
+          "text": "refused",
+          "start": 232.04,
+          "end": 232.44
+        },
+        {
+          "text": "to",
+          "start": 232.44,
+          "end": 232.64
+        },
+        {
+          "text": "say",
+          "start": 232.64,
+          "end": 233.08
+        },
+        {
+          "text": "hello.",
+          "start": 233.08,
+          "end": 233.6
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "speaker": "Beth",
+      "start": 233.9,
+      "end": 238.89,
+      "text": "Here's Louise milani telling the story to BBC Radio 4's Word of Mouth.",
+      "words": [
+        {
+          "text": "Here's",
+          "start": 234.0,
+          "end": 234.4
+        },
+        {
+          "text": "Louise",
+          "start": 234.4,
+          "end": 234.84
+        },
+        {
+          "text": "milani",
+          "start": 234.84,
+          "end": 235.52
+        },
+        {
+          "text": "telling",
+          "start": 235.52,
+          "end": 235.84
+        },
+        {
+          "text": "the",
+          "start": 235.84,
+          "end": 236.04
+        },
+        {
+          "text": "story",
+          "start": 236.04,
+          "end": 236.44
+        },
+        {
+          "text": "to",
+          "start": 236.44,
+          "end": 236.64
+        },
+        {
+          "text": "BBC",
+          "start": 236.64,
+          "end": 237.28
+        },
+        {
+          "text": "Radio",
+          "start": 237.28,
+          "end": 237.6
+        },
+        {
+          "text": "4's",
+          "start": 237.6,
+          "end": 238.12
+        },
+        {
+          "text": "Word",
+          "start": 238.12,
+          "end": 238.36
+        },
+        {
+          "text": "of",
+          "start": 238.36,
+          "end": 238.6
+        },
+        {
+          "text": "Mouth.",
+          "start": 238.6,
+          "end": 239.0
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "speaker": "Beth",
+      "start": 239.25,
+      "end": 240.98,
+      "text": "The cook looks so disappointed.",
+      "words": [
+        {
+          "text": "The",
+          "start": 239.36,
+          "end": 239.48
+        },
+        {
+          "text": "cook",
+          "start": 239.48,
+          "end": 239.68
+        },
+        {
+          "text": "looks",
+          "start": 239.68,
+          "end": 239.88
+        },
+        {
+          "text": "so",
+          "start": 239.88,
+          "end": 240.28
+        },
+        {
+          "text": "disappointed.",
+          "start": 240.28,
+          "end": 241.04
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "speaker": "Beth",
+      "start": 241.21,
+      "end": 250.74,
+      "text": "And as I mentioned in the book, it felt to me like there were lots of other children skipping and jumping past, going, \"Hello!\", being really friendly children and my daughter was just there.",
+      "words": [
+        {
+          "text": "And",
+          "start": 241.46,
+          "end": 241.58
+        },
+        {
+          "text": "as",
+          "start": 241.58,
+          "end": 241.66
+        },
+        {
+          "text": "I",
+          "start": 241.66,
+          "end": 241.86
+        },
+        {
+          "text": "mentioned",
+          "start": 241.86,
+          "end": 242.06
+        },
+        {
+          "text": "in",
+          "start": 242.06,
+          "end": 242.18
+        },
+        {
+          "text": "the",
+          "start": 242.18,
+          "end": 242.26
+        },
+        {
+          "text": "book,",
+          "start": 242.26,
+          "end": 242.5
+        },
+        {
+          "text": "it",
+          "start": 242.58,
+          "end": 242.78
+        },
+        {
+          "text": "felt",
+          "start": 242.78,
+          "end": 243.02
+        },
+        {
+          "text": "to",
+          "start": 243.02,
+          "end": 243.1
+        },
+        {
+          "text": "me",
+          "start": 243.1,
+          "end": 243.26
+        },
+        {
+          "text": "like",
+          "start": 243.26,
+          "end": 243.38
+        },
+        {
+          "text": "there",
+          "start": 243.38,
+          "end": 243.5
+        },
+        {
+          "text": "were",
+          "start": 243.5,
+          "end": 243.66
+        },
+        {
+          "text": "lots",
+          "start": 243.66,
+          "end": 243.82
+        },
+        {
+          "text": "of",
+          "start": 243.82,
+          "end": 243.98
+        },
+        {
+          "text": "other",
+          "start": 243.98,
+          "end": 244.22
+        },
+        {
+          "text": "children",
+          "start": 244.22,
+          "end": 244.66
+        },
+        {
+          "text": "skipping",
+          "start": 244.66,
+          "end": 245.74
+        },
+        {
+          "text": "and",
+          "start": 245.74,
+          "end": 245.86
+        },
+        {
+          "text": "jumping",
+          "start": 245.86,
+          "end": 246.22
+        },
+        {
+          "text": "past,",
+          "start": 246.22,
+          "end": 246.42
+        },
+        {
+          "text": "going,",
+          "start": 246.5,
+          "end": 246.66
+        },
+        {
+          "text": "\"Hello!\",",
+          "start": 246.82,
+          "end": 247.22
+        },
+        {
+          "text": "being",
+          "start": 247.5,
+          "end": 247.9
+        },
+        {
+          "text": "really",
+          "start": 247.9,
+          "end": 248.26
+        },
+        {
+          "text": "friendly",
+          "start": 248.26,
+          "end": 248.78
+        },
+        {
+          "text": "children",
+          "start": 248.78,
+          "end": 249.26
+        },
+        {
+          "text": "and",
+          "start": 249.54,
+          "end": 249.66
+        },
+        {
+          "text": "my",
+          "start": 249.66,
+          "end": 249.86
+        },
+        {
+          "text": "daughter",
+          "start": 249.86,
+          "end": 250.14
+        },
+        {
+          "text": "was",
+          "start": 250.14,
+          "end": 250.3
+        },
+        {
+          "text": "just",
+          "start": 250.3,
+          "end": 250.5
+        },
+        {
+          "text": "there.",
+          "start": 250.5,
+          "end": 250.74
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "speaker": "Beth",
+      "start": 250.74,
+      "end": 254.09,
+      "text": "And we started to make excuses for her, like, \"Oh, she's tired.",
+      "words": [
+        {
+          "text": "And",
+          "start": 250.82,
+          "end": 250.98
+        },
+        {
+          "text": "we",
+          "start": 250.98,
+          "end": 251.22
+        },
+        {
+          "text": "started",
+          "start": 251.22,
+          "end": 251.58
+        },
+        {
+          "text": "to",
+          "start": 251.58,
+          "end": 251.7
+        },
+        {
+          "text": "make",
+          "start": 251.7,
+          "end": 252.02
+        },
+        {
+          "text": "excuses",
+          "start": 252.02,
+          "end": 252.5
+        },
+        {
+          "text": "for",
+          "start": 252.5,
+          "end": 252.74
+        },
+        {
+          "text": "her,",
+          "start": 252.74,
+          "end": 252.94
+        },
+        {
+          "text": "like,",
+          "start": 253.02,
+          "end": 253.14
+        },
+        {
+          "text": "\"Oh,",
+          "start": 253.22,
+          "end": 253.34
+        },
+        {
+          "text": "she's",
+          "start": 253.38,
+          "end": 253.82
+        },
+        {
+          "text": "tired.",
+          "start": 253.82,
+          "end": 254.14
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "speaker": "Beth",
+      "start": 254.38,
+      "end": 255.38,
+      "text": "Oh, she's teething.",
+      "words": [
+        {
+          "text": "Oh,",
+          "start": 254.42,
+          "end": 254.54
+        },
+        {
+          "text": "she's",
+          "start": 254.62,
+          "end": 254.94
+        },
+        {
+          "text": "teething.",
+          "start": 254.94,
+          "end": 255.38
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "speaker": "Beth",
+      "start": 255.38,
+      "end": 258.62,
+      "text": "She's this and she's that,\" because the embarrassment was so strong.",
+      "words": [
+        {
+          "text": "She's",
+          "start": 255.46,
+          "end": 255.74
+        },
+        {
+          "text": "this",
+          "start": 255.74,
+          "end": 255.98
+        },
+        {
+          "text": "and",
+          "start": 255.98,
+          "end": 256.14
+        },
+        {
+          "text": "she's",
+          "start": 256.14,
+          "end": 256.46
+        },
+        {
+          "text": "that,\"",
+          "start": 256.46,
+          "end": 256.78
+        },
+        {
+          "text": "because",
+          "start": 257.1,
+          "end": 257.3
+        },
+        {
+          "text": "the",
+          "start": 257.3,
+          "end": 257.46
+        },
+        {
+          "text": "embarrassment",
+          "start": 257.46,
+          "end": 257.94
+        },
+        {
+          "text": "was",
+          "start": 257.94,
+          "end": 258.1
+        },
+        {
+          "text": "so",
+          "start": 258.1,
+          "end": 258.42
+        },
+        {
+          "text": "strong.",
+          "start": 258.42,
+          "end": 258.62
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "speaker": "Beth",
+      "start": 258.62,
+      "end": 261.5,
+      "text": "And I felt awful walking back past the kitchen on my way out.",
+      "words": [
+        {
+          "text": "And",
+          "start": 258.7,
+          "end": 258.78
+        },
+        {
+          "text": "I",
+          "start": 258.78,
+          "end": 258.9
+        },
+        {
+          "text": "felt",
+          "start": 258.9,
+          "end": 259.22
+        },
+        {
+          "text": "awful",
+          "start": 259.22,
+          "end": 259.5
+        },
+        {
+          "text": "walking",
+          "start": 259.5,
+          "end": 259.82
+        },
+        {
+          "text": "back",
+          "start": 259.82,
+          "end": 260.26
+        },
+        {
+          "text": "past",
+          "start": 260.26,
+          "end": 260.54
+        },
+        {
+          "text": "the",
+          "start": 260.54,
+          "end": 260.74
+        },
+        {
+          "text": "kitchen",
+          "start": 260.74,
+          "end": 260.94
+        },
+        {
+          "text": "on",
+          "start": 260.94,
+          "end": 261.06
+        },
+        {
+          "text": "my",
+          "start": 261.06,
+          "end": 261.18
+        },
+        {
+          "text": "way",
+          "start": 261.18,
+          "end": 261.34
+        },
+        {
+          "text": "out.",
+          "start": 261.34,
+          "end": 261.5
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "speaker": "Beth",
+      "start": 261.5,
+      "end": 265.47,
+      "text": "I was almost trying to hide my face, going, \"I'm the one with the really rude child.\".",
+      "words": [
+        {
+          "text": "I",
+          "start": 261.54,
+          "end": 261.62
+        },
+        {
+          "text": "was",
+          "start": 261.62,
+          "end": 261.86
+        },
+        {
+          "text": "almost",
+          "start": 261.86,
+          "end": 262.46
+        },
+        {
+          "text": "trying",
+          "start": 262.46,
+          "end": 262.7
+        },
+        {
+          "text": "to",
+          "start": 262.7,
+          "end": 262.82
+        },
+        {
+          "text": "hide",
+          "start": 262.82,
+          "end": 263.06
+        },
+        {
+          "text": "my",
+          "start": 263.06,
+          "end": 263.26
+        },
+        {
+          "text": "face,",
+          "start": 263.26,
+          "end": 263.46
+        },
+        {
+          "text": "going,",
+          "start": 263.54,
+          "end": 263.66
+        },
+        {
+          "text": "\"I'm",
+          "start": 263.78,
+          "end": 263.94
+        },
+        {
+          "text": "the",
+          "start": 263.94,
+          "end": 264.02
+        },
+        {
+          "text": "one",
+          "start": 264.02,
+          "end": 264.22
+        },
+        {
+          "text": "with",
+          "start": 264.22,
+          "end": 264.34
+        },
+        {
+          "text": "the",
+          "start": 264.34,
+          "end": 264.5
+        },
+        {
+          "text": "really",
+          "start": 264.5,
+          "end": 264.78
+        },
+        {
+          "text": "rude",
+          "start": 264.78,
+          "end": 265.06
+        },
+        {
+          "text": "child.\".",
+          "start": 265.06,
+          "end": 265.5
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "speaker": "Neil",
+      "start": 265.5,
+      "end": 270.23,
+      "text": "When her daughter didn't say hello to an adult, Louise made excuses for her.",
+      "words": [
+        {
+          "text": "When",
+          "start": 265.66,
+          "end": 265.86
+        },
+        {
+          "text": "her",
+          "start": 265.86,
+          "end": 266.1
+        },
+        {
+          "text": "daughter",
+          "start": 266.1,
+          "end": 266.42
+        },
+        {
+          "text": "didn't",
+          "start": 266.42,
+          "end": 266.7
+        },
+        {
+          "text": "say",
+          "start": 266.7,
+          "end": 267.02
+        },
+        {
+          "text": "hello",
+          "start": 267.02,
+          "end": 267.38
+        },
+        {
+          "text": "to",
+          "start": 267.38,
+          "end": 267.58
+        },
+        {
+          "text": "an",
+          "start": 267.58,
+          "end": 267.86
+        },
+        {
+          "text": "adult,",
+          "start": 267.86,
+          "end": 268.22
+        },
+        {
+          "text": "Louise",
+          "start": 268.38,
+          "end": 268.9
+        },
+        {
+          "text": "made",
+          "start": 268.9,
+          "end": 269.3
+        },
+        {
+          "text": "excuses",
+          "start": 269.3,
+          "end": 269.82
+        },
+        {
+          "text": "for",
+          "start": 269.82,
+          "end": 269.98
+        },
+        {
+          "text": "her.",
+          "start": 269.98,
+          "end": 270.34
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "speaker": "Neil",
+      "start": 270.38,
+      "end": 274.96,
+      "text": "If you make excuses for someone, you try to explain the reasons for their behavior.",
+      "words": [
+        {
+          "text": "If",
+          "start": 270.79,
+          "end": 270.91
+        },
+        {
+          "text": "you",
+          "start": 270.91,
+          "end": 271.07
+        },
+        {
+          "text": "make",
+          "start": 271.07,
+          "end": 271.51
+        },
+        {
+          "text": "excuses",
+          "start": 271.51,
+          "end": 271.99
+        },
+        {
+          "text": "for",
+          "start": 271.99,
+          "end": 272.15
+        },
+        {
+          "text": "someone,",
+          "start": 272.15,
+          "end": 272.43
+        },
+        {
+          "text": "you",
+          "start": 272.51,
+          "end": 272.67
+        },
+        {
+          "text": "try",
+          "start": 272.67,
+          "end": 272.91
+        },
+        {
+          "text": "to",
+          "start": 272.91,
+          "end": 273.19
+        },
+        {
+          "text": "explain",
+          "start": 273.19,
+          "end": 273.55
+        },
+        {
+          "text": "the",
+          "start": 273.55,
+          "end": 273.79
+        },
+        {
+          "text": "reasons",
+          "start": 273.79,
+          "end": 274.07
+        },
+        {
+          "text": "for",
+          "start": 274.07,
+          "end": 274.23
+        },
+        {
+          "text": "their",
+          "start": 274.23,
+          "end": 274.47
+        },
+        {
+          "text": "behavior.",
+          "start": 274.47,
+          "end": 275.07
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "speaker": "Neil",
+      "start": 275.16,
+      "end": 280.84,
+      "text": "For example, Louise said her daughter was tired, she was growing new teeth, she was this and that.",
+      "words": [
+        {
+          "text": "For",
+          "start": 275.47,
+          "end": 275.71
+        },
+        {
+          "text": "example,",
+          "start": 275.71,
+          "end": 276.11
+        },
+        {
+          "text": "Louise",
+          "start": 276.31,
+          "end": 276.59
+        },
+        {
+          "text": "said",
+          "start": 276.59,
+          "end": 276.79
+        },
+        {
+          "text": "her",
+          "start": 276.79,
+          "end": 276.99
+        },
+        {
+          "text": "daughter",
+          "start": 276.99,
+          "end": 277.31
+        },
+        {
+          "text": "was",
+          "start": 277.31,
+          "end": 277.75
+        },
+        {
+          "text": "tired,",
+          "start": 277.75,
+          "end": 278.11
+        },
+        {
+          "text": "she",
+          "start": 278.27,
+          "end": 278.43
+        },
+        {
+          "text": "was",
+          "start": 278.43,
+          "end": 278.71
+        },
+        {
+          "text": "growing",
+          "start": 278.71,
+          "end": 279.11
+        },
+        {
+          "text": "new",
+          "start": 279.11,
+          "end": 279.39
+        },
+        {
+          "text": "teeth,",
+          "start": 279.39,
+          "end": 279.71
+        },
+        {
+          "text": "she",
+          "start": 279.99,
+          "end": 280.11
+        },
+        {
+          "text": "was",
+          "start": 280.11,
+          "end": 280.27
+        },
+        {
+          "text": "this",
+          "start": 280.27,
+          "end": 280.47
+        },
+        {
+          "text": "and",
+          "start": 280.47,
+          "end": 280.63
+        },
+        {
+          "text": "that.",
+          "start": 280.63,
+          "end": 280.95
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "speaker": "Neil",
+      "start": 281.26,
+      "end": 285.43,
+      "text": "The idiom this and that can be used to describe various unspecified things.",
+      "words": [
+        {
+          "text": "The",
+          "start": 281.31,
+          "end": 281.51
+        },
+        {
+          "text": "idiom",
+          "start": 281.51,
+          "end": 281.99
+        },
+        {
+          "text": "this",
+          "start": 281.99,
+          "end": 282.23
+        },
+        {
+          "text": "and",
+          "start": 282.23,
+          "end": 282.39
+        },
+        {
+          "text": "that",
+          "start": 282.39,
+          "end": 282.63
+        },
+        {
+          "text": "can",
+          "start": 282.63,
+          "end": 282.79
+        },
+        {
+          "text": "be",
+          "start": 282.79,
+          "end": 282.95
+        },
+        {
+          "text": "used",
+          "start": 282.95,
+          "end": 283.23
+        },
+        {
+          "text": "to",
+          "start": 283.23,
+          "end": 283.51
+        },
+        {
+          "text": "describe",
+          "start": 283.51,
+          "end": 284.03
+        },
+        {
+          "text": "various",
+          "start": 284.03,
+          "end": 284.39
+        },
+        {
+          "text": "unspecified",
+          "start": 284.39,
+          "end": 285.11
+        },
+        {
+          "text": "things.",
+          "start": 285.11,
+          "end": 285.47
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "speaker": "Neil",
+      "start": 285.68,
+      "end": 290.09,
+      "text": "For example, if someone asks what you did this afternoon, you might reply, \"Oh, not much.",
+      "words": [
+        {
+          "text": "For",
+          "start": 285.71,
+          "end": 285.91
+        },
+        {
+          "text": "example,",
+          "start": 285.91,
+          "end": 286.19
+        },
+        {
+          "text": "if",
+          "start": 286.27,
+          "end": 286.43
+        },
+        {
+          "text": "someone",
+          "start": 286.43,
+          "end": 286.91
+        },
+        {
+          "text": "asks",
+          "start": 286.91,
+          "end": 287.19
+        },
+        {
+          "text": "what",
+          "start": 287.19,
+          "end": 287.35
+        },
+        {
+          "text": "you",
+          "start": 287.35,
+          "end": 287.51
+        },
+        {
+          "text": "did",
+          "start": 287.51,
+          "end": 287.71
+        },
+        {
+          "text": "this",
+          "start": 287.71,
+          "end": 287.95
+        },
+        {
+          "text": "afternoon,",
+          "start": 287.95,
+          "end": 288.39
+        },
+        {
+          "text": "you",
+          "start": 288.47,
+          "end": 288.59
+        },
+        {
+          "text": "might",
+          "start": 288.59,
+          "end": 288.87
+        },
+        {
+          "text": "reply,",
+          "start": 288.87,
+          "end": 289.11
+        },
+        {
+          "text": "\"Oh,",
+          "start": 289.27,
+          "end": 289.51
+        },
+        {
+          "text": "not",
+          "start": 289.63,
+          "end": 289.79
+        },
+        {
+          "text": "much.",
+          "start": 289.79,
+          "end": 290.15
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "speaker": "Neil",
+      "start": 290.34,
+      "end": 292.8,
+      "text": "I stayed at home, I watched TV, I did this and that.\".",
+      "words": [
+        {
+          "text": "I",
+          "start": 290.35,
+          "end": 290.55
+        },
+        {
+          "text": "stayed",
+          "start": 290.55,
+          "end": 290.75
+        },
+        {
+          "text": "at",
+          "start": 290.75,
+          "end": 290.87
+        },
+        {
+          "text": "home,",
+          "start": 290.87,
+          "end": 290.99
+        },
+        {
+          "text": "I",
+          "start": 291.07,
+          "end": 291.19
+        },
+        {
+          "text": "watched",
+          "start": 291.19,
+          "end": 291.55
+        },
+        {
+          "text": "TV,",
+          "start": 291.55,
+          "end": 291.87
+        },
+        {
+          "text": "I",
+          "start": 291.99,
+          "end": 292.11
+        },
+        {
+          "text": "did",
+          "start": 292.11,
+          "end": 292.31
+        },
+        {
+          "text": "this",
+          "start": 292.31,
+          "end": 292.47
+        },
+        {
+          "text": "and",
+          "start": 292.47,
+          "end": 292.63
+        },
+        {
+          "text": "that.\".",
+          "start": 292.63,
+          "end": 292.91
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "speaker": "Beth",
+      "start": 293.09,
+      "end": 304.18,
+      "text": "Politeness means different things to different people, but we still like it when people are polite to us and I think the polite thing to do now is reveal the answer to my question, Neil.",
+      "words": [
+        {
+          "text": "Politeness",
+          "start": 293.19,
+          "end": 293.99
+        },
+        {
+          "text": "means",
+          "start": 293.99,
+          "end": 294.47
+        },
+        {
+          "text": "different",
+          "start": 294.47,
+          "end": 294.75
+        },
+        {
+          "text": "things",
+          "start": 294.75,
+          "end": 295.11
+        },
+        {
+          "text": "to",
+          "start": 295.11,
+          "end": 295.39
+        },
+        {
+          "text": "different",
+          "start": 295.39,
+          "end": 295.75
+        },
+        {
+          "text": "people,",
+          "start": 295.75,
+          "end": 296.11
+        },
+        {
+          "text": "but",
+          "start": 296.23,
+          "end": 296.55
+        },
+        {
+          "text": "we",
+          "start": 296.55,
+          "end": 296.71
+        },
+        {
+          "text": "still",
+          "start": 296.71,
+          "end": 296.99
+        },
+        {
+          "text": "like",
+          "start": 296.99,
+          "end": 297.27
+        },
+        {
+          "text": "it",
+          "start": 297.27,
+          "end": 297.51
+        },
+        {
+          "text": "when",
+          "start": 297.51,
+          "end": 297.79
+        },
+        {
+          "text": "people",
+          "start": 297.79,
+          "end": 298.07
+        },
+        {
+          "text": "are",
+          "start": 298.07,
+          "end": 298.27
+        },
+        {
+          "text": "polite",
+          "start": 298.27,
+          "end": 298.55
+        },
+        {
+          "text": "to",
+          "start": 298.55,
+          "end": 298.71
+        },
+        {
+          "text": "us",
+          "start": 298.71,
+          "end": 299.03
+        },
+        {
+          "text": "and",
+          "start": 299.43,
+          "end": 299.75
+        },
+        {
+          "text": "I",
+          "start": 299.75,
+          "end": 299.83
+        },
+        {
+          "text": "think",
+          "start": 299.83,
+          "end": 300.03
+        },
+        {
+          "text": "the",
+          "start": 300.03,
+          "end": 300.27
+        },
+        {
+          "text": "polite",
+          "start": 300.27,
+          "end": 300.59
+        },
+        {
+          "text": "thing",
+          "start": 300.59,
+          "end": 300.87
+        },
+        {
+          "text": "to",
+          "start": 300.87,
+          "end": 300.99
+        },
+        {
+          "text": "do",
+          "start": 300.99,
+          "end": 301.19
+        },
+        {
+          "text": "now",
+          "start": 301.19,
+          "end": 301.59
+        },
+        {
+          "text": "is",
+          "start": 301.59,
+          "end": 301.91
+        },
+        {
+          "text": "reveal",
+          "start": 301.91,
+          "end": 302.23
+        },
+        {
+          "text": "the",
+          "start": 302.23,
+          "end": 302.51
+        },
+        {
+          "text": "answer",
+          "start": 302.51,
+          "end": 302.79
+        },
+        {
+          "text": "to",
+          "start": 302.79,
+          "end": 303.03
+        },
+        {
+          "text": "my",
+          "start": 303.03,
+          "end": 303.35
+        },
+        {
+          "text": "question,",
+          "start": 303.35,
+          "end": 303.75
+        },
+        {
+          "text": "Neil.",
+          "start": 303.87,
+          "end": 304.23
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "speaker": "Beth",
+      "start": 304.73,
+      "end": 312.09,
+      "text": "So the idiom that we use to remind someone to be polite is… not mind your x's and y's.",
+      "words": [
+        {
+          "text": "So",
+          "start": 304.91,
+          "end": 305.39
+        },
+        {
+          "text": "the",
+          "start": 305.39,
+          "end": 305.79
+        },
+        {
+          "text": "idiom",
+          "start": 305.79,
+          "end": 306.27
+        },
+        {
+          "text": "that",
+          "start": 306.27,
+          "end": 306.43
+        },
+        {
+          "text": "we",
+          "start": 306.43,
+          "end": 306.63
+        },
+        {
+          "text": "use",
+          "start": 306.63,
+          "end": 306.99
+        },
+        {
+          "text": "to",
+          "start": 306.99,
+          "end": 307.35
+        },
+        {
+          "text": "remind",
+          "start": 307.35,
+          "end": 307.83
+        },
+        {
+          "text": "someone",
+          "start": 307.83,
+          "end": 308.15
+        },
+        {
+          "text": "to",
+          "start": 308.15,
+          "end": 308.23
+        },
+        {
+          "text": "be",
+          "start": 308.23,
+          "end": 308.51
+        },
+        {
+          "text": "polite",
+          "start": 308.51,
+          "end": 309.07
+        },
+        {
+          "text": "is…",
+          "start": 309.07,
+          "end": 310.31
+        },
+        {
+          "text": "not",
+          "start": 310.31,
+          "end": 310.83
+        },
+        {
+          "text": "mind",
+          "start": 310.83,
+          "end": 311.03
+        },
+        {
+          "text": "your",
+          "start": 311.03,
+          "end": 311.19
+        },
+        {
+          "text": "x's",
+          "start": 311.19,
+          "end": 311.55
+        },
+        {
+          "text": "and",
+          "start": 311.55,
+          "end": 311.67
+        },
+        {
+          "text": "y's.",
+          "start": 311.67,
+          "end": 312.07
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "speaker": "Beth",
+      "start": 312.09,
+      "end": 312.92,
+      "text": "I'm sorry, Neil.",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 312.15,
+          "end": 312.35
+        },
+        {
+          "text": "sorry,",
+          "start": 312.35,
+          "end": 312.55
+        },
+        {
+          "text": "Neil.",
+          "start": 312.67,
+          "end": 312.95
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "speaker": "Beth",
+      "start": 313.02,
+      "end": 314.83,
+      "text": "It's mind your p's and q's.",
+      "words": [
+        {
+          "text": "It's",
+          "start": 313.15,
+          "end": 313.39
+        },
+        {
+          "text": "mind",
+          "start": 313.39,
+          "end": 313.67
+        },
+        {
+          "text": "your",
+          "start": 313.67,
+          "end": 313.83
+        },
+        {
+          "text": "p's",
+          "start": 313.83,
+          "end": 314.15
+        },
+        {
+          "text": "and",
+          "start": 314.15,
+          "end": 314.31
+        },
+        {
+          "text": "q's.",
+          "start": 314.31,
+          "end": 314.79
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "speaker": "Neil",
+      "start": 314.83,
+      "end": 318.39,
+      "text": "That's a shame x's and y's is much better okay,",
+      "words": [
+        {
+          "text": "That's",
+          "start": 314.95,
+          "end": 315.15
+        },
+        {
+          "text": "a",
+          "start": 315.15,
+          "end": 315.35
+        },
+        {
+          "text": "shame",
+          "start": 315.35,
+          "end": 315.59
+        },
+        {
+          "text": "x's",
+          "start": 315.71,
+          "end": 316.03
+        },
+        {
+          "text": "and",
+          "start": 316.03,
+          "end": 316.15
+        },
+        {
+          "text": "y's",
+          "start": 316.15,
+          "end": 316.35
+        },
+        {
+          "text": "is",
+          "start": 316.35,
+          "end": 316.51
+        },
+        {
+          "text": "much",
+          "start": 316.51,
+          "end": 316.75
+        },
+        {
+          "text": "better",
+          "start": 316.75,
+          "end": 317.11
+        },
+        {
+          "text": "okay,",
+          "start": 318.11,
+          "end": 318.39
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "speaker": "Beth",
+      "start": 318.42,
+      "end": 328.22,
+      "text": "Now let's recap the vocabulary we've learned, starting with thingy, an informal word that's used if you can't remember someone's or something's name.",
+      "words": [
+        {
+          "text": "Now",
+          "start": 318.47,
+          "end": 318.91
+        },
+        {
+          "text": "let's",
+          "start": 318.91,
+          "end": 319.35
+        },
+        {
+          "text": "recap",
+          "start": 319.35,
+          "end": 319.67
+        },
+        {
+          "text": "the",
+          "start": 319.67,
+          "end": 319.95
+        },
+        {
+          "text": "vocabulary",
+          "start": 319.95,
+          "end": 320.55
+        },
+        {
+          "text": "we've",
+          "start": 320.55,
+          "end": 320.79
+        },
+        {
+          "text": "learned,",
+          "start": 320.79,
+          "end": 321.19
+        },
+        {
+          "text": "starting",
+          "start": 321.47,
+          "end": 321.87
+        },
+        {
+          "text": "with",
+          "start": 321.87,
+          "end": 322.31
+        },
+        {
+          "text": "thingy,",
+          "start": 322.31,
+          "end": 322.83
+        },
+        {
+          "text": "an",
+          "start": 323.15,
+          "end": 323.43
+        },
+        {
+          "text": "informal",
+          "start": 323.43,
+          "end": 323.91
+        },
+        {
+          "text": "word",
+          "start": 323.91,
+          "end": 324.23
+        },
+        {
+          "text": "that's",
+          "start": 324.23,
+          "end": 324.51
+        },
+        {
+          "text": "used",
+          "start": 324.51,
+          "end": 324.83
+        },
+        {
+          "text": "if",
+          "start": 324.83,
+          "end": 324.99
+        },
+        {
+          "text": "you",
+          "start": 324.99,
+          "end": 325.19
+        },
+        {
+          "text": "can't",
+          "start": 325.19,
+          "end": 325.63
+        },
+        {
+          "text": "remember",
+          "start": 325.63,
+          "end": 326.19
+        },
+        {
+          "text": "someone's",
+          "start": 326.19,
+          "end": 326.91
+        },
+        {
+          "text": "or",
+          "start": 326.91,
+          "end": 327.19
+        },
+        {
+          "text": "something's",
+          "start": 327.19,
+          "end": 327.87
+        },
+        {
+          "text": "name.",
+          "start": 327.87,
+          "end": 328.31
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "speaker": "Beth",
+      "start": 328.74,
+      "end": 334.93,
+      "text": "People also use the slang words what's his name or what's her name for the same reason in it",
+      "words": [
+        {
+          "text": "People",
+          "start": 328.85,
+          "end": 329.49
+        },
+        {
+          "text": "also",
+          "start": 329.49,
+          "end": 329.81
+        },
+        {
+          "text": "use",
+          "start": 329.81,
+          "end": 330.05
+        },
+        {
+          "text": "the",
+          "start": 330.05,
+          "end": 330.29
+        },
+        {
+          "text": "slang",
+          "start": 330.29,
+          "end": 330.57
+        },
+        {
+          "text": "words",
+          "start": 330.57,
+          "end": 331.17
+        },
+        {
+          "text": "what's",
+          "start": 331.17,
+          "end": 331.45
+        },
+        {
+          "text": "his",
+          "start": 331.45,
+          "end": 331.65
+        },
+        {
+          "text": "name",
+          "start": 331.65,
+          "end": 332.13
+        },
+        {
+          "text": "or",
+          "start": 332.13,
+          "end": 332.37
+        },
+        {
+          "text": "what's",
+          "start": 332.37,
+          "end": 332.65
+        },
+        {
+          "text": "her",
+          "start": 332.65,
+          "end": 332.81
+        },
+        {
+          "text": "name",
+          "start": 332.81,
+          "end": 333.13
+        },
+        {
+          "text": "for",
+          "start": 333.13,
+          "end": 333.29
+        },
+        {
+          "text": "the",
+          "start": 333.29,
+          "end": 333.41
+        },
+        {
+          "text": "same",
+          "start": 333.41,
+          "end": 333.73
+        },
+        {
+          "text": "reason",
+          "start": 333.73,
+          "end": 334.13
+        },
+        {
+          "text": "in",
+          "start": 334.45,
+          "end": 334.65
+        },
+        {
+          "text": "it",
+          "start": 334.65,
+          "end": 334.93
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "speaker": "Neil",
+      "start": 334.93,
+      "end": 337.42,
+      "text": "is a short form of the tag question isn't it?",
+      "words": [
+        {
+          "text": "is",
+          "start": 334.93,
+          "end": 335.09
+        },
+        {
+          "text": "a",
+          "start": 335.09,
+          "end": 335.25
+        },
+        {
+          "text": "short",
+          "start": 335.25,
+          "end": 335.65
+        },
+        {
+          "text": "form",
+          "start": 335.65,
+          "end": 335.93
+        },
+        {
+          "text": "of",
+          "start": 335.93,
+          "end": 336.05
+        },
+        {
+          "text": "the",
+          "start": 336.05,
+          "end": 336.21
+        },
+        {
+          "text": "tag",
+          "start": 336.21,
+          "end": 336.49
+        },
+        {
+          "text": "question",
+          "start": 336.49,
+          "end": 336.97
+        },
+        {
+          "text": "isn't",
+          "start": 336.97,
+          "end": 337.29
+        },
+        {
+          "text": "it?",
+          "start": 337.29,
+          "end": 337.53
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "speaker": "Neil",
+      "start": 337.42,
+      "end": 339.88,
+      "text": "It's used to add emphasis to a statement.",
+      "words": [
+        {
+          "text": "It's",
+          "start": 337.81,
+          "end": 338.01
+        },
+        {
+          "text": "used",
+          "start": 338.01,
+          "end": 338.21
+        },
+        {
+          "text": "to",
+          "start": 338.21,
+          "end": 338.37
+        },
+        {
+          "text": "add",
+          "start": 338.37,
+          "end": 338.73
+        },
+        {
+          "text": "emphasis",
+          "start": 338.73,
+          "end": 339.17
+        },
+        {
+          "text": "to",
+          "start": 339.17,
+          "end": 339.33
+        },
+        {
+          "text": "a",
+          "start": 339.33,
+          "end": 339.45
+        },
+        {
+          "text": "statement.",
+          "start": 339.45,
+          "end": 339.97
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "speaker": "Beth",
+      "start": 340.12,
+      "end": 343.66,
+      "text": "The adjective insulting means rude or offensive.",
+      "words": [
+        {
+          "text": "The",
+          "start": 340.25,
+          "end": 340.49
+        },
+        {
+          "text": "adjective",
+          "start": 340.49,
+          "end": 341.29
+        },
+        {
+          "text": "insulting",
+          "start": 341.29,
+          "end": 342.05
+        },
+        {
+          "text": "means",
+          "start": 342.05,
+          "end": 342.49
+        },
+        {
+          "text": "rude",
+          "start": 342.49,
+          "end": 342.85
+        },
+        {
+          "text": "or",
+          "start": 342.85,
+          "end": 343.17
+        },
+        {
+          "text": "offensive.",
+          "start": 343.17,
+          "end": 343.77
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "speaker": "Neil",
+      "start": 343.97,
+      "end": 347.51,
+      "text": "If you are well disposed to someone, you like and approve of them.",
+      "words": [
+        {
+          "text": "If",
+          "start": 344.09,
+          "end": 344.25
+        },
+        {
+          "text": "you",
+          "start": 344.25,
+          "end": 344.41
+        },
+        {
+          "text": "are",
+          "start": 344.41,
+          "end": 344.65
+        },
+        {
+          "text": "well",
+          "start": 344.65,
+          "end": 345.13
+        },
+        {
+          "text": "disposed",
+          "start": 345.13,
+          "end": 345.57
+        },
+        {
+          "text": "to",
+          "start": 345.57,
+          "end": 345.73
+        },
+        {
+          "text": "someone,",
+          "start": 345.73,
+          "end": 346.17
+        },
+        {
+          "text": "you",
+          "start": 346.25,
+          "end": 346.41
+        },
+        {
+          "text": "like",
+          "start": 346.41,
+          "end": 346.73
+        },
+        {
+          "text": "and",
+          "start": 346.73,
+          "end": 346.89
+        },
+        {
+          "text": "approve",
+          "start": 346.89,
+          "end": 347.21
+        },
+        {
+          "text": "of",
+          "start": 347.21,
+          "end": 347.37
+        },
+        {
+          "text": "them.",
+          "start": 347.37,
+          "end": 347.61
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "speaker": "Beth",
+      "start": 347.9,
+      "end": 352.62,
+      "text": "When you make excuses for someone, you explain the reasons for their bad behaviour.",
+      "words": [
+        {
+          "text": "When",
+          "start": 348.01,
+          "end": 348.21
+        },
+        {
+          "text": "you",
+          "start": 348.21,
+          "end": 348.41
+        },
+        {
+          "text": "make",
+          "start": 348.41,
+          "end": 348.85
+        },
+        {
+          "text": "excuses",
+          "start": 348.85,
+          "end": 349.37
+        },
+        {
+          "text": "for",
+          "start": 349.37,
+          "end": 349.53
+        },
+        {
+          "text": "someone,",
+          "start": 349.53,
+          "end": 349.97
+        },
+        {
+          "text": "you",
+          "start": 350.13,
+          "end": 350.53
+        },
+        {
+          "text": "explain",
+          "start": 350.53,
+          "end": 350.93
+        },
+        {
+          "text": "the",
+          "start": 350.93,
+          "end": 351.17
+        },
+        {
+          "text": "reasons",
+          "start": 351.17,
+          "end": 351.49
+        },
+        {
+          "text": "for",
+          "start": 351.49,
+          "end": 351.61
+        },
+        {
+          "text": "their",
+          "start": 351.61,
+          "end": 351.81
+        },
+        {
+          "text": "bad",
+          "start": 351.81,
+          "end": 352.13
+        },
+        {
+          "text": "behaviour.",
+          "start": 352.13,
+          "end": 352.69
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "speaker": "Neil",
+      "start": 352.83,
+      "end": 357.85,
+      "text": "And finally, the idiom this and that describes various unspecified things.",
+      "words": [
+        {
+          "text": "And",
+          "start": 353.08,
+          "end": 353.44
+        },
+        {
+          "text": "finally,",
+          "start": 353.44,
+          "end": 353.76
+        },
+        {
+          "text": "the",
+          "start": 353.84,
+          "end": 354.04
+        },
+        {
+          "text": "idiom",
+          "start": 354.04,
+          "end": 354.4
+        },
+        {
+          "text": "this",
+          "start": 354.4,
+          "end": 354.6
+        },
+        {
+          "text": "and",
+          "start": 354.6,
+          "end": 354.76
+        },
+        {
+          "text": "that",
+          "start": 354.76,
+          "end": 355.24
+        },
+        {
+          "text": "describes",
+          "start": 355.24,
+          "end": 356.0
+        },
+        {
+          "text": "various",
+          "start": 356.0,
+          "end": 356.44
+        },
+        {
+          "text": "unspecified",
+          "start": 356.44,
+          "end": 357.44
+        },
+        {
+          "text": "things.",
+          "start": 357.44,
+          "end": 357.92
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "speaker": "Neil",
+      "start": 358.02,
+      "end": 367.17,
+      "text": "Once again, our six minutes are up, but why not test yourself with the program quiz and worksheet available now on our website, bbc learning english com Goodbye for now.",
+      "words": [
+        {
+          "text": "Once",
+          "start": 358.56,
+          "end": 358.76
+        },
+        {
+          "text": "again,",
+          "start": 358.76,
+          "end": 358.88
+        },
+        {
+          "text": "our",
+          "start": 358.96,
+          "end": 359.16
+        },
+        {
+          "text": "six",
+          "start": 359.16,
+          "end": 359.44
+        },
+        {
+          "text": "minutes",
+          "start": 359.44,
+          "end": 359.68
+        },
+        {
+          "text": "are",
+          "start": 359.68,
+          "end": 359.8
+        },
+        {
+          "text": "up,",
+          "start": 359.8,
+          "end": 359.96
+        },
+        {
+          "text": "but",
+          "start": 360.04,
+          "end": 360.28
+        },
+        {
+          "text": "why",
+          "start": 360.28,
+          "end": 360.44
+        },
+        {
+          "text": "not",
+          "start": 360.44,
+          "end": 360.64
+        },
+        {
+          "text": "test",
+          "start": 360.64,
+          "end": 360.88
+        },
+        {
+          "text": "yourself",
+          "start": 360.88,
+          "end": 361.36
+        },
+        {
+          "text": "with",
+          "start": 361.36,
+          "end": 361.52
+        },
+        {
+          "text": "the",
+          "start": 361.52,
+          "end": 361.76
+        },
+        {
+          "text": "program",
+          "start": 361.76,
+          "end": 362.12
+        },
+        {
+          "text": "quiz",
+          "start": 362.12,
+          "end": 362.36
+        },
+        {
+          "text": "and",
+          "start": 362.36,
+          "end": 362.52
+        },
+        {
+          "text": "worksheet",
+          "start": 362.52,
+          "end": 363.2
+        },
+        {
+          "text": "available",
+          "start": 363.2,
+          "end": 363.64
+        },
+        {
+          "text": "now",
+          "start": 363.64,
+          "end": 363.84
+        },
+        {
+          "text": "on",
+          "start": 363.84,
+          "end": 363.96
+        },
+        {
+          "text": "our",
+          "start": 363.96,
+          "end": 364.2
+        },
+        {
+          "text": "website,",
+          "start": 364.2,
+          "end": 364.56
+        },
+        {
+          "text": "bbc",
+          "start": 364.72,
+          "end": 365.28
+        },
+        {
+          "text": "learning",
+          "start": 365.28,
+          "end": 365.6
+        },
+        {
+          "text": "english",
+          "start": 365.6,
+          "end": 366.0
+        },
+        {
+          "text": "com",
+          "start": 366.16,
+          "end": 366.64
+        },
+        {
+          "text": "Goodbye",
+          "start": 366.64,
+          "end": 366.84
+        },
+        {
+          "text": "for",
+          "start": 366.84,
+          "end": 366.96
+        },
+        {
+          "text": "now.",
+          "start": 366.96,
+          "end": 367.12
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "speaker": "Beth",
+      "start": 367.2,
+      "end": 369.72,
+      "text": "Bye.",
+      "words": [
+        {
+          "text": "Bye.",
+          "start": 367.32,
+          "end": 369.72
+        }
+      ]
+    }
+  ],
+  "engine": "slicing/1.1.0"
+}

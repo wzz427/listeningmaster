@@ -1,0 +1,5731 @@
+{
+  "lesson": "250814",
+  "audio": "6MinuteEnglish-20250814-GrownUpsBuyingKidsToys.mp3",
+  "sentences": [
+    {
+      "id": 0,
+      "speaker": "片头片尾",
+      "start": 0.2,
+      "end": 4.8,
+      "text": "Understand new stories in English with our Learning English from the News podcast.",
+      "words": [
+        {
+          "text": "Understand",
+          "start": 0.2,
+          "end": 0.88
+        },
+        {
+          "text": "new",
+          "start": 0.88,
+          "end": 1.16
+        },
+        {
+          "text": "stories",
+          "start": 1.16,
+          "end": 1.56
+        },
+        {
+          "text": "in",
+          "start": 1.56,
+          "end": 1.76
+        },
+        {
+          "text": "English",
+          "start": 1.76,
+          "end": 2.16
+        },
+        {
+          "text": "with",
+          "start": 2.16,
+          "end": 2.36
+        },
+        {
+          "text": "our",
+          "start": 2.36,
+          "end": 2.64
+        },
+        {
+          "text": "Learning",
+          "start": 2.64,
+          "end": 3.08
+        },
+        {
+          "text": "English",
+          "start": 3.08,
+          "end": 3.44
+        },
+        {
+          "text": "from",
+          "start": 3.44,
+          "end": 3.64
+        },
+        {
+          "text": "the",
+          "start": 3.64,
+          "end": 3.8
+        },
+        {
+          "text": "News",
+          "start": 3.8,
+          "end": 4.2
+        },
+        {
+          "text": "podcast.",
+          "start": 4.2,
+          "end": 4.88
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "speaker": "片头片尾",
+      "start": 5.24,
+      "end": 12.05,
+      "text": "In each episode, we talk about one big news story and the vocabulary in the headlines that will help you understand it.",
+      "words": [
+        {
+          "text": "In",
+          "start": 5.32,
+          "end": 5.52
+        },
+        {
+          "text": "each",
+          "start": 5.52,
+          "end": 5.84
+        },
+        {
+          "text": "episode,",
+          "start": 5.84,
+          "end": 6.24
+        },
+        {
+          "text": "we",
+          "start": 6.32,
+          "end": 6.56
+        },
+        {
+          "text": "talk",
+          "start": 6.56,
+          "end": 6.8
+        },
+        {
+          "text": "about",
+          "start": 6.8,
+          "end": 7.16
+        },
+        {
+          "text": "one",
+          "start": 7.16,
+          "end": 7.52
+        },
+        {
+          "text": "big",
+          "start": 7.52,
+          "end": 7.8
+        },
+        {
+          "text": "news",
+          "start": 7.8,
+          "end": 8.08
+        },
+        {
+          "text": "story",
+          "start": 8.08,
+          "end": 8.64
+        },
+        {
+          "text": "and",
+          "start": 8.64,
+          "end": 8.8
+        },
+        {
+          "text": "the",
+          "start": 8.8,
+          "end": 9.08
+        },
+        {
+          "text": "vocabulary",
+          "start": 9.08,
+          "end": 9.72
+        },
+        {
+          "text": "in",
+          "start": 9.72,
+          "end": 9.84
+        },
+        {
+          "text": "the",
+          "start": 9.84,
+          "end": 9.96
+        },
+        {
+          "text": "headlines",
+          "start": 9.96,
+          "end": 10.6
+        },
+        {
+          "text": "that",
+          "start": 10.6,
+          "end": 10.72
+        },
+        {
+          "text": "will",
+          "start": 10.72,
+          "end": 10.92
+        },
+        {
+          "text": "help",
+          "start": 10.92,
+          "end": 11.12
+        },
+        {
+          "text": "you",
+          "start": 11.12,
+          "end": 11.4
+        },
+        {
+          "text": "understand",
+          "start": 11.4,
+          "end": 11.92
+        },
+        {
+          "text": "it.",
+          "start": 11.92,
+          "end": 12.16
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "speaker": "片头片尾",
+      "start": 12.64,
+      "end": 15.75,
+      "text": "Follow the biggest stories in the world and improve your English.",
+      "words": [
+        {
+          "text": "Follow",
+          "start": 12.64,
+          "end": 12.88
+        },
+        {
+          "text": "the",
+          "start": 12.88,
+          "end": 13.0
+        },
+        {
+          "text": "biggest",
+          "start": 13.0,
+          "end": 13.4
+        },
+        {
+          "text": "stories",
+          "start": 13.4,
+          "end": 13.8
+        },
+        {
+          "text": "in",
+          "start": 13.8,
+          "end": 13.92
+        },
+        {
+          "text": "the",
+          "start": 13.92,
+          "end": 14.04
+        },
+        {
+          "text": "world",
+          "start": 14.04,
+          "end": 14.44
+        },
+        {
+          "text": "and",
+          "start": 14.44,
+          "end": 14.72
+        },
+        {
+          "text": "improve",
+          "start": 14.72,
+          "end": 15.08
+        },
+        {
+          "text": "your",
+          "start": 15.08,
+          "end": 15.36
+        },
+        {
+          "text": "English.",
+          "start": 15.36,
+          "end": 15.8
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "speaker": "片头片尾",
+      "start": 16.2,
+      "end": 22.33,
+      "text": "Search for Learning English from the News in your podcast app or visit bbc learning english dot com.",
+      "words": [
+        {
+          "text": "Search",
+          "start": 16.2,
+          "end": 16.48
+        },
+        {
+          "text": "for",
+          "start": 16.48,
+          "end": 16.92
+        },
+        {
+          "text": "Learning",
+          "start": 16.92,
+          "end": 17.32
+        },
+        {
+          "text": "English",
+          "start": 17.32,
+          "end": 17.6
+        },
+        {
+          "text": "from",
+          "start": 17.6,
+          "end": 17.76
+        },
+        {
+          "text": "the",
+          "start": 17.76,
+          "end": 17.92
+        },
+        {
+          "text": "News",
+          "start": 17.92,
+          "end": 18.36
+        },
+        {
+          "text": "in",
+          "start": 18.36,
+          "end": 18.52
+        },
+        {
+          "text": "your",
+          "start": 18.52,
+          "end": 18.68
+        },
+        {
+          "text": "podcast",
+          "start": 18.68,
+          "end": 19.28
+        },
+        {
+          "text": "app",
+          "start": 19.28,
+          "end": 19.76
+        },
+        {
+          "text": "or",
+          "start": 19.76,
+          "end": 20.04
+        },
+        {
+          "text": "visit",
+          "start": 20.04,
+          "end": 20.36
+        },
+        {
+          "text": "bbc",
+          "start": 20.36,
+          "end": 21.0
+        },
+        {
+          "text": "learning",
+          "start": 21.0,
+          "end": 21.36
+        },
+        {
+          "text": "english",
+          "start": 21.36,
+          "end": 21.8
+        },
+        {
+          "text": "dot",
+          "start": 21.8,
+          "end": 22.0
+        },
+        {
+          "text": "com.",
+          "start": 22.0,
+          "end": 22.44
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "speaker": "片头片尾",
+      "start": 24.59,
+      "end": 29.07,
+      "text": "Six minutes English from BBC Learning English dot com.",
+      "words": [
+        {
+          "text": "Six",
+          "start": 24.59,
+          "end": 25.03
+        },
+        {
+          "text": "minutes",
+          "start": 25.03,
+          "end": 25.43
+        },
+        {
+          "text": "English",
+          "start": 25.43,
+          "end": 26.19
+        },
+        {
+          "text": "from",
+          "start": 26.19,
+          "end": 26.59
+        },
+        {
+          "text": "BBC",
+          "start": 26.59,
+          "end": 27.23
+        },
+        {
+          "text": "Learning",
+          "start": 27.23,
+          "end": 27.67
+        },
+        {
+          "text": "English",
+          "start": 27.67,
+          "end": 28.23
+        },
+        {
+          "text": "dot",
+          "start": 28.23,
+          "end": 28.43
+        },
+        {
+          "text": "com.",
+          "start": 28.43,
+          "end": 29.07
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "speaker": "Phil",
+      "start": 31.25,
+      "end": 34.19,
+      "text": "Hello, this is six Minute English from BBC Learning English.",
+      "words": [
+        {
+          "text": "Hello,",
+          "start": 31.44,
+          "end": 31.64
+        },
+        {
+          "text": "this",
+          "start": 31.76,
+          "end": 31.92
+        },
+        {
+          "text": "is",
+          "start": 31.92,
+          "end": 32.12
+        },
+        {
+          "text": "six",
+          "start": 32.12,
+          "end": 32.4
+        },
+        {
+          "text": "Minute",
+          "start": 32.4,
+          "end": 32.64
+        },
+        {
+          "text": "English",
+          "start": 32.64,
+          "end": 32.92
+        },
+        {
+          "text": "from",
+          "start": 32.92,
+          "end": 33.24
+        },
+        {
+          "text": "BBC",
+          "start": 33.24,
+          "end": 33.64
+        },
+        {
+          "text": "Learning",
+          "start": 33.64,
+          "end": 33.92
+        },
+        {
+          "text": "English.",
+          "start": 33.92,
+          "end": 34.24
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "speaker": "Phil",
+      "start": 34.3,
+      "end": 34.92,
+      "text": "I'm Phil.",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 34.44,
+          "end": 34.68
+        },
+        {
+          "text": "Phil.",
+          "start": 34.68,
+          "end": 34.92
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "speaker": "Beth",
+      "start": 34.98,
+      "end": 35.97,
+      "text": "And I'm Beth.",
+      "words": [
+        {
+          "text": "And",
+          "start": 35.12,
+          "end": 35.4
+        },
+        {
+          "text": "I'm",
+          "start": 35.4,
+          "end": 35.68
+        },
+        {
+          "text": "Beth.",
+          "start": 35.68,
+          "end": 36.08
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "speaker": "Beth",
+      "start": 36.4,
+      "end": 45.42,
+      "text": "Action figures, building bricks, stuffed cuddly animals, there's a whole world of toys that many of us have forgotten since we were children.",
+      "words": [
+        {
+          "text": "Action",
+          "start": 36.68,
+          "end": 37.04
+        },
+        {
+          "text": "figures,",
+          "start": 37.04,
+          "end": 37.44
+        },
+        {
+          "text": "building",
+          "start": 37.76,
+          "end": 38.12
+        },
+        {
+          "text": "bricks,",
+          "start": 38.12,
+          "end": 38.56
+        },
+        {
+          "text": "stuffed",
+          "start": 38.92,
+          "end": 39.32
+        },
+        {
+          "text": "cuddly",
+          "start": 39.32,
+          "end": 39.8
+        },
+        {
+          "text": "animals,",
+          "start": 39.8,
+          "end": 40.32
+        },
+        {
+          "text": "there's",
+          "start": 40.6,
+          "end": 40.8
+        },
+        {
+          "text": "a",
+          "start": 40.8,
+          "end": 41.0
+        },
+        {
+          "text": "whole",
+          "start": 41.0,
+          "end": 41.44
+        },
+        {
+          "text": "world",
+          "start": 41.44,
+          "end": 41.76
+        },
+        {
+          "text": "of",
+          "start": 41.76,
+          "end": 42.0
+        },
+        {
+          "text": "toys",
+          "start": 42.0,
+          "end": 42.52
+        },
+        {
+          "text": "that",
+          "start": 42.52,
+          "end": 42.72
+        },
+        {
+          "text": "many",
+          "start": 42.72,
+          "end": 42.96
+        },
+        {
+          "text": "of",
+          "start": 42.96,
+          "end": 43.12
+        },
+        {
+          "text": "us",
+          "start": 43.12,
+          "end": 43.32
+        },
+        {
+          "text": "have",
+          "start": 43.32,
+          "end": 43.6
+        },
+        {
+          "text": "forgotten",
+          "start": 43.6,
+          "end": 44.24
+        },
+        {
+          "text": "since",
+          "start": 44.24,
+          "end": 44.56
+        },
+        {
+          "text": "we",
+          "start": 44.56,
+          "end": 44.68
+        },
+        {
+          "text": "were",
+          "start": 44.68,
+          "end": 45.0
+        },
+        {
+          "text": "children.",
+          "start": 45.0,
+          "end": 45.52
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "speaker": "Beth",
+      "start": 45.85,
+      "end": 48.97,
+      "text": "Do you still have any toys from when you were a boy, Phil?",
+      "words": [
+        {
+          "text": "Do",
+          "start": 45.88,
+          "end": 46.0
+        },
+        {
+          "text": "you",
+          "start": 46.0,
+          "end": 46.12
+        },
+        {
+          "text": "still",
+          "start": 46.12,
+          "end": 46.32
+        },
+        {
+          "text": "have",
+          "start": 46.32,
+          "end": 46.6
+        },
+        {
+          "text": "any",
+          "start": 46.6,
+          "end": 46.92
+        },
+        {
+          "text": "toys",
+          "start": 46.92,
+          "end": 47.4
+        },
+        {
+          "text": "from",
+          "start": 47.4,
+          "end": 47.6
+        },
+        {
+          "text": "when",
+          "start": 47.6,
+          "end": 47.8
+        },
+        {
+          "text": "you",
+          "start": 47.8,
+          "end": 47.92
+        },
+        {
+          "text": "were",
+          "start": 47.92,
+          "end": 48.12
+        },
+        {
+          "text": "a",
+          "start": 48.12,
+          "end": 48.28
+        },
+        {
+          "text": "boy,",
+          "start": 48.28,
+          "end": 48.56
+        },
+        {
+          "text": "Phil?",
+          "start": 48.68,
+          "end": 49.08
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "speaker": "Beth",
+      "start": 49.11,
+      "end": 49.71,
+      "text": "Um,",
+      "words": [
+        {
+          "text": "Um,",
+          "start": 49.4,
+          "end": 49.68
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "speaker": "Phil",
+      "start": 49.85,
+      "end": 51.65,
+      "text": "a couple, but I gave them to my kids.",
+      "words": [
+        {
+          "text": "a",
+          "start": 49.92,
+          "end": 50.16
+        },
+        {
+          "text": "couple,",
+          "start": 50.16,
+          "end": 50.4
+        },
+        {
+          "text": "but",
+          "start": 50.48,
+          "end": 50.64
+        },
+        {
+          "text": "I",
+          "start": 50.64,
+          "end": 50.8
+        },
+        {
+          "text": "gave",
+          "start": 50.8,
+          "end": 51.0
+        },
+        {
+          "text": "them",
+          "start": 51.0,
+          "end": 51.12
+        },
+        {
+          "text": "to",
+          "start": 51.12,
+          "end": 51.28
+        },
+        {
+          "text": "my",
+          "start": 51.28,
+          "end": 51.4
+        },
+        {
+          "text": "kids.",
+          "start": 51.4,
+          "end": 51.72
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "speaker": "Beth",
+      "start": 51.92,
+      "end": 56.85,
+      "text": "Well, nowadays, grown ups playing with toys is more common than you might think.",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 52.0,
+          "end": 52.24
+        },
+        {
+          "text": "nowadays,",
+          "start": 52.36,
+          "end": 53.04
+        },
+        {
+          "text": "grown",
+          "start": 53.36,
+          "end": 53.56
+        },
+        {
+          "text": "ups",
+          "start": 53.56,
+          "end": 53.88
+        },
+        {
+          "text": "playing",
+          "start": 53.88,
+          "end": 54.2
+        },
+        {
+          "text": "with",
+          "start": 54.2,
+          "end": 54.4
+        },
+        {
+          "text": "toys",
+          "start": 54.4,
+          "end": 54.84
+        },
+        {
+          "text": "is",
+          "start": 54.84,
+          "end": 55.08
+        },
+        {
+          "text": "more",
+          "start": 55.08,
+          "end": 55.48
+        },
+        {
+          "text": "common",
+          "start": 55.48,
+          "end": 55.76
+        },
+        {
+          "text": "than",
+          "start": 55.76,
+          "end": 55.96
+        },
+        {
+          "text": "you",
+          "start": 55.96,
+          "end": 56.16
+        },
+        {
+          "text": "might",
+          "start": 56.16,
+          "end": 56.48
+        },
+        {
+          "text": "think.",
+          "start": 56.48,
+          "end": 56.96
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "speaker": "Beth",
+      "start": 57.25,
+      "end": 75.93,
+      "text": "Recent estimates suggest that adults buying kids' toys for themselves account for between 30 and 40%% of the entire toy market so many that advertisers have come up with a term for them, kidults, adults who are interested in toys and games intended for children.",
+      "words": [
+        {
+          "text": "Recent",
+          "start": 57.46,
+          "end": 58.02
+        },
+        {
+          "text": "estimates",
+          "start": 58.02,
+          "end": 58.54
+        },
+        {
+          "text": "suggest",
+          "start": 58.54,
+          "end": 58.9
+        },
+        {
+          "text": "that",
+          "start": 58.9,
+          "end": 59.26
+        },
+        {
+          "text": "adults",
+          "start": 59.26,
+          "end": 59.74
+        },
+        {
+          "text": "buying",
+          "start": 59.74,
+          "end": 60.14
+        },
+        {
+          "text": "kids'",
+          "start": 60.14,
+          "end": 60.5
+        },
+        {
+          "text": "toys",
+          "start": 60.5,
+          "end": 60.9
+        },
+        {
+          "text": "for",
+          "start": 60.9,
+          "end": 61.06
+        },
+        {
+          "text": "themselves",
+          "start": 61.06,
+          "end": 62.22
+        },
+        {
+          "text": "account",
+          "start": 62.22,
+          "end": 62.62
+        },
+        {
+          "text": "for",
+          "start": 62.62,
+          "end": 62.9
+        },
+        {
+          "text": "between",
+          "start": 62.9,
+          "end": 63.34
+        },
+        {
+          "text": "30",
+          "start": 63.34,
+          "end": 63.78
+        },
+        {
+          "text": "and",
+          "start": 63.78,
+          "end": 64.1
+        },
+        {
+          "text": "40%%",
+          "start": 64.1,
+          "end": 64.94
+        },
+        {
+          "text": "of",
+          "start": 64.94,
+          "end": 65.1
+        },
+        {
+          "text": "the",
+          "start": 65.1,
+          "end": 65.38
+        },
+        {
+          "text": "entire",
+          "start": 65.38,
+          "end": 65.9
+        },
+        {
+          "text": "toy",
+          "start": 65.9,
+          "end": 66.34
+        },
+        {
+          "text": "market",
+          "start": 66.34,
+          "end": 66.74
+        },
+        {
+          "text": "so",
+          "start": 67.18,
+          "end": 67.42
+        },
+        {
+          "text": "many",
+          "start": 67.42,
+          "end": 67.82
+        },
+        {
+          "text": "that",
+          "start": 67.82,
+          "end": 68.22
+        },
+        {
+          "text": "advertisers",
+          "start": 68.22,
+          "end": 68.86
+        },
+        {
+          "text": "have",
+          "start": 68.86,
+          "end": 69.06
+        },
+        {
+          "text": "come",
+          "start": 69.06,
+          "end": 69.26
+        },
+        {
+          "text": "up",
+          "start": 69.26,
+          "end": 69.42
+        },
+        {
+          "text": "with",
+          "start": 69.42,
+          "end": 69.58
+        },
+        {
+          "text": "a",
+          "start": 69.58,
+          "end": 69.78
+        },
+        {
+          "text": "term",
+          "start": 69.78,
+          "end": 70.02
+        },
+        {
+          "text": "for",
+          "start": 70.02,
+          "end": 70.18
+        },
+        {
+          "text": "them,",
+          "start": 70.18,
+          "end": 70.46
+        },
+        {
+          "text": "kidults,",
+          "start": 70.86,
+          "end": 71.58
+        },
+        {
+          "text": "adults",
+          "start": 72.06,
+          "end": 72.38
+        },
+        {
+          "text": "who",
+          "start": 72.38,
+          "end": 72.5
+        },
+        {
+          "text": "are",
+          "start": 72.5,
+          "end": 72.7
+        },
+        {
+          "text": "interested",
+          "start": 72.7,
+          "end": 73.14
+        },
+        {
+          "text": "in",
+          "start": 73.14,
+          "end": 73.46
+        },
+        {
+          "text": "toys",
+          "start": 73.46,
+          "end": 73.94
+        },
+        {
+          "text": "and",
+          "start": 73.94,
+          "end": 74.26
+        },
+        {
+          "text": "games",
+          "start": 74.26,
+          "end": 74.86
+        },
+        {
+          "text": "intended",
+          "start": 74.86,
+          "end": 75.3
+        },
+        {
+          "text": "for",
+          "start": 75.3,
+          "end": 75.54
+        },
+        {
+          "text": "children.",
+          "start": 75.54,
+          "end": 75.98
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "speaker": "Phil",
+      "start": 76.48,
+      "end": 84.79,
+      "text": "Between last October and December alone, American kidults spent over $1.5 billion on toys for themselves.",
+      "words": [
+        {
+          "text": "Between",
+          "start": 76.62,
+          "end": 77.06
+        },
+        {
+          "text": "last",
+          "start": 77.06,
+          "end": 77.46
+        },
+        {
+          "text": "October",
+          "start": 77.46,
+          "end": 77.9
+        },
+        {
+          "text": "and",
+          "start": 77.9,
+          "end": 78.06
+        },
+        {
+          "text": "December",
+          "start": 78.06,
+          "end": 78.82
+        },
+        {
+          "text": "alone,",
+          "start": 78.82,
+          "end": 79.3
+        },
+        {
+          "text": "American",
+          "start": 79.5,
+          "end": 79.98
+        },
+        {
+          "text": "kidults",
+          "start": 79.98,
+          "end": 80.46
+        },
+        {
+          "text": "spent",
+          "start": 80.46,
+          "end": 80.78
+        },
+        {
+          "text": "over",
+          "start": 80.78,
+          "end": 81.06
+        },
+        {
+          "text": "$1.5",
+          "start": 81.06,
+          "end": 82.58
+        },
+        {
+          "text": "billion",
+          "start": 82.66,
+          "end": 83.5
+        },
+        {
+          "text": "on",
+          "start": 83.5,
+          "end": 83.74
+        },
+        {
+          "text": "toys",
+          "start": 83.74,
+          "end": 84.06
+        },
+        {
+          "text": "for",
+          "start": 84.06,
+          "end": 84.18
+        },
+        {
+          "text": "themselves.",
+          "start": 84.18,
+          "end": 84.86
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "speaker": "Phil",
+      "start": 85.45,
+      "end": 93.07,
+      "text": "Among the most popular were plush toys, or plushies for short, toy dolls or animals made from cloth and filled with soft material.",
+      "words": [
+        {
+          "text": "Among",
+          "start": 85.49,
+          "end": 85.77
+        },
+        {
+          "text": "the",
+          "start": 85.77,
+          "end": 85.89
+        },
+        {
+          "text": "most",
+          "start": 85.89,
+          "end": 86.21
+        },
+        {
+          "text": "popular",
+          "start": 86.21,
+          "end": 86.53
+        },
+        {
+          "text": "were",
+          "start": 86.53,
+          "end": 86.85
+        },
+        {
+          "text": "plush",
+          "start": 86.85,
+          "end": 87.29
+        },
+        {
+          "text": "toys,",
+          "start": 87.29,
+          "end": 87.57
+        },
+        {
+          "text": "or",
+          "start": 87.65,
+          "end": 87.85
+        },
+        {
+          "text": "plushies",
+          "start": 87.85,
+          "end": 88.25
+        },
+        {
+          "text": "for",
+          "start": 88.25,
+          "end": 88.49
+        },
+        {
+          "text": "short,",
+          "start": 88.49,
+          "end": 88.85
+        },
+        {
+          "text": "toy",
+          "start": 89.25,
+          "end": 89.57
+        },
+        {
+          "text": "dolls",
+          "start": 89.57,
+          "end": 89.97
+        },
+        {
+          "text": "or",
+          "start": 89.97,
+          "end": 90.21
+        },
+        {
+          "text": "animals",
+          "start": 90.21,
+          "end": 90.61
+        },
+        {
+          "text": "made",
+          "start": 90.61,
+          "end": 90.77
+        },
+        {
+          "text": "from",
+          "start": 90.77,
+          "end": 91.05
+        },
+        {
+          "text": "cloth",
+          "start": 91.05,
+          "end": 91.49
+        },
+        {
+          "text": "and",
+          "start": 91.49,
+          "end": 91.69
+        },
+        {
+          "text": "filled",
+          "start": 91.69,
+          "end": 91.97
+        },
+        {
+          "text": "with",
+          "start": 91.97,
+          "end": 92.29
+        },
+        {
+          "text": "soft",
+          "start": 92.29,
+          "end": 92.65
+        },
+        {
+          "text": "material.",
+          "start": 92.65,
+          "end": 93.13
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "speaker": "Phil",
+      "start": 93.35,
+      "end": 98.86,
+      "text": "And like other recent trends, the toy trend is being driven by online shoppers and social media.",
+      "words": [
+        {
+          "text": "And",
+          "start": 93.41,
+          "end": 93.57
+        },
+        {
+          "text": "like",
+          "start": 93.57,
+          "end": 93.93
+        },
+        {
+          "text": "other",
+          "start": 93.93,
+          "end": 94.33
+        },
+        {
+          "text": "recent",
+          "start": 94.33,
+          "end": 94.65
+        },
+        {
+          "text": "trends,",
+          "start": 94.65,
+          "end": 94.97
+        },
+        {
+          "text": "the",
+          "start": 95.09,
+          "end": 95.25
+        },
+        {
+          "text": "toy",
+          "start": 95.25,
+          "end": 95.57
+        },
+        {
+          "text": "trend",
+          "start": 95.57,
+          "end": 95.81
+        },
+        {
+          "text": "is",
+          "start": 95.81,
+          "end": 95.93
+        },
+        {
+          "text": "being",
+          "start": 95.93,
+          "end": 96.21
+        },
+        {
+          "text": "driven",
+          "start": 96.21,
+          "end": 96.57
+        },
+        {
+          "text": "by",
+          "start": 96.57,
+          "end": 97.01
+        },
+        {
+          "text": "online",
+          "start": 97.01,
+          "end": 97.33
+        },
+        {
+          "text": "shoppers",
+          "start": 97.33,
+          "end": 97.93
+        },
+        {
+          "text": "and",
+          "start": 97.93,
+          "end": 98.29
+        },
+        {
+          "text": "social",
+          "start": 98.29,
+          "end": 98.57
+        },
+        {
+          "text": "media.",
+          "start": 98.57,
+          "end": 98.97
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "speaker": "Beth",
+      "start": 99.24,
+      "end": 109.23,
+      "text": "In this episode, we'll meet a children's toy maker and an online influencer who were both involved in the increasing trend of adults interested in kids' toys.",
+      "words": [
+        {
+          "text": "In",
+          "start": 99.37,
+          "end": 99.53
+        },
+        {
+          "text": "this",
+          "start": 99.53,
+          "end": 99.77
+        },
+        {
+          "text": "episode,",
+          "start": 99.77,
+          "end": 100.29
+        },
+        {
+          "text": "we'll",
+          "start": 100.41,
+          "end": 100.73
+        },
+        {
+          "text": "meet",
+          "start": 100.73,
+          "end": 100.97
+        },
+        {
+          "text": "a",
+          "start": 100.97,
+          "end": 101.17
+        },
+        {
+          "text": "children's",
+          "start": 101.17,
+          "end": 101.69
+        },
+        {
+          "text": "toy",
+          "start": 101.69,
+          "end": 101.97
+        },
+        {
+          "text": "maker",
+          "start": 101.97,
+          "end": 102.53
+        },
+        {
+          "text": "and",
+          "start": 102.53,
+          "end": 102.81
+        },
+        {
+          "text": "an",
+          "start": 102.81,
+          "end": 103.17
+        },
+        {
+          "text": "online",
+          "start": 103.17,
+          "end": 103.65
+        },
+        {
+          "text": "influencer",
+          "start": 103.65,
+          "end": 104.49
+        },
+        {
+          "text": "who",
+          "start": 104.49,
+          "end": 104.61
+        },
+        {
+          "text": "were",
+          "start": 104.61,
+          "end": 104.81
+        },
+        {
+          "text": "both",
+          "start": 104.81,
+          "end": 105.13
+        },
+        {
+          "text": "involved",
+          "start": 105.13,
+          "end": 105.57
+        },
+        {
+          "text": "in",
+          "start": 105.57,
+          "end": 105.73
+        },
+        {
+          "text": "the",
+          "start": 105.73,
+          "end": 105.93
+        },
+        {
+          "text": "increasing",
+          "start": 105.93,
+          "end": 106.49
+        },
+        {
+          "text": "trend",
+          "start": 106.49,
+          "end": 106.85
+        },
+        {
+          "text": "of",
+          "start": 106.85,
+          "end": 107.13
+        },
+        {
+          "text": "adults",
+          "start": 107.13,
+          "end": 107.65
+        },
+        {
+          "text": "interested",
+          "start": 107.65,
+          "end": 108.13
+        },
+        {
+          "text": "in",
+          "start": 108.13,
+          "end": 108.41
+        },
+        {
+          "text": "kids'",
+          "start": 108.41,
+          "end": 108.73
+        },
+        {
+          "text": "toys.",
+          "start": 108.73,
+          "end": 109.33
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "speaker": "Beth",
+      "start": 109.45,
+      "end": 112.13,
+      "text": "We'll also learn some useful new vocabulary.",
+      "words": [
+        {
+          "text": "We'll",
+          "start": 109.68,
+          "end": 109.92
+        },
+        {
+          "text": "also",
+          "start": 109.92,
+          "end": 110.2
+        },
+        {
+          "text": "learn",
+          "start": 110.2,
+          "end": 110.44
+        },
+        {
+          "text": "some",
+          "start": 110.44,
+          "end": 110.72
+        },
+        {
+          "text": "useful",
+          "start": 110.72,
+          "end": 111.12
+        },
+        {
+          "text": "new",
+          "start": 111.12,
+          "end": 111.48
+        },
+        {
+          "text": "vocabulary.",
+          "start": 111.48,
+          "end": 112.12
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "speaker": "Beth",
+      "start": 112.13,
+      "end": 120.97,
+      "text": "And remember, you'll find a transcript for this episode, along with all the new words and phrases on our website, bbc learning English dot com.",
+      "words": [
+        {
+          "text": "And",
+          "start": 112.28,
+          "end": 112.64
+        },
+        {
+          "text": "remember,",
+          "start": 112.64,
+          "end": 113.0
+        },
+        {
+          "text": "you'll",
+          "start": 113.08,
+          "end": 113.36
+        },
+        {
+          "text": "find",
+          "start": 113.36,
+          "end": 113.6
+        },
+        {
+          "text": "a",
+          "start": 113.6,
+          "end": 114.04
+        },
+        {
+          "text": "transcript",
+          "start": 114.04,
+          "end": 114.44
+        },
+        {
+          "text": "for",
+          "start": 114.44,
+          "end": 114.6
+        },
+        {
+          "text": "this",
+          "start": 114.6,
+          "end": 114.84
+        },
+        {
+          "text": "episode,",
+          "start": 114.84,
+          "end": 115.36
+        },
+        {
+          "text": "along",
+          "start": 115.64,
+          "end": 115.84
+        },
+        {
+          "text": "with",
+          "start": 115.84,
+          "end": 116.04
+        },
+        {
+          "text": "all",
+          "start": 116.04,
+          "end": 116.24
+        },
+        {
+          "text": "the",
+          "start": 116.24,
+          "end": 116.4
+        },
+        {
+          "text": "new",
+          "start": 116.4,
+          "end": 116.68
+        },
+        {
+          "text": "words",
+          "start": 116.68,
+          "end": 117.04
+        },
+        {
+          "text": "and",
+          "start": 117.04,
+          "end": 117.28
+        },
+        {
+          "text": "phrases",
+          "start": 117.28,
+          "end": 117.8
+        },
+        {
+          "text": "on",
+          "start": 117.8,
+          "end": 118.0
+        },
+        {
+          "text": "our",
+          "start": 118.0,
+          "end": 118.24
+        },
+        {
+          "text": "website,",
+          "start": 118.24,
+          "end": 118.76
+        },
+        {
+          "text": "bbc",
+          "start": 119.08,
+          "end": 119.68
+        },
+        {
+          "text": "learning",
+          "start": 119.68,
+          "end": 120.12
+        },
+        {
+          "text": "English",
+          "start": 120.12,
+          "end": 120.48
+        },
+        {
+          "text": "dot",
+          "start": 120.48,
+          "end": 120.64
+        },
+        {
+          "text": "com.",
+          "start": 120.64,
+          "end": 121.0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "speaker": "Phil",
+      "start": 121.22,
+      "end": 123.49,
+      "text": "But first, I have a question for you, Beth.",
+      "words": [
+        {
+          "text": "But",
+          "start": 121.28,
+          "end": 121.52
+        },
+        {
+          "text": "first,",
+          "start": 121.52,
+          "end": 121.84
+        },
+        {
+          "text": "I",
+          "start": 121.92,
+          "end": 122.16
+        },
+        {
+          "text": "have",
+          "start": 122.16,
+          "end": 122.32
+        },
+        {
+          "text": "a",
+          "start": 122.32,
+          "end": 122.48
+        },
+        {
+          "text": "question",
+          "start": 122.48,
+          "end": 122.84
+        },
+        {
+          "text": "for",
+          "start": 122.84,
+          "end": 123.0
+        },
+        {
+          "text": "you,",
+          "start": 123.0,
+          "end": 123.12
+        },
+        {
+          "text": "Beth.",
+          "start": 123.2,
+          "end": 123.6
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "speaker": "Phil",
+      "start": 123.9,
+      "end": 128.8,
+      "text": "Lego remains one of the most popular and expensive children's toys.",
+      "words": [
+        {
+          "text": "Lego",
+          "start": 124.08,
+          "end": 124.6
+        },
+        {
+          "text": "remains",
+          "start": 124.6,
+          "end": 125.0
+        },
+        {
+          "text": "one",
+          "start": 125.0,
+          "end": 125.16
+        },
+        {
+          "text": "of",
+          "start": 125.16,
+          "end": 125.36
+        },
+        {
+          "text": "the",
+          "start": 125.36,
+          "end": 125.56
+        },
+        {
+          "text": "most",
+          "start": 125.56,
+          "end": 126.04
+        },
+        {
+          "text": "popular",
+          "start": 126.04,
+          "end": 126.52
+        },
+        {
+          "text": "and",
+          "start": 126.52,
+          "end": 127.04
+        },
+        {
+          "text": "expensive",
+          "start": 127.04,
+          "end": 127.96
+        },
+        {
+          "text": "children's",
+          "start": 127.96,
+          "end": 128.44
+        },
+        {
+          "text": "toys.",
+          "start": 128.44,
+          "end": 128.8
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "speaker": "Phil",
+      "start": 128.88,
+      "end": 134.93,
+      "text": "So, according to MSN News, what was the most expensive Lego set ever made?",
+      "words": [
+        {
+          "text": "So,",
+          "start": 128.92,
+          "end": 129.2
+        },
+        {
+          "text": "according",
+          "start": 129.44,
+          "end": 129.8
+        },
+        {
+          "text": "to",
+          "start": 129.8,
+          "end": 130.04
+        },
+        {
+          "text": "MSN",
+          "start": 130.04,
+          "end": 130.64
+        },
+        {
+          "text": "News,",
+          "start": 130.64,
+          "end": 131.04
+        },
+        {
+          "text": "what",
+          "start": 131.44,
+          "end": 131.6
+        },
+        {
+          "text": "was",
+          "start": 131.6,
+          "end": 131.8
+        },
+        {
+          "text": "the",
+          "start": 131.8,
+          "end": 132.04
+        },
+        {
+          "text": "most",
+          "start": 132.04,
+          "end": 132.76
+        },
+        {
+          "text": "expensive",
+          "start": 132.76,
+          "end": 133.36
+        },
+        {
+          "text": "Lego",
+          "start": 133.36,
+          "end": 133.76
+        },
+        {
+          "text": "set",
+          "start": 133.76,
+          "end": 134.28
+        },
+        {
+          "text": "ever",
+          "start": 134.28,
+          "end": 134.6
+        },
+        {
+          "text": "made?",
+          "start": 134.6,
+          "end": 135.04
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "speaker": "Phil",
+      "start": 135.3,
+      "end": 144.46,
+      "text": "Was it a) the Lego Harry Potter Hogwarts School b), the Lego Star Wars Millennium Falcon or c) the Lego Eiffel Tower.",
+      "words": [
+        {
+          "text": "Was",
+          "start": 135.37,
+          "end": 135.57
+        },
+        {
+          "text": "it",
+          "start": 135.57,
+          "end": 135.85
+        },
+        {
+          "text": "a)",
+          "start": 135.85,
+          "end": 136.49
+        },
+        {
+          "text": "the",
+          "start": 136.49,
+          "end": 136.65
+        },
+        {
+          "text": "Lego",
+          "start": 136.65,
+          "end": 137.09
+        },
+        {
+          "text": "Harry",
+          "start": 137.09,
+          "end": 137.41
+        },
+        {
+          "text": "Potter",
+          "start": 137.41,
+          "end": 137.85
+        },
+        {
+          "text": "Hogwarts",
+          "start": 137.85,
+          "end": 138.41
+        },
+        {
+          "text": "School",
+          "start": 138.41,
+          "end": 139.01
+        },
+        {
+          "text": "b),",
+          "start": 139.01,
+          "end": 139.33
+        },
+        {
+          "text": "the",
+          "start": 139.53,
+          "end": 139.69
+        },
+        {
+          "text": "Lego",
+          "start": 139.69,
+          "end": 140.17
+        },
+        {
+          "text": "Star",
+          "start": 140.17,
+          "end": 140.41
+        },
+        {
+          "text": "Wars",
+          "start": 140.41,
+          "end": 140.85
+        },
+        {
+          "text": "Millennium",
+          "start": 140.85,
+          "end": 141.25
+        },
+        {
+          "text": "Falcon",
+          "start": 141.25,
+          "end": 142.05
+        },
+        {
+          "text": "or",
+          "start": 142.05,
+          "end": 142.33
+        },
+        {
+          "text": "c)",
+          "start": 142.33,
+          "end": 143.01
+        },
+        {
+          "text": "the",
+          "start": 143.01,
+          "end": 143.21
+        },
+        {
+          "text": "Lego",
+          "start": 143.21,
+          "end": 143.65
+        },
+        {
+          "text": "Eiffel",
+          "start": 143.65,
+          "end": 144.17
+        },
+        {
+          "text": "Tower.",
+          "start": 144.17,
+          "end": 144.57
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "speaker": "Beth",
+      "start": 145.05,
+      "end": 148.62,
+      "text": "I'm going to guess Hogwarts because I like Harry Potter.",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 145.17,
+          "end": 145.41
+        },
+        {
+          "text": "going",
+          "start": 145.41,
+          "end": 145.65
+        },
+        {
+          "text": "to",
+          "start": 145.65,
+          "end": 145.81
+        },
+        {
+          "text": "guess",
+          "start": 145.81,
+          "end": 146.45
+        },
+        {
+          "text": "Hogwarts",
+          "start": 146.45,
+          "end": 147.25
+        },
+        {
+          "text": "because",
+          "start": 147.25,
+          "end": 147.61
+        },
+        {
+          "text": "I",
+          "start": 147.61,
+          "end": 147.77
+        },
+        {
+          "text": "like",
+          "start": 147.77,
+          "end": 148.01
+        },
+        {
+          "text": "Harry",
+          "start": 148.01,
+          "end": 148.25
+        },
+        {
+          "text": "Potter.",
+          "start": 148.25,
+          "end": 148.73
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "speaker": "Beth",
+      "start": 149.02,
+      "end": 149.45,
+      "text": "Okay,",
+      "words": [
+        {
+          "text": "Okay,",
+          "start": 149.25,
+          "end": 149.45
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "speaker": "Phil",
+      "start": 149.45,
+      "end": 152.97,
+      "text": "Well, we'll find out the answer later in the program.",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 149.53,
+          "end": 149.65
+        },
+        {
+          "text": "we'll",
+          "start": 149.73,
+          "end": 150.09
+        },
+        {
+          "text": "find",
+          "start": 150.09,
+          "end": 150.29
+        },
+        {
+          "text": "out",
+          "start": 150.29,
+          "end": 150.45
+        },
+        {
+          "text": "the",
+          "start": 150.45,
+          "end": 150.69
+        },
+        {
+          "text": "answer",
+          "start": 150.69,
+          "end": 151.53
+        },
+        {
+          "text": "later",
+          "start": 151.53,
+          "end": 151.81
+        },
+        {
+          "text": "in",
+          "start": 151.81,
+          "end": 151.93
+        },
+        {
+          "text": "the",
+          "start": 151.93,
+          "end": 152.21
+        },
+        {
+          "text": "program.",
+          "start": 152.21,
+          "end": 152.61
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "speaker": "Phil",
+      "start": 153.34,
+      "end": 161.49,
+      "text": "Lisa Lee is a toy maker based in Vancouver and the owner of Leather Monsters, a brand of leather plushies, which he advertises online.",
+      "words": [
+        {
+          "text": "Lisa",
+          "start": 153.65,
+          "end": 153.97
+        },
+        {
+          "text": "Lee",
+          "start": 153.97,
+          "end": 154.29
+        },
+        {
+          "text": "is",
+          "start": 154.29,
+          "end": 154.45
+        },
+        {
+          "text": "a",
+          "start": 154.45,
+          "end": 154.57
+        },
+        {
+          "text": "toy",
+          "start": 154.57,
+          "end": 154.81
+        },
+        {
+          "text": "maker",
+          "start": 154.81,
+          "end": 155.13
+        },
+        {
+          "text": "based",
+          "start": 155.13,
+          "end": 155.41
+        },
+        {
+          "text": "in",
+          "start": 155.41,
+          "end": 155.57
+        },
+        {
+          "text": "Vancouver",
+          "start": 155.57,
+          "end": 156.49
+        },
+        {
+          "text": "and",
+          "start": 156.49,
+          "end": 156.65
+        },
+        {
+          "text": "the",
+          "start": 156.65,
+          "end": 156.73
+        },
+        {
+          "text": "owner",
+          "start": 156.73,
+          "end": 157.01
+        },
+        {
+          "text": "of",
+          "start": 157.01,
+          "end": 157.49
+        },
+        {
+          "text": "Leather",
+          "start": 157.49,
+          "end": 157.73
+        },
+        {
+          "text": "Monsters,",
+          "start": 157.73,
+          "end": 158.25
+        },
+        {
+          "text": "a",
+          "start": 158.37,
+          "end": 158.57
+        },
+        {
+          "text": "brand",
+          "start": 158.57,
+          "end": 158.85
+        },
+        {
+          "text": "of",
+          "start": 158.85,
+          "end": 159.17
+        },
+        {
+          "text": "leather",
+          "start": 159.17,
+          "end": 159.49
+        },
+        {
+          "text": "plushies,",
+          "start": 159.49,
+          "end": 159.89
+        },
+        {
+          "text": "which",
+          "start": 160.01,
+          "end": 160.17
+        },
+        {
+          "text": "he",
+          "start": 160.17,
+          "end": 160.49
+        },
+        {
+          "text": "advertises",
+          "start": 160.49,
+          "end": 161.17
+        },
+        {
+          "text": "online.",
+          "start": 161.17,
+          "end": 161.57
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "speaker": "Phil",
+      "start": 161.87,
+      "end": 169.42,
+      "text": "Here, Lisa tells BBC World Service program Business Daily how she reconnected with her love of toys as an adult.",
+      "words": [
+        {
+          "text": "Here,",
+          "start": 162.05,
+          "end": 162.33
+        },
+        {
+          "text": "Lisa",
+          "start": 162.69,
+          "end": 162.93
+        },
+        {
+          "text": "tells",
+          "start": 162.93,
+          "end": 163.37
+        },
+        {
+          "text": "BBC",
+          "start": 163.37,
+          "end": 163.73
+        },
+        {
+          "text": "World",
+          "start": 163.73,
+          "end": 164.09
+        },
+        {
+          "text": "Service",
+          "start": 164.09,
+          "end": 164.45
+        },
+        {
+          "text": "program",
+          "start": 164.45,
+          "end": 164.85
+        },
+        {
+          "text": "Business",
+          "start": 164.85,
+          "end": 165.21
+        },
+        {
+          "text": "Daily",
+          "start": 165.21,
+          "end": 165.85
+        },
+        {
+          "text": "how",
+          "start": 165.85,
+          "end": 166.09
+        },
+        {
+          "text": "she",
+          "start": 166.09,
+          "end": 166.41
+        },
+        {
+          "text": "reconnected",
+          "start": 166.41,
+          "end": 167.09
+        },
+        {
+          "text": "with",
+          "start": 167.09,
+          "end": 167.25
+        },
+        {
+          "text": "her",
+          "start": 167.25,
+          "end": 167.53
+        },
+        {
+          "text": "love",
+          "start": 167.53,
+          "end": 167.73
+        },
+        {
+          "text": "of",
+          "start": 167.73,
+          "end": 167.93
+        },
+        {
+          "text": "toys",
+          "start": 167.93,
+          "end": 168.69
+        },
+        {
+          "text": "as",
+          "start": 168.69,
+          "end": 168.85
+        },
+        {
+          "text": "an",
+          "start": 168.85,
+          "end": 169.05
+        },
+        {
+          "text": "adult.",
+          "start": 169.05,
+          "end": 169.53
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "speaker": "Phil",
+      "start": 169.83,
+      "end": 184.65,
+      "text": "Once I kind of had a stable job with disposable income, I kind of rediscovered my love for soft toys and I started buying them again because I've always loved collecting things because, you know, they bring me happiness, they bring me joy.",
+      "words": [
+        {
+          "text": "Once",
+          "start": 170.05,
+          "end": 170.29
+        },
+        {
+          "text": "I",
+          "start": 170.29,
+          "end": 170.61
+        },
+        {
+          "text": "kind",
+          "start": 170.61,
+          "end": 170.85
+        },
+        {
+          "text": "of",
+          "start": 170.85,
+          "end": 170.97
+        },
+        {
+          "text": "had",
+          "start": 170.97,
+          "end": 171.17
+        },
+        {
+          "text": "a",
+          "start": 171.17,
+          "end": 171.29
+        },
+        {
+          "text": "stable",
+          "start": 171.29,
+          "end": 171.69
+        },
+        {
+          "text": "job",
+          "start": 171.69,
+          "end": 172.01
+        },
+        {
+          "text": "with",
+          "start": 172.01,
+          "end": 172.37
+        },
+        {
+          "text": "disposable",
+          "start": 172.37,
+          "end": 173.01
+        },
+        {
+          "text": "income,",
+          "start": 173.01,
+          "end": 173.45
+        },
+        {
+          "text": "I",
+          "start": 173.77,
+          "end": 173.93
+        },
+        {
+          "text": "kind",
+          "start": 173.93,
+          "end": 174.09
+        },
+        {
+          "text": "of",
+          "start": 174.09,
+          "end": 174.25
+        },
+        {
+          "text": "rediscovered",
+          "start": 174.25,
+          "end": 175.33
+        },
+        {
+          "text": "my",
+          "start": 175.33,
+          "end": 175.53
+        },
+        {
+          "text": "love",
+          "start": 175.53,
+          "end": 176.05
+        },
+        {
+          "text": "for",
+          "start": 176.05,
+          "end": 176.49
+        },
+        {
+          "text": "soft",
+          "start": 176.49,
+          "end": 176.77
+        },
+        {
+          "text": "toys",
+          "start": 176.77,
+          "end": 177.45
+        },
+        {
+          "text": "and",
+          "start": 177.45,
+          "end": 178.29
+        },
+        {
+          "text": "I",
+          "start": 178.29,
+          "end": 178.41
+        },
+        {
+          "text": "started",
+          "start": 178.41,
+          "end": 178.65
+        },
+        {
+          "text": "buying",
+          "start": 178.65,
+          "end": 178.85
+        },
+        {
+          "text": "them",
+          "start": 178.85,
+          "end": 179.05
+        },
+        {
+          "text": "again",
+          "start": 179.05,
+          "end": 179.37
+        },
+        {
+          "text": "because",
+          "start": 179.37,
+          "end": 179.61
+        },
+        {
+          "text": "I've",
+          "start": 179.61,
+          "end": 179.89
+        },
+        {
+          "text": "always",
+          "start": 179.89,
+          "end": 180.17
+        },
+        {
+          "text": "loved",
+          "start": 180.17,
+          "end": 180.81
+        },
+        {
+          "text": "collecting",
+          "start": 180.81,
+          "end": 181.33
+        },
+        {
+          "text": "things",
+          "start": 181.33,
+          "end": 182.05
+        },
+        {
+          "text": "because,",
+          "start": 182.05,
+          "end": 182.41
+        },
+        {
+          "text": "you",
+          "start": 182.53,
+          "end": 182.65
+        },
+        {
+          "text": "know,",
+          "start": 182.65,
+          "end": 182.73
+        },
+        {
+          "text": "they",
+          "start": 182.81,
+          "end": 182.97
+        },
+        {
+          "text": "bring",
+          "start": 182.97,
+          "end": 183.13
+        },
+        {
+          "text": "me",
+          "start": 183.13,
+          "end": 183.41
+        },
+        {
+          "text": "happiness,",
+          "start": 183.41,
+          "end": 183.73
+        },
+        {
+          "text": "they",
+          "start": 183.81,
+          "end": 183.97
+        },
+        {
+          "text": "bring",
+          "start": 183.97,
+          "end": 184.09
+        },
+        {
+          "text": "me",
+          "start": 184.09,
+          "end": 184.29
+        },
+        {
+          "text": "joy.",
+          "start": 184.29,
+          "end": 184.65
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "speaker": "Phil",
+      "start": 184.65,
+      "end": 196.02,
+      "text": "And I think also a big pillar of my channel and my content is reconnecting with my childhood and healing that inner child and I think the toys also play a part in that.",
+      "words": [
+        {
+          "text": "And",
+          "start": 184.73,
+          "end": 185.41
+        },
+        {
+          "text": "I",
+          "start": 185.41,
+          "end": 185.57
+        },
+        {
+          "text": "think",
+          "start": 185.57,
+          "end": 186.17
+        },
+        {
+          "text": "also",
+          "start": 186.17,
+          "end": 186.69
+        },
+        {
+          "text": "a",
+          "start": 186.69,
+          "end": 186.85
+        },
+        {
+          "text": "big",
+          "start": 186.85,
+          "end": 187.17
+        },
+        {
+          "text": "pillar",
+          "start": 187.17,
+          "end": 187.41
+        },
+        {
+          "text": "of",
+          "start": 187.41,
+          "end": 187.61
+        },
+        {
+          "text": "my",
+          "start": 187.61,
+          "end": 188.17
+        },
+        {
+          "text": "channel",
+          "start": 188.17,
+          "end": 188.41
+        },
+        {
+          "text": "and",
+          "start": 188.41,
+          "end": 188.53
+        },
+        {
+          "text": "my",
+          "start": 188.53,
+          "end": 188.93
+        },
+        {
+          "text": "content",
+          "start": 188.93,
+          "end": 189.33
+        },
+        {
+          "text": "is",
+          "start": 189.33,
+          "end": 189.77
+        },
+        {
+          "text": "reconnecting",
+          "start": 189.77,
+          "end": 190.61
+        },
+        {
+          "text": "with",
+          "start": 190.61,
+          "end": 190.81
+        },
+        {
+          "text": "my",
+          "start": 190.81,
+          "end": 191.01
+        },
+        {
+          "text": "childhood",
+          "start": 191.01,
+          "end": 191.57
+        },
+        {
+          "text": "and",
+          "start": 191.57,
+          "end": 191.77
+        },
+        {
+          "text": "healing",
+          "start": 191.77,
+          "end": 192.13
+        },
+        {
+          "text": "that",
+          "start": 192.13,
+          "end": 192.33
+        },
+        {
+          "text": "inner",
+          "start": 192.33,
+          "end": 192.57
+        },
+        {
+          "text": "child",
+          "start": 192.57,
+          "end": 192.85
+        },
+        {
+          "text": "and",
+          "start": 192.93,
+          "end": 193.05
+        },
+        {
+          "text": "I",
+          "start": 193.05,
+          "end": 193.17
+        },
+        {
+          "text": "think",
+          "start": 193.17,
+          "end": 193.53
+        },
+        {
+          "text": "the",
+          "start": 193.85,
+          "end": 194.01
+        },
+        {
+          "text": "toys",
+          "start": 194.01,
+          "end": 194.45
+        },
+        {
+          "text": "also",
+          "start": 194.45,
+          "end": 194.81
+        },
+        {
+          "text": "play",
+          "start": 194.81,
+          "end": 195.13
+        },
+        {
+          "text": "a",
+          "start": 195.13,
+          "end": 195.33
+        },
+        {
+          "text": "part",
+          "start": 195.33,
+          "end": 195.57
+        },
+        {
+          "text": "in",
+          "start": 195.57,
+          "end": 195.69
+        },
+        {
+          "text": "that.",
+          "start": 195.69,
+          "end": 196.09
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "speaker": "Beth",
+      "start": 196.02,
+      "end": 201.4,
+      "text": "Lisa started collecting toys as an adult with a job and disposable income.",
+      "words": [
+        {
+          "text": "Lisa",
+          "start": 196.57,
+          "end": 197.09
+        },
+        {
+          "text": "started",
+          "start": 197.09,
+          "end": 197.61
+        },
+        {
+          "text": "collecting",
+          "start": 197.61,
+          "end": 198.09
+        },
+        {
+          "text": "toys",
+          "start": 198.09,
+          "end": 198.41
+        },
+        {
+          "text": "as",
+          "start": 198.41,
+          "end": 198.53
+        },
+        {
+          "text": "an",
+          "start": 198.53,
+          "end": 198.77
+        },
+        {
+          "text": "adult",
+          "start": 198.77,
+          "end": 199.17
+        },
+        {
+          "text": "with",
+          "start": 199.17,
+          "end": 199.33
+        },
+        {
+          "text": "a",
+          "start": 199.33,
+          "end": 199.49
+        },
+        {
+          "text": "job",
+          "start": 199.49,
+          "end": 199.97
+        },
+        {
+          "text": "and",
+          "start": 199.97,
+          "end": 200.33
+        },
+        {
+          "text": "disposable",
+          "start": 200.33,
+          "end": 201.09
+        },
+        {
+          "text": "income.",
+          "start": 201.09,
+          "end": 201.45
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "speaker": "Beth",
+      "start": 201.86,
+      "end": 206.75,
+      "text": "Disposable income is the money you have left over after paying all your expenses.",
+      "words": [
+        {
+          "text": "Disposable",
+          "start": 202.09,
+          "end": 202.73
+        },
+        {
+          "text": "income",
+          "start": 202.73,
+          "end": 203.09
+        },
+        {
+          "text": "is",
+          "start": 203.09,
+          "end": 203.25
+        },
+        {
+          "text": "the",
+          "start": 203.25,
+          "end": 203.41
+        },
+        {
+          "text": "money",
+          "start": 203.41,
+          "end": 203.73
+        },
+        {
+          "text": "you",
+          "start": 203.73,
+          "end": 203.89
+        },
+        {
+          "text": "have",
+          "start": 203.89,
+          "end": 204.13
+        },
+        {
+          "text": "left",
+          "start": 204.13,
+          "end": 204.45
+        },
+        {
+          "text": "over",
+          "start": 204.45,
+          "end": 204.89
+        },
+        {
+          "text": "after",
+          "start": 204.89,
+          "end": 205.21
+        },
+        {
+          "text": "paying",
+          "start": 205.21,
+          "end": 205.61
+        },
+        {
+          "text": "all",
+          "start": 205.61,
+          "end": 205.81
+        },
+        {
+          "text": "your",
+          "start": 205.81,
+          "end": 206.13
+        },
+        {
+          "text": "expenses.",
+          "start": 206.13,
+          "end": 206.81
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "speaker": "Beth",
+      "start": 207.05,
+      "end": 209.23,
+      "text": "You can use it to buy whatever you like.",
+      "words": [
+        {
+          "text": "You",
+          "start": 207.13,
+          "end": 207.29
+        },
+        {
+          "text": "can",
+          "start": 207.29,
+          "end": 207.53
+        },
+        {
+          "text": "use",
+          "start": 207.53,
+          "end": 207.77
+        },
+        {
+          "text": "it",
+          "start": 207.77,
+          "end": 207.93
+        },
+        {
+          "text": "to",
+          "start": 207.93,
+          "end": 208.05
+        },
+        {
+          "text": "buy",
+          "start": 208.05,
+          "end": 208.41
+        },
+        {
+          "text": "whatever",
+          "start": 208.41,
+          "end": 208.69
+        },
+        {
+          "text": "you",
+          "start": 208.69,
+          "end": 208.85
+        },
+        {
+          "text": "like.",
+          "start": 208.85,
+          "end": 209.33
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "speaker": "Phil",
+      "start": 209.82,
+      "end": 221.83,
+      "text": "Soft cuddly toys make Lisa happy and help her reconnect with her inner child a term from psychology which describes the part of your adult personality that still feels and reacts like a child.",
+      "words": [
+        {
+          "text": "Soft",
+          "start": 210.05,
+          "end": 210.41
+        },
+        {
+          "text": "cuddly",
+          "start": 210.41,
+          "end": 210.85
+        },
+        {
+          "text": "toys",
+          "start": 210.85,
+          "end": 211.13
+        },
+        {
+          "text": "make",
+          "start": 211.13,
+          "end": 211.33
+        },
+        {
+          "text": "Lisa",
+          "start": 211.33,
+          "end": 211.73
+        },
+        {
+          "text": "happy",
+          "start": 211.73,
+          "end": 212.05
+        },
+        {
+          "text": "and",
+          "start": 212.05,
+          "end": 212.29
+        },
+        {
+          "text": "help",
+          "start": 212.29,
+          "end": 212.49
+        },
+        {
+          "text": "her",
+          "start": 212.49,
+          "end": 212.73
+        },
+        {
+          "text": "reconnect",
+          "start": 212.73,
+          "end": 213.33
+        },
+        {
+          "text": "with",
+          "start": 213.33,
+          "end": 213.49
+        },
+        {
+          "text": "her",
+          "start": 213.49,
+          "end": 213.77
+        },
+        {
+          "text": "inner",
+          "start": 213.77,
+          "end": 214.09
+        },
+        {
+          "text": "child",
+          "start": 214.09,
+          "end": 214.61
+        },
+        {
+          "text": "a",
+          "start": 215.01,
+          "end": 215.21
+        },
+        {
+          "text": "term",
+          "start": 215.21,
+          "end": 215.41
+        },
+        {
+          "text": "from",
+          "start": 215.41,
+          "end": 215.85
+        },
+        {
+          "text": "psychology",
+          "start": 215.85,
+          "end": 216.49
+        },
+        {
+          "text": "which",
+          "start": 216.49,
+          "end": 216.85
+        },
+        {
+          "text": "describes",
+          "start": 216.85,
+          "end": 217.25
+        },
+        {
+          "text": "the",
+          "start": 217.25,
+          "end": 217.41
+        },
+        {
+          "text": "part",
+          "start": 217.41,
+          "end": 217.73
+        },
+        {
+          "text": "of",
+          "start": 217.73,
+          "end": 217.85
+        },
+        {
+          "text": "your",
+          "start": 217.85,
+          "end": 218.17
+        },
+        {
+          "text": "adult",
+          "start": 218.17,
+          "end": 218.57
+        },
+        {
+          "text": "personality",
+          "start": 218.57,
+          "end": 219.36
+        },
+        {
+          "text": "that",
+          "start": 219.48,
+          "end": 219.64
+        },
+        {
+          "text": "still",
+          "start": 219.64,
+          "end": 219.96
+        },
+        {
+          "text": "feels",
+          "start": 219.96,
+          "end": 220.52
+        },
+        {
+          "text": "and",
+          "start": 220.52,
+          "end": 220.8
+        },
+        {
+          "text": "reacts",
+          "start": 220.8,
+          "end": 221.16
+        },
+        {
+          "text": "like",
+          "start": 221.16,
+          "end": 221.32
+        },
+        {
+          "text": "a",
+          "start": 221.32,
+          "end": 221.48
+        },
+        {
+          "text": "child.",
+          "start": 221.48,
+          "end": 221.92
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "speaker": "Beth",
+      "start": 222.23,
+      "end": 226.91,
+      "text": "Besides the adults who sell kids toys, are the adults who buy them.",
+      "words": [
+        {
+          "text": "Besides",
+          "start": 222.48,
+          "end": 222.96
+        },
+        {
+          "text": "the",
+          "start": 222.96,
+          "end": 223.2
+        },
+        {
+          "text": "adults",
+          "start": 223.2,
+          "end": 223.6
+        },
+        {
+          "text": "who",
+          "start": 223.6,
+          "end": 223.84
+        },
+        {
+          "text": "sell",
+          "start": 223.84,
+          "end": 224.16
+        },
+        {
+          "text": "kids",
+          "start": 224.16,
+          "end": 224.48
+        },
+        {
+          "text": "toys,",
+          "start": 224.48,
+          "end": 224.88
+        },
+        {
+          "text": "are",
+          "start": 225.16,
+          "end": 225.32
+        },
+        {
+          "text": "the",
+          "start": 225.32,
+          "end": 225.56
+        },
+        {
+          "text": "adults",
+          "start": 225.56,
+          "end": 226.08
+        },
+        {
+          "text": "who",
+          "start": 226.08,
+          "end": 226.36
+        },
+        {
+          "text": "buy",
+          "start": 226.36,
+          "end": 226.64
+        },
+        {
+          "text": "them.",
+          "start": 226.64,
+          "end": 227.0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "speaker": "Beth",
+      "start": 227.45,
+      "end": 235.73,
+      "text": "Jay Glatfelter is an enthusiastic toy collector and influencer who makes YouTube videos under the name Geek Dad Life.",
+      "words": [
+        {
+          "text": "Jay",
+          "start": 227.52,
+          "end": 227.92
+        },
+        {
+          "text": "Glatfelter",
+          "start": 227.92,
+          "end": 228.64
+        },
+        {
+          "text": "is",
+          "start": 228.64,
+          "end": 228.84
+        },
+        {
+          "text": "an",
+          "start": 228.84,
+          "end": 229.16
+        },
+        {
+          "text": "enthusiastic",
+          "start": 229.16,
+          "end": 230.08
+        },
+        {
+          "text": "toy",
+          "start": 230.08,
+          "end": 230.4
+        },
+        {
+          "text": "collector",
+          "start": 230.4,
+          "end": 230.92
+        },
+        {
+          "text": "and",
+          "start": 230.92,
+          "end": 231.32
+        },
+        {
+          "text": "influencer",
+          "start": 231.32,
+          "end": 232.24
+        },
+        {
+          "text": "who",
+          "start": 232.24,
+          "end": 232.44
+        },
+        {
+          "text": "makes",
+          "start": 232.44,
+          "end": 232.92
+        },
+        {
+          "text": "YouTube",
+          "start": 232.92,
+          "end": 233.28
+        },
+        {
+          "text": "videos",
+          "start": 233.28,
+          "end": 233.88
+        },
+        {
+          "text": "under",
+          "start": 233.88,
+          "end": 234.08
+        },
+        {
+          "text": "the",
+          "start": 234.08,
+          "end": 234.2
+        },
+        {
+          "text": "name",
+          "start": 234.2,
+          "end": 234.72
+        },
+        {
+          "text": "Geek",
+          "start": 234.72,
+          "end": 235.08
+        },
+        {
+          "text": "Dad",
+          "start": 235.08,
+          "end": 235.4
+        },
+        {
+          "text": "Life.",
+          "start": 235.4,
+          "end": 235.84
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "speaker": "Beth",
+      "start": 236.14,
+      "end": 244.53,
+      "text": "Here's Jay talking about the link between Covid lockdowns and the rise in adults toy collecting to BBC World services Business Daily.",
+      "words": [
+        {
+          "text": "Here's",
+          "start": 236.2,
+          "end": 236.56
+        },
+        {
+          "text": "Jay",
+          "start": 236.56,
+          "end": 237.0
+        },
+        {
+          "text": "talking",
+          "start": 237.0,
+          "end": 237.32
+        },
+        {
+          "text": "about",
+          "start": 237.32,
+          "end": 237.52
+        },
+        {
+          "text": "the",
+          "start": 237.52,
+          "end": 237.68
+        },
+        {
+          "text": "link",
+          "start": 237.68,
+          "end": 238.04
+        },
+        {
+          "text": "between",
+          "start": 238.04,
+          "end": 238.6
+        },
+        {
+          "text": "Covid",
+          "start": 238.6,
+          "end": 238.84
+        },
+        {
+          "text": "lockdowns",
+          "start": 238.84,
+          "end": 239.68
+        },
+        {
+          "text": "and",
+          "start": 239.68,
+          "end": 239.84
+        },
+        {
+          "text": "the",
+          "start": 239.84,
+          "end": 240.0
+        },
+        {
+          "text": "rise",
+          "start": 240.0,
+          "end": 240.4
+        },
+        {
+          "text": "in",
+          "start": 240.4,
+          "end": 240.68
+        },
+        {
+          "text": "adults",
+          "start": 240.68,
+          "end": 241.08
+        },
+        {
+          "text": "toy",
+          "start": 241.08,
+          "end": 241.4
+        },
+        {
+          "text": "collecting",
+          "start": 241.4,
+          "end": 242.08
+        },
+        {
+          "text": "to",
+          "start": 242.08,
+          "end": 242.2
+        },
+        {
+          "text": "BBC",
+          "start": 242.2,
+          "end": 242.8
+        },
+        {
+          "text": "World",
+          "start": 242.8,
+          "end": 243.2
+        },
+        {
+          "text": "services",
+          "start": 243.2,
+          "end": 243.84
+        },
+        {
+          "text": "Business",
+          "start": 243.84,
+          "end": 244.2
+        },
+        {
+          "text": "Daily.",
+          "start": 244.2,
+          "end": 244.64
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "speaker": "Beth",
+      "start": 244.72,
+      "end": 250.66,
+      "text": "And then what happened was a whole bunch of new collectors kind of jumped into toy collecting.",
+      "words": [
+        {
+          "text": "And",
+          "start": 244.97,
+          "end": 245.05
+        },
+        {
+          "text": "then",
+          "start": 245.05,
+          "end": 245.21
+        },
+        {
+          "text": "what",
+          "start": 245.21,
+          "end": 245.45
+        },
+        {
+          "text": "happened",
+          "start": 245.45,
+          "end": 245.69
+        },
+        {
+          "text": "was",
+          "start": 245.69,
+          "end": 246.25
+        },
+        {
+          "text": "a",
+          "start": 246.25,
+          "end": 246.57
+        },
+        {
+          "text": "whole",
+          "start": 246.57,
+          "end": 246.93
+        },
+        {
+          "text": "bunch",
+          "start": 246.93,
+          "end": 247.25
+        },
+        {
+          "text": "of",
+          "start": 247.25,
+          "end": 247.49
+        },
+        {
+          "text": "new",
+          "start": 247.49,
+          "end": 247.89
+        },
+        {
+          "text": "collectors",
+          "start": 247.89,
+          "end": 248.49
+        },
+        {
+          "text": "kind",
+          "start": 248.49,
+          "end": 248.61
+        },
+        {
+          "text": "of",
+          "start": 248.61,
+          "end": 248.93
+        },
+        {
+          "text": "jumped",
+          "start": 248.93,
+          "end": 249.29
+        },
+        {
+          "text": "into",
+          "start": 249.29,
+          "end": 250.17
+        },
+        {
+          "text": "toy",
+          "start": 250.17,
+          "end": 250.49
+        },
+        {
+          "text": "collecting.",
+          "start": 250.49,
+          "end": 250.77
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "speaker": "Beth",
+      "start": 250.66,
+      "end": 266.67,
+      "text": "And for those of us that were into it before, we saw the prices, the secondary market prices, like explode once the pandemic happened because you had people that had time on their hands maybe they had extra money because they're not spending it by going out and now they're putting it into collecting toys.",
+      "words": [
+        {
+          "text": "And",
+          "start": 250.85,
+          "end": 250.97
+        },
+        {
+          "text": "for",
+          "start": 250.97,
+          "end": 251.13
+        },
+        {
+          "text": "those",
+          "start": 251.13,
+          "end": 251.33
+        },
+        {
+          "text": "of",
+          "start": 251.33,
+          "end": 251.45
+        },
+        {
+          "text": "us",
+          "start": 251.45,
+          "end": 251.73
+        },
+        {
+          "text": "that",
+          "start": 251.73,
+          "end": 251.89
+        },
+        {
+          "text": "were",
+          "start": 251.89,
+          "end": 252.05
+        },
+        {
+          "text": "into",
+          "start": 252.05,
+          "end": 252.29
+        },
+        {
+          "text": "it",
+          "start": 252.29,
+          "end": 252.53
+        },
+        {
+          "text": "before,",
+          "start": 252.53,
+          "end": 252.89
+        },
+        {
+          "text": "we",
+          "start": 253.17,
+          "end": 253.33
+        },
+        {
+          "text": "saw",
+          "start": 253.33,
+          "end": 253.53
+        },
+        {
+          "text": "the",
+          "start": 253.53,
+          "end": 253.73
+        },
+        {
+          "text": "prices,",
+          "start": 253.73,
+          "end": 254.13
+        },
+        {
+          "text": "the",
+          "start": 254.21,
+          "end": 254.45
+        },
+        {
+          "text": "secondary",
+          "start": 254.45,
+          "end": 254.93
+        },
+        {
+          "text": "market",
+          "start": 254.93,
+          "end": 255.17
+        },
+        {
+          "text": "prices,",
+          "start": 255.17,
+          "end": 255.57
+        },
+        {
+          "text": "like",
+          "start": 255.65,
+          "end": 256.29
+        },
+        {
+          "text": "explode",
+          "start": 256.29,
+          "end": 257.21
+        },
+        {
+          "text": "once",
+          "start": 257.21,
+          "end": 257.49
+        },
+        {
+          "text": "the",
+          "start": 257.49,
+          "end": 257.73
+        },
+        {
+          "text": "pandemic",
+          "start": 257.73,
+          "end": 258.05
+        },
+        {
+          "text": "happened",
+          "start": 258.05,
+          "end": 258.33
+        },
+        {
+          "text": "because",
+          "start": 258.33,
+          "end": 258.97
+        },
+        {
+          "text": "you",
+          "start": 258.97,
+          "end": 259.09
+        },
+        {
+          "text": "had",
+          "start": 259.09,
+          "end": 259.33
+        },
+        {
+          "text": "people",
+          "start": 259.33,
+          "end": 259.69
+        },
+        {
+          "text": "that",
+          "start": 259.69,
+          "end": 260.09
+        },
+        {
+          "text": "had",
+          "start": 260.09,
+          "end": 260.37
+        },
+        {
+          "text": "time",
+          "start": 260.37,
+          "end": 260.61
+        },
+        {
+          "text": "on",
+          "start": 260.61,
+          "end": 260.77
+        },
+        {
+          "text": "their",
+          "start": 260.77,
+          "end": 261.05
+        },
+        {
+          "text": "hands",
+          "start": 261.05,
+          "end": 261.41
+        },
+        {
+          "text": "maybe",
+          "start": 261.53,
+          "end": 261.69
+        },
+        {
+          "text": "they",
+          "start": 261.69,
+          "end": 261.77
+        },
+        {
+          "text": "had",
+          "start": 261.77,
+          "end": 261.89
+        },
+        {
+          "text": "extra",
+          "start": 261.89,
+          "end": 262.13
+        },
+        {
+          "text": "money",
+          "start": 262.13,
+          "end": 262.33
+        },
+        {
+          "text": "because",
+          "start": 262.33,
+          "end": 262.45
+        },
+        {
+          "text": "they're",
+          "start": 262.45,
+          "end": 262.57
+        },
+        {
+          "text": "not",
+          "start": 262.57,
+          "end": 262.81
+        },
+        {
+          "text": "spending",
+          "start": 262.81,
+          "end": 263.09
+        },
+        {
+          "text": "it",
+          "start": 263.09,
+          "end": 263.25
+        },
+        {
+          "text": "by",
+          "start": 263.25,
+          "end": 263.45
+        },
+        {
+          "text": "going",
+          "start": 263.45,
+          "end": 263.77
+        },
+        {
+          "text": "out",
+          "start": 263.77,
+          "end": 263.97
+        },
+        {
+          "text": "and",
+          "start": 264.05,
+          "end": 264.13
+        },
+        {
+          "text": "now",
+          "start": 264.13,
+          "end": 264.29
+        },
+        {
+          "text": "they're",
+          "start": 264.29,
+          "end": 264.53
+        },
+        {
+          "text": "putting",
+          "start": 264.53,
+          "end": 264.77
+        },
+        {
+          "text": "it",
+          "start": 264.77,
+          "end": 264.97
+        },
+        {
+          "text": "into",
+          "start": 264.97,
+          "end": 265.69
+        },
+        {
+          "text": "collecting",
+          "start": 265.69,
+          "end": 266.21
+        },
+        {
+          "text": "toys.",
+          "start": 266.21,
+          "end": 266.73
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "speaker": "Phil",
+      "start": 266.95,
+      "end": 275.13,
+      "text": "During the pandemic, people had time on their hands an idiom meaning to have a lot of free time and nothing to do with it.",
+      "words": [
+        {
+          "text": "During",
+          "start": 267.17,
+          "end": 267.37
+        },
+        {
+          "text": "the",
+          "start": 267.37,
+          "end": 267.61
+        },
+        {
+          "text": "pandemic,",
+          "start": 267.61,
+          "end": 268.05
+        },
+        {
+          "text": "people",
+          "start": 268.21,
+          "end": 268.57
+        },
+        {
+          "text": "had",
+          "start": 268.57,
+          "end": 269.01
+        },
+        {
+          "text": "time",
+          "start": 269.01,
+          "end": 269.41
+        },
+        {
+          "text": "on",
+          "start": 269.41,
+          "end": 269.65
+        },
+        {
+          "text": "their",
+          "start": 269.65,
+          "end": 269.97
+        },
+        {
+          "text": "hands",
+          "start": 269.97,
+          "end": 270.53
+        },
+        {
+          "text": "an",
+          "start": 270.84,
+          "end": 271.0
+        },
+        {
+          "text": "idiom",
+          "start": 271.0,
+          "end": 271.48
+        },
+        {
+          "text": "meaning",
+          "start": 271.48,
+          "end": 271.76
+        },
+        {
+          "text": "to",
+          "start": 271.76,
+          "end": 271.92
+        },
+        {
+          "text": "have",
+          "start": 271.92,
+          "end": 272.2
+        },
+        {
+          "text": "a",
+          "start": 272.2,
+          "end": 272.36
+        },
+        {
+          "text": "lot",
+          "start": 272.36,
+          "end": 272.6
+        },
+        {
+          "text": "of",
+          "start": 272.6,
+          "end": 272.8
+        },
+        {
+          "text": "free",
+          "start": 272.8,
+          "end": 273.08
+        },
+        {
+          "text": "time",
+          "start": 273.08,
+          "end": 273.88
+        },
+        {
+          "text": "and",
+          "start": 273.88,
+          "end": 274.12
+        },
+        {
+          "text": "nothing",
+          "start": 274.12,
+          "end": 274.44
+        },
+        {
+          "text": "to",
+          "start": 274.44,
+          "end": 274.6
+        },
+        {
+          "text": "do",
+          "start": 274.6,
+          "end": 274.8
+        },
+        {
+          "text": "with",
+          "start": 274.8,
+          "end": 274.96
+        },
+        {
+          "text": "it.",
+          "start": 274.96,
+          "end": 275.24
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "speaker": "Phil",
+      "start": 275.59,
+      "end": 279.89,
+      "text": "Many adults went online hoping to find the toys they remembered from childhood.",
+      "words": [
+        {
+          "text": "Many",
+          "start": 275.68,
+          "end": 276.0
+        },
+        {
+          "text": "adults",
+          "start": 276.0,
+          "end": 276.36
+        },
+        {
+          "text": "went",
+          "start": 276.36,
+          "end": 276.76
+        },
+        {
+          "text": "online",
+          "start": 276.76,
+          "end": 277.28
+        },
+        {
+          "text": "hoping",
+          "start": 277.28,
+          "end": 277.6
+        },
+        {
+          "text": "to",
+          "start": 277.6,
+          "end": 277.84
+        },
+        {
+          "text": "find",
+          "start": 277.84,
+          "end": 278.04
+        },
+        {
+          "text": "the",
+          "start": 278.04,
+          "end": 278.24
+        },
+        {
+          "text": "toys",
+          "start": 278.24,
+          "end": 278.6
+        },
+        {
+          "text": "they",
+          "start": 278.6,
+          "end": 278.84
+        },
+        {
+          "text": "remembered",
+          "start": 278.84,
+          "end": 279.16
+        },
+        {
+          "text": "from",
+          "start": 279.16,
+          "end": 279.36
+        },
+        {
+          "text": "childhood.",
+          "start": 279.36,
+          "end": 280.0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "speaker": "Beth",
+      "start": 280.28,
+      "end": 290.33,
+      "text": "As a result, a whole bunch, meaning a large number of people, started collecting toys, and slowly but surely demand increased and prices went up.",
+      "words": [
+        {
+          "text": "As",
+          "start": 280.36,
+          "end": 280.56
+        },
+        {
+          "text": "a",
+          "start": 280.56,
+          "end": 280.76
+        },
+        {
+          "text": "result,",
+          "start": 280.76,
+          "end": 281.2
+        },
+        {
+          "text": "a",
+          "start": 281.4,
+          "end": 281.56
+        },
+        {
+          "text": "whole",
+          "start": 281.56,
+          "end": 281.92
+        },
+        {
+          "text": "bunch,",
+          "start": 281.92,
+          "end": 282.36
+        },
+        {
+          "text": "meaning",
+          "start": 282.52,
+          "end": 282.88
+        },
+        {
+          "text": "a",
+          "start": 282.88,
+          "end": 283.08
+        },
+        {
+          "text": "large",
+          "start": 283.08,
+          "end": 283.4
+        },
+        {
+          "text": "number",
+          "start": 283.4,
+          "end": 284.08
+        },
+        {
+          "text": "of",
+          "start": 284.08,
+          "end": 284.28
+        },
+        {
+          "text": "people,",
+          "start": 284.28,
+          "end": 284.64
+        },
+        {
+          "text": "started",
+          "start": 284.84,
+          "end": 285.28
+        },
+        {
+          "text": "collecting",
+          "start": 285.28,
+          "end": 285.76
+        },
+        {
+          "text": "toys,",
+          "start": 285.76,
+          "end": 286.28
+        },
+        {
+          "text": "and",
+          "start": 286.56,
+          "end": 286.84
+        },
+        {
+          "text": "slowly",
+          "start": 286.84,
+          "end": 287.16
+        },
+        {
+          "text": "but",
+          "start": 287.16,
+          "end": 287.36
+        },
+        {
+          "text": "surely",
+          "start": 287.36,
+          "end": 288.04
+        },
+        {
+          "text": "demand",
+          "start": 288.04,
+          "end": 288.6
+        },
+        {
+          "text": "increased",
+          "start": 288.6,
+          "end": 289.16
+        },
+        {
+          "text": "and",
+          "start": 289.16,
+          "end": 289.4
+        },
+        {
+          "text": "prices",
+          "start": 289.4,
+          "end": 289.88
+        },
+        {
+          "text": "went",
+          "start": 289.88,
+          "end": 290.16
+        },
+        {
+          "text": "up.",
+          "start": 290.16,
+          "end": 290.44
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "speaker": "Phil",
+      "start": 291.0,
+      "end": 305.73,
+      "text": "Yes, it seems that the feeling of rediscovering your childhood, reported by many adult toy collectors, comes at a price, with the cost of collectible items like pokemon cards and jebby cat plushies increasing dramatically during the pandemic.",
+      "words": [
+        {
+          "text": "Yes,",
+          "start": 291.24,
+          "end": 291.56
+        },
+        {
+          "text": "it",
+          "start": 291.72,
+          "end": 291.92
+        },
+        {
+          "text": "seems",
+          "start": 291.92,
+          "end": 292.2
+        },
+        {
+          "text": "that",
+          "start": 292.2,
+          "end": 292.32
+        },
+        {
+          "text": "the",
+          "start": 292.32,
+          "end": 292.56
+        },
+        {
+          "text": "feeling",
+          "start": 292.56,
+          "end": 292.88
+        },
+        {
+          "text": "of",
+          "start": 292.88,
+          "end": 293.2
+        },
+        {
+          "text": "rediscovering",
+          "start": 293.2,
+          "end": 294.0
+        },
+        {
+          "text": "your",
+          "start": 294.0,
+          "end": 294.24
+        },
+        {
+          "text": "childhood,",
+          "start": 294.24,
+          "end": 294.76
+        },
+        {
+          "text": "reported",
+          "start": 294.92,
+          "end": 295.32
+        },
+        {
+          "text": "by",
+          "start": 295.32,
+          "end": 295.6
+        },
+        {
+          "text": "many",
+          "start": 295.6,
+          "end": 296.08
+        },
+        {
+          "text": "adult",
+          "start": 296.08,
+          "end": 296.36
+        },
+        {
+          "text": "toy",
+          "start": 296.36,
+          "end": 296.68
+        },
+        {
+          "text": "collectors,",
+          "start": 296.68,
+          "end": 297.12
+        },
+        {
+          "text": "comes",
+          "start": 297.48,
+          "end": 297.76
+        },
+        {
+          "text": "at",
+          "start": 297.76,
+          "end": 297.88
+        },
+        {
+          "text": "a",
+          "start": 297.88,
+          "end": 298.12
+        },
+        {
+          "text": "price,",
+          "start": 298.12,
+          "end": 298.56
+        },
+        {
+          "text": "with",
+          "start": 298.68,
+          "end": 298.84
+        },
+        {
+          "text": "the",
+          "start": 298.84,
+          "end": 298.96
+        },
+        {
+          "text": "cost",
+          "start": 298.96,
+          "end": 299.24
+        },
+        {
+          "text": "of",
+          "start": 299.24,
+          "end": 299.52
+        },
+        {
+          "text": "collectible",
+          "start": 299.52,
+          "end": 300.12
+        },
+        {
+          "text": "items",
+          "start": 300.12,
+          "end": 300.44
+        },
+        {
+          "text": "like",
+          "start": 300.44,
+          "end": 300.84
+        },
+        {
+          "text": "pokemon",
+          "start": 300.84,
+          "end": 301.28
+        },
+        {
+          "text": "cards",
+          "start": 301.28,
+          "end": 301.68
+        },
+        {
+          "text": "and",
+          "start": 301.68,
+          "end": 301.88
+        },
+        {
+          "text": "jebby",
+          "start": 301.88,
+          "end": 302.2
+        },
+        {
+          "text": "cat",
+          "start": 302.2,
+          "end": 302.48
+        },
+        {
+          "text": "plushies",
+          "start": 302.48,
+          "end": 303.16
+        },
+        {
+          "text": "increasing",
+          "start": 303.16,
+          "end": 303.8
+        },
+        {
+          "text": "dramatically",
+          "start": 303.8,
+          "end": 304.88
+        },
+        {
+          "text": "during",
+          "start": 304.88,
+          "end": 305.08
+        },
+        {
+          "text": "the",
+          "start": 305.08,
+          "end": 305.32
+        },
+        {
+          "text": "pandemic.",
+          "start": 305.32,
+          "end": 305.84
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "speaker": "Beth",
+      "start": 306.06,
+      "end": 311.43,
+      "text": "And speaking of expensive toys, Phil, isn't it time you reveal the answer to your question?",
+      "words": [
+        {
+          "text": "And",
+          "start": 306.24,
+          "end": 306.6
+        },
+        {
+          "text": "speaking",
+          "start": 306.6,
+          "end": 307.04
+        },
+        {
+          "text": "of",
+          "start": 307.04,
+          "end": 307.4
+        },
+        {
+          "text": "expensive",
+          "start": 307.4,
+          "end": 308.0
+        },
+        {
+          "text": "toys,",
+          "start": 308.0,
+          "end": 308.44
+        },
+        {
+          "text": "Phil,",
+          "start": 308.56,
+          "end": 308.96
+        },
+        {
+          "text": "isn't",
+          "start": 309.24,
+          "end": 309.52
+        },
+        {
+          "text": "it",
+          "start": 309.52,
+          "end": 309.64
+        },
+        {
+          "text": "time",
+          "start": 309.64,
+          "end": 309.84
+        },
+        {
+          "text": "you",
+          "start": 309.84,
+          "end": 310.08
+        },
+        {
+          "text": "reveal",
+          "start": 310.08,
+          "end": 310.32
+        },
+        {
+          "text": "the",
+          "start": 310.32,
+          "end": 310.52
+        },
+        {
+          "text": "answer",
+          "start": 310.52,
+          "end": 310.72
+        },
+        {
+          "text": "to",
+          "start": 310.72,
+          "end": 310.8
+        },
+        {
+          "text": "your",
+          "start": 310.8,
+          "end": 311.0
+        },
+        {
+          "text": "question?",
+          "start": 311.0,
+          "end": 311.48
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "speaker": "Phil",
+      "start": 311.7,
+      "end": 312.53,
+      "text": "Ah, yes.",
+      "words": [
+        {
+          "text": "Ah,",
+          "start": 311.84,
+          "end": 312.04
+        },
+        {
+          "text": "yes.",
+          "start": 312.16,
+          "end": 312.56
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "speaker": "Phil",
+      "start": 312.7,
+      "end": 316.01,
+      "text": "I asked you \"What was the most expensive Lego set ever made?\".",
+      "words": [
+        {
+          "text": "I",
+          "start": 312.8,
+          "end": 312.96
+        },
+        {
+          "text": "asked",
+          "start": 312.96,
+          "end": 313.2
+        },
+        {
+          "text": "you",
+          "start": 313.2,
+          "end": 313.44
+        },
+        {
+          "text": "\"What",
+          "start": 313.44,
+          "end": 313.6
+        },
+        {
+          "text": "was",
+          "start": 313.6,
+          "end": 313.72
+        },
+        {
+          "text": "the",
+          "start": 313.72,
+          "end": 313.88
+        },
+        {
+          "text": "most",
+          "start": 313.88,
+          "end": 314.2
+        },
+        {
+          "text": "expensive",
+          "start": 314.2,
+          "end": 314.68
+        },
+        {
+          "text": "Lego",
+          "start": 314.68,
+          "end": 315.0
+        },
+        {
+          "text": "set",
+          "start": 315.0,
+          "end": 315.44
+        },
+        {
+          "text": "ever",
+          "start": 315.44,
+          "end": 315.72
+        },
+        {
+          "text": "made?\".",
+          "start": 315.72,
+          "end": 316.12
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "speaker": "Phil",
+      "start": 316.52,
+      "end": 319.11,
+      "text": "You said it was the Lego Hogwarts School.",
+      "words": [
+        {
+          "text": "You",
+          "start": 316.64,
+          "end": 316.84
+        },
+        {
+          "text": "said",
+          "start": 316.84,
+          "end": 317.08
+        },
+        {
+          "text": "it",
+          "start": 317.08,
+          "end": 317.16
+        },
+        {
+          "text": "was",
+          "start": 317.16,
+          "end": 317.32
+        },
+        {
+          "text": "the",
+          "start": 317.32,
+          "end": 317.52
+        },
+        {
+          "text": "Lego",
+          "start": 317.52,
+          "end": 318.04
+        },
+        {
+          "text": "Hogwarts",
+          "start": 318.04,
+          "end": 318.76
+        },
+        {
+          "text": "School.",
+          "start": 318.76,
+          "end": 319.2
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "speaker": "Phil",
+      "start": 319.66,
+      "end": 332.5,
+      "text": "Well, I'm afraid the answer is actually the Lego Star Wars Millennium Falcon, which had a UK retail price of £734.99, according to fsn news.",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 319.68,
+          "end": 319.8
+        },
+        {
+          "text": "I'm",
+          "start": 319.88,
+          "end": 320.16
+        },
+        {
+          "text": "afraid",
+          "start": 320.16,
+          "end": 320.4
+        },
+        {
+          "text": "the",
+          "start": 320.4,
+          "end": 320.72
+        },
+        {
+          "text": "answer",
+          "start": 320.72,
+          "end": 320.96
+        },
+        {
+          "text": "is",
+          "start": 320.96,
+          "end": 321.36
+        },
+        {
+          "text": "actually",
+          "start": 321.36,
+          "end": 321.68
+        },
+        {
+          "text": "the",
+          "start": 321.68,
+          "end": 321.92
+        },
+        {
+          "text": "Lego",
+          "start": 321.92,
+          "end": 322.68
+        },
+        {
+          "text": "Star",
+          "start": 322.68,
+          "end": 323.0
+        },
+        {
+          "text": "Wars",
+          "start": 323.0,
+          "end": 323.48
+        },
+        {
+          "text": "Millennium",
+          "start": 323.48,
+          "end": 323.96
+        },
+        {
+          "text": "Falcon,",
+          "start": 323.96,
+          "end": 324.52
+        },
+        {
+          "text": "which",
+          "start": 324.88,
+          "end": 325.12
+        },
+        {
+          "text": "had",
+          "start": 325.12,
+          "end": 325.28
+        },
+        {
+          "text": "a",
+          "start": 325.28,
+          "end": 325.44
+        },
+        {
+          "text": "UK",
+          "start": 325.44,
+          "end": 326.04
+        },
+        {
+          "text": "retail",
+          "start": 326.04,
+          "end": 326.44
+        },
+        {
+          "text": "price",
+          "start": 326.44,
+          "end": 326.76
+        },
+        {
+          "text": "of",
+          "start": 326.76,
+          "end": 327.24
+        },
+        {
+          "text": "£734.99,",
+          "start": 327.24,
+          "end": 330.6
+        },
+        {
+          "text": "according",
+          "start": 331.2,
+          "end": 331.52
+        },
+        {
+          "text": "to",
+          "start": 331.52,
+          "end": 331.68
+        },
+        {
+          "text": "fsn",
+          "start": 331.68,
+          "end": 332.16
+        },
+        {
+          "text": "news.",
+          "start": 332.16,
+          "end": 332.56
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "speaker": "Beth",
+      "start": 332.67,
+      "end": 334.74,
+      "text": "That's crazy okay,",
+      "words": [
+        {
+          "text": "That's",
+          "start": 332.8,
+          "end": 333.28
+        },
+        {
+          "text": "crazy",
+          "start": 333.28,
+          "end": 334.0
+        },
+        {
+          "text": "okay,",
+          "start": 334.44,
+          "end": 334.76
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "speaker": "Phil",
+      "start": 334.85,
+      "end": 342.0,
+      "text": "It's time to recap the vocabulary we've learned, starting with kidult, an adult who likes playing with toys and games intended for children.",
+      "words": [
+        {
+          "text": "It's",
+          "start": 334.92,
+          "end": 335.16
+        },
+        {
+          "text": "time",
+          "start": 335.16,
+          "end": 335.36
+        },
+        {
+          "text": "to",
+          "start": 335.36,
+          "end": 335.64
+        },
+        {
+          "text": "recap",
+          "start": 335.64,
+          "end": 335.88
+        },
+        {
+          "text": "the",
+          "start": 335.88,
+          "end": 336.08
+        },
+        {
+          "text": "vocabulary",
+          "start": 336.08,
+          "end": 336.52
+        },
+        {
+          "text": "we've",
+          "start": 336.52,
+          "end": 336.72
+        },
+        {
+          "text": "learned,",
+          "start": 336.72,
+          "end": 336.92
+        },
+        {
+          "text": "starting",
+          "start": 337.04,
+          "end": 337.36
+        },
+        {
+          "text": "with",
+          "start": 337.36,
+          "end": 337.6
+        },
+        {
+          "text": "kidult,",
+          "start": 337.6,
+          "end": 338.12
+        },
+        {
+          "text": "an",
+          "start": 338.32,
+          "end": 338.64
+        },
+        {
+          "text": "adult",
+          "start": 338.64,
+          "end": 338.96
+        },
+        {
+          "text": "who",
+          "start": 338.96,
+          "end": 339.16
+        },
+        {
+          "text": "likes",
+          "start": 339.16,
+          "end": 339.44
+        },
+        {
+          "text": "playing",
+          "start": 339.44,
+          "end": 339.72
+        },
+        {
+          "text": "with",
+          "start": 339.72,
+          "end": 339.92
+        },
+        {
+          "text": "toys",
+          "start": 339.92,
+          "end": 340.36
+        },
+        {
+          "text": "and",
+          "start": 340.36,
+          "end": 340.56
+        },
+        {
+          "text": "games",
+          "start": 340.56,
+          "end": 341.08
+        },
+        {
+          "text": "intended",
+          "start": 341.08,
+          "end": 341.4
+        },
+        {
+          "text": "for",
+          "start": 341.4,
+          "end": 341.6
+        },
+        {
+          "text": "children.",
+          "start": 341.6,
+          "end": 342.08
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "speaker": "Beth",
+      "start": 342.34,
+      "end": 348.6,
+      "text": "Plushie is short for plush toy, a toy doll or animal stuffed with a soft cloth filling.",
+      "words": [
+        {
+          "text": "Plushie",
+          "start": 342.51,
+          "end": 343.07
+        },
+        {
+          "text": "is",
+          "start": 343.07,
+          "end": 343.27
+        },
+        {
+          "text": "short",
+          "start": 343.27,
+          "end": 343.63
+        },
+        {
+          "text": "for",
+          "start": 343.63,
+          "end": 343.87
+        },
+        {
+          "text": "plush",
+          "start": 343.87,
+          "end": 344.23
+        },
+        {
+          "text": "toy,",
+          "start": 344.23,
+          "end": 344.59
+        },
+        {
+          "text": "a",
+          "start": 344.87,
+          "end": 345.07
+        },
+        {
+          "text": "toy",
+          "start": 345.07,
+          "end": 345.39
+        },
+        {
+          "text": "doll",
+          "start": 345.39,
+          "end": 345.79
+        },
+        {
+          "text": "or",
+          "start": 345.79,
+          "end": 346.15
+        },
+        {
+          "text": "animal",
+          "start": 346.15,
+          "end": 346.79
+        },
+        {
+          "text": "stuffed",
+          "start": 346.79,
+          "end": 347.15
+        },
+        {
+          "text": "with",
+          "start": 347.15,
+          "end": 347.31
+        },
+        {
+          "text": "a",
+          "start": 347.31,
+          "end": 347.51
+        },
+        {
+          "text": "soft",
+          "start": 347.51,
+          "end": 347.91
+        },
+        {
+          "text": "cloth",
+          "start": 347.91,
+          "end": 348.23
+        },
+        {
+          "text": "filling.",
+          "start": 348.23,
+          "end": 348.71
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "speaker": "Phil",
+      "start": 349.13,
+      "end": 355.36,
+      "text": "Your disposable income is the amount of money you have left to buy whatever you want after paying your expenses.",
+      "words": [
+        {
+          "text": "Your",
+          "start": 349.19,
+          "end": 349.51
+        },
+        {
+          "text": "disposable",
+          "start": 349.51,
+          "end": 350.23
+        },
+        {
+          "text": "income",
+          "start": 350.23,
+          "end": 350.63
+        },
+        {
+          "text": "is",
+          "start": 350.63,
+          "end": 350.79
+        },
+        {
+          "text": "the",
+          "start": 350.79,
+          "end": 350.95
+        },
+        {
+          "text": "amount",
+          "start": 350.95,
+          "end": 351.23
+        },
+        {
+          "text": "of",
+          "start": 351.23,
+          "end": 351.39
+        },
+        {
+          "text": "money",
+          "start": 351.39,
+          "end": 351.67
+        },
+        {
+          "text": "you",
+          "start": 351.67,
+          "end": 351.83
+        },
+        {
+          "text": "have",
+          "start": 351.83,
+          "end": 352.07
+        },
+        {
+          "text": "left",
+          "start": 352.07,
+          "end": 352.31
+        },
+        {
+          "text": "to",
+          "start": 352.31,
+          "end": 352.47
+        },
+        {
+          "text": "buy",
+          "start": 352.47,
+          "end": 352.87
+        },
+        {
+          "text": "whatever",
+          "start": 352.87,
+          "end": 353.15
+        },
+        {
+          "text": "you",
+          "start": 353.15,
+          "end": 353.31
+        },
+        {
+          "text": "want",
+          "start": 353.31,
+          "end": 353.95
+        },
+        {
+          "text": "after",
+          "start": 353.95,
+          "end": 354.19
+        },
+        {
+          "text": "paying",
+          "start": 354.19,
+          "end": 354.55
+        },
+        {
+          "text": "your",
+          "start": 354.55,
+          "end": 354.83
+        },
+        {
+          "text": "expenses.",
+          "start": 354.83,
+          "end": 355.47
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "speaker": "Beth",
+      "start": 355.61,
+      "end": 362.52,
+      "text": "Someone's inner child refers to the part of their adult personality that still feels and reacts like a child.",
+      "words": [
+        {
+          "text": "Someone's",
+          "start": 355.79,
+          "end": 356.31
+        },
+        {
+          "text": "inner",
+          "start": 356.31,
+          "end": 356.67
+        },
+        {
+          "text": "child",
+          "start": 356.67,
+          "end": 357.39
+        },
+        {
+          "text": "refers",
+          "start": 357.39,
+          "end": 357.71
+        },
+        {
+          "text": "to",
+          "start": 357.71,
+          "end": 357.87
+        },
+        {
+          "text": "the",
+          "start": 357.87,
+          "end": 357.99
+        },
+        {
+          "text": "part",
+          "start": 357.99,
+          "end": 358.23
+        },
+        {
+          "text": "of",
+          "start": 358.23,
+          "end": 358.39
+        },
+        {
+          "text": "their",
+          "start": 358.39,
+          "end": 358.75
+        },
+        {
+          "text": "adult",
+          "start": 358.75,
+          "end": 359.23
+        },
+        {
+          "text": "personality",
+          "start": 359.23,
+          "end": 359.91
+        },
+        {
+          "text": "that",
+          "start": 359.91,
+          "end": 360.23
+        },
+        {
+          "text": "still",
+          "start": 360.23,
+          "end": 360.59
+        },
+        {
+          "text": "feels",
+          "start": 360.59,
+          "end": 361.07
+        },
+        {
+          "text": "and",
+          "start": 361.07,
+          "end": 361.35
+        },
+        {
+          "text": "reacts",
+          "start": 361.35,
+          "end": 361.75
+        },
+        {
+          "text": "like",
+          "start": 361.75,
+          "end": 361.95
+        },
+        {
+          "text": "a",
+          "start": 361.95,
+          "end": 362.07
+        },
+        {
+          "text": "child.",
+          "start": 362.07,
+          "end": 362.63
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "speaker": "Phil",
+      "start": 362.82,
+      "end": 367.06,
+      "text": "A bunch is a number of things, often a large number of things.",
+      "words": [
+        {
+          "text": "A",
+          "start": 362.99,
+          "end": 363.15
+        },
+        {
+          "text": "bunch",
+          "start": 363.15,
+          "end": 363.63
+        },
+        {
+          "text": "is",
+          "start": 363.63,
+          "end": 363.83
+        },
+        {
+          "text": "a",
+          "start": 363.83,
+          "end": 364.07
+        },
+        {
+          "text": "number",
+          "start": 364.07,
+          "end": 364.47
+        },
+        {
+          "text": "of",
+          "start": 364.47,
+          "end": 364.67
+        },
+        {
+          "text": "things,",
+          "start": 364.67,
+          "end": 365.03
+        },
+        {
+          "text": "often",
+          "start": 365.31,
+          "end": 365.59
+        },
+        {
+          "text": "a",
+          "start": 365.59,
+          "end": 365.95
+        },
+        {
+          "text": "large",
+          "start": 365.95,
+          "end": 366.31
+        },
+        {
+          "text": "number",
+          "start": 366.31,
+          "end": 366.55
+        },
+        {
+          "text": "of",
+          "start": 366.55,
+          "end": 366.71
+        },
+        {
+          "text": "things.",
+          "start": 366.71,
+          "end": 367.15
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "speaker": "Beth",
+      "start": 367.65,
+      "end": 374.76,
+      "text": "And finally, the idiom to have time on your hands means having free time and nothing much to do with it.",
+      "words": [
+        {
+          "text": "And",
+          "start": 367.77,
+          "end": 368.21
+        },
+        {
+          "text": "finally,",
+          "start": 368.21,
+          "end": 368.69
+        },
+        {
+          "text": "the",
+          "start": 368.97,
+          "end": 369.29
+        },
+        {
+          "text": "idiom",
+          "start": 369.29,
+          "end": 369.81
+        },
+        {
+          "text": "to",
+          "start": 369.81,
+          "end": 370.05
+        },
+        {
+          "text": "have",
+          "start": 370.05,
+          "end": 370.33
+        },
+        {
+          "text": "time",
+          "start": 370.33,
+          "end": 370.65
+        },
+        {
+          "text": "on",
+          "start": 370.65,
+          "end": 370.81
+        },
+        {
+          "text": "your",
+          "start": 370.81,
+          "end": 371.05
+        },
+        {
+          "text": "hands",
+          "start": 371.05,
+          "end": 371.77
+        },
+        {
+          "text": "means",
+          "start": 371.77,
+          "end": 372.09
+        },
+        {
+          "text": "having",
+          "start": 372.09,
+          "end": 372.49
+        },
+        {
+          "text": "free",
+          "start": 372.49,
+          "end": 372.73
+        },
+        {
+          "text": "time",
+          "start": 372.73,
+          "end": 373.21
+        },
+        {
+          "text": "and",
+          "start": 373.21,
+          "end": 373.41
+        },
+        {
+          "text": "nothing",
+          "start": 373.41,
+          "end": 373.73
+        },
+        {
+          "text": "much",
+          "start": 373.73,
+          "end": 374.01
+        },
+        {
+          "text": "to",
+          "start": 374.01,
+          "end": 374.17
+        },
+        {
+          "text": "do",
+          "start": 374.17,
+          "end": 374.33
+        },
+        {
+          "text": "with",
+          "start": 374.33,
+          "end": 374.53
+        },
+        {
+          "text": "it.",
+          "start": 374.53,
+          "end": 374.85
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "speaker": "Beth",
+      "start": 375.14,
+      "end": 388.0,
+      "text": "Once again, our six minutes are up but remember, you'll find episodes about plenty more trending topics, along with a quiz and worksheet for this episode on our website, bbc learning english dot com.",
+      "words": [
+        {
+          "text": "Once",
+          "start": 375.29,
+          "end": 375.57
+        },
+        {
+          "text": "again,",
+          "start": 375.57,
+          "end": 375.89
+        },
+        {
+          "text": "our",
+          "start": 376.09,
+          "end": 376.33
+        },
+        {
+          "text": "six",
+          "start": 376.33,
+          "end": 376.69
+        },
+        {
+          "text": "minutes",
+          "start": 376.69,
+          "end": 376.93
+        },
+        {
+          "text": "are",
+          "start": 376.93,
+          "end": 377.13
+        },
+        {
+          "text": "up",
+          "start": 377.13,
+          "end": 377.37
+        },
+        {
+          "text": "but",
+          "start": 377.69,
+          "end": 378.09
+        },
+        {
+          "text": "remember,",
+          "start": 378.09,
+          "end": 378.49
+        },
+        {
+          "text": "you'll",
+          "start": 378.61,
+          "end": 378.89
+        },
+        {
+          "text": "find",
+          "start": 378.89,
+          "end": 379.25
+        },
+        {
+          "text": "episodes",
+          "start": 379.25,
+          "end": 379.85
+        },
+        {
+          "text": "about",
+          "start": 379.85,
+          "end": 380.25
+        },
+        {
+          "text": "plenty",
+          "start": 380.25,
+          "end": 380.69
+        },
+        {
+          "text": "more",
+          "start": 380.69,
+          "end": 381.01
+        },
+        {
+          "text": "trending",
+          "start": 381.01,
+          "end": 381.53
+        },
+        {
+          "text": "topics,",
+          "start": 381.53,
+          "end": 381.97
+        },
+        {
+          "text": "along",
+          "start": 382.29,
+          "end": 382.49
+        },
+        {
+          "text": "with",
+          "start": 382.49,
+          "end": 382.65
+        },
+        {
+          "text": "a",
+          "start": 382.65,
+          "end": 382.85
+        },
+        {
+          "text": "quiz",
+          "start": 382.85,
+          "end": 383.17
+        },
+        {
+          "text": "and",
+          "start": 383.17,
+          "end": 383.45
+        },
+        {
+          "text": "worksheet",
+          "start": 383.45,
+          "end": 383.97
+        },
+        {
+          "text": "for",
+          "start": 383.97,
+          "end": 384.13
+        },
+        {
+          "text": "this",
+          "start": 384.13,
+          "end": 384.37
+        },
+        {
+          "text": "episode",
+          "start": 384.37,
+          "end": 384.97
+        },
+        {
+          "text": "on",
+          "start": 384.97,
+          "end": 385.17
+        },
+        {
+          "text": "our",
+          "start": 385.17,
+          "end": 385.37
+        },
+        {
+          "text": "website,",
+          "start": 385.37,
+          "end": 385.85
+        },
+        {
+          "text": "bbc",
+          "start": 386.13,
+          "end": 386.81
+        },
+        {
+          "text": "learning",
+          "start": 386.81,
+          "end": 387.17
+        },
+        {
+          "text": "english",
+          "start": 387.17,
+          "end": 387.53
+        },
+        {
+          "text": "dot",
+          "start": 387.53,
+          "end": 387.73
+        },
+        {
+          "text": "com.",
+          "start": 387.73,
+          "end": 388.09
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "speaker": "Beth",
+      "start": 388.17,
+      "end": 390.4,
+      "text": "See you there soon but for now, it's goodbye.",
+      "words": [
+        {
+          "text": "See",
+          "start": 388.33,
+          "end": 388.45
+        },
+        {
+          "text": "you",
+          "start": 388.45,
+          "end": 388.57
+        },
+        {
+          "text": "there",
+          "start": 388.57,
+          "end": 388.81
+        },
+        {
+          "text": "soon",
+          "start": 388.81,
+          "end": 389.05
+        },
+        {
+          "text": "but",
+          "start": 389.13,
+          "end": 389.37
+        },
+        {
+          "text": "for",
+          "start": 389.37,
+          "end": 389.49
+        },
+        {
+          "text": "now,",
+          "start": 389.49,
+          "end": 389.73
+        },
+        {
+          "text": "it's",
+          "start": 389.85,
+          "end": 390.13
+        },
+        {
+          "text": "goodbye.",
+          "start": 390.13,
+          "end": 390.41
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "speaker": "Phil",
+      "start": 390.46,
+      "end": 391.06,
+      "text": "Bye.",
+      "words": [
+        {
+          "text": "Bye.",
+          "start": 390.57,
+          "end": 391.13
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "speaker": "Phil",
+      "start": 392.21,
+      "end": 394.21,
+      "text": "Six Minute English from",
+      "words": [
+        {
+          "text": "Six",
+          "start": 392.21,
+          "end": 392.65
+        },
+        {
+          "text": "Minute",
+          "start": 392.65,
+          "end": 393.05
+        },
+        {
+          "text": "English",
+          "start": 393.05,
+          "end": 393.81
+        },
+        {
+          "text": "from",
+          "start": 393.81,
+          "end": 394.21
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "speaker": "片头片尾",
+      "start": 394.21,
+      "end": 396.69,
+      "text": "BBC Learning English dot com.",
+      "words": [
+        {
+          "text": "BBC",
+          "start": 394.21,
+          "end": 394.85
+        },
+        {
+          "text": "Learning",
+          "start": 394.85,
+          "end": 395.29
+        },
+        {
+          "text": "English",
+          "start": 395.29,
+          "end": 395.85
+        },
+        {
+          "text": "dot",
+          "start": 395.85,
+          "end": 396.05
+        },
+        {
+          "text": "com.",
+          "start": 396.05,
+          "end": 396.69
+        }
+      ]
+    }
+  ],
+  "engine": "slicing/1.1.0"
+}

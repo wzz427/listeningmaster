@@ -26,7 +26,7 @@
 | 29 | 开头 | 196.33 | 196.11 | When people meet Abby, they are surprised by her sassy personality. |
 | 31 | 开头 | 206.09 | 206.06 | Some people are taken aback, meaning they are shocked or surprised by the things Abby says. |
 | 32 | 开头 | 212.05 | 212.01 | She really seems to be interested and to take care of the people she meets. |
-| 33 | 开头 | 216.73 | 216.68 | Abby can also express opinions, and Grace says she has a mind of her own, a phrase used when a non living object like a robot seems to be behaving or acting independently of human control. |
+| 33 | 开头 | 216.73 | 216.68 | Abby can also express opinions, and Grace says she has a mind of her own, a phrase used when a non-living object like a robot seems to be behaving or acting independently of human control. |
 | 34 | 开头 | 230.81 | 230.54 | Unlike the unpredictable and violent robots which are sometimes portrayed in sci fi movies abby is much more approachable and friendly, even funny she can blow bubbles from her hand. |
 | 35 | 开头 | 244.47 | 244.43 | Her softer design was a conscious decision by Grace, who wanted children and elderly people to interact with abby naturally and without fear, as she explained to BBC World services, The Conversation. |
 | 36 | 开头 | 257.97 | 257.76 | I originally modelled her off the size of like a young child, so like a six, seven- year-old child, so she's about 110 centimetres tall. |
@@ -34,7 +34,7 @@
 | 38 | 开头 | 267.08 | 266.88 | She's got, you know, large expressive eyes. |
 | 39 | 开头 | 270.00 | 269.95 | So that was, I was very much trying to replicate the kind of approachableness and the endearingness of like these different like Pixar characters that you'd watch in all of these films. |
 | 40 | 开头 | 279.32 | 279.04 | Abby |
-| 42 | 开头 | 282.22 | 282.18 | She's the size of a six or seven year old child and decorated with a splash of color, a phrase used when a bit of color is added to brighten up something which is dull or unexciting. |
+| 42 | 开头 | 282.22 | 282.18 | She's the size of a six or seven year-old child and decorated with a splash of color, a phrase used when a bit of color is added to brighten up something which is dull or unexciting. |
 | 45 | 开头 | 297.00 | 296.96 | If you describe something as expressive, you mean it shows what someone thinks or feels. |
 | 46 | 开头 | 303.50 | 303.43 | Elderly residents who regularly chat with Abby say the robot companion brings them joy and a sense of community. |
 | 47 | 开头 | 310.42 | 310.37 | Ah, well, it is good to hear the positive side of technology, which can still seem a bit strange or frightening. |

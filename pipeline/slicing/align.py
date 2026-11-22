@@ -203,6 +203,38 @@ def split_glued_pairs(sentences_tokens: list[list[Word]], turns: list[Turn]) -> 
     return fixed, gained
 
 
+def merge_split_pairs(sentences_tokens: list[list[Word]], turns: list[Turn]) -> int:
+    """识别偶尔把缩略词的撇号整个丢掉，拆成两个带空格的词
+    （2026-11-22，250821：we'll → 'we' 'll'、isn't → 'isn' 't'、I'm → 'I' 'm'）。
+    两个都没对上讲稿时，拼起来（去撇号比）正好是讲稿游标处的下一个词，就并回一个词：
+    拼写用讲稿的，时间取首尾。和 split_glued_pairs 互为镜像（那边是多词粘成一个，这边是一词断成两个）。"""
+    script = [(i, w) for i, t in enumerate(turns) for w in t.text.split()]
+    nxt = 0   # 讲稿游标：只会往前走
+    fixed = 0
+    for words in sentences_tokens:
+        i = 0
+        while i < len(words):
+            w = words[i]
+            if w.script_idx is not None:
+                nxt = max(nxt, w.script_idx + 1)
+                i += 1
+                continue
+            if (i + 1 < len(words) and words[i + 1].script_idx is None
+                    and nxt < len(script)):
+                joined = normalize(w.text) + normalize(words[i + 1].text)
+                if joined and joined == normalize(script[nxt][1]).replace("'", ""):
+                    spell = script[nxt][1]
+                    w.text = (" " if w.text.startswith(" ") else "") + spell
+                    w.end = words[i + 1].end
+                    w.turn, w.script_word, w.script_idx = script[nxt][0], spell, nxt
+                    del words[i + 1]
+                    fixed += 1
+                    nxt += 1
+                    continue
+            i += 1
+    return fixed
+
+
 def smooth_turns(words: list[Word]) -> int:
     """话轮号应该随时间只增不减。个别词匹配到了更早的话轮，按噪声处理。
 
@@ -269,25 +301,64 @@ def split_by_speaker(sentences: list[list[Word]], turns: list[Turn]) -> list[Sen
     return out
 
 
-def merge_fragments(sentences: list[Sentence]) -> int:
+def _cut_inside_number(prev: Sentence, s: Sentence, script: list[tuple[int, str]]) -> bool:
+    """识别把口说的数字写成阿拉伯数字，还会把一个数从中间断成两句
+    （2026-11-22，250130 音乐家那集：eighteen → 上句末『1.』下句头『8』）。
+    判据：同说话人，上句以数字收尾、下句以数字开头，两个半截都没对上讲稿，
+    且拼起来的数正好是讲稿游标处的下一个词——只有数被从中间切开才会同时满足。"""
+    if prev.speaker != s.speaker:
+        return False
+    pw, nw = prev.words[-1], s.words[0]
+    if pw.script_word is not None or nw.script_word is not None:
+        return False
+    if not (re.search(r"\d[.!?]?$", prev.text) and s.text[:1].isdigit()):
+        return False
+    joined = normalize(pw.text) + normalize(nw.text)
+    idx = None
+    for w in reversed(prev.words[:-1]):
+        if w.script_idx is not None:
+            idx = w.script_idx + 1
+            break
+    if idx is None:
+        for w in s.words[1:]:
+            if w.script_idx is not None and w.script_idx > 0:
+                idx = w.script_idx - 1
+                break
+    return idx is not None and idx < len(script) and normalize(script[idx][1]) == joined
+
+
+def merge_fragments(sentences: list[Sentence], script: list[tuple[int, str]] | None = None) -> int:
     """识别有时在逗号处把一句切成两半（例如单独一个 So,）。同一个说话人的碎片并回下一句。
 
-    判据：同说话人，并且上一句以逗号结尾，或者下一句以小写字母开头。
+    判据：同说话人，并且上一句以逗号结尾，或者下一句以小写字母开头，
+    或者一个数被识别从中间断成两句（_cut_inside_number）。
     重听的单位应该是一个完整意思，半句话没法练。
     """
     merged: list[Sentence] = []
     count = 0
     for s in sentences:
         prev = merged[-1] if merged else None
+        cut_no = prev is not None and script is not None and _cut_inside_number(prev, s, script)
         joins = (
             prev is not None
             and prev.speaker == s.speaker
-            and (prev.text.endswith(",") or s.text[:1].islower())
+            and (prev.text.endswith(",") or s.text[:1].islower() or cut_no)
         )
         if joins:
             # 识别在半句处点了句号（例如 in the morning. and one usually...），并句时去掉
             if s.text[:1].islower() and prev.words[-1].text.rstrip().endswith("."):
                 prev.words[-1].text = prev.words[-1].text.rstrip().rstrip(".")
+            if cut_no:
+                # 数的两半并成一个词（点词不该点出半截的『1』）；
+                # 上句末的句号挪到词尾（…had 1. | 8 → …had 18.）
+                tail = re.search(r"[.!?]+$", prev.words[-1].text.rstrip())
+                prev.words[-1].text = (re.sub(r"[.!?]+$", "", prev.words[-1].text.rstrip())
+                                       + s.words[0].text.lstrip() + (tail.group() if tail else ""))
+                prev.words[-1].end = s.words[0].end
+                s.words = s.words[1:]
+                if not s.words:   # 那半截数自己占了一句
+                    count += 1
+                    continue
             if not s.words[0].text.startswith(" "):
                 s.words[0].text = " " + s.words[0].text
             prev.words.extend(s.words)
@@ -313,14 +384,19 @@ def build(lesson: str, root: Path = ROOT) -> dict:
     all_words = [w for s in sentences_tokens for w in s]
     matched, script_total = match_script(all_words, turns)
     pair_fixed, pair_gained = split_glued_pairs(sentences_tokens, turns)
-    matched += pair_gained
+    split_fixed = merge_split_pairs(sentences_tokens, turns)
+    matched += pair_gained + split_fixed
     all_words = [w for s in sentences_tokens for w in s]   # 拆粘词改了句内的词列表，重新摊平
     smoothed = smooth_turns(all_words)
     fill_gaps(all_words)
     for w in all_words:
         w.text = correct_spelling(w)
     sentences = split_by_speaker(sentences_tokens, turns)
-    joined = merge_fragments(sentences)
+    joined = merge_fragments(sentences, [(i, w) for i, t in enumerate(turns) for w in t.text.split()])
+    # 识别偶尔吐出一个只有标点的「句」（2026-11-22，250130：一个全角句号自己占一句、0.14 秒）——
+    # 没有字母数字的句子不可能是练听力的单位，扔掉
+    dropped = [s for s in sentences if not normalize(s.text)]
+    sentences = [s for s in sentences if normalize(s.text)]
 
     timeline = {
         "lesson": lesson,
@@ -353,7 +429,9 @@ def build(lesson: str, root: Path = ROOT) -> dict:
         f"- 讲稿里有但没对上的词：{script_total - matched} 个（讲稿不是逐字稿）",
         f"- 识别粘词按讲稿重切：{respaced} 句（识别没给词间空格的巨词）" if respaced else "",
         f"- 粘成一块的相邻词拆开：{pair_fixed} 处，多对上 {pair_gained} 个词" if pair_fixed else "",
+        f"- 断成两半的词并回：{split_fixed} 处（识别丢了缩略词的撇号）" if split_fixed else "",
         f"- 说话人倒退按噪声修正的词：{smoothed} 个，并回上一句的碎片：{joined} 处",
+        f"- 只有标点的空句扔掉：{len(dropped)} 句" if dropped else "",
         f"- 识别给出 {len(sentences_tokens)} 句，按说话人切开后 {len(sentences)} 句，"
         f"其中正文 {len(body)} 句、片头片尾 {len(sentences) - len(body)} 句",
         "",

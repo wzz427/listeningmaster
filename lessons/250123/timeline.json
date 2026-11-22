@@ -3235,7 +3235,7 @@
       "speaker": "Phil",
       "start": 250.17,
       "end": 258.22,
-      "text": "Iceland already had a long standing tradition of eating burgers, a tradition that had existed for a long time.",
+      "text": "Iceland already had a long-standing tradition of eating burgers, a tradition that had existed for a long time.",
       "words": [
         {
           "text": "Iceland",
@@ -3258,13 +3258,8 @@
           "end": 252.41
         },
         {
-          "text": "long",
+          "text": "long-standing",
           "start": 252.41,
-          "end": 252.89
-        },
-        {
-          "text": "standing",
-          "start": 252.89,
           "end": 253.49
         },
         {
@@ -4355,7 +4350,7 @@
       "speaker": "Beth",
       "start": 334.03,
       "end": 338.3,
-      "text": "The adjective long standing means having existed for a long time.",
+      "text": "The adjective long-standing, means having existed for a long time.",
       "words": [
         {
           "text": "The",
@@ -4368,13 +4363,8 @@
           "end": 334.96
         },
         {
-          "text": "long",
+          "text": "long-standing,",
           "start": 334.96,
-          "end": 335.32
-        },
-        {
-          "text": "standing",
-          "start": 335.32,
           "end": 336.04
         },
         {

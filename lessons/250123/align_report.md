@@ -1,11 +1,13 @@
 # 对齐报告 · 250123
 
-- 识别出的词：945　讲稿的词：997　两边对上的词：836（占讲稿 84%）
-- 识别出但讲稿里没有的词：109 个（片头片尾、口头语、识别错的）
-- 讲稿里有但没对上的词：161 个（讲稿不是逐字稿）
+- 识别出的词：943　讲稿的词：997　两边对上的词：838（占讲稿 84%）
+- 识别出但讲稿里没有的词：105 个（片头片尾、口头语、识别错的）
+- 讲稿里有但没对上的词：159 个（讲稿不是逐字稿）
 - 识别粘词按讲稿重切：9 句（识别没给词间空格的巨词）
 - 粘成一块的相邻词拆开：2 处，多对上 4 个词
+- 断成两半的词并回：2 处（识别丢了缩略词的撇号）
 - 说话人倒退按噪声修正的词：0 个，并回上一句的碎片：11 处
+
 - 识别给出 68 句，按说话人切开后 61 句，其中正文 59 句、片头片尾 2 句
 
 ## 时间轴（秒）
@@ -49,7 +51,7 @@
 | 34 | 223.93 | 238.17 | Beth | They have their own take on a hamburger, wherein they'll use lettuce and raw cucumbers and a type of fry sauce that's called a shop burger and that's been around for ages. |
 | 35 | 238.57 | 242.13 | Beth | Yeah, so McDonald's, they struggled to try to maintain a market. |
 | 36 | 242.25 | 249.69 | Beth | The final nail in the coffin was the global financial crisis in two thousand eight, two thousand nine. |
-| 37 | 250.65 | 258.33 | Phil | Iceland already had a long standing tradition of eating burgers, a tradition that had existed for a long time. |
+| 37 | 250.65 | 258.33 | Phil | Iceland already had a long-standing tradition of eating burgers, a tradition that had existed for a long time. |
 | 38 | 258.81 | 266.25 | Phil | For example, the Schalpul Bulgari, or shop burger, was a take on, or variation of, the American hamburger. |
 | 39 | 266.85 | 270.96 | Beth | McDonald’s weren't as successful in Iceland as they'd been elsewhere. |
 | 40 | 271.16 | 281.40 | Beth | And the global financial crash of 2008 was the final nail in the coffin, an event which caused the failure of something that had already started to go wrong. |
@@ -59,7 +61,7 @@
 | 44 | 305.26 | 314.66 | Phil | Okay, let's recap the vocabulary we've learned, starting with at the heart of, meaning the most important part or the cause of something. |
 | 45 | 315.82 | 324.54 | Beth | If you say that someone has a can-do attitude, you mean they are confident to take action, fix problems, and deal with new challenges. |
 | 46 | 324.94 | 333.42 | Phil | The American dream is the belief that everyone in the USA has the opportunity to be successful and happy if they work hard. |
-| 47 | 334.16 | 338.40 | Beth | The adjective long standing means having existed for a long time. |
+| 47 | 334.16 | 338.40 | Beth | The adjective long-standing, means having existed for a long time. |
 | 48 | 338.76 | 342.84 | Phil | A take on something means a variation or new way of presenting it. |
 | 49 | 343.76 | 353.72 | Beth | And finally, the idiom the final nail in the coffin refers to an event that causes the final end of something that had already started to fail. |
 | 50 | 354.28 | 364.16 | Beth | Once again, our six minutes are up but why not head over to the BBC Learning English website where you'll find a worksheet and quiz especially for this program. |

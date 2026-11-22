@@ -2849,7 +2849,7 @@
       "speaker": "Neil",
       "start": 216.68,
       "end": 230.24,
-      "text": "Abby can also express opinions, and Grace says she has a mind of her own, a phrase used when a non living object like a robot seems to be behaving or acting independently of human control.",
+      "text": "Abby can also express opinions, and Grace says she has a mind of her own, a phrase used when a non-living object like a robot seems to be behaving or acting independently of human control.",
       "words": [
         {
           "text": "Abby",
@@ -2952,13 +2952,8 @@
           "end": 224.01
         },
         {
-          "text": "non",
+          "text": "non-living",
           "start": 224.01,
-          "end": 224.37
-        },
-        {
-          "text": "living",
-          "start": 224.37,
           "end": 224.89
         },
         {
@@ -3830,7 +3825,7 @@
       "speaker": "Neil",
       "start": 282.18,
       "end": 292.74,
-      "text": "She's the size of a six or seven year old child and decorated with a splash of color, a phrase used when a bit of color is added to brighten up something which is dull or unexciting.",
+      "text": "She's the size of a six or seven year-old child and decorated with a splash of color, a phrase used when a bit of color is added to brighten up something which is dull or unexciting.",
       "words": [
         {
           "text": "She's",
@@ -3873,13 +3868,8 @@
           "end": 284.04
         },
         {
-          "text": "year",
+          "text": "year-old",
           "start": 284.04,
-          "end": 284.16
-        },
-        {
-          "text": "old",
-          "start": 284.16,
           "end": 284.4
         },
         {

@@ -8092,7 +8092,7 @@
       "speaker": "Neil",
       "start": 216.68,
       "end": 230.24,
-      "text": "Abby can also express opinions, and Grace says she has a mind of her own, a phrase used when a non living object like a robot seems to be behaving or acting independently of human control.",
+      "text": "Abby can also express opinions, and Grace says she has a mind of her own, a phrase used when a non-living object like a robot seems to be behaving or acting independently of human control.",
       "words": [
         {
           "text": "Abby",
@@ -8215,16 +8215,10 @@
           "key": "a"
         },
         {
-          "text": "non",
+          "text": "non-living",
           "start": 224.01,
-          "end": 224.37,
-          "key": "non"
-        },
-        {
-          "text": "living",
-          "start": 224.37,
           "end": 224.89,
-          "key": "living"
+          "key": "nonliving"
         },
         {
           "text": "object",
@@ -8311,7 +8305,7 @@
           "key": "control"
         }
       ],
-      "zh": "Abby还能表达意见，Grace说她有 mind of her own（自己的想法），这个说法用来形容像机器人这样的非生命物体好像能独立行动，不受人控制。",
+      "zh": "Abby 还能表达意见，Grace 说她 has a mind of her own，意思就是像机器人这种没生命的东西，好像能自己行动，不受人控制。",
       "notes": [
         {
           "words": [
@@ -8369,7 +8363,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和，并且",
           "more": true
         },
@@ -8479,18 +8473,17 @@
         },
         {
           "words": [
-            20,
-            21
+            20
           ],
-          "text": "non living",
+          "text": "non-living",
           "pos": "adj.",
-          "ipa": "/ˌnɒn ˈlɪvɪŋ/",
+          "ipa": "/ˌnɒnˈlɪvɪŋ/",
           "zh": "非生物的",
           "more": true
         },
         {
           "words": [
-            22
+            21
           ],
           "text": "object",
           "pos": "n.",
@@ -8500,7 +8493,7 @@
         },
         {
           "words": [
-            23
+            22
           ],
           "text": "like",
           "pos": "prep.",
@@ -8510,7 +8503,7 @@
         },
         {
           "words": [
-            24
+            23
           ],
           "text": "a",
           "pos": "art.",
@@ -8520,7 +8513,7 @@
         },
         {
           "words": [
-            25
+            24
           ],
           "text": "robot",
           "pos": "n.",
@@ -8530,7 +8523,7 @@
         },
         {
           "words": [
-            26
+            25
           ],
           "text": "seems",
           "pos": "v.",
@@ -8540,7 +8533,7 @@
         },
         {
           "words": [
-            27
+            26
           ],
           "text": "to",
           "pos": "不定式",
@@ -8550,17 +8543,17 @@
         },
         {
           "words": [
-            28
+            27
           ],
           "text": "be",
           "pos": "v.",
           "ipa": "/biː/",
-          "zh": "是（进行时助动词）",
+          "zh": "是（构成进行时）",
           "more": true
         },
         {
           "words": [
-            29
+            28
           ],
           "text": "behaving",
           "pos": "v.",
@@ -8570,7 +8563,7 @@
         },
         {
           "words": [
-            30
+            29
           ],
           "text": "or",
           "pos": "conj.",
@@ -8580,7 +8573,7 @@
         },
         {
           "words": [
-            31
+            30
           ],
           "text": "acting",
           "pos": "v.",
@@ -8590,7 +8583,7 @@
         },
         {
           "words": [
-            32
+            31
           ],
           "text": "independently",
           "pos": "adv.",
@@ -8600,17 +8593,17 @@
         },
         {
           "words": [
-            33
+            32
           ],
           "text": "of",
           "pos": "prep.",
           "ipa": "/əv/",
-          "zh": "脱离，不受……控制",
+          "zh": "脱离，不受……影响",
           "more": true
         },
         {
           "words": [
-            34
+            33
           ],
           "text": "human",
           "pos": "adj.",
@@ -8620,7 +8613,7 @@
         },
         {
           "words": [
-            35
+            34
           ],
           "text": "control",
           "pos": "n.",
@@ -10891,7 +10884,7 @@
       "speaker": "Neil",
       "start": 282.18,
       "end": 292.74,
-      "text": "She's the size of a six or seven year old child and decorated with a splash of color, a phrase used when a bit of color is added to brighten up something which is dull or unexciting.",
+      "text": "She's the size of a six or seven year-old child and decorated with a splash of color, a phrase used when a bit of color is added to brighten up something which is dull or unexciting.",
       "words": [
         {
           "text": "She's",
@@ -10942,16 +10935,10 @@
           "key": "seven"
         },
         {
-          "text": "year",
+          "text": "year-old",
           "start": 284.04,
-          "end": 284.16,
-          "key": "year"
-        },
-        {
-          "text": "old",
-          "start": 284.16,
           "end": 284.4,
-          "key": "old"
+          "key": "yearold"
         },
         {
           "text": "child",
@@ -11116,7 +11103,7 @@
           "key": "unexciting"
         }
       ],
-      "zh": "她跟六七岁小孩差不多大，还装饰着 a splash of color（一抹色彩），这个说法是指加一点颜色，让单调或没意思的东西亮起来。",
+      "zh": "她大概六七岁小孩那么高，还装饰着 a splash of color，意思就是加点颜色，让单调或没意思的东西亮起来。",
       "notes": [
         {
           "words": [
@@ -11141,13 +11128,22 @@
         {
           "words": [
             2,
-            3,
+            3
+          ],
+          "text": "size of",
+          "pos": "词组",
+          "ipa": "/saɪz əv/",
+          "zh": "……的大小",
+          "more": true
+        },
+        {
+          "words": [
             4
           ],
-          "text": "size of a",
-          "pos": "词组",
-          "ipa": "/saɪz əv ə/",
-          "zh": "……的大小",
+          "text": "a",
+          "pos": "art.",
+          "ipa": "/ə/",
+          "zh": "一个",
           "more": true
         },
         {
@@ -11182,18 +11178,17 @@
         },
         {
           "words": [
-            8,
-            9
+            8
           ],
-          "text": "year old",
-          "pos": "词组",
+          "text": "year-old",
+          "pos": "adj.",
           "ipa": "/ˈjɪər əʊld/",
           "zh": "……岁的",
           "more": true
         },
         {
           "words": [
-            10
+            9
           ],
           "text": "child",
           "pos": "n.",
@@ -11203,7 +11198,7 @@
         },
         {
           "words": [
-            11
+            10
           ],
           "text": "and",
           "pos": "conj.",
@@ -11213,7 +11208,7 @@
         },
         {
           "words": [
-            12
+            11
           ],
           "text": "decorated",
           "pos": "v.",
@@ -11223,7 +11218,7 @@
         },
         {
           "words": [
-            13
+            12
           ],
           "text": "with",
           "pos": "prep.",
@@ -11233,19 +11228,19 @@
         },
         {
           "words": [
-            14
+            13
           ],
           "text": "a",
           "pos": "art.",
           "ipa": "/ə/",
-          "zh": "一（个）",
+          "zh": "一",
           "more": true
         },
         {
           "words": [
+            14,
             15,
-            16,
-            17
+            16
           ],
           "text": "splash of color",
           "pos": "词组",
@@ -11255,17 +11250,17 @@
         },
         {
           "words": [
-            18
+            17
           ],
           "text": "a",
           "pos": "art.",
           "ipa": "/ə/",
-          "zh": "一（个）",
+          "zh": "一个",
           "more": true
         },
         {
           "words": [
-            19
+            18
           ],
           "text": "phrase",
           "pos": "n.",
@@ -11275,7 +11270,7 @@
         },
         {
           "words": [
-            20
+            19
           ],
           "text": "used",
           "pos": "v.",
@@ -11285,7 +11280,7 @@
         },
         {
           "words": [
-            21
+            20
           ],
           "text": "when",
           "pos": "conj.",
@@ -11295,28 +11290,19 @@
         },
         {
           "words": [
-            22
-          ],
-          "text": "a",
-          "pos": "art.",
-          "ipa": "/ə/",
-          "zh": "一（个）",
-          "more": true
-        },
-        {
-          "words": [
-            23,
-            24
+            21,
+            22,
+            23
           ],
           "text": "a bit of",
           "pos": "词组",
           "ipa": "/ə bɪt əv/",
-          "zh": "一点",
+          "zh": "一点点",
           "more": true
         },
         {
           "words": [
-            25
+            24
           ],
           "text": "color",
           "pos": "n.",
@@ -11326,68 +11312,7 @@
         },
         {
           "words": [
-            26
-          ],
-          "text": "is",
-          "pos": "aux.",
-          "ipa": "/ɪz/",
-          "zh": "被（构成被动）",
-          "more": true
-        },
-        {
-          "words": [
-            27
-          ],
-          "text": "added",
-          "pos": "v.",
-          "ipa": "/ˈædɪd/",
-          "zh": "添加",
-          "more": true
-        },
-        {
-          "words": [
-            28
-          ],
-          "text": "to",
-          "pos": "不定式",
-          "ipa": "/tə/",
-          "zh": "不用翻译",
-          "more": true
-        },
-        {
-          "words": [
-            29,
-            30
-          ],
-          "text": "brighten up",
-          "pos": "词组",
-          "ipa": "/ˈbraɪtn ʌp/",
-          "zh": "使明亮起来",
-          "more": true
-        },
-        {
-          "words": [
-            31
-          ],
-          "text": "something",
-          "pos": "pron.",
-          "ipa": "/ˈsʌmθɪŋ/",
-          "zh": "某物",
-          "more": true
-        },
-        {
-          "words": [
-            32
-          ],
-          "text": "which",
-          "pos": "pron.",
-          "ipa": "/wɪtʃ/",
-          "zh": "（关系代词）……的",
-          "more": true
-        },
-        {
-          "words": [
-            33
+            25
           ],
           "text": "is",
           "pos": "v.",
@@ -11397,7 +11322,68 @@
         },
         {
           "words": [
-            34
+            26
+          ],
+          "text": "added",
+          "pos": "v.",
+          "ipa": "/ˈædɪd/",
+          "zh": "被添加",
+          "more": true
+        },
+        {
+          "words": [
+            27
+          ],
+          "text": "to",
+          "pos": "不定式",
+          "ipa": "/tə/",
+          "zh": "不用翻译",
+          "more": true
+        },
+        {
+          "words": [
+            28,
+            29
+          ],
+          "text": "brighten up",
+          "pos": "词组",
+          "ipa": "/ˈbraɪtn ʌp/",
+          "zh": "使明亮起来",
+          "more": true
+        },
+        {
+          "words": [
+            30
+          ],
+          "text": "something",
+          "pos": "pron.",
+          "ipa": "/ˈsʌmθɪŋ/",
+          "zh": "某物",
+          "more": true
+        },
+        {
+          "words": [
+            31
+          ],
+          "text": "which",
+          "pos": "pron.",
+          "ipa": "/wɪtʃ/",
+          "zh": "（指代某物）",
+          "more": true
+        },
+        {
+          "words": [
+            32
+          ],
+          "text": "is",
+          "pos": "v.",
+          "ipa": "/ɪz/",
+          "zh": "是",
+          "more": true
+        },
+        {
+          "words": [
+            33
           ],
           "text": "dull",
           "pos": "adj.",
@@ -11407,7 +11393,7 @@
         },
         {
           "words": [
-            35
+            34
           ],
           "text": "or",
           "pos": "conj.",
@@ -11417,7 +11403,7 @@
         },
         {
           "words": [
-            36
+            35
           ],
           "text": "unexciting",
           "pos": "adj.",
@@ -17152,6 +17138,9 @@
     },
     "your": {
       "hard": false
+    },
+    "nonliving": {
+      "hard": true
     }
   },
   "warmup": {

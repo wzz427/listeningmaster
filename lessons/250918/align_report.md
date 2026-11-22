@@ -1,11 +1,13 @@
 # 对齐报告 · 250918
 
-- 识别出的词：1008　讲稿的词：1038　两边对上的词：894（占讲稿 86%）
-- 识别出但讲稿里没有的词：114 个（片头片尾、口头语、识别错的）
-- 讲稿里有但没对上的词：144 个（讲稿不是逐字稿）
+- 识别出的词：1006　讲稿的词：1038　两边对上的词：896（占讲稿 86%）
+- 识别出但讲稿里没有的词：110 个（片头片尾、口头语、识别错的）
+- 讲稿里有但没对上的词：142 个（讲稿不是逐字稿）
 
 - 粘成一块的相邻词拆开：2 处，多对上 4 个词
+- 断成两半的词并回：2 处（识别丢了缩略词的撇号）
 - 说话人倒退按噪声修正的词：0 个，并回上一句的碎片：11 处
+
 - 识别给出 74 句，按说话人切开后 66 句，其中正文 62 句、片头片尾 4 句
 
 ## 时间轴（秒）
@@ -45,7 +47,7 @@
 | 30 | 201.61 | 205.93 | Beth | The adjective sassy means bold, confident, and cheeky. |
 | 31 | 206.25 | 211.89 | Neil | Some people are taken aback, meaning they are shocked or surprised by the things Abby says. |
 | 32 | 212.21 | 216.29 | Neil | She really seems to be interested and to take care of the people she meets. |
-| 33 | 216.89 | 230.33 | Neil | Abby can also express opinions, and Grace says she has a mind of her own, a phrase used when a non living object like a robot seems to be behaving or acting independently of human control. |
+| 33 | 216.89 | 230.33 | Neil | Abby can also express opinions, and Grace says she has a mind of her own, a phrase used when a non-living object like a robot seems to be behaving or acting independently of human control. |
 | 34 | 230.81 | 244.03 | Beth | Unlike the unpredictable and violent robots which are sometimes portrayed in sci fi movies abby is much more approachable and friendly, even funny she can blow bubbles from her hand. |
 | 35 | 244.55 | 257.75 | Beth | Her softer design was a conscious decision by Grace, who wanted children and elderly people to interact with abby naturally and without fear, as she explained to BBC World services, The Conversation. |
 | 36 | 258.03 | 264.19 | Beth | I originally modelled her off the size of like a young child, so like a six, seven- year-old child, so she's about 110 centimetres tall. |
@@ -54,7 +56,7 @@
 | 39 | 270.00 | 278.96 | Beth | So that was, I was very much trying to replicate the kind of approachableness and the endearingness of like these different like Pixar characters that you'd watch in all of these films. |
 | 40 | 279.32 | 279.56 | Beth | Abby |
 | 41 | 279.56 | 282.12 | Neil | looks like a friendly character from a Pixar film. |
-| 42 | 282.28 | 292.80 | Neil | She's the size of a six or seven year old child and decorated with a splash of color, a phrase used when a bit of color is added to brighten up something which is dull or unexciting. |
+| 42 | 282.28 | 292.80 | Neil | She's the size of a six or seven year-old child and decorated with a splash of color, a phrase used when a bit of color is added to brighten up something which is dull or unexciting. |
 | 43 | 293.58 | 294.02 | Neil | Abby |
 | 44 | 294.02 | 296.62 | Beth | also has large expressive eyes. |
 | 45 | 297.06 | 302.70 | Beth | If you describe something as expressive, you mean it shows what someone thinks or feels. |

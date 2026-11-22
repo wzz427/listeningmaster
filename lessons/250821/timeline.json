@@ -1,0 +1,5779 @@
+{
+  "lesson": "250821",
+  "audio": "6MinuteEnglish-20250821-WhatsYourFavouriteSnack.mp3",
+  "sentences": [
+    {
+      "id": 0,
+      "speaker": "片头片尾",
+      "start": 0.32,
+      "end": 2.93,
+      "text": "Want to improve your english conversation skills.",
+      "words": [
+        {
+          "text": "Want",
+          "start": 0.32,
+          "end": 0.52
+        },
+        {
+          "text": "to",
+          "start": 0.52,
+          "end": 0.8
+        },
+        {
+          "text": "improve",
+          "start": 0.8,
+          "end": 1.16
+        },
+        {
+          "text": "your",
+          "start": 1.16,
+          "end": 1.44
+        },
+        {
+          "text": "english",
+          "start": 1.44,
+          "end": 1.92
+        },
+        {
+          "text": "conversation",
+          "start": 1.92,
+          "end": 2.56
+        },
+        {
+          "text": "skills.",
+          "start": 2.56,
+          "end": 3.0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "speaker": "片头片尾",
+      "start": 3.49,
+      "end": 10.6,
+      "text": "We have a podcast for that learning english conversations is our home for authentic english every week.",
+      "words": [
+        {
+          "text": "We",
+          "start": 3.6,
+          "end": 3.76
+        },
+        {
+          "text": "have",
+          "start": 3.76,
+          "end": 3.92
+        },
+        {
+          "text": "a",
+          "start": 3.92,
+          "end": 4.08
+        },
+        {
+          "text": "podcast",
+          "start": 4.08,
+          "end": 4.64
+        },
+        {
+          "text": "for",
+          "start": 4.64,
+          "end": 4.76
+        },
+        {
+          "text": "that",
+          "start": 4.76,
+          "end": 5.56
+        },
+        {
+          "text": "learning",
+          "start": 5.56,
+          "end": 6.0
+        },
+        {
+          "text": "english",
+          "start": 6.0,
+          "end": 6.48
+        },
+        {
+          "text": "conversations",
+          "start": 6.48,
+          "end": 7.44
+        },
+        {
+          "text": "is",
+          "start": 7.44,
+          "end": 7.64
+        },
+        {
+          "text": "our",
+          "start": 7.64,
+          "end": 7.84
+        },
+        {
+          "text": "home",
+          "start": 7.84,
+          "end": 8.16
+        },
+        {
+          "text": "for",
+          "start": 8.16,
+          "end": 8.48
+        },
+        {
+          "text": "authentic",
+          "start": 8.48,
+          "end": 9.08
+        },
+        {
+          "text": "english",
+          "start": 9.08,
+          "end": 10.08
+        },
+        {
+          "text": "every",
+          "start": 10.08,
+          "end": 10.36
+        },
+        {
+          "text": "week.",
+          "start": 10.36,
+          "end": 10.64
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "speaker": "片头片尾",
+      "start": 10.8,
+      "end": 15.54,
+      "text": "Learn a new phrase or idiom with the english we speak and across the year.",
+      "words": [
+        {
+          "text": "Learn",
+          "start": 10.96,
+          "end": 11.16
+        },
+        {
+          "text": "a",
+          "start": 11.16,
+          "end": 11.32
+        },
+        {
+          "text": "new",
+          "start": 11.32,
+          "end": 11.64
+        },
+        {
+          "text": "phrase",
+          "start": 11.64,
+          "end": 11.92
+        },
+        {
+          "text": "or",
+          "start": 11.92,
+          "end": 12.16
+        },
+        {
+          "text": "idiom",
+          "start": 12.16,
+          "end": 12.52
+        },
+        {
+          "text": "with",
+          "start": 12.52,
+          "end": 12.68
+        },
+        {
+          "text": "the",
+          "start": 12.68,
+          "end": 12.92
+        },
+        {
+          "text": "english",
+          "start": 12.92,
+          "end": 13.28
+        },
+        {
+          "text": "we",
+          "start": 13.28,
+          "end": 13.52
+        },
+        {
+          "text": "speak",
+          "start": 13.52,
+          "end": 14.4
+        },
+        {
+          "text": "and",
+          "start": 14.4,
+          "end": 14.68
+        },
+        {
+          "text": "across",
+          "start": 14.68,
+          "end": 15.08
+        },
+        {
+          "text": "the",
+          "start": 15.08,
+          "end": 15.24
+        },
+        {
+          "text": "year.",
+          "start": 15.24,
+          "end": 15.56
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "speaker": "片头片尾",
+      "start": 15.77,
+      "end": 26.21,
+      "text": "Listen to our special documentaries designed to improve your spoken english search for learning english conversations in your podcast app or visit bbc learning english com.",
+      "words": [
+        {
+          "text": "Listen",
+          "start": 15.92,
+          "end": 16.12
+        },
+        {
+          "text": "to",
+          "start": 16.12,
+          "end": 16.28
+        },
+        {
+          "text": "our",
+          "start": 16.28,
+          "end": 16.56
+        },
+        {
+          "text": "special",
+          "start": 16.56,
+          "end": 17.08
+        },
+        {
+          "text": "documentaries",
+          "start": 17.08,
+          "end": 17.92
+        },
+        {
+          "text": "designed",
+          "start": 17.92,
+          "end": 18.28
+        },
+        {
+          "text": "to",
+          "start": 18.28,
+          "end": 18.56
+        },
+        {
+          "text": "improve",
+          "start": 18.56,
+          "end": 19.04
+        },
+        {
+          "text": "your",
+          "start": 19.04,
+          "end": 19.28
+        },
+        {
+          "text": "spoken",
+          "start": 19.28,
+          "end": 19.76
+        },
+        {
+          "text": "english",
+          "start": 19.76,
+          "end": 20.76
+        },
+        {
+          "text": "search",
+          "start": 20.76,
+          "end": 21.0
+        },
+        {
+          "text": "for",
+          "start": 21.0,
+          "end": 21.28
+        },
+        {
+          "text": "learning",
+          "start": 21.28,
+          "end": 21.68
+        },
+        {
+          "text": "english",
+          "start": 21.68,
+          "end": 22.12
+        },
+        {
+          "text": "conversations",
+          "start": 22.12,
+          "end": 22.72
+        },
+        {
+          "text": "in",
+          "start": 22.72,
+          "end": 22.84
+        },
+        {
+          "text": "your",
+          "start": 22.84,
+          "end": 23.04
+        },
+        {
+          "text": "podcast",
+          "start": 23.04,
+          "end": 23.56
+        },
+        {
+          "text": "app",
+          "start": 23.56,
+          "end": 23.88
+        },
+        {
+          "text": "or",
+          "start": 23.88,
+          "end": 24.16
+        },
+        {
+          "text": "visit",
+          "start": 24.16,
+          "end": 24.44
+        },
+        {
+          "text": "bbc",
+          "start": 24.44,
+          "end": 25.04
+        },
+        {
+          "text": "learning",
+          "start": 25.04,
+          "end": 25.36
+        },
+        {
+          "text": "english",
+          "start": 25.36,
+          "end": 25.76
+        },
+        {
+          "text": "com.",
+          "start": 25.92,
+          "end": 26.32
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "speaker": "片头片尾",
+      "start": 27.62,
+      "end": 32.1,
+      "text": "Six Minute English from BBC Learning English dot com.",
+      "words": [
+        {
+          "text": "Six",
+          "start": 27.62,
+          "end": 28.06
+        },
+        {
+          "text": "Minute",
+          "start": 28.06,
+          "end": 28.42
+        },
+        {
+          "text": "English",
+          "start": 28.42,
+          "end": 29.22
+        },
+        {
+          "text": "from",
+          "start": 29.22,
+          "end": 29.62
+        },
+        {
+          "text": "BBC",
+          "start": 29.62,
+          "end": 30.22
+        },
+        {
+          "text": "Learning",
+          "start": 30.22,
+          "end": 30.66
+        },
+        {
+          "text": "English",
+          "start": 30.66,
+          "end": 31.22
+        },
+        {
+          "text": "dot",
+          "start": 31.22,
+          "end": 31.46
+        },
+        {
+          "text": "com.",
+          "start": 31.46,
+          "end": 32.1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "speaker": "Neil",
+      "start": 34.26,
+      "end": 37.78,
+      "text": "Hello, this is six Minute English from BBC Learning English.",
+      "words": [
+        {
+          "text": "Hello,",
+          "start": 34.48,
+          "end": 34.68
+        },
+        {
+          "text": "this",
+          "start": 34.8,
+          "end": 34.96
+        },
+        {
+          "text": "is",
+          "start": 34.96,
+          "end": 35.16
+        },
+        {
+          "text": "six",
+          "start": 35.16,
+          "end": 35.48
+        },
+        {
+          "text": "Minute",
+          "start": 35.48,
+          "end": 35.8
+        },
+        {
+          "text": "English",
+          "start": 35.8,
+          "end": 36.24
+        },
+        {
+          "text": "from",
+          "start": 36.24,
+          "end": 36.56
+        },
+        {
+          "text": "BBC",
+          "start": 36.56,
+          "end": 37.16
+        },
+        {
+          "text": "Learning",
+          "start": 37.16,
+          "end": 37.48
+        },
+        {
+          "text": "English.",
+          "start": 37.48,
+          "end": 37.8
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "speaker": "Neil",
+      "start": 37.79,
+      "end": 38.49,
+      "text": "I'm Neil",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 37.92,
+          "end": 38.12
+        },
+        {
+          "text": "Neil",
+          "start": 38.12,
+          "end": 38.6
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "speaker": "Beth",
+      "start": 38.49,
+      "end": 39.45,
+      "text": "And I'm Beth.",
+      "words": [
+        {
+          "text": "And",
+          "start": 38.6,
+          "end": 38.92
+        },
+        {
+          "text": "I'm",
+          "start": 38.92,
+          "end": 39.16
+        },
+        {
+          "text": "Beth.",
+          "start": 39.16,
+          "end": 39.56
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "speaker": "Beth",
+      "start": 39.82,
+      "end": 57.3,
+      "text": "It seems people around the world are in love with snacks From old favorites, like popcorn and crisps to new inventions like the chocolate sandwich snacks are big business with an estimated $1.5 trillion dollars a year spent globally on snacking.",
+      "words": [
+        {
+          "text": "It",
+          "start": 39.92,
+          "end": 40.08
+        },
+        {
+          "text": "seems",
+          "start": 40.08,
+          "end": 40.44
+        },
+        {
+          "text": "people",
+          "start": 40.44,
+          "end": 40.88
+        },
+        {
+          "text": "around",
+          "start": 40.88,
+          "end": 41.2
+        },
+        {
+          "text": "the",
+          "start": 41.2,
+          "end": 41.32
+        },
+        {
+          "text": "world",
+          "start": 41.32,
+          "end": 41.72
+        },
+        {
+          "text": "are",
+          "start": 41.72,
+          "end": 41.92
+        },
+        {
+          "text": "in",
+          "start": 41.92,
+          "end": 42.12
+        },
+        {
+          "text": "love",
+          "start": 42.12,
+          "end": 42.48
+        },
+        {
+          "text": "with",
+          "start": 42.48,
+          "end": 42.88
+        },
+        {
+          "text": "snacks",
+          "start": 42.88,
+          "end": 43.68
+        },
+        {
+          "text": "From",
+          "start": 43.68,
+          "end": 43.96
+        },
+        {
+          "text": "old",
+          "start": 43.96,
+          "end": 44.4
+        },
+        {
+          "text": "favorites,",
+          "start": 44.4,
+          "end": 44.72
+        },
+        {
+          "text": "like",
+          "start": 44.84,
+          "end": 45.08
+        },
+        {
+          "text": "popcorn",
+          "start": 45.08,
+          "end": 45.6
+        },
+        {
+          "text": "and",
+          "start": 45.6,
+          "end": 45.96
+        },
+        {
+          "text": "crisps",
+          "start": 45.96,
+          "end": 46.56
+        },
+        {
+          "text": "to",
+          "start": 46.56,
+          "end": 46.76
+        },
+        {
+          "text": "new",
+          "start": 46.76,
+          "end": 47.04
+        },
+        {
+          "text": "inventions",
+          "start": 47.04,
+          "end": 47.56
+        },
+        {
+          "text": "like",
+          "start": 47.68,
+          "end": 47.92
+        },
+        {
+          "text": "the",
+          "start": 47.92,
+          "end": 48.24
+        },
+        {
+          "text": "chocolate",
+          "start": 48.24,
+          "end": 48.8
+        },
+        {
+          "text": "sandwich",
+          "start": 48.8,
+          "end": 49.6
+        },
+        {
+          "text": "snacks",
+          "start": 49.6,
+          "end": 50.0
+        },
+        {
+          "text": "are",
+          "start": 50.0,
+          "end": 50.32
+        },
+        {
+          "text": "big",
+          "start": 50.32,
+          "end": 50.76
+        },
+        {
+          "text": "business",
+          "start": 50.76,
+          "end": 51.52
+        },
+        {
+          "text": "with",
+          "start": 51.52,
+          "end": 51.68
+        },
+        {
+          "text": "an",
+          "start": 51.68,
+          "end": 51.96
+        },
+        {
+          "text": "estimated",
+          "start": 51.96,
+          "end": 52.56
+        },
+        {
+          "text": "$1.5",
+          "start": 52.56,
+          "end": 53.76
+        },
+        {
+          "text": "trillion",
+          "start": 53.88,
+          "end": 54.32
+        },
+        {
+          "text": "dollars",
+          "start": 54.32,
+          "end": 54.8
+        },
+        {
+          "text": "a",
+          "start": 54.8,
+          "end": 55.0
+        },
+        {
+          "text": "year",
+          "start": 55.0,
+          "end": 55.44
+        },
+        {
+          "text": "spent",
+          "start": 55.44,
+          "end": 55.84
+        },
+        {
+          "text": "globally",
+          "start": 55.84,
+          "end": 56.44
+        },
+        {
+          "text": "on",
+          "start": 56.44,
+          "end": 56.8
+        },
+        {
+          "text": "snacking.",
+          "start": 56.8,
+          "end": 57.4
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "speaker": "Neil",
+      "start": 57.64,
+      "end": 69.27,
+      "text": "Let's listen as British food historian Annie Gray and Argentinian chef Barbara Oyavari tell BBC World Service programme The Food Chain what they like to snack on between meals.",
+      "words": [
+        {
+          "text": "Let's",
+          "start": 57.82,
+          "end": 58.22
+        },
+        {
+          "text": "listen",
+          "start": 58.22,
+          "end": 58.54
+        },
+        {
+          "text": "as",
+          "start": 58.54,
+          "end": 58.82
+        },
+        {
+          "text": "British",
+          "start": 58.82,
+          "end": 59.22
+        },
+        {
+          "text": "food",
+          "start": 59.22,
+          "end": 59.58
+        },
+        {
+          "text": "historian",
+          "start": 59.58,
+          "end": 60.34
+        },
+        {
+          "text": "Annie",
+          "start": 60.34,
+          "end": 60.66
+        },
+        {
+          "text": "Gray",
+          "start": 60.66,
+          "end": 61.3
+        },
+        {
+          "text": "and",
+          "start": 61.3,
+          "end": 61.58
+        },
+        {
+          "text": "Argentinian",
+          "start": 61.58,
+          "end": 62.18
+        },
+        {
+          "text": "chef",
+          "start": 62.18,
+          "end": 62.74
+        },
+        {
+          "text": "Barbara",
+          "start": 62.74,
+          "end": 63.02
+        },
+        {
+          "text": "Oyavari",
+          "start": 63.02,
+          "end": 63.94
+        },
+        {
+          "text": "tell",
+          "start": 63.94,
+          "end": 64.3
+        },
+        {
+          "text": "BBC",
+          "start": 64.3,
+          "end": 64.74
+        },
+        {
+          "text": "World",
+          "start": 64.74,
+          "end": 65.14
+        },
+        {
+          "text": "Service",
+          "start": 65.14,
+          "end": 65.54
+        },
+        {
+          "text": "programme",
+          "start": 65.54,
+          "end": 65.86
+        },
+        {
+          "text": "The",
+          "start": 65.86,
+          "end": 66.02
+        },
+        {
+          "text": "Food",
+          "start": 66.02,
+          "end": 66.3
+        },
+        {
+          "text": "Chain",
+          "start": 66.3,
+          "end": 66.9
+        },
+        {
+          "text": "what",
+          "start": 66.9,
+          "end": 67.1
+        },
+        {
+          "text": "they",
+          "start": 67.1,
+          "end": 67.3
+        },
+        {
+          "text": "like",
+          "start": 67.3,
+          "end": 67.5
+        },
+        {
+          "text": "to",
+          "start": 67.5,
+          "end": 67.78
+        },
+        {
+          "text": "snack",
+          "start": 67.78,
+          "end": 68.06
+        },
+        {
+          "text": "on",
+          "start": 68.06,
+          "end": 68.5
+        },
+        {
+          "text": "between",
+          "start": 68.5,
+          "end": 68.82
+        },
+        {
+          "text": "meals.",
+          "start": 68.82,
+          "end": 69.38
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "speaker": "Neil",
+      "start": 70.09,
+      "end": 75.83,
+      "text": "I like salted peanuts and I love a banana preferably together actually, I find that they hit the spot.",
+      "words": [
+        {
+          "text": "I",
+          "start": 70.22,
+          "end": 70.38
+        },
+        {
+          "text": "like",
+          "start": 70.38,
+          "end": 70.58
+        },
+        {
+          "text": "salted",
+          "start": 70.58,
+          "end": 71.02
+        },
+        {
+          "text": "peanuts",
+          "start": 71.02,
+          "end": 72.02
+        },
+        {
+          "text": "and",
+          "start": 72.02,
+          "end": 72.18
+        },
+        {
+          "text": "I",
+          "start": 72.18,
+          "end": 72.3
+        },
+        {
+          "text": "love",
+          "start": 72.3,
+          "end": 72.42
+        },
+        {
+          "text": "a",
+          "start": 72.42,
+          "end": 72.58
+        },
+        {
+          "text": "banana",
+          "start": 72.58,
+          "end": 73.54
+        },
+        {
+          "text": "preferably",
+          "start": 73.54,
+          "end": 73.86
+        },
+        {
+          "text": "together",
+          "start": 73.86,
+          "end": 74.14
+        },
+        {
+          "text": "actually,",
+          "start": 74.34,
+          "end": 74.5
+        },
+        {
+          "text": "I",
+          "start": 74.58,
+          "end": 74.74
+        },
+        {
+          "text": "find",
+          "start": 74.74,
+          "end": 74.94
+        },
+        {
+          "text": "that",
+          "start": 74.94,
+          "end": 75.1
+        },
+        {
+          "text": "they",
+          "start": 75.1,
+          "end": 75.22
+        },
+        {
+          "text": "hit",
+          "start": 75.22,
+          "end": 75.38
+        },
+        {
+          "text": "the",
+          "start": 75.38,
+          "end": 75.54
+        },
+        {
+          "text": "spot.",
+          "start": 75.54,
+          "end": 75.94
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "speaker": "Neil",
+      "start": 76.38,
+      "end": 85.45,
+      "text": "My favorite snack is called chippa is a small round bun made with cassava cheese butter, milk and salt.",
+      "words": [
+        {
+          "text": "My",
+          "start": 76.5,
+          "end": 76.86
+        },
+        {
+          "text": "favorite",
+          "start": 76.86,
+          "end": 77.18
+        },
+        {
+          "text": "snack",
+          "start": 77.18,
+          "end": 77.5
+        },
+        {
+          "text": "is",
+          "start": 77.5,
+          "end": 77.7
+        },
+        {
+          "text": "called",
+          "start": 77.7,
+          "end": 77.98
+        },
+        {
+          "text": "chippa",
+          "start": 77.98,
+          "end": 78.78
+        },
+        {
+          "text": "is",
+          "start": 78.78,
+          "end": 79.1
+        },
+        {
+          "text": "a",
+          "start": 79.1,
+          "end": 79.42
+        },
+        {
+          "text": "small",
+          "start": 79.42,
+          "end": 79.82
+        },
+        {
+          "text": "round",
+          "start": 79.82,
+          "end": 80.3
+        },
+        {
+          "text": "bun",
+          "start": 80.3,
+          "end": 80.98
+        },
+        {
+          "text": "made",
+          "start": 80.98,
+          "end": 81.3
+        },
+        {
+          "text": "with",
+          "start": 81.3,
+          "end": 81.54
+        },
+        {
+          "text": "cassava",
+          "start": 81.54,
+          "end": 82.62
+        },
+        {
+          "text": "cheese",
+          "start": 82.62,
+          "end": 83.62
+        },
+        {
+          "text": "butter,",
+          "start": 83.62,
+          "end": 83.98
+        },
+        {
+          "text": "milk",
+          "start": 84.46,
+          "end": 84.82
+        },
+        {
+          "text": "and",
+          "start": 84.82,
+          "end": 85.1
+        },
+        {
+          "text": "salt.",
+          "start": 85.1,
+          "end": 85.54
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "speaker": "Beth",
+      "start": 85.77,
+      "end": 89.53,
+      "text": "Barbara's favorite snack is a cheese bread called chipper.",
+      "words": [
+        {
+          "text": "Barbara's",
+          "start": 86.22,
+          "end": 86.66
+        },
+        {
+          "text": "favorite",
+          "start": 86.66,
+          "end": 87.02
+        },
+        {
+          "text": "snack",
+          "start": 87.02,
+          "end": 87.38
+        },
+        {
+          "text": "is",
+          "start": 87.38,
+          "end": 87.58
+        },
+        {
+          "text": "a",
+          "start": 87.58,
+          "end": 87.86
+        },
+        {
+          "text": "cheese",
+          "start": 87.86,
+          "end": 88.26
+        },
+        {
+          "text": "bread",
+          "start": 88.26,
+          "end": 88.74
+        },
+        {
+          "text": "called",
+          "start": 88.74,
+          "end": 89.14
+        },
+        {
+          "text": "chipper.",
+          "start": 89.14,
+          "end": 89.62
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "speaker": "Beth",
+      "start": 89.86,
+      "end": 98.13,
+      "text": "Well for Annie, it's the combination of peanuts and banana that hits the spot an idiom meaning that it's exactly what you want.",
+      "words": [
+        {
+          "text": "Well",
+          "start": 89.98,
+          "end": 90.26
+        },
+        {
+          "text": "for",
+          "start": 90.26,
+          "end": 90.42
+        },
+        {
+          "text": "Annie,",
+          "start": 90.42,
+          "end": 90.82
+        },
+        {
+          "text": "it's",
+          "start": 90.9,
+          "end": 91.18
+        },
+        {
+          "text": "the",
+          "start": 91.18,
+          "end": 91.46
+        },
+        {
+          "text": "combination",
+          "start": 91.46,
+          "end": 92.06
+        },
+        {
+          "text": "of",
+          "start": 92.06,
+          "end": 92.46
+        },
+        {
+          "text": "peanuts",
+          "start": 92.46,
+          "end": 92.94
+        },
+        {
+          "text": "and",
+          "start": 92.94,
+          "end": 93.3
+        },
+        {
+          "text": "banana",
+          "start": 93.3,
+          "end": 93.98
+        },
+        {
+          "text": "that",
+          "start": 93.98,
+          "end": 94.18
+        },
+        {
+          "text": "hits",
+          "start": 94.18,
+          "end": 94.54
+        },
+        {
+          "text": "the",
+          "start": 94.54,
+          "end": 94.74
+        },
+        {
+          "text": "spot",
+          "start": 94.74,
+          "end": 95.18
+        },
+        {
+          "text": "an",
+          "start": 95.5,
+          "end": 95.78
+        },
+        {
+          "text": "idiom",
+          "start": 95.78,
+          "end": 96.1
+        },
+        {
+          "text": "meaning",
+          "start": 96.1,
+          "end": 96.46
+        },
+        {
+          "text": "that",
+          "start": 96.46,
+          "end": 96.62
+        },
+        {
+          "text": "it's",
+          "start": 96.62,
+          "end": 96.94
+        },
+        {
+          "text": "exactly",
+          "start": 96.94,
+          "end": 97.38
+        },
+        {
+          "text": "what",
+          "start": 97.38,
+          "end": 97.62
+        },
+        {
+          "text": "you",
+          "start": 97.62,
+          "end": 97.78
+        },
+        {
+          "text": "want.",
+          "start": 97.78,
+          "end": 98.18
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "speaker": "Beth",
+      "start": 98.54,
+      "end": 100.16,
+      "text": "Neil, what's your favorite snack?",
+      "words": [
+        {
+          "text": "Neil,",
+          "start": 98.62,
+          "end": 98.82
+        },
+        {
+          "text": "what's",
+          "start": 98.86,
+          "end": 99.1
+        },
+        {
+          "text": "your",
+          "start": 99.1,
+          "end": 99.38
+        },
+        {
+          "text": "favorite",
+          "start": 99.38,
+          "end": 99.7
+        },
+        {
+          "text": "snack?",
+          "start": 99.7,
+          "end": 100.18
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "speaker": "Neil",
+      "start": 100.24,
+      "end": 106.08,
+      "text": "Well, I want to say something healthy, but actually, you know, I really love a bag of crisps.",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 100.5,
+          "end": 100.98
+        },
+        {
+          "text": "I",
+          "start": 101.3,
+          "end": 101.46
+        },
+        {
+          "text": "want",
+          "start": 101.46,
+          "end": 101.66
+        },
+        {
+          "text": "to",
+          "start": 101.66,
+          "end": 101.86
+        },
+        {
+          "text": "say",
+          "start": 101.86,
+          "end": 102.18
+        },
+        {
+          "text": "something",
+          "start": 102.18,
+          "end": 102.62
+        },
+        {
+          "text": "healthy,",
+          "start": 102.62,
+          "end": 102.9
+        },
+        {
+          "text": "but",
+          "start": 103.02,
+          "end": 103.3
+        },
+        {
+          "text": "actually,",
+          "start": 103.3,
+          "end": 103.54
+        },
+        {
+          "text": "you",
+          "start": 103.62,
+          "end": 103.74
+        },
+        {
+          "text": "know,",
+          "start": 103.74,
+          "end": 103.98
+        },
+        {
+          "text": "I",
+          "start": 104.18,
+          "end": 104.42
+        },
+        {
+          "text": "really",
+          "start": 104.42,
+          "end": 104.74
+        },
+        {
+          "text": "love",
+          "start": 104.74,
+          "end": 105.14
+        },
+        {
+          "text": "a",
+          "start": 105.14,
+          "end": 105.3
+        },
+        {
+          "text": "bag",
+          "start": 105.3,
+          "end": 105.5
+        },
+        {
+          "text": "of",
+          "start": 105.5,
+          "end": 105.66
+        },
+        {
+          "text": "crisps.",
+          "start": 105.66,
+          "end": 106.14
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "speaker": "Beth",
+      "start": 107.04,
+      "end": 107.66,
+      "text": "me too.",
+      "words": [
+        {
+          "text": "me",
+          "start": 107.1,
+          "end": 107.34
+        },
+        {
+          "text": "too.",
+          "start": 107.34,
+          "end": 107.66
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "speaker": "Beth",
+      "start": 107.78,
+      "end": 109.0,
+      "text": "Yeah, crisps are good.",
+      "words": [
+        {
+          "text": "Yeah,",
+          "start": 107.9,
+          "end": 108.14
+        },
+        {
+          "text": "crisps",
+          "start": 108.38,
+          "end": 108.7
+        },
+        {
+          "text": "are",
+          "start": 108.7,
+          "end": 108.82
+        },
+        {
+          "text": "good.",
+          "start": 108.82,
+          "end": 109.06
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "speaker": "Beth",
+      "start": 109.28,
+      "end": 115.84,
+      "text": "Well, whatever you like to nibble on in this episode, we'll find out why we are so in love with snack food.",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 109.46,
+          "end": 109.7
+        },
+        {
+          "text": "whatever",
+          "start": 109.98,
+          "end": 110.3
+        },
+        {
+          "text": "you",
+          "start": 110.3,
+          "end": 110.42
+        },
+        {
+          "text": "like",
+          "start": 110.42,
+          "end": 110.66
+        },
+        {
+          "text": "to",
+          "start": 110.66,
+          "end": 110.78
+        },
+        {
+          "text": "nibble",
+          "start": 110.78,
+          "end": 111.1
+        },
+        {
+          "text": "on",
+          "start": 111.1,
+          "end": 111.42
+        },
+        {
+          "text": "in",
+          "start": 111.42,
+          "end": 111.58
+        },
+        {
+          "text": "this",
+          "start": 111.58,
+          "end": 111.9
+        },
+        {
+          "text": "episode,",
+          "start": 111.9,
+          "end": 112.38
+        },
+        {
+          "text": "we'll",
+          "start": 112.5,
+          "end": 112.78
+        },
+        {
+          "text": "find",
+          "start": 112.78,
+          "end": 112.98
+        },
+        {
+          "text": "out",
+          "start": 112.98,
+          "end": 113.18
+        },
+        {
+          "text": "why",
+          "start": 113.18,
+          "end": 113.46
+        },
+        {
+          "text": "we",
+          "start": 113.46,
+          "end": 113.62
+        },
+        {
+          "text": "are",
+          "start": 113.62,
+          "end": 113.86
+        },
+        {
+          "text": "so",
+          "start": 113.86,
+          "end": 114.14
+        },
+        {
+          "text": "in",
+          "start": 114.14,
+          "end": 114.34
+        },
+        {
+          "text": "love",
+          "start": 114.34,
+          "end": 114.74
+        },
+        {
+          "text": "with",
+          "start": 114.74,
+          "end": 115.1
+        },
+        {
+          "text": "snack",
+          "start": 115.1,
+          "end": 115.46
+        },
+        {
+          "text": "food.",
+          "start": 115.46,
+          "end": 115.86
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "speaker": "Beth",
+      "start": 116.09,
+      "end": 119.46,
+      "text": "As usual, we'll learn some useful new words and phrases.",
+      "words": [
+        {
+          "text": "As",
+          "start": 116.22,
+          "end": 116.54
+        },
+        {
+          "text": "usual,",
+          "start": 116.54,
+          "end": 116.86
+        },
+        {
+          "text": "we'll",
+          "start": 116.98,
+          "end": 117.18
+        },
+        {
+          "text": "learn",
+          "start": 117.18,
+          "end": 117.42
+        },
+        {
+          "text": "some",
+          "start": 117.42,
+          "end": 117.66
+        },
+        {
+          "text": "useful",
+          "start": 117.66,
+          "end": 118.1
+        },
+        {
+          "text": "new",
+          "start": 118.1,
+          "end": 118.38
+        },
+        {
+          "text": "words",
+          "start": 118.38,
+          "end": 118.66
+        },
+        {
+          "text": "and",
+          "start": 118.66,
+          "end": 118.86
+        },
+        {
+          "text": "phrases.",
+          "start": 118.86,
+          "end": 119.42
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "speaker": "Beth",
+      "start": 119.6,
+      "end": 125.84,
+      "text": "And remember, you'll find all the vocabulary and a quiz on our website, BBC Learning English dot com.",
+      "words": [
+        {
+          "text": "And",
+          "start": 119.7,
+          "end": 119.98
+        },
+        {
+          "text": "remember,",
+          "start": 119.98,
+          "end": 120.34
+        },
+        {
+          "text": "you'll",
+          "start": 120.42,
+          "end": 120.7
+        },
+        {
+          "text": "find",
+          "start": 120.7,
+          "end": 120.94
+        },
+        {
+          "text": "all",
+          "start": 120.94,
+          "end": 121.1
+        },
+        {
+          "text": "the",
+          "start": 121.1,
+          "end": 121.38
+        },
+        {
+          "text": "vocabulary",
+          "start": 121.38,
+          "end": 122.06
+        },
+        {
+          "text": "and",
+          "start": 122.06,
+          "end": 122.26
+        },
+        {
+          "text": "a",
+          "start": 122.26,
+          "end": 122.46
+        },
+        {
+          "text": "quiz",
+          "start": 122.46,
+          "end": 122.86
+        },
+        {
+          "text": "on",
+          "start": 122.86,
+          "end": 123.02
+        },
+        {
+          "text": "our",
+          "start": 123.02,
+          "end": 123.26
+        },
+        {
+          "text": "website,",
+          "start": 123.26,
+          "end": 123.74
+        },
+        {
+          "text": "BBC",
+          "start": 124.06,
+          "end": 124.62
+        },
+        {
+          "text": "Learning",
+          "start": 124.62,
+          "end": 125.02
+        },
+        {
+          "text": "English",
+          "start": 125.02,
+          "end": 125.38
+        },
+        {
+          "text": "dot",
+          "start": 125.38,
+          "end": 125.54
+        },
+        {
+          "text": "com.",
+          "start": 125.54,
+          "end": 125.9
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "speaker": "Beth",
+      "start": 126.09,
+      "end": 126.5,
+      "text": "Okay,",
+      "words": [
+        {
+          "text": "Okay,",
+          "start": 126.3,
+          "end": 126.5
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "speaker": "Neil",
+      "start": 126.5,
+      "end": 128.64,
+      "text": "But first, I have a question for you, Beth.",
+      "words": [
+        {
+          "text": "But",
+          "start": 126.58,
+          "end": 126.78
+        },
+        {
+          "text": "first,",
+          "start": 126.78,
+          "end": 127.06
+        },
+        {
+          "text": "I",
+          "start": 127.14,
+          "end": 127.3
+        },
+        {
+          "text": "have",
+          "start": 127.3,
+          "end": 127.46
+        },
+        {
+          "text": "a",
+          "start": 127.46,
+          "end": 127.62
+        },
+        {
+          "text": "question",
+          "start": 127.62,
+          "end": 128.06
+        },
+        {
+          "text": "for",
+          "start": 128.06,
+          "end": 128.22
+        },
+        {
+          "text": "you,",
+          "start": 128.22,
+          "end": 128.34
+        },
+        {
+          "text": "Beth.",
+          "start": 128.42,
+          "end": 128.7
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "speaker": "Neil",
+      "start": 129.02,
+      "end": 135.76,
+      "text": "According to a recent YouGov survey, which of the following snacks is most popular amongst Brits?",
+      "words": [
+        {
+          "text": "According",
+          "start": 129.21,
+          "end": 129.61
+        },
+        {
+          "text": "to",
+          "start": 129.61,
+          "end": 129.85
+        },
+        {
+          "text": "a",
+          "start": 129.85,
+          "end": 130.13
+        },
+        {
+          "text": "recent",
+          "start": 130.13,
+          "end": 130.53
+        },
+        {
+          "text": "YouGov",
+          "start": 130.53,
+          "end": 131.21
+        },
+        {
+          "text": "survey,",
+          "start": 131.21,
+          "end": 131.57
+        },
+        {
+          "text": "which",
+          "start": 131.89,
+          "end": 132.21
+        },
+        {
+          "text": "of",
+          "start": 132.21,
+          "end": 132.37
+        },
+        {
+          "text": "the",
+          "start": 132.37,
+          "end": 132.57
+        },
+        {
+          "text": "following",
+          "start": 132.57,
+          "end": 133.01
+        },
+        {
+          "text": "snacks",
+          "start": 133.01,
+          "end": 133.53
+        },
+        {
+          "text": "is",
+          "start": 133.53,
+          "end": 133.81
+        },
+        {
+          "text": "most",
+          "start": 133.81,
+          "end": 134.33
+        },
+        {
+          "text": "popular",
+          "start": 134.33,
+          "end": 134.93
+        },
+        {
+          "text": "amongst",
+          "start": 134.93,
+          "end": 135.41
+        },
+        {
+          "text": "Brits?",
+          "start": 135.41,
+          "end": 135.81
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "speaker": "Neil",
+      "start": 135.98,
+      "end": 142.5,
+      "text": "Is it a), crisps? b), confectionery and chocolate? or c), savoury snacks and biscuits?",
+      "words": [
+        {
+          "text": "Is",
+          "start": 136.05,
+          "end": 136.21
+        },
+        {
+          "text": "it",
+          "start": 136.21,
+          "end": 136.45
+        },
+        {
+          "text": "a),",
+          "start": 136.45,
+          "end": 136.69
+        },
+        {
+          "text": "crisps?",
+          "start": 136.85,
+          "end": 137.37
+        },
+        {
+          "text": "b),",
+          "start": 137.85,
+          "end": 138.17
+        },
+        {
+          "text": "confectionery",
+          "start": 138.45,
+          "end": 139.05
+        },
+        {
+          "text": "and",
+          "start": 139.05,
+          "end": 139.37
+        },
+        {
+          "text": "chocolate?",
+          "start": 139.37,
+          "end": 139.73
+        },
+        {
+          "text": "or",
+          "start": 140.01,
+          "end": 140.29
+        },
+        {
+          "text": "c),",
+          "start": 140.29,
+          "end": 140.53
+        },
+        {
+          "text": "savoury",
+          "start": 140.77,
+          "end": 141.41
+        },
+        {
+          "text": "snacks",
+          "start": 141.41,
+          "end": 141.73
+        },
+        {
+          "text": "and",
+          "start": 141.73,
+          "end": 142.05
+        },
+        {
+          "text": "biscuits?",
+          "start": 142.05,
+          "end": 142.61
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "speaker": "Beth",
+      "start": 142.91,
+      "end": 147.37,
+      "text": "Well, we both just said crisps, so I'm going to say crisps.",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 143.25,
+          "end": 143.73
+        },
+        {
+          "text": "we",
+          "start": 143.97,
+          "end": 144.25
+        },
+        {
+          "text": "both",
+          "start": 144.25,
+          "end": 144.57
+        },
+        {
+          "text": "just",
+          "start": 144.57,
+          "end": 144.77
+        },
+        {
+          "text": "said",
+          "start": 144.77,
+          "end": 145.05
+        },
+        {
+          "text": "crisps,",
+          "start": 145.05,
+          "end": 145.61
+        },
+        {
+          "text": "so",
+          "start": 145.81,
+          "end": 146.29
+        },
+        {
+          "text": "I'm",
+          "start": 146.29,
+          "end": 146.49
+        },
+        {
+          "text": "going",
+          "start": 146.49,
+          "end": 146.57
+        },
+        {
+          "text": "to",
+          "start": 146.57,
+          "end": 146.73
+        },
+        {
+          "text": "say",
+          "start": 146.73,
+          "end": 146.97
+        },
+        {
+          "text": "crisps.",
+          "start": 146.97,
+          "end": 147.37
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "speaker": "Neil",
+      "start": 147.39,
+      "end": 150.18,
+      "text": "Well, we'll find out the answer later in the program me.",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 147.53,
+          "end": 147.69
+        },
+        {
+          "text": "we'll",
+          "start": 147.77,
+          "end": 148.09
+        },
+        {
+          "text": "find",
+          "start": 148.09,
+          "end": 148.29
+        },
+        {
+          "text": "out",
+          "start": 148.29,
+          "end": 148.45
+        },
+        {
+          "text": "the",
+          "start": 148.45,
+          "end": 148.69
+        },
+        {
+          "text": "answer",
+          "start": 148.69,
+          "end": 149.21
+        },
+        {
+          "text": "later",
+          "start": 149.21,
+          "end": 149.53
+        },
+        {
+          "text": "in",
+          "start": 149.53,
+          "end": 149.65
+        },
+        {
+          "text": "the",
+          "start": 149.65,
+          "end": 149.89
+        },
+        {
+          "text": "program",
+          "start": 149.89,
+          "end": 150.2
+        },
+        {
+          "text": "me.",
+          "start": 150.2,
+          "end": 150.29
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "speaker": "Neil",
+      "start": 150.74,
+      "end": 159.59,
+      "text": "Someone with a professional interest in snacking is Christine Cochran, president of snack International, the trade association for the industry.",
+      "words": [
+        {
+          "text": "Someone",
+          "start": 150.9,
+          "end": 151.34
+        },
+        {
+          "text": "with",
+          "start": 151.34,
+          "end": 151.46
+        },
+        {
+          "text": "a",
+          "start": 151.46,
+          "end": 151.66
+        },
+        {
+          "text": "professional",
+          "start": 151.66,
+          "end": 152.26
+        },
+        {
+          "text": "interest",
+          "start": 152.26,
+          "end": 152.62
+        },
+        {
+          "text": "in",
+          "start": 152.62,
+          "end": 152.9
+        },
+        {
+          "text": "snacking",
+          "start": 152.9,
+          "end": 153.42
+        },
+        {
+          "text": "is",
+          "start": 153.42,
+          "end": 153.78
+        },
+        {
+          "text": "Christine",
+          "start": 153.78,
+          "end": 154.38
+        },
+        {
+          "text": "Cochran,",
+          "start": 154.38,
+          "end": 154.86
+        },
+        {
+          "text": "president",
+          "start": 155.34,
+          "end": 155.74
+        },
+        {
+          "text": "of",
+          "start": 155.74,
+          "end": 156.1
+        },
+        {
+          "text": "snack",
+          "start": 156.1,
+          "end": 156.78
+        },
+        {
+          "text": "International,",
+          "start": 156.78,
+          "end": 157.3
+        },
+        {
+          "text": "the",
+          "start": 157.42,
+          "end": 157.62
+        },
+        {
+          "text": "trade",
+          "start": 157.62,
+          "end": 157.98
+        },
+        {
+          "text": "association",
+          "start": 157.98,
+          "end": 158.7
+        },
+        {
+          "text": "for",
+          "start": 158.7,
+          "end": 158.9
+        },
+        {
+          "text": "the",
+          "start": 158.9,
+          "end": 159.1
+        },
+        {
+          "text": "industry.",
+          "start": 159.1,
+          "end": 159.7
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "speaker": "Neil",
+      "start": 160.02,
+      "end": 166.55,
+      "text": "Here, Christine shares her ideas about why we love to snack with BBC World Service programme, The Food Chain.",
+      "words": [
+        {
+          "text": "Here,",
+          "start": 160.14,
+          "end": 160.38
+        },
+        {
+          "text": "Christine",
+          "start": 160.5,
+          "end": 161.06
+        },
+        {
+          "text": "shares",
+          "start": 161.06,
+          "end": 161.34
+        },
+        {
+          "text": "her",
+          "start": 161.34,
+          "end": 161.62
+        },
+        {
+          "text": "ideas",
+          "start": 161.62,
+          "end": 162.1
+        },
+        {
+          "text": "about",
+          "start": 162.1,
+          "end": 162.38
+        },
+        {
+          "text": "why",
+          "start": 162.38,
+          "end": 162.62
+        },
+        {
+          "text": "we",
+          "start": 162.62,
+          "end": 162.78
+        },
+        {
+          "text": "love",
+          "start": 162.78,
+          "end": 162.98
+        },
+        {
+          "text": "to",
+          "start": 162.98,
+          "end": 163.18
+        },
+        {
+          "text": "snack",
+          "start": 163.18,
+          "end": 163.78
+        },
+        {
+          "text": "with",
+          "start": 163.78,
+          "end": 163.94
+        },
+        {
+          "text": "BBC",
+          "start": 163.94,
+          "end": 164.54
+        },
+        {
+          "text": "World",
+          "start": 164.54,
+          "end": 164.94
+        },
+        {
+          "text": "Service",
+          "start": 164.94,
+          "end": 165.34
+        },
+        {
+          "text": "programme,",
+          "start": 165.34,
+          "end": 165.66
+        },
+        {
+          "text": "The",
+          "start": 165.78,
+          "end": 166.02
+        },
+        {
+          "text": "Food",
+          "start": 166.02,
+          "end": 166.3
+        },
+        {
+          "text": "Chain.",
+          "start": 166.3,
+          "end": 166.66
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "speaker": "Neil",
+      "start": 167.19,
+      "end": 180.19,
+      "text": "A snack is an affordable luxury so if you've had a bad day or money is tight, this is something that you can turn to and I think that is why you see it as so popular.",
+      "words": [
+        {
+          "text": "A",
+          "start": 167.34,
+          "end": 167.62
+        },
+        {
+          "text": "snack",
+          "start": 167.62,
+          "end": 167.98
+        },
+        {
+          "text": "is",
+          "start": 167.98,
+          "end": 168.18
+        },
+        {
+          "text": "an",
+          "start": 168.18,
+          "end": 168.38
+        },
+        {
+          "text": "affordable",
+          "start": 168.38,
+          "end": 168.94
+        },
+        {
+          "text": "luxury",
+          "start": 168.94,
+          "end": 169.5
+        },
+        {
+          "text": "so",
+          "start": 169.86,
+          "end": 170.62
+        },
+        {
+          "text": "if",
+          "start": 170.62,
+          "end": 170.78
+        },
+        {
+          "text": "you've",
+          "start": 170.78,
+          "end": 171.38
+        },
+        {
+          "text": "had",
+          "start": 171.38,
+          "end": 171.54
+        },
+        {
+          "text": "a",
+          "start": 171.54,
+          "end": 171.62
+        },
+        {
+          "text": "bad",
+          "start": 171.62,
+          "end": 171.86
+        },
+        {
+          "text": "day",
+          "start": 171.86,
+          "end": 172.54
+        },
+        {
+          "text": "or",
+          "start": 172.54,
+          "end": 173.34
+        },
+        {
+          "text": "money",
+          "start": 173.34,
+          "end": 173.66
+        },
+        {
+          "text": "is",
+          "start": 173.66,
+          "end": 173.94
+        },
+        {
+          "text": "tight,",
+          "start": 173.94,
+          "end": 174.34
+        },
+        {
+          "text": "this",
+          "start": 174.5,
+          "end": 174.7
+        },
+        {
+          "text": "is",
+          "start": 174.7,
+          "end": 174.86
+        },
+        {
+          "text": "something",
+          "start": 174.86,
+          "end": 175.18
+        },
+        {
+          "text": "that",
+          "start": 175.18,
+          "end": 175.38
+        },
+        {
+          "text": "you",
+          "start": 175.38,
+          "end": 175.58
+        },
+        {
+          "text": "can",
+          "start": 175.58,
+          "end": 175.82
+        },
+        {
+          "text": "turn",
+          "start": 175.82,
+          "end": 176.1
+        },
+        {
+          "text": "to",
+          "start": 176.1,
+          "end": 176.34
+        },
+        {
+          "text": "and",
+          "start": 176.42,
+          "end": 176.58
+        },
+        {
+          "text": "I",
+          "start": 176.58,
+          "end": 176.7
+        },
+        {
+          "text": "think",
+          "start": 176.7,
+          "end": 176.94
+        },
+        {
+          "text": "that",
+          "start": 176.94,
+          "end": 177.18
+        },
+        {
+          "text": "is",
+          "start": 177.18,
+          "end": 177.38
+        },
+        {
+          "text": "why",
+          "start": 177.38,
+          "end": 177.58
+        },
+        {
+          "text": "you",
+          "start": 177.58,
+          "end": 177.74
+        },
+        {
+          "text": "see",
+          "start": 177.74,
+          "end": 177.94
+        },
+        {
+          "text": "it",
+          "start": 177.94,
+          "end": 178.46
+        },
+        {
+          "text": "as",
+          "start": 178.46,
+          "end": 178.82
+        },
+        {
+          "text": "so",
+          "start": 178.82,
+          "end": 179.7
+        },
+        {
+          "text": "popular.",
+          "start": 179.7,
+          "end": 180.22
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "speaker": "Neil",
+      "start": 180.36,
+      "end": 186.99,
+      "text": "Consumers, especially in the United States, are looking for smaller, more convenient portions.",
+      "words": [
+        {
+          "text": "Consumers,",
+          "start": 180.56,
+          "end": 181.08
+        },
+        {
+          "text": "especially",
+          "start": 181.32,
+          "end": 181.76
+        },
+        {
+          "text": "in",
+          "start": 181.76,
+          "end": 181.84
+        },
+        {
+          "text": "the",
+          "start": 181.84,
+          "end": 182.0
+        },
+        {
+          "text": "United",
+          "start": 182.0,
+          "end": 182.32
+        },
+        {
+          "text": "States,",
+          "start": 182.32,
+          "end": 182.72
+        },
+        {
+          "text": "are",
+          "start": 182.96,
+          "end": 183.2
+        },
+        {
+          "text": "looking",
+          "start": 183.2,
+          "end": 183.56
+        },
+        {
+          "text": "for",
+          "start": 183.56,
+          "end": 184.52
+        },
+        {
+          "text": "smaller,",
+          "start": 184.52,
+          "end": 185.04
+        },
+        {
+          "text": "more",
+          "start": 185.24,
+          "end": 185.64
+        },
+        {
+          "text": "convenient",
+          "start": 185.64,
+          "end": 186.48
+        },
+        {
+          "text": "portions.",
+          "start": 186.48,
+          "end": 187.0
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "speaker": "Neil",
+      "start": 187.2,
+      "end": 191.64,
+      "text": "They're not always going to be able to sit down and have three meals a day, right?",
+      "words": [
+        {
+          "text": "They're",
+          "start": 187.24,
+          "end": 187.44
+        },
+        {
+          "text": "not",
+          "start": 187.44,
+          "end": 187.76
+        },
+        {
+          "text": "always",
+          "start": 187.76,
+          "end": 188.04
+        },
+        {
+          "text": "going",
+          "start": 188.04,
+          "end": 188.12
+        },
+        {
+          "text": "to",
+          "start": 188.12,
+          "end": 188.24
+        },
+        {
+          "text": "be",
+          "start": 188.24,
+          "end": 188.44
+        },
+        {
+          "text": "able",
+          "start": 188.44,
+          "end": 188.68
+        },
+        {
+          "text": "to",
+          "start": 188.68,
+          "end": 188.88
+        },
+        {
+          "text": "sit",
+          "start": 188.88,
+          "end": 189.08
+        },
+        {
+          "text": "down",
+          "start": 189.08,
+          "end": 189.44
+        },
+        {
+          "text": "and",
+          "start": 189.44,
+          "end": 189.64
+        },
+        {
+          "text": "have",
+          "start": 189.64,
+          "end": 190.0
+        },
+        {
+          "text": "three",
+          "start": 190.0,
+          "end": 190.28
+        },
+        {
+          "text": "meals",
+          "start": 190.28,
+          "end": 190.56
+        },
+        {
+          "text": "a",
+          "start": 190.56,
+          "end": 190.72
+        },
+        {
+          "text": "day,",
+          "start": 190.72,
+          "end": 191.08
+        },
+        {
+          "text": "right?",
+          "start": 191.4,
+          "end": 191.64
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "speaker": "Neil",
+      "start": 191.64,
+      "end": 192.88,
+      "text": "So they're eating on the go.",
+      "words": [
+        {
+          "text": "So",
+          "start": 191.76,
+          "end": 192.0
+        },
+        {
+          "text": "they're",
+          "start": 192.0,
+          "end": 192.2
+        },
+        {
+          "text": "eating",
+          "start": 192.2,
+          "end": 192.48
+        },
+        {
+          "text": "on",
+          "start": 192.48,
+          "end": 192.6
+        },
+        {
+          "text": "the",
+          "start": 192.6,
+          "end": 192.72
+        },
+        {
+          "text": "go.",
+          "start": 192.72,
+          "end": 192.88
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "speaker": "Neil",
+      "start": 192.88,
+      "end": 198.52,
+      "text": "And the other thing that you see is this desire for very specific functional ingredients, right?",
+      "words": [
+        {
+          "text": "And",
+          "start": 193.0,
+          "end": 193.32
+        },
+        {
+          "text": "the",
+          "start": 193.32,
+          "end": 193.44
+        },
+        {
+          "text": "other",
+          "start": 193.44,
+          "end": 193.6
+        },
+        {
+          "text": "thing",
+          "start": 193.6,
+          "end": 193.8
+        },
+        {
+          "text": "that",
+          "start": 193.8,
+          "end": 193.96
+        },
+        {
+          "text": "you",
+          "start": 193.96,
+          "end": 194.12
+        },
+        {
+          "text": "see",
+          "start": 194.12,
+          "end": 194.44
+        },
+        {
+          "text": "is",
+          "start": 194.44,
+          "end": 194.6
+        },
+        {
+          "text": "this",
+          "start": 194.6,
+          "end": 194.96
+        },
+        {
+          "text": "desire",
+          "start": 194.96,
+          "end": 195.48
+        },
+        {
+          "text": "for",
+          "start": 195.48,
+          "end": 195.8
+        },
+        {
+          "text": "very",
+          "start": 195.8,
+          "end": 196.08
+        },
+        {
+          "text": "specific",
+          "start": 196.08,
+          "end": 196.88
+        },
+        {
+          "text": "functional",
+          "start": 196.88,
+          "end": 197.44
+        },
+        {
+          "text": "ingredients,",
+          "start": 197.44,
+          "end": 198.04
+        },
+        {
+          "text": "right?",
+          "start": 198.28,
+          "end": 198.52
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "speaker": "Neil",
+      "start": 198.6,
+      "end": 204.27,
+      "text": "So mental clarity, gut health, muscle development, these sorts of things.",
+      "words": [
+        {
+          "text": "So",
+          "start": 198.6,
+          "end": 199.28
+        },
+        {
+          "text": "mental",
+          "start": 199.28,
+          "end": 199.6
+        },
+        {
+          "text": "clarity,",
+          "start": 199.6,
+          "end": 200.24
+        },
+        {
+          "text": "gut",
+          "start": 200.6,
+          "end": 201.04
+        },
+        {
+          "text": "health,",
+          "start": 201.04,
+          "end": 201.48
+        },
+        {
+          "text": "muscle",
+          "start": 202.12,
+          "end": 202.44
+        },
+        {
+          "text": "development,",
+          "start": 202.44,
+          "end": 203.24
+        },
+        {
+          "text": "these",
+          "start": 203.6,
+          "end": 203.76
+        },
+        {
+          "text": "sorts",
+          "start": 203.76,
+          "end": 204.0
+        },
+        {
+          "text": "of",
+          "start": 204.0,
+          "end": 204.08
+        },
+        {
+          "text": "things.",
+          "start": 204.08,
+          "end": 204.28
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "speaker": "Neil",
+      "start": 204.27,
+      "end": 207.9,
+      "text": "Again, they're nicely packaged in snack sizes.",
+      "words": [
+        {
+          "text": "Again,",
+          "start": 204.44,
+          "end": 204.92
+        },
+        {
+          "text": "they're",
+          "start": 205.16,
+          "end": 205.56
+        },
+        {
+          "text": "nicely",
+          "start": 205.56,
+          "end": 206.16
+        },
+        {
+          "text": "packaged",
+          "start": 206.16,
+          "end": 206.64
+        },
+        {
+          "text": "in",
+          "start": 206.64,
+          "end": 206.92
+        },
+        {
+          "text": "snack",
+          "start": 206.92,
+          "end": 207.32
+        },
+        {
+          "text": "sizes.",
+          "start": 207.32,
+          "end": 207.92
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "speaker": "Beth",
+      "start": 208.15,
+      "end": 217.99,
+      "text": "Snacks are often seen as a little luxury, but to be successful, a snack must also be affordable an adjective meaning not expensive.",
+      "words": [
+        {
+          "text": "Snacks",
+          "start": 208.5,
+          "end": 208.98
+        },
+        {
+          "text": "are",
+          "start": 208.98,
+          "end": 209.3
+        },
+        {
+          "text": "often",
+          "start": 209.3,
+          "end": 209.62
+        },
+        {
+          "text": "seen",
+          "start": 209.62,
+          "end": 209.94
+        },
+        {
+          "text": "as",
+          "start": 209.94,
+          "end": 210.1
+        },
+        {
+          "text": "a",
+          "start": 210.1,
+          "end": 210.26
+        },
+        {
+          "text": "little",
+          "start": 210.26,
+          "end": 210.74
+        },
+        {
+          "text": "luxury,",
+          "start": 210.74,
+          "end": 211.3
+        },
+        {
+          "text": "but",
+          "start": 211.58,
+          "end": 211.98
+        },
+        {
+          "text": "to",
+          "start": 211.98,
+          "end": 212.14
+        },
+        {
+          "text": "be",
+          "start": 212.14,
+          "end": 212.5
+        },
+        {
+          "text": "successful,",
+          "start": 212.5,
+          "end": 213.1
+        },
+        {
+          "text": "a",
+          "start": 213.3,
+          "end": 213.5
+        },
+        {
+          "text": "snack",
+          "start": 213.5,
+          "end": 213.78
+        },
+        {
+          "text": "must",
+          "start": 213.78,
+          "end": 214.18
+        },
+        {
+          "text": "also",
+          "start": 214.18,
+          "end": 214.42
+        },
+        {
+          "text": "be",
+          "start": 214.42,
+          "end": 214.82
+        },
+        {
+          "text": "affordable",
+          "start": 214.82,
+          "end": 215.54
+        },
+        {
+          "text": "an",
+          "start": 215.82,
+          "end": 216.06
+        },
+        {
+          "text": "adjective",
+          "start": 216.06,
+          "end": 216.58
+        },
+        {
+          "text": "meaning",
+          "start": 216.58,
+          "end": 217.06
+        },
+        {
+          "text": "not",
+          "start": 217.06,
+          "end": 217.46
+        },
+        {
+          "text": "expensive.",
+          "start": 217.46,
+          "end": 218.1
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "speaker": "Neil",
+      "start": 218.58,
+      "end": 228.23,
+      "text": "Snacks which are cheap enough for most people to buy will sell even if money is tight, a phrase used to describe a situation where there's only just enough money to live on.",
+      "words": [
+        {
+          "text": "Snacks",
+          "start": 218.82,
+          "end": 219.42
+        },
+        {
+          "text": "which",
+          "start": 219.42,
+          "end": 219.58
+        },
+        {
+          "text": "are",
+          "start": 219.58,
+          "end": 219.78
+        },
+        {
+          "text": "cheap",
+          "start": 219.78,
+          "end": 220.06
+        },
+        {
+          "text": "enough",
+          "start": 220.06,
+          "end": 220.3
+        },
+        {
+          "text": "for",
+          "start": 220.3,
+          "end": 220.46
+        },
+        {
+          "text": "most",
+          "start": 220.46,
+          "end": 220.7
+        },
+        {
+          "text": "people",
+          "start": 220.7,
+          "end": 220.98
+        },
+        {
+          "text": "to",
+          "start": 220.98,
+          "end": 221.18
+        },
+        {
+          "text": "buy",
+          "start": 221.18,
+          "end": 221.62
+        },
+        {
+          "text": "will",
+          "start": 221.62,
+          "end": 221.9
+        },
+        {
+          "text": "sell",
+          "start": 221.9,
+          "end": 222.34
+        },
+        {
+          "text": "even",
+          "start": 222.34,
+          "end": 222.54
+        },
+        {
+          "text": "if",
+          "start": 222.54,
+          "end": 222.74
+        },
+        {
+          "text": "money",
+          "start": 222.74,
+          "end": 223.02
+        },
+        {
+          "text": "is",
+          "start": 223.02,
+          "end": 223.26
+        },
+        {
+          "text": "tight,",
+          "start": 223.26,
+          "end": 223.62
+        },
+        {
+          "text": "a",
+          "start": 223.9,
+          "end": 224.1
+        },
+        {
+          "text": "phrase",
+          "start": 224.1,
+          "end": 224.42
+        },
+        {
+          "text": "used",
+          "start": 224.42,
+          "end": 224.62
+        },
+        {
+          "text": "to",
+          "start": 224.62,
+          "end": 224.86
+        },
+        {
+          "text": "describe",
+          "start": 224.86,
+          "end": 225.14
+        },
+        {
+          "text": "a",
+          "start": 225.14,
+          "end": 225.34
+        },
+        {
+          "text": "situation",
+          "start": 225.34,
+          "end": 226.06
+        },
+        {
+          "text": "where",
+          "start": 226.06,
+          "end": 226.22
+        },
+        {
+          "text": "there's",
+          "start": 226.22,
+          "end": 226.5
+        },
+        {
+          "text": "only",
+          "start": 226.5,
+          "end": 226.82
+        },
+        {
+          "text": "just",
+          "start": 226.82,
+          "end": 227.18
+        },
+        {
+          "text": "enough",
+          "start": 227.18,
+          "end": 227.46
+        },
+        {
+          "text": "money",
+          "start": 227.46,
+          "end": 227.7
+        },
+        {
+          "text": "to",
+          "start": 227.7,
+          "end": 227.86
+        },
+        {
+          "text": "live",
+          "start": 227.86,
+          "end": 228.06
+        },
+        {
+          "text": "on.",
+          "start": 228.06,
+          "end": 228.34
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "speaker": "Beth",
+      "start": 228.53,
+      "end": 233.23,
+      "text": "Thanks to snacks, today fewer people sit down to eat a proper meal.",
+      "words": [
+        {
+          "text": "Thanks",
+          "start": 228.74,
+          "end": 229.02
+        },
+        {
+          "text": "to",
+          "start": 229.02,
+          "end": 229.22
+        },
+        {
+          "text": "snacks,",
+          "start": 229.22,
+          "end": 229.7
+        },
+        {
+          "text": "today",
+          "start": 230.02,
+          "end": 230.5
+        },
+        {
+          "text": "fewer",
+          "start": 230.5,
+          "end": 230.9
+        },
+        {
+          "text": "people",
+          "start": 230.9,
+          "end": 231.38
+        },
+        {
+          "text": "sit",
+          "start": 231.38,
+          "end": 231.62
+        },
+        {
+          "text": "down",
+          "start": 231.62,
+          "end": 231.9
+        },
+        {
+          "text": "to",
+          "start": 231.9,
+          "end": 232.1
+        },
+        {
+          "text": "eat",
+          "start": 232.1,
+          "end": 232.34
+        },
+        {
+          "text": "a",
+          "start": 232.34,
+          "end": 232.54
+        },
+        {
+          "text": "proper",
+          "start": 232.54,
+          "end": 232.9
+        },
+        {
+          "text": "meal.",
+          "start": 232.9,
+          "end": 233.3
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "speaker": "Beth",
+      "start": 233.53,
+      "end": 235.48,
+      "text": "Instead, they eat on the go.",
+      "words": [
+        {
+          "text": "Instead,",
+          "start": 233.78,
+          "end": 234.02
+        },
+        {
+          "text": "they",
+          "start": 234.1,
+          "end": 234.3
+        },
+        {
+          "text": "eat",
+          "start": 234.3,
+          "end": 234.7
+        },
+        {
+          "text": "on",
+          "start": 234.7,
+          "end": 234.94
+        },
+        {
+          "text": "the",
+          "start": 234.94,
+          "end": 235.1
+        },
+        {
+          "text": "go.",
+          "start": 235.1,
+          "end": 235.54
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "speaker": "Beth",
+      "start": 235.82,
+      "end": 241.8,
+      "text": "If you do something on the go, you do it while you're busy traveling or moving around rather than at home.",
+      "words": [
+        {
+          "text": "If",
+          "start": 235.92,
+          "end": 236.04
+        },
+        {
+          "text": "you",
+          "start": 236.04,
+          "end": 236.16
+        },
+        {
+          "text": "do",
+          "start": 236.16,
+          "end": 236.4
+        },
+        {
+          "text": "something",
+          "start": 236.4,
+          "end": 236.84
+        },
+        {
+          "text": "on",
+          "start": 236.84,
+          "end": 237.04
+        },
+        {
+          "text": "the",
+          "start": 237.04,
+          "end": 237.16
+        },
+        {
+          "text": "go,",
+          "start": 237.16,
+          "end": 237.52
+        },
+        {
+          "text": "you",
+          "start": 237.64,
+          "end": 237.8
+        },
+        {
+          "text": "do",
+          "start": 237.8,
+          "end": 237.96
+        },
+        {
+          "text": "it",
+          "start": 237.96,
+          "end": 238.16
+        },
+        {
+          "text": "while",
+          "start": 238.16,
+          "end": 238.4
+        },
+        {
+          "text": "you're",
+          "start": 238.4,
+          "end": 238.68
+        },
+        {
+          "text": "busy",
+          "start": 238.68,
+          "end": 239.16
+        },
+        {
+          "text": "traveling",
+          "start": 239.16,
+          "end": 239.64
+        },
+        {
+          "text": "or",
+          "start": 239.64,
+          "end": 239.96
+        },
+        {
+          "text": "moving",
+          "start": 239.96,
+          "end": 240.32
+        },
+        {
+          "text": "around",
+          "start": 240.32,
+          "end": 240.96
+        },
+        {
+          "text": "rather",
+          "start": 240.96,
+          "end": 241.16
+        },
+        {
+          "text": "than",
+          "start": 241.16,
+          "end": 241.36
+        },
+        {
+          "text": "at",
+          "start": 241.36,
+          "end": 241.52
+        },
+        {
+          "text": "home.",
+          "start": 241.52,
+          "end": 241.88
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "speaker": "Neil",
+      "start": 242.37,
+      "end": 245.12,
+      "text": "Many modern snacks target a specific function.",
+      "words": [
+        {
+          "text": "Many",
+          "start": 242.48,
+          "end": 242.88
+        },
+        {
+          "text": "modern",
+          "start": 242.88,
+          "end": 243.24
+        },
+        {
+          "text": "snacks",
+          "start": 243.24,
+          "end": 243.76
+        },
+        {
+          "text": "target",
+          "start": 243.76,
+          "end": 243.96
+        },
+        {
+          "text": "a",
+          "start": 243.96,
+          "end": 244.12
+        },
+        {
+          "text": "specific",
+          "start": 244.12,
+          "end": 244.68
+        },
+        {
+          "text": "function.",
+          "start": 244.68,
+          "end": 245.16
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "speaker": "Neil",
+      "start": 245.37,
+      "end": 255.89,
+      "text": "For example, an energy drink might claim to improve your gut health or your mental clarity, a term describing a state of mind which is focused and engaged, not dull or foggy.",
+      "words": [
+        {
+          "text": "For",
+          "start": 245.48,
+          "end": 245.72
+        },
+        {
+          "text": "example,",
+          "start": 245.72,
+          "end": 246.08
+        },
+        {
+          "text": "an",
+          "start": 246.2,
+          "end": 246.44
+        },
+        {
+          "text": "energy",
+          "start": 246.44,
+          "end": 246.8
+        },
+        {
+          "text": "drink",
+          "start": 246.8,
+          "end": 247.16
+        },
+        {
+          "text": "might",
+          "start": 247.16,
+          "end": 247.44
+        },
+        {
+          "text": "claim",
+          "start": 247.44,
+          "end": 247.8
+        },
+        {
+          "text": "to",
+          "start": 247.8,
+          "end": 248.08
+        },
+        {
+          "text": "improve",
+          "start": 248.08,
+          "end": 248.4
+        },
+        {
+          "text": "your",
+          "start": 248.4,
+          "end": 248.64
+        },
+        {
+          "text": "gut",
+          "start": 248.64,
+          "end": 248.92
+        },
+        {
+          "text": "health",
+          "start": 248.92,
+          "end": 249.32
+        },
+        {
+          "text": "or",
+          "start": 249.32,
+          "end": 249.48
+        },
+        {
+          "text": "your",
+          "start": 249.48,
+          "end": 249.72
+        },
+        {
+          "text": "mental",
+          "start": 249.72,
+          "end": 249.96
+        },
+        {
+          "text": "clarity,",
+          "start": 249.96,
+          "end": 250.52
+        },
+        {
+          "text": "a",
+          "start": 250.8,
+          "end": 251.04
+        },
+        {
+          "text": "term",
+          "start": 251.04,
+          "end": 251.44
+        },
+        {
+          "text": "describing",
+          "start": 251.44,
+          "end": 251.84
+        },
+        {
+          "text": "a",
+          "start": 251.84,
+          "end": 252.04
+        },
+        {
+          "text": "state",
+          "start": 252.04,
+          "end": 252.28
+        },
+        {
+          "text": "of",
+          "start": 252.28,
+          "end": 252.44
+        },
+        {
+          "text": "mind",
+          "start": 252.44,
+          "end": 252.72
+        },
+        {
+          "text": "which",
+          "start": 252.72,
+          "end": 252.88
+        },
+        {
+          "text": "is",
+          "start": 252.88,
+          "end": 253.24
+        },
+        {
+          "text": "focused",
+          "start": 253.24,
+          "end": 253.64
+        },
+        {
+          "text": "and",
+          "start": 253.64,
+          "end": 253.96
+        },
+        {
+          "text": "engaged,",
+          "start": 253.96,
+          "end": 254.48
+        },
+        {
+          "text": "not",
+          "start": 254.64,
+          "end": 254.92
+        },
+        {
+          "text": "dull",
+          "start": 254.92,
+          "end": 255.24
+        },
+        {
+          "text": "or",
+          "start": 255.24,
+          "end": 255.48
+        },
+        {
+          "text": "foggy.",
+          "start": 255.48,
+          "end": 256.0
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "speaker": "Beth",
+      "start": 256.33,
+      "end": 259.95,
+      "text": "But not everyone is a fan of modern packaged snacks.",
+      "words": [
+        {
+          "text": "But",
+          "start": 256.4,
+          "end": 256.68
+        },
+        {
+          "text": "not",
+          "start": 256.68,
+          "end": 257.12
+        },
+        {
+          "text": "everyone",
+          "start": 257.12,
+          "end": 257.68
+        },
+        {
+          "text": "is",
+          "start": 257.68,
+          "end": 257.84
+        },
+        {
+          "text": "a",
+          "start": 257.84,
+          "end": 258.0
+        },
+        {
+          "text": "fan",
+          "start": 258.0,
+          "end": 258.28
+        },
+        {
+          "text": "of",
+          "start": 258.28,
+          "end": 258.6
+        },
+        {
+          "text": "modern",
+          "start": 258.6,
+          "end": 259.08
+        },
+        {
+          "text": "packaged",
+          "start": 259.08,
+          "end": 259.52
+        },
+        {
+          "text": "snacks.",
+          "start": 259.52,
+          "end": 260.0
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "speaker": "Beth",
+      "start": 260.2,
+      "end": 263.73,
+      "text": "。 such as the bag of crisps and chocolate bars which fill our shops.",
+      "words": [
+        {
+          "text": "。",
+          "start": 260.2,
+          "end": 260.22
+        },
+        {
+          "text": "such",
+          "start": 260.38,
+          "end": 260.58
+        },
+        {
+          "text": "as",
+          "start": 260.58,
+          "end": 260.7
+        },
+        {
+          "text": "the",
+          "start": 260.7,
+          "end": 260.82
+        },
+        {
+          "text": "bag",
+          "start": 260.82,
+          "end": 261.02
+        },
+        {
+          "text": "of",
+          "start": 261.02,
+          "end": 261.22
+        },
+        {
+          "text": "crisps",
+          "start": 261.22,
+          "end": 261.7
+        },
+        {
+          "text": "and",
+          "start": 261.7,
+          "end": 262.06
+        },
+        {
+          "text": "chocolate",
+          "start": 262.06,
+          "end": 262.3
+        },
+        {
+          "text": "bars",
+          "start": 262.3,
+          "end": 262.62
+        },
+        {
+          "text": "which",
+          "start": 262.62,
+          "end": 262.82
+        },
+        {
+          "text": "fill",
+          "start": 262.82,
+          "end": 263.06
+        },
+        {
+          "text": "our",
+          "start": 263.06,
+          "end": 263.3
+        },
+        {
+          "text": "shops.",
+          "start": 263.3,
+          "end": 263.82
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "speaker": "Beth",
+      "start": 264.27,
+      "end": 269.93,
+      "text": "Originally from Argentina, Barbara Oyavari now lives in Florida, USA.",
+      "words": [
+        {
+          "text": "Originally",
+          "start": 264.54,
+          "end": 264.9
+        },
+        {
+          "text": "from",
+          "start": 264.9,
+          "end": 265.3
+        },
+        {
+          "text": "Argentina,",
+          "start": 265.3,
+          "end": 266.02
+        },
+        {
+          "text": "Barbara",
+          "start": 266.62,
+          "end": 266.98
+        },
+        {
+          "text": "Oyavari",
+          "start": 266.98,
+          "end": 267.94
+        },
+        {
+          "text": "now",
+          "start": 267.94,
+          "end": 268.26
+        },
+        {
+          "text": "lives",
+          "start": 268.26,
+          "end": 268.58
+        },
+        {
+          "text": "in",
+          "start": 268.58,
+          "end": 268.94
+        },
+        {
+          "text": "Florida,",
+          "start": 268.94,
+          "end": 269.18
+        },
+        {
+          "text": "USA.",
+          "start": 269.3,
+          "end": 269.98
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "speaker": "Beth",
+      "start": 270.37,
+      "end": 278.24,
+      "text": "Here, Barbara tells BBC World Services The Food Chain how she encourages her nine year old son to choose more natural snacks.",
+      "words": [
+        {
+          "text": "Here,",
+          "start": 270.5,
+          "end": 270.82
+        },
+        {
+          "text": "Barbara",
+          "start": 271.14,
+          "end": 271.38
+        },
+        {
+          "text": "tells",
+          "start": 271.38,
+          "end": 271.82
+        },
+        {
+          "text": "BBC",
+          "start": 271.82,
+          "end": 272.22
+        },
+        {
+          "text": "World",
+          "start": 272.22,
+          "end": 272.58
+        },
+        {
+          "text": "Services",
+          "start": 272.58,
+          "end": 273.06
+        },
+        {
+          "text": "The",
+          "start": 273.06,
+          "end": 273.26
+        },
+        {
+          "text": "Food",
+          "start": 273.26,
+          "end": 273.54
+        },
+        {
+          "text": "Chain",
+          "start": 273.54,
+          "end": 274.18
+        },
+        {
+          "text": "how",
+          "start": 274.18,
+          "end": 274.42
+        },
+        {
+          "text": "she",
+          "start": 274.42,
+          "end": 274.7
+        },
+        {
+          "text": "encourages",
+          "start": 274.7,
+          "end": 275.22
+        },
+        {
+          "text": "her",
+          "start": 275.22,
+          "end": 275.5
+        },
+        {
+          "text": "nine",
+          "start": 275.5,
+          "end": 275.74
+        },
+        {
+          "text": "year",
+          "start": 275.74,
+          "end": 275.9
+        },
+        {
+          "text": "old",
+          "start": 275.9,
+          "end": 276.14
+        },
+        {
+          "text": "son",
+          "start": 276.14,
+          "end": 276.5
+        },
+        {
+          "text": "to",
+          "start": 276.5,
+          "end": 276.74
+        },
+        {
+          "text": "choose",
+          "start": 276.74,
+          "end": 277.06
+        },
+        {
+          "text": "more",
+          "start": 277.06,
+          "end": 277.46
+        },
+        {
+          "text": "natural",
+          "start": 277.46,
+          "end": 277.78
+        },
+        {
+          "text": "snacks.",
+          "start": 277.78,
+          "end": 278.22
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "speaker": "Beth",
+      "start": 278.5,
+      "end": 297.72,
+      "text": "Personally, I enjoy cooking and eating more natural, simpler snacks, but of course I can't swim against the current and if my nine year old wants to eat the little baked snacks that have cheddar… ironically, it is something baked with cheese in it, which is similar to what I enjoy it's just the modern twist to it.",
+      "words": [
+        {
+          "text": "Personally,",
+          "start": 278.82,
+          "end": 279.22
+        },
+        {
+          "text": "I",
+          "start": 279.34,
+          "end": 279.58
+        },
+        {
+          "text": "enjoy",
+          "start": 279.58,
+          "end": 279.98
+        },
+        {
+          "text": "cooking",
+          "start": 279.98,
+          "end": 280.42
+        },
+        {
+          "text": "and",
+          "start": 280.42,
+          "end": 280.62
+        },
+        {
+          "text": "eating",
+          "start": 280.62,
+          "end": 281.02
+        },
+        {
+          "text": "more",
+          "start": 281.02,
+          "end": 282.1
+        },
+        {
+          "text": "natural,",
+          "start": 282.1,
+          "end": 282.5
+        },
+        {
+          "text": "simpler",
+          "start": 282.82,
+          "end": 283.3
+        },
+        {
+          "text": "snacks,",
+          "start": 283.3,
+          "end": 283.78
+        },
+        {
+          "text": "but",
+          "start": 283.94,
+          "end": 284.14
+        },
+        {
+          "text": "of",
+          "start": 284.14,
+          "end": 284.22
+        },
+        {
+          "text": "course",
+          "start": 284.22,
+          "end": 284.54
+        },
+        {
+          "text": "I",
+          "start": 284.54,
+          "end": 284.66
+        },
+        {
+          "text": "can't",
+          "start": 284.66,
+          "end": 285.1
+        },
+        {
+          "text": "swim",
+          "start": 285.1,
+          "end": 285.38
+        },
+        {
+          "text": "against",
+          "start": 285.38,
+          "end": 285.66
+        },
+        {
+          "text": "the",
+          "start": 285.66,
+          "end": 285.9
+        },
+        {
+          "text": "current",
+          "start": 285.9,
+          "end": 286.14
+        },
+        {
+          "text": "and",
+          "start": 286.22,
+          "end": 286.34
+        },
+        {
+          "text": "if",
+          "start": 286.34,
+          "end": 286.54
+        },
+        {
+          "text": "my",
+          "start": 286.54,
+          "end": 286.94
+        },
+        {
+          "text": "nine",
+          "start": 286.94,
+          "end": 287.22
+        },
+        {
+          "text": "year",
+          "start": 287.22,
+          "end": 287.42
+        },
+        {
+          "text": "old",
+          "start": 287.42,
+          "end": 287.66
+        },
+        {
+          "text": "wants",
+          "start": 287.66,
+          "end": 287.9
+        },
+        {
+          "text": "to",
+          "start": 287.9,
+          "end": 288.06
+        },
+        {
+          "text": "eat",
+          "start": 288.06,
+          "end": 288.42
+        },
+        {
+          "text": "the",
+          "start": 288.42,
+          "end": 288.7
+        },
+        {
+          "text": "little",
+          "start": 288.7,
+          "end": 289.02
+        },
+        {
+          "text": "baked",
+          "start": 289.02,
+          "end": 289.58
+        },
+        {
+          "text": "snacks",
+          "start": 289.58,
+          "end": 290.06
+        },
+        {
+          "text": "that",
+          "start": 290.06,
+          "end": 290.26
+        },
+        {
+          "text": "have",
+          "start": 290.26,
+          "end": 290.5
+        },
+        {
+          "text": "cheddar…",
+          "start": 290.5,
+          "end": 290.94
+        },
+        {
+          "text": "ironically,",
+          "start": 291.28,
+          "end": 292.08
+        },
+        {
+          "text": "it",
+          "start": 292.2,
+          "end": 292.36
+        },
+        {
+          "text": "is",
+          "start": 292.36,
+          "end": 292.56
+        },
+        {
+          "text": "something",
+          "start": 292.56,
+          "end": 292.96
+        },
+        {
+          "text": "baked",
+          "start": 292.96,
+          "end": 293.28
+        },
+        {
+          "text": "with",
+          "start": 293.28,
+          "end": 293.48
+        },
+        {
+          "text": "cheese",
+          "start": 293.48,
+          "end": 293.8
+        },
+        {
+          "text": "in",
+          "start": 293.8,
+          "end": 293.92
+        },
+        {
+          "text": "it,",
+          "start": 293.92,
+          "end": 294.04
+        },
+        {
+          "text": "which",
+          "start": 294.12,
+          "end": 294.28
+        },
+        {
+          "text": "is",
+          "start": 294.28,
+          "end": 294.44
+        },
+        {
+          "text": "similar",
+          "start": 294.44,
+          "end": 294.76
+        },
+        {
+          "text": "to",
+          "start": 294.76,
+          "end": 295.0
+        },
+        {
+          "text": "what",
+          "start": 295.0,
+          "end": 295.2
+        },
+        {
+          "text": "I",
+          "start": 295.2,
+          "end": 295.48
+        },
+        {
+          "text": "enjoy",
+          "start": 295.48,
+          "end": 295.76
+        },
+        {
+          "text": "it's",
+          "start": 295.84,
+          "end": 296.04
+        },
+        {
+          "text": "just",
+          "start": 296.04,
+          "end": 296.32
+        },
+        {
+          "text": "the",
+          "start": 296.32,
+          "end": 296.6
+        },
+        {
+          "text": "modern",
+          "start": 296.6,
+          "end": 296.96
+        },
+        {
+          "text": "twist",
+          "start": 296.96,
+          "end": 297.24
+        },
+        {
+          "text": "to",
+          "start": 297.24,
+          "end": 297.4
+        },
+        {
+          "text": "it.",
+          "start": 297.4,
+          "end": 297.6
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "speaker": "Neil",
+      "start": 297.76,
+      "end": 304.06,
+      "text": "Barbara wants her son to eat healthy, homemade food, although he prefers modern packaged snacks.",
+      "words": [
+        {
+          "text": "Barbara",
+          "start": 298.12,
+          "end": 298.4
+        },
+        {
+          "text": "wants",
+          "start": 298.4,
+          "end": 298.64
+        },
+        {
+          "text": "her",
+          "start": 298.64,
+          "end": 298.88
+        },
+        {
+          "text": "son",
+          "start": 298.88,
+          "end": 299.16
+        },
+        {
+          "text": "to",
+          "start": 299.16,
+          "end": 299.32
+        },
+        {
+          "text": "eat",
+          "start": 299.32,
+          "end": 299.72
+        },
+        {
+          "text": "healthy,",
+          "start": 299.72,
+          "end": 300.08
+        },
+        {
+          "text": "homemade",
+          "start": 300.28,
+          "end": 300.88
+        },
+        {
+          "text": "food,",
+          "start": 300.88,
+          "end": 301.24
+        },
+        {
+          "text": "although",
+          "start": 301.6,
+          "end": 301.8
+        },
+        {
+          "text": "he",
+          "start": 301.8,
+          "end": 302.04
+        },
+        {
+          "text": "prefers",
+          "start": 302.04,
+          "end": 302.64
+        },
+        {
+          "text": "modern",
+          "start": 302.64,
+          "end": 303.2
+        },
+        {
+          "text": "packaged",
+          "start": 303.2,
+          "end": 303.64
+        },
+        {
+          "text": "snacks.",
+          "start": 303.64,
+          "end": 304.16
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "speaker": "Neil",
+      "start": 304.5,
+      "end": 307.85,
+      "text": "Barbara complains she can't swim against the current.",
+      "words": [
+        {
+          "text": "Barbara",
+          "start": 304.76,
+          "end": 305.12
+        },
+        {
+          "text": "complains",
+          "start": 305.12,
+          "end": 305.64
+        },
+        {
+          "text": "she",
+          "start": 305.64,
+          "end": 305.84
+        },
+        {
+          "text": "can't",
+          "start": 305.84,
+          "end": 306.36
+        },
+        {
+          "text": "swim",
+          "start": 306.36,
+          "end": 306.92
+        },
+        {
+          "text": "against",
+          "start": 306.92,
+          "end": 307.28
+        },
+        {
+          "text": "the",
+          "start": 307.28,
+          "end": 307.52
+        },
+        {
+          "text": "current.",
+          "start": 307.52,
+          "end": 307.92
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "speaker": "Neil",
+      "start": 308.26,
+      "end": 314.53,
+      "text": "The idiom swim against the current means to act differently from other people, often because you do not mind being different.",
+      "words": [
+        {
+          "text": "The",
+          "start": 308.32,
+          "end": 308.52
+        },
+        {
+          "text": "idiom",
+          "start": 308.52,
+          "end": 308.92
+        },
+        {
+          "text": "swim",
+          "start": 308.92,
+          "end": 309.2
+        },
+        {
+          "text": "against",
+          "start": 309.2,
+          "end": 309.48
+        },
+        {
+          "text": "the",
+          "start": 309.48,
+          "end": 309.72
+        },
+        {
+          "text": "current",
+          "start": 309.72,
+          "end": 310.08
+        },
+        {
+          "text": "means",
+          "start": 310.08,
+          "end": 310.32
+        },
+        {
+          "text": "to",
+          "start": 310.32,
+          "end": 310.52
+        },
+        {
+          "text": "act",
+          "start": 310.52,
+          "end": 310.84
+        },
+        {
+          "text": "differently",
+          "start": 310.84,
+          "end": 311.2
+        },
+        {
+          "text": "from",
+          "start": 311.2,
+          "end": 311.44
+        },
+        {
+          "text": "other",
+          "start": 311.44,
+          "end": 311.68
+        },
+        {
+          "text": "people,",
+          "start": 311.68,
+          "end": 312.04
+        },
+        {
+          "text": "often",
+          "start": 312.28,
+          "end": 312.6
+        },
+        {
+          "text": "because",
+          "start": 312.6,
+          "end": 312.84
+        },
+        {
+          "text": "you",
+          "start": 312.84,
+          "end": 313.0
+        },
+        {
+          "text": "do",
+          "start": 313.0,
+          "end": 313.12
+        },
+        {
+          "text": "not",
+          "start": 313.12,
+          "end": 313.44
+        },
+        {
+          "text": "mind",
+          "start": 313.44,
+          "end": 313.84
+        },
+        {
+          "text": "being",
+          "start": 313.84,
+          "end": 314.2
+        },
+        {
+          "text": "different.",
+          "start": 314.2,
+          "end": 314.64
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "speaker": "Beth",
+      "start": 314.89,
+      "end": 317.8,
+      "text": "Well, Neil, all these snacks have made me hungry.",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 315.04,
+          "end": 315.36
+        },
+        {
+          "text": "Neil,",
+          "start": 315.52,
+          "end": 315.8
+        },
+        {
+          "text": "all",
+          "start": 315.88,
+          "end": 316.08
+        },
+        {
+          "text": "these",
+          "start": 316.08,
+          "end": 316.36
+        },
+        {
+          "text": "snacks",
+          "start": 316.36,
+          "end": 316.68
+        },
+        {
+          "text": "have",
+          "start": 316.68,
+          "end": 316.88
+        },
+        {
+          "text": "made",
+          "start": 316.88,
+          "end": 317.08
+        },
+        {
+          "text": "me",
+          "start": 317.08,
+          "end": 317.48
+        },
+        {
+          "text": "hungry.",
+          "start": 317.48,
+          "end": 317.88
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "speaker": "Beth",
+      "start": 318.15,
+      "end": 320.9,
+      "text": "Now isn't it time to reveal the answer to your question?",
+      "words": [
+        {
+          "text": "Now",
+          "start": 318.25,
+          "end": 318.57
+        },
+        {
+          "text": "isn't",
+          "start": 318.57,
+          "end": 318.77
+        },
+        {
+          "text": "it",
+          "start": 318.77,
+          "end": 318.93
+        },
+        {
+          "text": "time",
+          "start": 318.93,
+          "end": 319.13
+        },
+        {
+          "text": "to",
+          "start": 319.13,
+          "end": 319.37
+        },
+        {
+          "text": "reveal",
+          "start": 319.37,
+          "end": 319.61
+        },
+        {
+          "text": "the",
+          "start": 319.61,
+          "end": 319.93
+        },
+        {
+          "text": "answer",
+          "start": 319.93,
+          "end": 320.13
+        },
+        {
+          "text": "to",
+          "start": 320.13,
+          "end": 320.25
+        },
+        {
+          "text": "your",
+          "start": 320.25,
+          "end": 320.49
+        },
+        {
+          "text": "question?",
+          "start": 320.49,
+          "end": 320.97
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "speaker": "Neil",
+      "start": 321.29,
+      "end": 322.02,
+      "text": "Yes it is.",
+      "words": [
+        {
+          "text": "Yes",
+          "start": 321.45,
+          "end": 321.65
+        },
+        {
+          "text": "it",
+          "start": 321.65,
+          "end": 321.81
+        },
+        {
+          "text": "is.",
+          "start": 321.81,
+          "end": 321.97
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "speaker": "Neil",
+      "start": 322.02,
+      "end": 328.61,
+      "text": "I asked, \"According to a recent YouGov survey, which of the following snacks is the most popular amongst Brits?",
+      "words": [
+        {
+          "text": "I",
+          "start": 322.09,
+          "end": 322.41
+        },
+        {
+          "text": "asked,",
+          "start": 322.41,
+          "end": 322.61
+        },
+        {
+          "text": "\"According",
+          "start": 322.77,
+          "end": 323.21
+        },
+        {
+          "text": "to",
+          "start": 323.21,
+          "end": 323.41
+        },
+        {
+          "text": "a",
+          "start": 323.41,
+          "end": 323.65
+        },
+        {
+          "text": "recent",
+          "start": 323.65,
+          "end": 323.97
+        },
+        {
+          "text": "YouGov",
+          "start": 323.97,
+          "end": 324.65
+        },
+        {
+          "text": "survey,",
+          "start": 324.65,
+          "end": 324.97
+        },
+        {
+          "text": "which",
+          "start": 325.29,
+          "end": 325.53
+        },
+        {
+          "text": "of",
+          "start": 325.53,
+          "end": 325.65
+        },
+        {
+          "text": "the",
+          "start": 325.65,
+          "end": 325.85
+        },
+        {
+          "text": "following",
+          "start": 325.85,
+          "end": 326.29
+        },
+        {
+          "text": "snacks",
+          "start": 326.29,
+          "end": 326.69
+        },
+        {
+          "text": "is",
+          "start": 326.69,
+          "end": 326.85
+        },
+        {
+          "text": "the",
+          "start": 326.85,
+          "end": 326.97
+        },
+        {
+          "text": "most",
+          "start": 326.97,
+          "end": 327.37
+        },
+        {
+          "text": "popular",
+          "start": 327.37,
+          "end": 327.81
+        },
+        {
+          "text": "amongst",
+          "start": 327.81,
+          "end": 328.25
+        },
+        {
+          "text": "Brits?",
+          "start": 328.25,
+          "end": 328.61
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "speaker": "Neil",
+      "start": 328.7,
+      "end": 332.65,
+      "text": "Crisps, confectionery and chocolate, or savoury snacks and biscuits.\"?",
+      "words": [
+        {
+          "text": "Crisps,",
+          "start": 328.81,
+          "end": 329.29
+        },
+        {
+          "text": "confectionery",
+          "start": 329.69,
+          "end": 330.21
+        },
+        {
+          "text": "and",
+          "start": 330.21,
+          "end": 330.45
+        },
+        {
+          "text": "chocolate,",
+          "start": 330.45,
+          "end": 330.81
+        },
+        {
+          "text": "or",
+          "start": 330.97,
+          "end": 331.29
+        },
+        {
+          "text": "savoury",
+          "start": 331.29,
+          "end": 331.81
+        },
+        {
+          "text": "snacks",
+          "start": 331.81,
+          "end": 332.17
+        },
+        {
+          "text": "and",
+          "start": 332.17,
+          "end": 332.45
+        },
+        {
+          "text": "biscuits.\"?",
+          "start": 332.45,
+          "end": 332.65
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "speaker": "Neil",
+      "start": 332.73,
+      "end": 342.15,
+      "text": "And the answer was…... 。 b) confectionery and chocolate, which 45%% of Britons indulge in weekly according to that survey.",
+      "words": [
+        {
+          "text": "And",
+          "start": 332.73,
+          "end": 332.89
+        },
+        {
+          "text": "the",
+          "start": 332.89,
+          "end": 333.21
+        },
+        {
+          "text": "answer",
+          "start": 333.21,
+          "end": 333.57
+        },
+        {
+          "text": "was…...",
+          "start": 333.57,
+          "end": 334.25
+        },
+        {
+          "text": "。",
+          "start": 334.53,
+          "end": 334.56
+        },
+        {
+          "text": "b)",
+          "start": 335.26,
+          "end": 335.86
+        },
+        {
+          "text": "confectionery",
+          "start": 336.18,
+          "end": 336.78
+        },
+        {
+          "text": "and",
+          "start": 336.78,
+          "end": 337.14
+        },
+        {
+          "text": "chocolate,",
+          "start": 337.14,
+          "end": 337.5
+        },
+        {
+          "text": "which",
+          "start": 337.7,
+          "end": 338.42
+        },
+        {
+          "text": "45%%",
+          "start": 338.42,
+          "end": 339.02
+        },
+        {
+          "text": "of",
+          "start": 339.02,
+          "end": 339.18
+        },
+        {
+          "text": "Britons",
+          "start": 339.18,
+          "end": 339.74
+        },
+        {
+          "text": "indulge",
+          "start": 339.74,
+          "end": 340.14
+        },
+        {
+          "text": "in",
+          "start": 340.14,
+          "end": 340.46
+        },
+        {
+          "text": "weekly",
+          "start": 340.46,
+          "end": 341.1
+        },
+        {
+          "text": "according",
+          "start": 341.1,
+          "end": 341.46
+        },
+        {
+          "text": "to",
+          "start": 341.46,
+          "end": 341.58
+        },
+        {
+          "text": "that",
+          "start": 341.58,
+          "end": 341.9
+        },
+        {
+          "text": "survey.",
+          "start": 341.9,
+          "end": 342.26
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "speaker": "Neil",
+      "start": 342.58,
+      "end": 351.51,
+      "text": "Okay, Let's recap the vocabulary we've learned, starting with the phrase hits the spot, which describes something which is exactly what you want or need.",
+      "words": [
+        {
+          "text": "Okay,",
+          "start": 342.78,
+          "end": 342.98
+        },
+        {
+          "text": "Let's",
+          "start": 343.06,
+          "end": 343.38
+        },
+        {
+          "text": "recap",
+          "start": 343.38,
+          "end": 343.66
+        },
+        {
+          "text": "the",
+          "start": 343.66,
+          "end": 343.9
+        },
+        {
+          "text": "vocabulary",
+          "start": 343.9,
+          "end": 344.46
+        },
+        {
+          "text": "we've",
+          "start": 344.46,
+          "end": 344.7
+        },
+        {
+          "text": "learned,",
+          "start": 344.7,
+          "end": 344.98
+        },
+        {
+          "text": "starting",
+          "start": 345.46,
+          "end": 345.82
+        },
+        {
+          "text": "with",
+          "start": 345.82,
+          "end": 345.98
+        },
+        {
+          "text": "the",
+          "start": 345.98,
+          "end": 346.18
+        },
+        {
+          "text": "phrase",
+          "start": 346.18,
+          "end": 346.82
+        },
+        {
+          "text": "hits",
+          "start": 346.82,
+          "end": 347.14
+        },
+        {
+          "text": "the",
+          "start": 347.14,
+          "end": 347.3
+        },
+        {
+          "text": "spot,",
+          "start": 347.3,
+          "end": 347.7
+        },
+        {
+          "text": "which",
+          "start": 347.98,
+          "end": 348.3
+        },
+        {
+          "text": "describes",
+          "start": 348.3,
+          "end": 348.7
+        },
+        {
+          "text": "something",
+          "start": 348.7,
+          "end": 349.26
+        },
+        {
+          "text": "which",
+          "start": 349.26,
+          "end": 349.42
+        },
+        {
+          "text": "is",
+          "start": 349.42,
+          "end": 349.74
+        },
+        {
+          "text": "exactly",
+          "start": 349.74,
+          "end": 350.26
+        },
+        {
+          "text": "what",
+          "start": 350.26,
+          "end": 350.46
+        },
+        {
+          "text": "you",
+          "start": 350.46,
+          "end": 350.62
+        },
+        {
+          "text": "want",
+          "start": 350.62,
+          "end": 351.02
+        },
+        {
+          "text": "or",
+          "start": 351.02,
+          "end": 351.22
+        },
+        {
+          "text": "need.",
+          "start": 351.22,
+          "end": 351.62
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "speaker": "Beth",
+      "start": 351.9,
+      "end": 356.95,
+      "text": "If something is affordable, it's cheap enough that most people have enough money to buy it.",
+      "words": [
+        {
+          "text": "If",
+          "start": 351.98,
+          "end": 352.18
+        },
+        {
+          "text": "something",
+          "start": 352.18,
+          "end": 352.58
+        },
+        {
+          "text": "is",
+          "start": 352.58,
+          "end": 352.86
+        },
+        {
+          "text": "affordable,",
+          "start": 352.86,
+          "end": 353.54
+        },
+        {
+          "text": "it's",
+          "start": 353.78,
+          "end": 354.06
+        },
+        {
+          "text": "cheap",
+          "start": 354.06,
+          "end": 354.34
+        },
+        {
+          "text": "enough",
+          "start": 354.34,
+          "end": 354.7
+        },
+        {
+          "text": "that",
+          "start": 354.7,
+          "end": 354.98
+        },
+        {
+          "text": "most",
+          "start": 354.98,
+          "end": 355.3
+        },
+        {
+          "text": "people",
+          "start": 355.3,
+          "end": 355.62
+        },
+        {
+          "text": "have",
+          "start": 355.62,
+          "end": 355.82
+        },
+        {
+          "text": "enough",
+          "start": 355.82,
+          "end": 356.1
+        },
+        {
+          "text": "money",
+          "start": 356.1,
+          "end": 356.34
+        },
+        {
+          "text": "to",
+          "start": 356.34,
+          "end": 356.46
+        },
+        {
+          "text": "buy",
+          "start": 356.46,
+          "end": 356.66
+        },
+        {
+          "text": "it.",
+          "start": 356.66,
+          "end": 356.98
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "speaker": "Neil",
+      "start": 357.15,
+      "end": 361.75,
+      "text": "The phrase money is tight means you only have just enough money to live.",
+      "words": [
+        {
+          "text": "The",
+          "start": 357.26,
+          "end": 357.46
+        },
+        {
+          "text": "phrase",
+          "start": 357.46,
+          "end": 358.02
+        },
+        {
+          "text": "money",
+          "start": 358.02,
+          "end": 358.3
+        },
+        {
+          "text": "is",
+          "start": 358.3,
+          "end": 358.54
+        },
+        {
+          "text": "tight",
+          "start": 358.54,
+          "end": 359.02
+        },
+        {
+          "text": "means",
+          "start": 359.02,
+          "end": 359.34
+        },
+        {
+          "text": "you",
+          "start": 359.34,
+          "end": 359.66
+        },
+        {
+          "text": "only",
+          "start": 359.66,
+          "end": 359.98
+        },
+        {
+          "text": "have",
+          "start": 359.98,
+          "end": 360.34
+        },
+        {
+          "text": "just",
+          "start": 360.34,
+          "end": 360.7
+        },
+        {
+          "text": "enough",
+          "start": 360.7,
+          "end": 361.02
+        },
+        {
+          "text": "money",
+          "start": 361.02,
+          "end": 361.26
+        },
+        {
+          "text": "to",
+          "start": 361.26,
+          "end": 361.46
+        },
+        {
+          "text": "live.",
+          "start": 361.46,
+          "end": 361.86
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "speaker": "Beth",
+      "start": 361.87,
+      "end": 366.73,
+      "text": "The idiom on the go means doing things while you're busy traveling or moving around.",
+      "words": [
+        {
+          "text": "The",
+          "start": 362.17,
+          "end": 362.41
+        },
+        {
+          "text": "idiom",
+          "start": 362.41,
+          "end": 362.77
+        },
+        {
+          "text": "on",
+          "start": 362.77,
+          "end": 362.93
+        },
+        {
+          "text": "the",
+          "start": 362.93,
+          "end": 363.09
+        },
+        {
+          "text": "go",
+          "start": 363.09,
+          "end": 363.57
+        },
+        {
+          "text": "means",
+          "start": 363.57,
+          "end": 363.93
+        },
+        {
+          "text": "doing",
+          "start": 363.93,
+          "end": 364.25
+        },
+        {
+          "text": "things",
+          "start": 364.25,
+          "end": 364.53
+        },
+        {
+          "text": "while",
+          "start": 364.53,
+          "end": 364.73
+        },
+        {
+          "text": "you're",
+          "start": 364.73,
+          "end": 364.97
+        },
+        {
+          "text": "busy",
+          "start": 364.97,
+          "end": 365.37
+        },
+        {
+          "text": "traveling",
+          "start": 365.37,
+          "end": 365.73
+        },
+        {
+          "text": "or",
+          "start": 365.73,
+          "end": 365.97
+        },
+        {
+          "text": "moving",
+          "start": 365.97,
+          "end": 366.33
+        },
+        {
+          "text": "around.",
+          "start": 366.33,
+          "end": 366.73
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "speaker": "Neil",
+      "start": 366.98,
+      "end": 372.87,
+      "text": "Mental clarity is a state in which your mind is fully focused and active not dull or foggy.",
+      "words": [
+        {
+          "text": "Mental",
+          "start": 367.25,
+          "end": 367.61
+        },
+        {
+          "text": "clarity",
+          "start": 367.61,
+          "end": 368.05
+        },
+        {
+          "text": "is",
+          "start": 368.05,
+          "end": 368.17
+        },
+        {
+          "text": "a",
+          "start": 368.17,
+          "end": 368.41
+        },
+        {
+          "text": "state",
+          "start": 368.41,
+          "end": 368.73
+        },
+        {
+          "text": "in",
+          "start": 368.73,
+          "end": 368.85
+        },
+        {
+          "text": "which",
+          "start": 368.85,
+          "end": 369.05
+        },
+        {
+          "text": "your",
+          "start": 369.05,
+          "end": 369.29
+        },
+        {
+          "text": "mind",
+          "start": 369.29,
+          "end": 369.57
+        },
+        {
+          "text": "is",
+          "start": 369.57,
+          "end": 369.81
+        },
+        {
+          "text": "fully",
+          "start": 369.81,
+          "end": 370.33
+        },
+        {
+          "text": "focused",
+          "start": 370.33,
+          "end": 370.73
+        },
+        {
+          "text": "and",
+          "start": 370.73,
+          "end": 371.13
+        },
+        {
+          "text": "active",
+          "start": 371.13,
+          "end": 371.45
+        },
+        {
+          "text": "not",
+          "start": 371.69,
+          "end": 372.01
+        },
+        {
+          "text": "dull",
+          "start": 372.01,
+          "end": 372.33
+        },
+        {
+          "text": "or",
+          "start": 372.33,
+          "end": 372.53
+        },
+        {
+          "text": "foggy.",
+          "start": 372.53,
+          "end": 372.97
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "speaker": "Beth",
+      "start": 373.1,
+      "end": 380.65,
+      "text": "And finally, people who swim against the current or the tide do or say things differently from most other people.",
+      "words": [
+        {
+          "text": "And",
+          "start": 373.25,
+          "end": 373.61
+        },
+        {
+          "text": "finally,",
+          "start": 373.61,
+          "end": 374.09
+        },
+        {
+          "text": "people",
+          "start": 374.41,
+          "end": 374.81
+        },
+        {
+          "text": "who",
+          "start": 374.81,
+          "end": 375.13
+        },
+        {
+          "text": "swim",
+          "start": 375.13,
+          "end": 375.49
+        },
+        {
+          "text": "against",
+          "start": 375.49,
+          "end": 375.81
+        },
+        {
+          "text": "the",
+          "start": 375.81,
+          "end": 376.05
+        },
+        {
+          "text": "current",
+          "start": 376.05,
+          "end": 376.45
+        },
+        {
+          "text": "or",
+          "start": 376.45,
+          "end": 376.61
+        },
+        {
+          "text": "the",
+          "start": 376.61,
+          "end": 376.85
+        },
+        {
+          "text": "tide",
+          "start": 376.85,
+          "end": 377.57
+        },
+        {
+          "text": "do",
+          "start": 377.57,
+          "end": 377.93
+        },
+        {
+          "text": "or",
+          "start": 377.93,
+          "end": 378.21
+        },
+        {
+          "text": "say",
+          "start": 378.21,
+          "end": 378.49
+        },
+        {
+          "text": "things",
+          "start": 378.49,
+          "end": 378.89
+        },
+        {
+          "text": "differently",
+          "start": 378.89,
+          "end": 379.41
+        },
+        {
+          "text": "from",
+          "start": 379.41,
+          "end": 379.65
+        },
+        {
+          "text": "most",
+          "start": 379.65,
+          "end": 380.05
+        },
+        {
+          "text": "other",
+          "start": 380.05,
+          "end": 380.29
+        },
+        {
+          "text": "people.",
+          "start": 380.29,
+          "end": 380.73
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "speaker": "Beth",
+      "start": 381.15,
+      "end": 390.7,
+      "text": "Once again, our six minutes are up, but why not head over to our website BBC Learning English dot com to try the quiz and worksheets for this episode?",
+      "words": [
+        {
+          "text": "Once",
+          "start": 381.25,
+          "end": 381.53
+        },
+        {
+          "text": "again,",
+          "start": 381.53,
+          "end": 381.77
+        },
+        {
+          "text": "our",
+          "start": 381.93,
+          "end": 382.17
+        },
+        {
+          "text": "six",
+          "start": 382.17,
+          "end": 382.49
+        },
+        {
+          "text": "minutes",
+          "start": 382.49,
+          "end": 382.69
+        },
+        {
+          "text": "are",
+          "start": 382.69,
+          "end": 382.89
+        },
+        {
+          "text": "up,",
+          "start": 382.89,
+          "end": 383.13
+        },
+        {
+          "text": "but",
+          "start": 383.41,
+          "end": 383.69
+        },
+        {
+          "text": "why",
+          "start": 383.69,
+          "end": 383.85
+        },
+        {
+          "text": "not",
+          "start": 383.85,
+          "end": 384.09
+        },
+        {
+          "text": "head",
+          "start": 384.09,
+          "end": 384.33
+        },
+        {
+          "text": "over",
+          "start": 384.33,
+          "end": 384.49
+        },
+        {
+          "text": "to",
+          "start": 384.49,
+          "end": 384.77
+        },
+        {
+          "text": "our",
+          "start": 384.77,
+          "end": 385.09
+        },
+        {
+          "text": "website",
+          "start": 385.09,
+          "end": 385.81
+        },
+        {
+          "text": "BBC",
+          "start": 385.81,
+          "end": 386.33
+        },
+        {
+          "text": "Learning",
+          "start": 386.33,
+          "end": 386.69
+        },
+        {
+          "text": "English",
+          "start": 386.69,
+          "end": 387.09
+        },
+        {
+          "text": "dot",
+          "start": 387.09,
+          "end": 387.33
+        },
+        {
+          "text": "com",
+          "start": 387.33,
+          "end": 387.93
+        },
+        {
+          "text": "to",
+          "start": 387.93,
+          "end": 388.09
+        },
+        {
+          "text": "try",
+          "start": 388.09,
+          "end": 388.29
+        },
+        {
+          "text": "the",
+          "start": 388.29,
+          "end": 388.45
+        },
+        {
+          "text": "quiz",
+          "start": 388.45,
+          "end": 388.85
+        },
+        {
+          "text": "and",
+          "start": 388.85,
+          "end": 389.17
+        },
+        {
+          "text": "worksheets",
+          "start": 389.17,
+          "end": 389.73
+        },
+        {
+          "text": "for",
+          "start": 389.73,
+          "end": 389.89
+        },
+        {
+          "text": "this",
+          "start": 389.89,
+          "end": 390.17
+        },
+        {
+          "text": "episode?",
+          "start": 390.17,
+          "end": 390.73
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "speaker": "Beth",
+      "start": 390.88,
+      "end": 391.88,
+      "text": "See you again soon.",
+      "words": [
+        {
+          "text": "See",
+          "start": 390.97,
+          "end": 391.09
+        },
+        {
+          "text": "you",
+          "start": 391.09,
+          "end": 391.25
+        },
+        {
+          "text": "again",
+          "start": 391.25,
+          "end": 391.53
+        },
+        {
+          "text": "soon.",
+          "start": 391.53,
+          "end": 391.85
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "speaker": "Neil",
+      "start": 392.0,
+      "end": 392.74,
+      "text": "Goodbye.",
+      "words": [
+        {
+          "text": "Goodbye.",
+          "start": 392.25,
+          "end": 392.73
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "speaker": "Neil",
+      "start": 394.4,
+      "end": 396.42,
+      "text": "Six minutes English from",
+      "words": [
+        {
+          "text": "Six",
+          "start": 394.42,
+          "end": 394.86
+        },
+        {
+          "text": "minutes",
+          "start": 394.86,
+          "end": 395.26
+        },
+        {
+          "text": "English",
+          "start": 395.26,
+          "end": 396.02
+        },
+        {
+          "text": "from",
+          "start": 396.02,
+          "end": 396.42
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "speaker": "片头片尾",
+      "start": 396.42,
+      "end": 398.9,
+      "text": "BBC Learning English dot com.",
+      "words": [
+        {
+          "text": "BBC",
+          "start": 396.42,
+          "end": 397.06
+        },
+        {
+          "text": "Learning",
+          "start": 397.06,
+          "end": 397.5
+        },
+        {
+          "text": "English",
+          "start": 397.5,
+          "end": 398.02
+        },
+        {
+          "text": "dot",
+          "start": 398.02,
+          "end": 398.26
+        },
+        {
+          "text": "com.",
+          "start": 398.26,
+          "end": 398.9
+        }
+      ]
+    }
+  ],
+  "engine": "slicing/1.1.0"
+}
