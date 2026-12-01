@@ -773,11 +773,23 @@ def warmup_run(page, shots: Path | None) -> None:
 
     page.click("#warmTermBtn")
     page.wait_for_function("!warmAudio.paused", timeout=5000)
+    shot(page, shots, "10b-warmup-playing")
+    eq_ok = page.evaluate("""() => {
+      const btn = document.getElementById('warmTermBtn');
+      const eq = btn.querySelector('.eq');
+      const bars = [...eq.querySelectorAll('i')];
+      const br = btn.getBoundingClientRect();
+      return btn.classList.contains('playing') && bars.length === 3 && bars.every(b => {
+        const r = b.getBoundingClientRect();
+        return r.height > 0 && r.height <= 15 && r.top >= br.top && r.bottom <= br.bottom;
+      });
+    }""")
     page.wait_for_function("warmAudio.paused && document.getElementById('warmCard').classList.contains('spread')",
                            timeout=8000)
     page.wait_for_timeout(700)  # 等摊开动画走完再截图
-    check("A85 点「听读音」真的出声，听完卡片摊开（词去左、句在右），主操作交给「听这句话」（R3、R5）",
-          page.evaluate("document.getElementById('warmSentBtn').classList.contains('accent')")
+    check("A85 点「听读音」真的出声（波纹不越出按钮），听完卡片摊开（词去左、句在右），主操作交给「听这句话」（R3、R5）",
+          eq_ok
+          and page.evaluate("document.getElementById('warmSentBtn').classList.contains('accent')")
           and not page.evaluate("document.getElementById('warmTermBtn').classList.contains('accent')")
           and page.is_hidden("#warmOpen"))
     shot(page, shots, "11-warmup-sentence")
