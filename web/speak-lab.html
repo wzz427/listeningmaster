@@ -354,7 +354,7 @@ function buildConfigs(modelKey, instructions, voice) {
     modalities: ['text', 'audio'],
     instructions, voice, temperature: 0.7,
     input_audio_format: 'pcm16', output_audio_format: 'pcm24',
-    input_audio_transcription: { model: 'qwen3-asr-flash-realtime' },
+    input_audio_transcription: { model: 'qwen-audio-3.1-asr-flash-streaming' },
   };
   if (MODEL_INFO[modelKey].style === 'new') {
     return [

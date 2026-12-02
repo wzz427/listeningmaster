@@ -46,7 +46,7 @@
 | `pipeline/slicing/align.py` | 识别结果对齐讲稿、说话人、片头片尾、切句，写 `timeline.json`、`align_report.md`（有讲稿走这条） | SPEC-003 |
 | `pipeline/slicing/no_transcript.py` | 无讲稿路的对齐（SPEC-013）：拼词、巨词大模型加空格＋词频兜底、标点并半句、编号归并起名，同样写 `timeline.json`、`align_report.md`；大模型回答缓存 `llm_cache.json` | SPEC-013 |
 | `pipeline/slicing/refine_bounds.py` | 按音量精修句子起止，写 `bounds_report.md` | SPEC-004 |
-| `pipeline/slicing/ear.py` | 机器耳朵：一段声音交给百炼 `qwen3-asr-flash` 听出是哪些词，带限流重试 | SPEC-004 |
+| `pipeline/slicing/ear.py` | 机器耳朵：一段声音交给百炼 `qwen-audio-3.1-asr-flash` 听出是哪些词，直连 HTTP＋Base64 上传，带限流重试与静音处理 | SPEC-004 |
 | `pipeline/slicing/ear_bounds.py` | 机器耳朵查每句开头结尾、往外挪，最后照 `bounds_manual.json`、`speaker_manual.json` 改，写 `ear_report.md`；真听过的片段记进 `ear_cache.json` | SPEC-004 |
 | `pipeline/slicing/run.py` | 引擎一条命令：串六步（识别已有就跳过）、按材料夹里有没有讲稿挑 align／no_transcript、写 `quality_report.md`（无讲稿课不出对上率）；退出码 10 音频／20 识别／30 其他，serve.py 按码报人话 | SPEC-012、SPEC-013 |
 | `pipeline/slicing/version.py` | 引擎版本唯一出处，`timeline.json` 的 engine 字段从这读 | SPEC-012 |
@@ -172,7 +172,7 @@
 | 服务 | 谁调 | 什么时候 | 要不要翻墙 | 密钥 |
 |---|---|---|---|---|
 | 百炼 录音文件识别 `qwen-audio-3.0-asr-flash-filetrans` + 临时存储 | `pipeline/slicing/asr_probe.py` | 备课第 2 步 | 不要 | 百炼 |
-| 百炼 `qwen3-asr-flash`（机器耳朵） | `pipeline/slicing/ear.py`（`slicing/ear_bounds.py`、`tests/test_audio.py`、`tts.py check` 用） | 备课第 5 步、验声音 | 不要 | 百炼 |
+| 百炼 `qwen-audio-3.1-asr-flash`（机器耳朵） | `pipeline/slicing/ear.py`（`slicing/ear_bounds.py`、`tests/test_audio.py`、`tts.py check` 用） | 备课第 5 步、验声音 | 不要 | 百炼 |
 | 百炼 `cosyvoice-v3-flash`，声音 `loongemily_v3` | `tts.py`（经 `explain.py` 的现读） | 孩子点「听朗读」、词组或词典里没有的词 | 不要 | 百炼 |
 | DeepSeek `deepseek-flash`（不开思考模式） | `llm.py`（`teach.py`、`explain.py` 用） | 备课第 6 步；孩子点「展开」、备课漏了的词 | 不要 | DeepSeek |
 | 百炼兼容接口的 qwen 文字模型 | `llm.py`（只有 `compare_models.py` 用） | 比较模型时 | 不要 | 百炼 |

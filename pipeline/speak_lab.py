@@ -352,7 +352,7 @@ def _selftest_candidates(model_key: str, voice: str) -> list[dict]:
         "instructions": "This is a connectivity test. When you hear speech, reply with one short friendly English sentence.",
         "voice": voice,
         "input_audio_format": "pcm16", "output_audio_format": "pcm24",
-        "input_audio_transcription": {"model": "qwen3-asr-flash-realtime"},
+        "input_audio_transcription": {"model": "qwen-audio-3.1-asr-flash-streaming"},
     }
     if model_key == "omni38":
         return [

@@ -6,6 +6,16 @@
 
 ## 现在在哪（最新在上）
 
+### 2026-12-02 · 百炼老旧语音模型提前迁移（应对 2027-03-01 下线公告 118917）
+
+- 背景：阿里云百炼公告 118917 将于 2027-03-01 下线一批旧模型；全仓逐一核查后中招 2 处（机器耳朵 `qwen3-asr-flash`、口语实验页实时转写 `qwen3-asr-flash-realtime`），整集识别 `qwen-audio-3.0-asr-flash-filetrans`、朗读 `cosyvoice-v3-flash`、口语主模型与 DeepSeek 均未中招。owner 拍板「现在迁」。
+- 改动：
+  - `pipeline/slicing/ear.py`：迁到 `qwen-audio-3.1-asr-flash`。实测旧 SDK 入口不兼容 3.1 的响应结构，改为直连百炼 `multimodal-generation/generation` HTTP 接口＋Base64 Data URI，按后缀自动带 `format`（兼容 16k/48k WAV 与 MP3）、`language_hints=["en"]`，将纯静音报错 `ASR_RESPONSE_HAVE_NO_WORDS` 折回空串，保留限流指数退避重试与 401/403 快速失败。
+  - `pipeline/speak_lab.py`、`web/speak-lab.html`：实时转写模型显式迁到 `qwen-audio-3.1-asr-flash-streaming`（不填时全模态 3.8 会默认回退到即将下线的旧模型）。
+  - 同步 `docs/architecture.md`、`specs/SPEC-004-sentence-bounds.md`。已有 12 集老课与 `ear_cache.json`、引擎版本号（`slicing/1.1.1`）均不动。
+- 验证：切片离线考卷 `tests/test_slicing.py` 24/24 全过；文档 `tests/test_docs.py` 全过；`ear.hear()` 实测 16k WAV / 48k WAV / MP3 / 纯静音全通过；第一集 `260821` 临时目录不吃缓存实跑新耳朵 247 段（62 秒、零失败），98 句里 90 句边界与原金样一致（≤0.01 秒），其余 8 句多为句末多留 0.07–0.19 秒；`speak_lab.py --selftest` 测 `omni38`（0.61s）与 `audio31`（0.16s）双模型均转写＋接话通过。
+- 下一步从哪接：已提交开发版并推双备份。已上线的 12 集老课播放不受影响；线上服务器上的新上传备课代码可在后续合并到体验版验过、owner 说「上」时一并发版（也可随时按需单独发版）。
+
 ### 2026-12-02 · BBC 6 Minute English 嘉宾说话人修复与 5 角色配色上线
 
 - 根因：10 集 BBC 6 Minute English 里有 9 集的插播嘉宾录音被标成了主持人（如 `251009` 三位嘉宾全标 Neil、`250807` 三次出现的 `Dr Peter Olusoga` 全标 Claudia Hammond），原因是 `pipeline/slicing/transcript.py` 旧规则硬要求说话人出现 ≥3 次且仅限 1–2 个纯英文字母词。
