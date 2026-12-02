@@ -14,7 +14,7 @@
   - `pipeline/speak_lab.py`、`web/speak-lab.html`：实时转写模型显式迁到 `qwen-audio-3.1-asr-flash-streaming`（不填时全模态 3.8 会默认回退到即将下线的旧模型）。
   - 同步 `docs/architecture.md`、`specs/SPEC-004-sentence-bounds.md`。已有 12 集老课与 `ear_cache.json`、引擎版本号（`slicing/1.1.1`）均不动。
 - 验证：切片离线考卷 `tests/test_slicing.py` 24/24 全过；文档 `tests/test_docs.py` 全过；`ear.hear()` 实测 16k WAV / 48k WAV / MP3 / 纯静音全通过；第一集 `260821` 临时目录不吃缓存实跑新耳朵 247 段（62 秒、零失败），98 句里 90 句边界与原金样一致（≤0.01 秒），其余 8 句多为句末多留 0.07–0.19 秒；`speak_lab.py --selftest` 测 `omni38`（0.61s）与 `audio31`（0.16s）双模型均转写＋接话通过。
-- 下一步从哪接：已提交开发版并推双备份。已上线的 12 集老课播放不受影响；线上服务器上的新上传备课代码可在后续合并到体验版验过、owner 说「上」时一并发版（也可随时按需单独发版）。
+- 下一步从哪接：**体验版、正式版均已同步上线并验证全过**——播放器 103 项＋网站 29 项全过后，经 `stable_copy.py` 钉版并切换体验版至 `2bedef1`，线上重建镜像 `listening-app:2bedef1b`（旧镜像 `e308991a` 保留回滚），容器内 `ear.MODEL` 已确认切换为 `qwen-audio-3.1-asr-flash`，外部 HTTPS 与兄弟站全过，细账见部署手册 §7 当日行。本仓已彻底清零 2027-03-01 百炼下线风险。
 
 ### 2026-12-02 · BBC 6 Minute English 嘉宾说话人修复与 5 角色配色上线
 
