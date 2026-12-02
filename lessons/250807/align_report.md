@@ -1,10 +1,11 @@
 # 对齐报告 · 250807
 
-- 识别出的词：1016　讲稿的词：1097　两边对上的词：920（占讲稿 84%）
-- 识别出但讲稿里没有的词：96 个（片头片尾、口头语、识别错的）
-- 讲稿里有但没对上的词：177 个（讲稿不是逐字稿）
+- 识别出的词：1015　讲稿的词：1088　两边对上的词：921（占讲稿 85%）
+- 识别出但讲稿里没有的词：94 个（片头片尾、口头语、识别错的）
+- 讲稿里有但没对上的词：167 个（讲稿不是逐字稿）
 
 - 粘成一块的相邻词拆开：3 处，多对上 6 个词
+- 断成两半的词并回：1 处（识别丢了缩略词的撇号）
 - 说话人倒退按噪声修正的词：0 个，并回上一句的碎片：12 处
 
 - 识别给出 89 句，按说话人切开后 81 句，其中正文 76 句、片头片尾 5 句
@@ -20,7 +21,7 @@
 | 4 | 23.91 | 27.15 | Phil | Hello, this is six Minute English from BBC Learning English. |
 | 5 | 27.27 | 27.99 | Phil | I'm Phil. |
 | 6 | 28.15 | 29.11 | Georgie | And I'm Georgie. |
-| 7 | 29.55 | 34.23 | Georgie | Now, you probably know the word well being it's a general feeling of health and happiness. |
+| 7 | 29.55 | 34.23 | Georgie | Now, you probably know the word 'wellbeing' it's a general feeling of health and happiness. |
 | 8 | 34.51 | 37.07 | Georgie | But have you ever heard of flourishing? |
 | 9 | 37.43 | 43.43 | Georgie | It's an idea which Claudia Hammond has been investigating for BBC Radio four program All in the Mind. |
 | 10 | 44.11 | 47.39 | Claudia Hammond | I wonder if you all feel that you are flourishing in life. |
@@ -52,8 +53,8 @@
 | 36 | 150.43 | 154.03 | Georgie | Peter olusaga for BBC Radio 4's All in the Mind. |
 | 37 | 154.76 | 156.76 | Claudia Hammond | What were the most interesting nuggets there? |
 | 38 | 156.84 | 158.12 | Claudia Hammond | You've been diving into it. |
-| 39 | 158.56 | 168.48 | Claudia Hammond | Some of the sort of headlines were high-income countries, so Sweden, the USA, for example, scored higher on some of the more material aspects of flourishing, so things like finance. |
-| 40 | 168.84 | 177.24 | Claudia Hammond | Middle-income countries, so Mexico, for example, scored more highly on things like meaning of relationships and kindness and social cohesion. |
+| 39 | 158.56 | 168.48 | Dr Peter Olusoga | Some of the sort of headlines were high-income countries, so Sweden, the USA, for example, scored higher on some of the more material aspects of flourishing, so things like finance. |
+| 40 | 168.84 | 177.24 | Dr Peter Olusoga | Middle-income countries, so Mexico, for example, scored more highly on things like meaning of relationships and kindness and social cohesion. |
 | 41 | 177.71 | 181.19 | Phil | Claudia asks about the studies most interesting nuggets. |
 | 42 | 181.67 | 188.03 | Phil | A nugget means a small piece of something good like wisdom or precious like a nugget of gold. |
 | 43 | 188.03 | 195.43 | Georgie | While richer countries scored higher on material happiness middle income countries did better in terms of kindness and social connection. |
@@ -63,11 +64,11 @@
 | 47 | 217.11 | 223.39 | Phil | Let's find out as Claudia Hammond talks more with Peter Olosaga for BBC Radio 4's All in the Mind. |
 | 48 | 224.01 | 226.69 | Claudia Hammond | So what can any of us do to help ourselves to flourish? |
 | 49 | 226.77 | 227.57 | Claudia Hammond | That's the big question. |
-| 50 | 227.81 | 230.77 | Claudia Hammond | Well, there's a few things that we can do, and they are supported by research as well. |
-| 51 | 230.85 | 245.89 | Claudia Hammond | So things that are simple is just practicing gratitude, Being thankful for what we have as a way of increasing the amount of flourishing that we have in our lives, Showing kindness, which helps us to develop connection with other people, And just celebrating our own accomplishments. |
-| 52 | 245.97 | 248.21 | Claudia Hammond | I think we've spoken on the program before about savoring. |
+| 50 | 227.81 | 230.77 | Dr Peter Olusoga | Well, there's a few things that we can do, and they are supported by research as well. |
+| 51 | 230.85 | 245.89 | Dr Peter Olusoga | So things that are simple is just practicing gratitude, Being thankful for what we have as a way of increasing the amount of flourishing that we have in our lives, Showing kindness, which helps us to develop connection with other people, And just celebrating our own accomplishments. |
+| 52 | 245.97 | 248.21 | Dr Peter Olusoga | I think we've spoken on the program before about savoring. |
 | 53 | 248.47 | 250.43 | Claudia Hammond | Oh yeah, we have, yeah, savoring those good moments. |
-| 54 | 250.67 | 254.07 | Claudia Hammond | Exactly, Just taking the time to really appreciate some of those small wins. |
+| 54 | 250.67 | 254.07 | Dr Peter Olusoga | Exactly, Just taking the time to really appreciate some of those small wins. |
 | 55 | 254.71 | 261.03 | Georgie | Claudia asks the big question in other words, the thing everyone would like to know, how do people flourish? |
 | 56 | 261.43 | 268.55 | Phil | There are simple things anyone can do, starting with gratitude, feeling thankful and appreciative for what you have. |
 | 57 | 268.98 | 273.70 | Phil | Being kind and connecting with others are also indicators of flourishing. |

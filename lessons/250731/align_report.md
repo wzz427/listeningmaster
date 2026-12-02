@@ -1,10 +1,11 @@
 # 对齐报告 · 250731
 
-- 识别出的词：1041　讲稿的词：1066　两边对上的词：920（占讲稿 86%）
+- 识别出的词：1041　讲稿的词：1060　两边对上的词：920（占讲稿 87%）
 - 识别出但讲稿里没有的词：121 个（片头片尾、口头语、识别错的）
-- 讲稿里有但没对上的词：146 个（讲稿不是逐字稿）
+- 讲稿里有但没对上的词：140 个（讲稿不是逐字稿）
 - 识别粘词按讲稿重切：2 句（识别没给词间空格的巨词）
 - 粘成一块的相邻词拆开：2 处，多对上 4 个词
+
 - 说话人倒退按噪声修正的词：0 个，并回上一句的碎片：21 处
 
 - 识别给出 79 句，按说话人切开后 62 句，其中正文 58 句、片头片尾 4 句
@@ -23,7 +24,7 @@
 | 7 | 52.92 | 57.24 | Phil | This is created a situation which has been given the name the manosphere. |
 | 8 | 57.48 | 59.68 | Phil | What exactly is the manosphere? |
 | 9 | 59.96 | 65.68 | Phil | Here's Anita Rani presenter of BBC Radio 4's Woman's Hour with one definition. |
-| 10 | 66.20 | 77.84 | Phil | The manosphere consists of online communities and influencers that promote the idea that emotional control, material wealth, physical appearance, and dominance, especially over women, are markers of male worth. |
+| 10 | 66.20 | 77.84 | Anita Rani | The manosphere consists of online communities and influencers that promote the idea that emotional control, material wealth, physical appearance, and dominance, especially over women, are markers of male worth. |
 | 11 | 78.16 | 82.56 | Phil | The manosphere describes attitudes expressed online that men are superior. |
 | 12 | 82.80 | 99.32 | Phil | You won't find any website named www manosphere com, but in social media posts, TikTok videos, and other online content, ideas about how to be a man are finding a young male audience, sometimes with damaging results. |
 | 13 | 99.60 | 107.80 | Georgie | In this episode, we'll hear from Will adolphi, a young British man who followed the manosphere until, in his mid-20s, he suffered a breakdown. |
@@ -38,12 +39,12 @@
 | 22 | 153.64 | 163.04 | Phil | According to the social media influencers who promote these views, being a man means being strong, rich, and controlling others, especially women. |
 | 23 | 163.37 | 171.41 | Georgie | As a young boy, Will Adolphe was unlike other boys at school, and as he grew into a teenager, he started engaging with some of these ideas. |
 | 24 | 171.89 | 176.33 | Georgie | Here, he tells BBC Radio 4 programme Woman's Hour how it all started. |
-| 25 | 176.77 | 179.49 | Georgie | I didn't quite fit in the box you know, I was doing ballet. |
-| 26 | 179.57 | 180.65 | Georgie | I wanted to be an actor. |
-| 27 | 180.73 | 183.17 | Georgie | I wrote poetry, and I was an easy target. |
-| 28 | 183.25 | 188.85 | Georgie | By the time I got to 14 years old, if you look at pictures of me, you can see bravado you can see a mask. |
-| 29 | 188.97 | 189.37 | Georgie | I see it. |
-| 30 | 189.49 | 200.61 | Georgie | I unknowingly did my best to adhere to what we call the man box, which is a kind of rigid set of ideals and rules that I may feel pressure as a boy to follow in order to be a quote unquote real man. |
+| 25 | 176.77 | 179.49 | Will Adolphy | I didn't quite fit in the box you know, I was doing ballet. |
+| 26 | 179.57 | 180.65 | Will Adolphy | I wanted to be an actor. |
+| 27 | 180.73 | 183.17 | Will Adolphy | I wrote poetry, and I was an easy target. |
+| 28 | 183.25 | 188.85 | Will Adolphy | By the time I got to 14 years old, if you look at pictures of me, you can see bravado you can see a mask. |
+| 29 | 188.97 | 189.37 | Will Adolphy | I see it. |
+| 30 | 189.49 | 200.61 | Will Adolphy | I unknowingly did my best to adhere to what we call the man box, which is a kind of rigid set of ideals and rules that I may feel pressure as a boy to follow in order to be a quote unquote real man. |
 | 31 | 201.09 | 203.97 | Georgie | The teenage years can be difficult for someone who's different. |
 | 32 | 204.25 | 211.93 | Georgie | Will enjoyed poetry and ballet, and he says this made him an easy target, someone who's vulnerable and easily taken advantage of. |
 | 33 | 212.53 | 220.33 | Phil | Will responded with bravado, a show of bravery to impress other people, but which often hides someone's true feelings. |
@@ -51,7 +52,7 @@
 | 35 | 226.59 | 234.63 | Phil | The phrase quote unquote can be used to show your repeating someone else's words, especially if you don't agree with them. |
 | 36 | 234.91 | 247.27 | Georgie | But behind the bravado, Will struggle to get a girlfriend or hold down a job Offline his life seemed to reflect messages he saw in the videos he was watching online that his problems were caused by women. |
 | 37 | 247.75 | 251.67 | Georgie | Here's Will again, sharing more with BBC Radio Four's Women's Hour. |
-| 38 | 252.07 | 269.63 | Georgie | When I went online to search for answers, I had an influencer telling me "The world hates men,", which really felt true And it kind of distorted my worldview where it got painted over this whole brush… where I started to feel that was really true, that everyone hates men so it was an us versus them. |
+| 38 | 252.07 | 269.63 | Will Adolphy | When I went online to search for answers, I had an influencer telling me "The world hates men,", which really felt true And it kind of distorted my worldview where it got painted over this whole brush… where I started to feel that was really true, that everyone hates men so it was an us versus them. |
 | 39 | 270.15 | 275.09 | Phil | Will's view of the world became distorted twisted out of shape and unrealistic. |
 | 40 | 275.45 | 277.97 | Phil | He started seeing everyone as an enemy. |
 | 41 | 278.21 | 287.49 | Phil | Will says he painted everyone with the same brush, an idiom meaning to unfairly think everyone has the same bad qualities as a certain person. |

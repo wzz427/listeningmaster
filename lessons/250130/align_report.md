@@ -1,10 +1,11 @@
 # 对齐报告 · 250130
 
-- 识别出的词：1096　讲稿的词：1156　两边对上的词：964（占讲稿 83%）
+- 识别出的词：1096　讲稿的词：1145　两边对上的词：964（占讲稿 84%）
 - 识别出但讲稿里没有的词：132 个（片头片尾、口头语、识别错的）
-- 讲稿里有但没对上的词：192 个（讲稿不是逐字稿）
+- 讲稿里有但没对上的词：181 个（讲稿不是逐字稿）
 - 识别粘词按讲稿重切：12 句（识别没给词间空格的巨词）
 - 粘成一块的相邻词拆开：4 处，多对上 10 个词
+
 - 说话人倒退按噪声修正的词：0 个，并回上一句的碎片：14 处
 - 只有标点的空句扔掉：1 句
 - 识别给出 109 句，按说话人切开后 98 句，其中正文 96 句、片头片尾 2 句
@@ -38,16 +39,16 @@
 | 22 | 74.04 | 76.64 | Neil | It must be surely The Beatles. |
 | 23 | 77.20 | 80.44 | Pippa | Well, I’ll reveal the answer at the end of the program. |
 | 24 | 80.88 | 88.40 | Pippa | Now, getting a number one song is a dream for many musicians, But if you want to become a musician, where do you start? |
-| 25 | 88.92 | 90.72 | Pippa | I grew up in a really rich music scene in St. |
-| 26 | 90.84 | 91.36 | Pippa | Ives. |
-| 27 | 91.84 | 95.08 | Pippa | I was going to open mics from the age of about eleven. |
+| 25 | 88.92 | 90.72 | Bailey Tomkinson | I grew up in a really rich music scene in St. |
+| 26 | 90.84 | 91.36 | Bailey Tomkinson | Ives. |
+| 27 | 91.84 | 95.08 | Bailey Tomkinson | I was going to open mics from the age of about eleven. |
 | 28 | 95.87 | 96.87 | Neil | This is Bailey. |
 | 29 | 97.11 | 100.79 | Neil | She lives in St Ives in Cornwall on the south-west coast of England. |
 | 30 | 101.11 | 104.55 | Neil | She says she was going to open mic nights from a young age. |
 | 31 | 105.07 | 108.99 | Neil | Open mic nights are events where anyone can sing or play music. |
 | 32 | 109.35 | 115.03 | Pippa | Bailey talked about her life as a musician to BBC Learning English program My Song My Home. |
-| 33 | 115.35 | 136.36 | Pippa | I would go to these songwriter circles at the Kettle and Wink on like a Friday night after school where I'd be like the youngest person by like 50 years, But I'd sit in a circle of a bunch of old men and they'd play James Taylor and Carole King and The Eagles and lots of 70s music and I guess that's influenced me massively. |
-| 34 | 136.76 | 140.04 | Pippa | But I guess, you know, everyone kind of took me under the wing growing up. |
+| 33 | 115.35 | 136.36 | Bailey Tomkinson | I would go to these songwriter circles at the Kettle and Wink on like a Friday night after school where I'd be like the youngest person by like 50 years, But I'd sit in a circle of a bunch of old men and they'd play James Taylor and Carole King and The Eagles and lots of 70s music and I guess that's influenced me massively. |
+| 34 | 136.76 | 140.04 | Bailey Tomkinson | But I guess, you know, everyone kind of took me under the wing growing up. |
 | 35 | 140.59 | 144.19 | Neil | When she was younger, Bailey went to songwriter circles. |
 | 36 | 144.59 | 147.99 | Neil | These are meetings for people interested in writing their own music. |
 | 37 | 148.63 | 151.27 | Pippa | Bailey remembers sitting with a bunch of old men. |
@@ -55,16 +56,16 @@
 | 39 | 155.39 | 161.67 | Neil | The older men in the group would play music from the 1970s, and Bailey says they took her under their wing. |
 | 40 | 162.07 | 166.51 | Neil | If you take somebody under your wing, you decide to protect them or guide them. |
 | 41 | 167.21 | 169.57 | Pippa | Let’s meet another musician, Josh. |
-| 42 | 170.72 | 175.84 | Pippa | So I learnt my first proper song on guitar when I was about 13. |
-| 43 | 176.56 | 179.48 | Pippa | I literally started busking the moment I could kind of do that. |
+| 42 | 170.72 | 175.84 | Josh Robinson | So I learnt my first proper song on guitar when I was about 13. |
+| 43 | 176.56 | 179.48 | Josh Robinson | I literally started busking the moment I could kind of do that. |
 | 44 | 180.24 | 182.48 | Pippa | Josh lives in London and is a busker. |
 | 45 | 182.72 | 186.80 | Pippa | This means that he performs on the street or in public places to earn money. |
 | 46 | 187.08 | 191.52 | Neil | Busking is a common way for musicians to make money and perform to more people. |
 | 47 | 191.84 | 198.85 | Neil | And as Josh told BBC Learning English programme My Song, My Home it can help musicians to get new opportunities. |
-| 48 | 199.79 | 204.99 | Neil | It's been kind of like my main earner that's kept me going for the last 10 or so years. |
-| 49 | 205.47 | 209.07 | Neil | From that, it's then got me various different opportunities. |
-| 50 | 209.27 | 211.59 | Neil | It's got me all my gigs, got me all my connections. |
-| 51 | 212.11 | 213.55 | Neil | So I owe a lot to busking. |
+| 48 | 199.79 | 204.99 | Josh Robinson | It's been kind of like my main earner that's kept me going for the last 10 or so years. |
+| 49 | 205.47 | 209.07 | Josh Robinson | From that, it's then got me various different opportunities. |
+| 50 | 209.27 | 211.59 | Josh Robinson | It's got me all my gigs, got me all my connections. |
+| 51 | 212.11 | 213.55 | Josh Robinson | So I owe a lot to busking. |
 | 52 | 213.95 | 218.27 | Pippa | Busking is Josh’s main earner it’s his main source of money. |
 | 53 | 218.51 | 222.51 | Neil | He says that busking has got him all his gigs and connections. |
 | 54 | 222.87 | 224.63 | Neil | Gigs are musical concerts. |
@@ -75,11 +76,11 @@
 | 59 | 240.05 | 240.85 | Neil | Of course I would. |
 | 60 | 241.21 | 247.09 | Pippa | Well here’s a bit of his song That Side of the Wall which he performed for BBC Learning English program. |
 | 61 | 247.29 | 248.57 | Pippa | My Song My Home. |
-| 62 | 253.00 | 256.24 | Pippa | Can you leave it by the door. |
-| 63 | 256.88 | 261.37 | Pippa | So I know there's something Or someone. |
-| 64 | 261.91 | 268.39 | Pippa | And That side of the wall stopped the eve from coming. |
-| 65 | 268.93 | 272.29 | Pippa | Cause I always like the cold. |
-| 66 | 272.90 | 276.82 | Pippa | I need something belong in a song. |
+| 62 | 253.00 | 256.24 | Clip from song | Can you leave it by the door. |
+| 63 | 256.88 | 261.37 | Clip from song | So I know there's something Or someone. |
+| 64 | 261.91 | 268.39 | Clip from song | And That side of the wall stopped the eve from coming. |
+| 65 | 268.93 | 272.29 | Clip from song | Cause I always like the cold. |
+| 66 | 272.90 | 276.82 | Clip from song | I need something belong in a song. |
 | 67 | 280.55 | 281.91 | Neil | Wow, Josh is pretty good, isn't he? |
 | 68 | 281.99 | 283.19 | Neil | I’d love to hear more. |
 | 69 | 283.55 | 293.03 | Pippa | Well, you can find performances by the musicians in the series on our website, bbc learningenglish com, and we'll also put a link in the notes below this episode. |

@@ -43,7 +43,8 @@ let atSentenceEnd = false;
 let atSectionEnd = false; // 停在一段的末尾，卡片上换成「这段再听一遍 / 听下一段」
 let ctx = null;
 let gain = null;
-const speakerClass = {};  // 说话人 → 'a' / 'b'
+const SPK_SLOTS = ['a', 'b', 'c', 'd', 'e'];
+const speakerClass = {};  // 说话人 → 'a'..'e'
 let parts = [];           // 按时间顺序：片头、正文第 1 段 … 第 N 段、片尾（内部用：分段、跳段、画这一段）
 let partOf = [];          // 第 i 句属于 parts 的哪一项
 let shownPart = -1;       // 进度条现在画的是哪一项
@@ -60,7 +61,9 @@ async function boot() {
   loadNotes();
   body = lesson.sentences.filter((s) => s.speaker !== OUTSIDE);
   body.forEach((s) => {
-    if (!(s.speaker in speakerClass)) speakerClass[s.speaker] = Object.keys(speakerClass).length ? 'b' : 'a';
+    if (!(s.speaker in speakerClass)) {
+      speakerClass[s.speaker] = SPK_SLOTS[Object.keys(speakerClass).length % SPK_SLOTS.length];
+    }
   });
   buildParts();
   audio.addEventListener('loadedmetadata', () => {

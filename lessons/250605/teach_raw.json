@@ -1223,7 +1223,7 @@
       "zh": "那个东西（想不起名字时用）",
       "sentence": "I can't remember the name of that thingy you use to open bottles.",
       "sentenceZh": "我想不起来那个开瓶子的东西叫什么了。",
-      "termAudio": "tts/bailian_emily/thingy.mp3",
+      "termAudio": "tts/google_en-GB/thingy.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_thingy.mp3"
     },
     {
@@ -1241,7 +1241,7 @@
       "zh": "侮辱，冒犯",
       "sentence": "He didn't mean to insult you; he was just joking.",
       "sentenceZh": "他不是故意冒犯你，只是开个玩笑。",
-      "termAudio": "tts/bailian_emily/insult.mp3",
+      "termAudio": "tts/google_en-GB/insult.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_insult.mp3"
     },
     {
@@ -1250,7 +1250,7 @@
       "zh": "侮辱的，冒犯的",
       "sentence": "That was an insulting thing to say to your friend.",
       "sentenceZh": "对朋友说那种话很伤人。",
-      "termAudio": "tts/bailian_emily/insulting.mp3",
+      "termAudio": "tts/google_en-GB/insulting.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_insulting.mp3"
     },
     {

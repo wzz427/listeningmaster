@@ -1,8 +1,9 @@
 # 对齐报告 · 250605
 
-- 识别出的词：1064　讲稿的词：1141　两边对上的词：988（占讲稿 87%）
+- 识别出的词：1064　讲稿的词：1135　两边对上的词：988（占讲稿 87%）
 - 识别出但讲稿里没有的词：76 个（片头片尾、口头语、识别错的）
-- 讲稿里有但没对上的词：153 个（讲稿不是逐字稿）
+- 讲稿里有但没对上的词：147 个（讲稿不是逐字稿）
+
 
 
 - 说话人倒退按噪声修正的词：0 个，并回上一句的碎片：14 处
@@ -29,9 +30,9 @@
 | 13 | 37.96 | 38.40 | Neil | There you go. |
 | 14 | 38.48 | 39.20 | Neil | That's much better. |
 | 15 | 39.48 | 49.24 | Beth | Now listen, as BBC Radio 4 presenter Michael Rosen, who is a well-known poet and children's author in Britain, describes what happened to him one day. |
-| 16 | 50.04 | 56.96 | Beth | Recently, this is how it went a boy was walking past me in the street, stopped and said, "Hey, your thingy in it. |
-| 17 | 57.83 | 62.67 | Beth | Now that one seems to break all the rules, And because it broke the rules, it gave me a problem. |
-| 18 | 63.11 | 64.27 | Beth | How do I answer it? |
+| 16 | 50.04 | 56.96 | Michael Rosen | Recently, this is how it went a boy was walking past me in the street, stopped and said, "Hey, your thingy in it. |
+| 17 | 57.83 | 62.67 | Michael Rosen | Now that one seems to break all the rules, And because it broke the rules, it gave me a problem. |
+| 18 | 63.11 | 64.27 | Michael Rosen | How do I answer it? |
 | 19 | 64.79 | 69.11 | Beth | A boy saw Michael Rosen and said, "Hey, your thingy in it. |
 | 20 | 69.29 | 75.07 | Beth | " He used the word thingy" because although he recognized Michael, he couldn't remember his name. |
 | 21 | 75.43 | 80.51 | Beth | He also said "in it," which is short for "isn't it," to emphasize what he'd said. |
@@ -51,14 +52,14 @@
 | 35 | 136.86 | 138.78 | Beth | Was that impolite or not? |
 | 36 | 139.10 | 143.86 | Beth | Professor Louise mullaney, who studies the language of politeness, has an answer. |
 | 37 | 144.10 | 154.30 | Beth | She thinks that politeness is as much to do with the person being spoken to as the person speaking, as she explained to BBC Radio 4 programme Word of Mouth. |
-| 38 | 154.66 | 157.58 | Beth | I think the crucial thing there is in how you've perceived it. |
-| 39 | 157.86 | 162.02 | Beth | So obviously he's not giving us the conventional, "Oh, good afternoon, Mr. |
-| 40 | 162.14 | 163.58 | Beth | Rosen,", or a more formal approach. |
-| 41 | 163.66 | 168.08 | Beth | It's very, very informal… and he can't remember your name, and he's saying in it. |
-| 42 | 168.16 | 172.04 | Beth | Now, that has been interpreted by you as non-threatening to you. |
-| 43 | 172.36 | 177.32 | Beth | You don't see him as insulting you, and you're actually quite kindly disposed to that person. |
-| 44 | 177.44 | 180.20 | Beth | So you haven't interpreted it as offensive or aggressive. |
-| 45 | 180.52 | 183.00 | Beth | You said, I think you described it as being quite civil, actually. |
+| 38 | 154.66 | 157.58 | Louise Mullany | I think the crucial thing there is in how you've perceived it. |
+| 39 | 157.86 | 162.02 | Louise Mullany | So obviously he's not giving us the conventional, "Oh, good afternoon, Mr. |
+| 40 | 162.14 | 163.58 | Louise Mullany | Rosen,", or a more formal approach. |
+| 41 | 163.66 | 168.08 | Louise Mullany | It's very, very informal… and he can't remember your name, and he's saying in it. |
+| 42 | 168.16 | 172.04 | Louise Mullany | Now, that has been interpreted by you as non-threatening to you. |
+| 43 | 172.36 | 177.32 | Louise Mullany | You don't see him as insulting you, and you're actually quite kindly disposed to that person. |
+| 44 | 177.44 | 180.20 | Louise Mullany | So you haven't interpreted it as offensive or aggressive. |
+| 45 | 180.52 | 183.00 | Louise Mullany | You said, I think you described it as being quite civil, actually. |
 | 46 | 183.36 | 186.20 | Neil | Michael Rosen didn't feel that the boy was insulting him. |
 | 47 | 186.52 | 189.52 | Neil | To insult someone means to be rude or offensive to them. |
 | 48 | 189.86 | 196.50 | Beth | Although his speech was very informal, Michael thought the boy was actually pleased to see him, not rude at all. |
@@ -70,13 +71,13 @@
 | 54 | 216.72 | 223.36 | Beth | Louise thinks that by teaching our kids politeness, they enjoy the benefits of being accepted in society. |
 | 55 | 223.72 | 233.60 | Beth | So imagine how embarrassed she felt when her two-year-old daughter repeatedly ignored the cook at her nursery school and refused to say hello. |
 | 56 | 234.00 | 239.00 | Beth | Here's Louise milani telling the story to BBC Radio 4's Word of Mouth. |
-| 57 | 239.36 | 241.04 | Beth | The cook looks so disappointed. |
-| 58 | 241.46 | 250.74 | Beth | And as I mentioned in the book, it felt to me like there were lots of other children skipping and jumping past, going, "Hello!", being really friendly children and my daughter was just there. |
-| 59 | 250.82 | 254.14 | Beth | And we started to make excuses for her, like, "Oh, she's tired. |
-| 60 | 254.42 | 255.38 | Beth | Oh, she's teething. |
-| 61 | 255.46 | 258.62 | Beth | She's this and she's that," because the embarrassment was so strong. |
-| 62 | 258.70 | 261.50 | Beth | And I felt awful walking back past the kitchen on my way out. |
-| 63 | 261.54 | 265.50 | Beth | I was almost trying to hide my face, going, "I'm the one with the really rude child.". |
+| 57 | 239.36 | 241.04 | Louise Mullany | The cook looks so disappointed. |
+| 58 | 241.46 | 250.74 | Louise Mullany | And as I mentioned in the book, it felt to me like there were lots of other children skipping and jumping past, going, "Hello!", being really friendly children and my daughter was just there. |
+| 59 | 250.82 | 254.14 | Louise Mullany | And we started to make excuses for her, like, "Oh, she's tired. |
+| 60 | 254.42 | 255.38 | Louise Mullany | Oh, she's teething. |
+| 61 | 255.46 | 258.62 | Louise Mullany | She's this and she's that," because the embarrassment was so strong. |
+| 62 | 258.70 | 261.50 | Louise Mullany | And I felt awful walking back past the kitchen on my way out. |
+| 63 | 261.54 | 265.50 | Louise Mullany | I was almost trying to hide my face, going, "I'm the one with the really rude child.". |
 | 64 | 265.66 | 270.34 | Neil | When her daughter didn't say hello to an adult, Louise made excuses for her. |
 | 65 | 270.79 | 275.07 | Neil | If you make excuses for someone, you try to explain the reasons for their behavior. |
 | 66 | 275.47 | 280.95 | Neil | For example, Louise said her daughter was tired, she was growing new teeth, she was this and that. |

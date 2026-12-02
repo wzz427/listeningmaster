@@ -785,7 +785,7 @@
       "speaker": "Beth",
       "start": 51.92,
       "end": 56.85,
-      "text": "Well, nowadays, grown ups playing with toys is more common than you might think.",
+      "text": "Well, nowadays, grown-ups playing with toys is more common than you might think.",
       "words": [
         {
           "text": "Well,",
@@ -798,13 +798,8 @@
           "end": 53.04
         },
         {
-          "text": "grown",
+          "text": "grown-ups",
           "start": 53.36,
-          "end": 53.56
-        },
-        {
-          "text": "ups",
-          "start": 53.56,
           "end": 53.88
         },
         {
@@ -2410,7 +2405,7 @@
     },
     {
       "id": 29,
-      "speaker": "Phil",
+      "speaker": "Lise Lee",
       "start": 169.83,
       "end": 184.65,
       "text": "Once I kind of had a stable job with disposable income, I kind of rediscovered my love for soft toys and I started buying them again because I've always loved collecting things because, you know, they bring me happiness, they bring me joy.",
@@ -2634,7 +2629,7 @@
     },
     {
       "id": 30,
-      "speaker": "Phil",
+      "speaker": "Lise Lee",
       "start": 184.65,
       "end": 196.02,
       "text": "And I think also a big pillar of my channel and my content is reconnecting with my childhood and healing that inner child and I think the toys also play a part in that.",
@@ -3496,7 +3491,7 @@
     },
     {
       "id": 38,
-      "speaker": "Beth",
+      "speaker": "Jay Glatfelter",
       "start": 244.72,
       "end": 250.66,
       "text": "And then what happened was a whole bunch of new collectors kind of jumped into toy collecting.",
@@ -3590,7 +3585,7 @@
     },
     {
       "id": 39,
-      "speaker": "Beth",
+      "speaker": "Jay Glatfelter",
       "start": 250.66,
       "end": 266.67,
       "text": "And for those of us that were into it before, we saw the prices, the secondary market prices, like explode once the pandemic happened because you had people that had time on their hands maybe they had extra money because they're not spending it by going out and now they're putting it into collecting toys.",
@@ -5727,5 +5722,5 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.0"
+  "engine": "slicing/1.1.1"
 }

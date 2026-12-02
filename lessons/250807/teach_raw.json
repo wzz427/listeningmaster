@@ -7,7 +7,7 @@
     "4": "大家好，这里是 BBC 学英语的《六分钟英语》。",
     "5": "我是 Phil。",
     "6": "我是 Georgie。",
-    "7": "你可能知道 well being 这个词，它是指一种整体的健康和快乐的感觉。",
+    "7": "你应该知道 wellbeing 这个词吧，它就是一种整体的健康和快乐的感觉。",
     "8": "但你听说过 flourishing 吗？",
     "9": "这是 Claudia Hammond 为 BBC 广播四台节目《All in the Mind》一直在研究的一个概念。",
     "10": "我想知道你们是否都觉得自己在生活中 flourishing。",
@@ -1210,6 +1210,9 @@
     },
     "your": {
       "hard": false
+    },
+    "'wellbeing'": {
+      "hard": false
     }
   },
   "sections": [
@@ -1246,7 +1249,7 @@
       "zh": "过得红火、全面兴旺（不只是开心，生活各方面都好）",
       "sentence": "My grandma is flourishing — she exercises every day and has many friends.",
       "sentenceZh": "我奶奶过得可红火了——她每天锻炼，朋友也多。",
-      "termAudio": "tts/bailian_emily/flourishing.mp3",
+      "termAudio": "tts/google_en-GB/flourishing.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_flourishing.mp3"
     },
     {
@@ -1255,7 +1258,7 @@
       "zh": "流行词、热词（大家老挂在嘴边的词）",
       "sentence": "“Green” is a buzzword at my school now.",
       "sentenceZh": "“环保”现在是我们学校的热词。",
-      "termAudio": "tts/bailian_emily/buzzword.mp3",
+      "termAudio": "tts/google_en-GB/buzzword.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_buzzword.mp3"
     },
     {
@@ -1264,7 +1267,7 @@
       "zh": "（有用的）小碎片、小金块儿（比如 nugget of wisdom 一句金句）",
       "sentence": "My teacher gave me a nugget of advice: read a little every day.",
       "sentenceZh": "老师给了我一句金玉良言：每天读一点。",
-      "termAudio": "tts/bailian_emily/nugget.mp3",
+      "termAudio": "tts/google_en-GB/nugget.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_nugget.mp3"
     },
     {
@@ -1273,7 +1276,7 @@
       "zh": "感激、感恩（心里觉得谢谢）",
       "sentence": "I wrote a card to show my gratitude to my coach.",
       "sentenceZh": "我写了张卡片，向教练表达感谢。",
-      "termAudio": "tts/bailian_emily/gratitude.mp3",
+      "termAudio": "tts/google_en-GB/gratitude.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_gratitude.mp3"
     },
     {
@@ -1282,7 +1285,7 @@
       "zh": "慢慢享受、细细品味（不着急，好好感受）",
       "sentence": "On Sunday I savour a slow breakfast with my family.",
       "sentenceZh": "周日我会慢慢享受和家人的早餐。",
-      "termAudio": "tts/bailian_emily/savour.mp3",
+      "termAudio": "tts/google_en-GB/savour.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_savour.mp3"
     },
     {

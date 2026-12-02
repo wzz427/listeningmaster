@@ -1363,7 +1363,7 @@
       "zh": "网红（在网上有很多粉丝、能影响别人的人）",
       "sentence": "She wants to be an influencer and make videos about clothes.",
       "sentenceZh": "她想当网红，拍关于衣服的视频。",
-      "termAudio": "tts/bailian_emily/influencer.mp3",
+      "termAudio": "tts/google_en-GB/influencer.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_influencer.mp3"
     },
     {
@@ -1372,7 +1372,7 @@
       "zh": "装出来的勇敢（其实心里可能很怕）",
       "sentence": "He talked with a lot of bravado, but I think he was scared.",
       "sentenceZh": "他说话很逞强，但我觉得他其实害怕。",
-      "termAudio": "tts/bailian_emily/bravado.mp3",
+      "termAudio": "tts/google_en-GB/bravado.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_bravado.mp3"
     },
     {
@@ -1390,7 +1390,7 @@
       "zh": "扭曲的（被弄歪了，不真实了）",
       "sentence": "The photo looked distorted because the mirror was old.",
       "sentenceZh": "照片看起来怪怪的，因为镜子太旧了。",
-      "termAudio": "tts/bailian_emily/distorted.mp3",
+      "termAudio": "tts/google_en-GB/distorted.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_distorted.mp3"
     },
     {

@@ -37,6 +37,7 @@ sys.path.insert(0, str(ROOT / "pipeline" / "slicing"))
 import ear_bounds  # noqa: E402
 import no_transcript  # noqa: E402
 import run as engine  # noqa: E402  —— 名字太通用，用 engine 称呼
+import transcript  # noqa: E402
 import version  # noqa: E402
 
 
@@ -159,6 +160,43 @@ def main() -> None:
         check("A95 关掉并句后重放 ≠ free 金样（考卷能查出退步）", free_replay("250123") != free_gold("250123"))
     finally:
         no_transcript.merge_halves = saved_fn
+
+    print("\n【A96 讲稿插播嘉宾说话人识别】（BBC PDF 单次/多词带头衔/歌曲片段 + .txt 冒号单次嘉宾）")
+    s_250123 = {s["speaker"] for s in replays["250123"][0]["sentences"]}
+    check("A96a 250123 认出单次出现与三词嘉宾（Adam Chandler / Andie Sophia Fontaine）",
+          {"Adam Chandler", "Andie Sophia Fontaine"}.issubset(s_250123), str(sorted(s_250123)))
+    tl_250918 = replays["250918"][0]["sentences"]
+    s_250918 = {s["speaker"] for s in tl_250918}
+    abby_sent = next((s for s in tl_250918 if "Abby," in s["text"] and "humanoid" in s["text"]), None)
+    check("A96b 250918 认出两次嘉宾 Grace Brown 且句首 Abby 不裂给 Neil",
+          "Grace Brown" in s_250918 and abby_sent is not None and abby_sent["speaker"] == "Grace Brown",
+          abby_sent["speaker"] if abby_sent else "未找到 Abby 句")
+    pdf_250807 = next((ROOT / "materials" / "250807").glob("*transcript.pdf"))
+    sp_250807 = {t.speaker for t in transcript.read_turns(pdf_250807)}
+    check("A96c 250807 PDF 认出三词带头衔嘉宾 Dr Peter Olusoga",
+          "Dr Peter Olusoga" in sp_250807, str(sorted(sp_250807)))
+    pdf_250130 = next((ROOT / "materials" / "250130").glob("*transcript.pdf"))
+    sp_250130 = {t.speaker for t in transcript.read_turns(pdf_250130)}
+    check("A96d 250130 PDF 认出嘉宾与歌曲片段 Clip from song",
+          {"Bailey Tomkinson", "Josh Robinson", "Clip from song"}.issubset(sp_250130), str(sorted(sp_250130)))
+    tmp_txt = Path(tempfile.mkdtemp()) / "transcript.txt"
+    try:
+        tmp_txt.write_text(
+            "Neil: Hello and welcome.\n"
+            "Beth: Today we hear from two guests.\n"
+            "Dr Peter Olusoga: Appreciation helps.\n"
+            "Adam Chandler: Fast food grew quickly.\n"
+            "Neil: Interesting.\n"
+            "Beth: Indeed.\n"
+            "Neil: Goodbye.\n"
+            "Beth: Bye.\n",
+            encoding="utf-8",
+        )
+        sp_txt = {t.speaker for t in transcript.read_turns(tmp_txt)}
+        check("A96e 纯文本 .txt 冒号格式认出单次嘉宾与带头衔姓名",
+              {"Neil", "Beth", "Dr Peter Olusoga", "Adam Chandler"} == sp_txt, str(sorted(sp_txt)))
+    finally:
+        shutil.rmtree(tmp_txt.parent, ignore_errors=True)
 
     print(f"\n通过 {len(passes)} 项，未通过 {len(failures)} 项")
     sys.exit(1 if failures else 0)

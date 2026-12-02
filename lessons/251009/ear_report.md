@@ -32,7 +32,7 @@
 | 39 | 开头 | 199.67 | 199.28 | We have seen a quick erosion in the trust of the population on the democratic institutions such as the National Parliament, such as the government in office. |
 | 42 | 开头 | 222.85 | 222.57 | Bernardo thinks Portugal has seen an erosion of trust, a term for the gradual weakening of people's confidence in political and economic institutions and the government in office. |
 | 45 | 开头 | 248.16 | 248.02 | Reporter Alison Roberts visited schools around the Portuguese capital Lisbon and was impressed by what she saw, as she explains here to Myra Anubi, presenter of BBC World Services People Fixing the World. |
-| 46 | 开头 | 261.04 | 260.77 | Another benefit is my polis has designed the program so it can be included as part of the national curriculum rather than as an add on. |
+| 46 | 开头 | 261.04 | 260.77 | Another benefit is MyPolis has designed the program so it can be included as part of the national curriculum rather than as an add-on. |
 | 48 | 开头 | 277.88 | 277.63 | 。 giving them answers because politicians, as we know, can be hard to pin down. |
 | 49 | 开头 | 282.88 | 282.71 | The MyPolis programme is designed as part of the whole school curriculum and not just an add-on, meaning something extra that is added later instead of being planned in from the start. |
 | 50 | 开头 | 293.97 | 293.94 | Myra was impressed that local politicians take the school children seriously. |
@@ -55,7 +55,7 @@
 | 句 | 哪头 | 这句 | 机器听到 |
 |---|---|---|---|
 | 34 | 结尾 | Well, I'll reveal the correct answer later in the program. | i'll reveal the correct answer later in the programme |
-| 44 | 开头 | mirrors the political activities that children will need as adult citizens things like voting and holding politicians accountable. | the political activities that children will need as adult citizens things like voting and holding politicians accountable |
+| 44 | 开头 | MyPolis mirrors the political activities that children will need as adult citizens things like voting and holding politicians accountable. | my polis mirrors the political activities that children will need as adult citizens things like voting and holding politicians accountable |
 | 67 | 结尾 | Once again, our six minutes are up, but remember, you'll find a quiz and worksheet for this episode over on our website, bbc learning | once again our six minutes are up but remember you'll find a quiz and worksheet for this episode over on our website bbc learning english |
 
 ## 照人耳确认的改（bounds_manual.json）

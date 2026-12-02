@@ -259,6 +259,35 @@ def smooth_turns(words: list[Word]) -> int:
     return fixed
 
 
+# 句首口头语（例如 Okay,）有时在换人处被识别和下句连成一句；排除它们，避免动到已有金样（如 260821）的句号
+_LEAD_FILLERS = {"ok", "okay", "yeah", "yes", "well", "so", "oh", "um", "uh", "right", "now"}
+
+
+def _attach_leading_unmatched(sentences_tokens: list[list[Word]], turns: list[Turn]) -> None:
+    """换人后新一句的开头词没对上讲稿（例：250918 第 25 句 Grace Brown 的 Abi 被识别拼成 Abby），
+    如果前有明显停顿（≥0.4 秒）、该词以逗号收尾且后接小写词属于本句新说话人，归给本句说话人，
+    不让 fill_gaps 把它顺给上一位主持人拆成孤零零的一词句。"""
+    prev_last: Word | None = None
+    for s in sentences_tokens:
+        if not s:
+            continue
+        first_idx = next((i for i, w in enumerate(s) if w.turn is not None), None)
+        if (
+            prev_last is not None
+            and prev_last.turn is not None
+            and first_idx is not None
+            and first_idx > 0
+            and turns[s[first_idx].turn].speaker != turns[prev_last.turn].speaker
+            and (s[0].start - prev_last.end) >= 0.4
+            and s[first_idx - 1].text.rstrip().endswith(",")
+            and s[first_idx].text.lstrip()[:1].islower()
+            and not all(normalize(w.text) in _LEAD_FILLERS for w in s[:first_idx])
+        ):
+            for w in s[:first_idx]:
+                w.turn = s[first_idx].turn
+        prev_last = s[-1]
+
+
 def fill_gaps(words: list[Word]) -> None:
     """中间没匹配上的词跟前一个词走；开头结尾整段没匹配上的留空，那是片头片尾。"""
     later = [False] * len(words)
@@ -388,6 +417,7 @@ def build(lesson: str, root: Path = ROOT) -> dict:
     matched += pair_gained + split_fixed
     all_words = [w for s in sentences_tokens for w in s]   # 拆粘词改了句内的词列表，重新摊平
     smoothed = smooth_turns(all_words)
+    _attach_leading_unmatched(sentences_tokens, turns)
     fill_gaps(all_words)
     for w in all_words:
         w.text = correct_spelling(w)

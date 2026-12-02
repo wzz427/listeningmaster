@@ -1115,7 +1115,7 @@
     },
     {
       "id": 19,
-      "speaker": "Neil",
+      "speaker": "Myra Anubi",
       "start": 86.46,
       "end": 88.55,
       "text": "What do you think makes a good citizen?",
@@ -1164,7 +1164,7 @@
     },
     {
       "id": 20,
-      "speaker": "Neil",
+      "speaker": "Myra Anubi",
       "start": 88.66,
       "end": 92.27,
       "text": "Is it someone who follows the laws of the land and pays their taxes?",
@@ -1243,7 +1243,7 @@
     },
     {
       "id": 21,
-      "speaker": "Neil",
+      "speaker": "Myra Anubi",
       "start": 92.63,
       "end": 99.28,
       "text": "Well, some people might say it should go beyond that and a good citizen is one who tries to improve the place where they live.",
@@ -2830,7 +2830,7 @@
     },
     {
       "id": 39,
-      "speaker": "Neil",
+      "speaker": "Bernardo Goncalves",
       "start": 199.28,
       "end": 210.5,
       "text": "We have seen a quick erosion in the trust of the population on the democratic institutions such as the National Parliament, such as the government in office.",
@@ -2974,7 +2974,7 @@
     },
     {
       "id": 40,
-      "speaker": "Neil",
+      "speaker": "Bernardo Goncalves",
       "start": 210.89,
       "end": 219.77,
       "text": "We need to find new ways to connect children and young citizens to democratic institutions otherwise, the gap will get bigger and bigger.",
@@ -3098,7 +3098,7 @@
     },
     {
       "id": 41,
-      "speaker": "Neil",
+      "speaker": "Bernardo Goncalves",
       "start": 220.16,
       "end": 222.13,
       "text": "This is very dangerous for democracy.",
@@ -3288,8 +3288,8 @@
       "id": 43,
       "speaker": "Georgie",
       "start": 234.54,
-      "end": 240.0,
-      "text": "A government in office means the government in power at the present time my polis",
+      "end": 238.49,
+      "text": "A government in office means the government in power at the present time.",
       "words": [
         {
           "text": "A",
@@ -3352,29 +3352,24 @@
           "end": 238.12
         },
         {
-          "text": "time",
+          "text": "time.",
           "start": 238.12,
           "end": 238.56
-        },
-        {
-          "text": "my",
-          "start": 239.12,
-          "end": 239.44
-        },
-        {
-          "text": "polis",
-          "start": 239.44,
-          "end": 240.0
         }
       ]
     },
     {
       "id": 44,
       "speaker": "Neil",
-      "start": 240.0,
+      "start": 239.0,
       "end": 247.39,
-      "text": "mirrors the political activities that children will need as adult citizens things like voting and holding politicians accountable.",
+      "text": "MyPolis mirrors the political activities that children will need as adult citizens things like voting and holding politicians accountable.",
       "words": [
+        {
+          "text": "MyPolis",
+          "start": 239.12,
+          "end": 240.0
+        },
         {
           "text": "mirrors",
           "start": 240.0,
@@ -3643,10 +3638,10 @@
     },
     {
       "id": 46,
-      "speaker": "Neil",
+      "speaker": "Alison Roberts",
       "start": 260.77,
       "end": 268.45,
-      "text": "Another benefit is my polis has designed the program so it can be included as part of the national curriculum rather than as an add on.",
+      "text": "Another benefit is MyPolis has designed the program so it can be included as part of the national curriculum rather than as an add-on.",
       "words": [
         {
           "text": "Another",
@@ -3664,13 +3659,8 @@
           "end": 262.26
         },
         {
-          "text": "my",
+          "text": "MyPolis",
           "start": 262.26,
-          "end": 262.5
-        },
-        {
-          "text": "polis",
-          "start": 262.5,
           "end": 262.94
         },
         {
@@ -3769,20 +3759,15 @@
           "end": 267.98
         },
         {
-          "text": "add",
+          "text": "add-on.",
           "start": 267.98,
-          "end": 268.1
-        },
-        {
-          "text": "on.",
-          "start": 268.1,
           "end": 268.46
         }
       ]
     },
     {
       "id": 47,
-      "speaker": "Neil",
+      "speaker": "Myra Anubi",
       "start": 268.66,
       "end": 277.63,
       "text": "Well, it's good to know that this is happening in other places, but the thing that also really strikes me here is that politicians are actually listening to these kids and taking them seriously.",
@@ -3961,7 +3946,7 @@
     },
     {
       "id": 48,
-      "speaker": "Neil",
+      "speaker": "Myra Anubi",
       "start": 277.63,
       "end": 282.5,
       "text": "。 giving them answers because politicians, as we know, can be hard to pin down.",
@@ -5849,5 +5834,5 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.0"
+  "engine": "slicing/1.1.1"
 }

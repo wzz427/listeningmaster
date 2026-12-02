@@ -1,8 +1,8 @@
 # 对齐报告 · 250123
 
-- 识别出的词：943　讲稿的词：997　两边对上的词：838（占讲稿 84%）
+- 识别出的词：943　讲稿的词：992　两边对上的词：838（占讲稿 84%）
 - 识别出但讲稿里没有的词：105 个（片头片尾、口头语、识别错的）
-- 讲稿里有但没对上的词：159 个（讲稿不是逐字稿）
+- 讲稿里有但没对上的词：154 个（讲稿不是逐字稿）
 - 识别粘词按讲稿重切：9 句（识别没给词间空格的巨词）
 - 粘成一块的相邻词拆开：2 处，多对上 4 个词
 - 断成两半的词并回：2 处（识别丢了缩略词的撇号）
@@ -32,11 +32,11 @@
 | 15 | 71.26 | 73.22 | Phil | well, later on we'll find out the answer. |
 | 16 | 73.98 | 81.82 | Phil | In the United States, cheap and easy food like hamburgers, French fries, and milkshakes have been popular since the 1950s. |
 | 17 | 82.38 | 94.58 | Phil | Listen as Adam Chandler, author of the book drive-through dreams, which traces the history of American fast food, tells BBC World Service program The Food Chain how it all got started. |
-| 18 | 95.26 | 100.82 | Phil | At the heart of the story of fast food is a very anyone can do this sense. |
-| 19 | 101.26 | 115.51 | Phil | A lot of the company founders didn't have a college degree, who didn't have a high school degree in a lot of instances, didn't come from money, were oftentimes just people who were ready to plug themselves into a system that would work for them. |
-| 20 | 115.95 | 116.83 | Phil | And it did. |
-| 21 | 117.27 | 126.15 | Phil | It made opportunity very, very easy in a time when that was a new part of the American experience. |
-| 22 | 126.23 | 132.23 | Phil | So it was the American dream in a very small way that became the American dream in a very big way. |
+| 18 | 95.26 | 100.82 | Adam Chandler | At the heart of the story of fast food is a very anyone can do this sense. |
+| 19 | 101.26 | 115.51 | Adam Chandler | A lot of the company founders didn't have a college degree, who didn't have a high school degree in a lot of instances, didn't come from money, were oftentimes just people who were ready to plug themselves into a system that would work for them. |
+| 20 | 115.95 | 116.83 | Adam Chandler | And it did. |
+| 21 | 117.27 | 126.15 | Adam Chandler | It made opportunity very, very easy in a time when that was a new part of the American experience. |
+| 22 | 126.23 | 132.23 | Adam Chandler | So it was the American dream in a very small way that became the American dream in a very big way. |
 | 23 | 132.88 | 139.16 | Beth | The rise of fast food reflected the rise of American economic power after the Second World War. |
 | 24 | 139.60 | 147.20 | Beth | When Adam says that this lies at the heart of the story, he means it's the most important part of the story |
 | 25 | 147.20 | 156.36 | Phil | In the 1950s, when the famous brands we know today were just beginning anyone with can-do attitude could sell fast food. |
@@ -47,10 +47,10 @@
 | 30 | 194.86 | 200.70 | Beth | But not every country opened its arms in welcome the tiny island of Iceland, for one. |
 | 31 | 201.42 | 207.70 | Beth | Andy Sophia Fontaine, who used to work in McDonald's, now edits The Iceland Review. |
 | 32 | 208.14 | 218.74 | Beth | Here she tells BBC World Service programme The Food Chain how McDonald's got a frosty reception when it started selling burgers in Iceland's capital, Reykjavik. |
-| 33 | 219.45 | 223.85 | Beth | There's been a long-standing burger culture in Iceland. |
-| 34 | 223.93 | 238.17 | Beth | They have their own take on a hamburger, wherein they'll use lettuce and raw cucumbers and a type of fry sauce that's called a shop burger and that's been around for ages. |
-| 35 | 238.57 | 242.13 | Beth | Yeah, so McDonald's, they struggled to try to maintain a market. |
-| 36 | 242.25 | 249.69 | Beth | The final nail in the coffin was the global financial crisis in two thousand eight, two thousand nine. |
+| 33 | 219.45 | 223.85 | Andie Sophia Fontaine | There's been a long-standing burger culture in Iceland. |
+| 34 | 223.93 | 238.17 | Andie Sophia Fontaine | They have their own take on a hamburger, wherein they'll use lettuce and raw cucumbers and a type of fry sauce that's called a shop burger and that's been around for ages. |
+| 35 | 238.57 | 242.13 | Andie Sophia Fontaine | Yeah, so McDonald's, they struggled to try to maintain a market. |
+| 36 | 242.25 | 249.69 | Andie Sophia Fontaine | The final nail in the coffin was the global financial crisis in two thousand eight, two thousand nine. |
 | 37 | 250.65 | 258.33 | Phil | Iceland already had a long-standing tradition of eating burgers, a tradition that had existed for a long time. |
 | 38 | 258.81 | 266.25 | Phil | For example, the Schalpul Bulgari, or shop burger, was a take on, or variation of, the American hamburger. |
 | 39 | 266.85 | 270.96 | Beth | McDonald’s weren't as successful in Iceland as they'd been elsewhere. |

@@ -1,8 +1,8 @@
 # 对齐报告 · 250918
 
-- 识别出的词：1006　讲稿的词：1038　两边对上的词：896（占讲稿 86%）
+- 识别出的词：1006　讲稿的词：1034　两边对上的词：896（占讲稿 87%）
 - 识别出但讲稿里没有的词：110 个（片头片尾、口头语、识别错的）
-- 讲稿里有但没对上的词：142 个（讲稿不是逐字稿）
+- 讲稿里有但没对上的词：138 个（讲稿不是逐字稿）
 
 - 粘成一块的相邻词拆开：2 处，多对上 4 个词
 - 断成两半的词并回：2 处（识别丢了缩略词的撇号）
@@ -39,10 +39,10 @@
 | 22 | 147.11 | 153.51 | Neil | For five months during the Covid pandemic, Australian engineer Grace Brown had no human contact. |
 | 23 | 153.99 | 162.86 | Neil | She used this time to build a home companion robot, abby, with the idea it would provide companionship to other people suffering loneliness. |
 | 24 | 163.22 | 178.78 | Neil | Now Grace runs her own company Andromeda building robots specially designed as company for elderly residents in care homes who don't get many visitors Here she explains more about abby to BBC World Service program, The Conversation. |
-| 25 | 179.57 | 186.85 | Neil | Abby, who's the humanoid robot that we build at Andromeda, people don't expect humanoid robots to have like so much personality. |
-| 26 | 187.41 | 188.65 | Neil | She's very, very sassy. |
-| 27 | 188.77 | 190.65 | Neil | She's very inquisitive and curious. |
-| 28 | 190.73 | 196.09 | Neil | And I think when people meet her, they're always kind of taken back by…, "Oh, she's like got a mind of her own.". |
+| 25 | 179.57 | 186.85 | Grace Brown | Abby, who's the humanoid robot that we build at Andromeda, people don't expect humanoid robots to have like so much personality. |
+| 26 | 187.41 | 188.65 | Grace Brown | She's very, very sassy. |
+| 27 | 188.77 | 190.65 | Grace Brown | She's very inquisitive and curious. |
+| 28 | 190.73 | 196.09 | Grace Brown | And I think when people meet her, they're always kind of taken back by…, "Oh, she's like got a mind of her own.". |
 | 29 | 196.33 | 201.17 | Beth | When people meet Abby, they are surprised by her sassy personality. |
 | 30 | 201.61 | 205.93 | Beth | The adjective sassy means bold, confident, and cheeky. |
 | 31 | 206.25 | 211.89 | Neil | Some people are taken aback, meaning they are shocked or surprised by the things Abby says. |
@@ -50,11 +50,11 @@
 | 33 | 216.89 | 230.33 | Neil | Abby can also express opinions, and Grace says she has a mind of her own, a phrase used when a non-living object like a robot seems to be behaving or acting independently of human control. |
 | 34 | 230.81 | 244.03 | Beth | Unlike the unpredictable and violent robots which are sometimes portrayed in sci fi movies abby is much more approachable and friendly, even funny she can blow bubbles from her hand. |
 | 35 | 244.55 | 257.75 | Beth | Her softer design was a conscious decision by Grace, who wanted children and elderly people to interact with abby naturally and without fear, as she explained to BBC World services, The Conversation. |
-| 36 | 258.03 | 264.19 | Beth | I originally modelled her off the size of like a young child, so like a six, seven- year-old child, so she's about 110 centimetres tall. |
-| 37 | 264.67 | 266.71 | Beth | She's got a whole splash of different colours. |
-| 38 | 267.08 | 269.92 | Beth | She's got, you know, large expressive eyes. |
-| 39 | 270.00 | 278.96 | Beth | So that was, I was very much trying to replicate the kind of approachableness and the endearingness of like these different like Pixar characters that you'd watch in all of these films. |
-| 40 | 279.32 | 279.56 | Beth | Abby |
+| 36 | 258.03 | 264.19 | Grace Brown | I originally modelled her off the size of like a young child, so like a six, seven- year-old child, so she's about 110 centimetres tall. |
+| 37 | 264.67 | 266.71 | Grace Brown | She's got a whole splash of different colours. |
+| 38 | 267.08 | 269.92 | Grace Brown | She's got, you know, large expressive eyes. |
+| 39 | 270.00 | 278.96 | Grace Brown | So that was, I was very much trying to replicate the kind of approachableness and the endearingness of like these different like Pixar characters that you'd watch in all of these films. |
+| 40 | 279.32 | 279.56 | Grace Brown | Abby |
 | 41 | 279.56 | 282.12 | Neil | looks like a friendly character from a Pixar film. |
 | 42 | 282.28 | 292.80 | Neil | She's the size of a six or seven year-old child and decorated with a splash of color, a phrase used when a bit of color is added to brighten up something which is dull or unexciting. |
 | 43 | 293.58 | 294.02 | Neil | Abby |

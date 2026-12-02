@@ -1,8 +1,8 @@
 # 对齐报告 · 250821
 
-- 识别出的词：1033　讲稿的词：1077　两边对上的词：907（占讲稿 84%）
+- 识别出的词：1033　讲稿的词：1069　两边对上的词：907（占讲稿 85%）
 - 识别出但讲稿里没有的词：126 个（片头片尾、口头语、识别错的）
-- 讲稿里有但没对上的词：170 个（讲稿不是逐字稿）
+- 讲稿里有但没对上的词：162 个（讲稿不是逐字稿）
 
 - 粘成一块的相邻词拆开：1 处，多对上 2 个词
 - 断成两半的词并回：4 处（识别丢了缩略词的撇号）
@@ -24,8 +24,8 @@
 | 7 | 38.60 | 39.56 | Beth | And I'm Beth. |
 | 8 | 39.92 | 57.40 | Beth | It seems people around the world are in love with snacks From old favorites, like popcorn and crisps to new inventions like the chocolate sandwich snacks are big business with an estimated $1.5 trillion dollars a year spent globally on snacking. |
 | 9 | 57.82 | 69.38 | Neil | Let's listen as British food historian Annie Gray and Argentinian chef Barbara Oyavari tell BBC World Service programme The Food Chain what they like to snack on between meals. |
-| 10 | 70.22 | 75.94 | Neil | I like salted peanuts and I love a banana preferably together actually, I find that they hit the spot. |
-| 11 | 76.50 | 85.54 | Neil | My favorite snack is called chippa is a small round bun made with cassava cheese butter, milk and salt. |
+| 10 | 70.22 | 75.94 | Annie Gray | I like salted peanuts and I love a banana preferably together actually, I find that they hit the spot. |
+| 11 | 76.50 | 85.54 | Barbara Oievari | My favorite snack is called chippa is a small round bun made with cassava cheese butter, milk and salt. |
 | 12 | 86.22 | 89.62 | Beth | Barbara's favorite snack is a cheese bread called chipper. |
 | 13 | 89.98 | 98.18 | Beth | Well for Annie, it's the combination of peanuts and banana that hits the spot an idiom meaning that it's exactly what you want. |
 | 14 | 98.62 | 100.18 | Beth | Neil, what's your favorite snack? |
@@ -43,13 +43,13 @@
 | 26 | 147.53 | 150.29 | Neil | Well, we'll find out the answer later in the program me. |
 | 27 | 150.90 | 159.70 | Neil | Someone with a professional interest in snacking is Christine Cochran, president of snack International, the trade association for the industry. |
 | 28 | 160.14 | 166.66 | Neil | Here, Christine shares her ideas about why we love to snack with BBC World Service programme, The Food Chain. |
-| 29 | 167.34 | 180.22 | Neil | A snack is an affordable luxury so if you've had a bad day or money is tight, this is something that you can turn to and I think that is why you see it as so popular. |
-| 30 | 180.56 | 187.00 | Neil | Consumers, especially in the United States, are looking for smaller, more convenient portions. |
-| 31 | 187.24 | 191.64 | Neil | They're not always going to be able to sit down and have three meals a day, right? |
-| 32 | 191.76 | 192.88 | Neil | So they're eating on the go. |
-| 33 | 193.00 | 198.52 | Neil | And the other thing that you see is this desire for very specific functional ingredients, right? |
-| 34 | 198.60 | 204.28 | Neil | So mental clarity, gut health, muscle development, these sorts of things. |
-| 35 | 204.44 | 207.92 | Neil | Again, they're nicely packaged in snack sizes. |
+| 29 | 167.34 | 180.22 | Christine Cochran | A snack is an affordable luxury so if you've had a bad day or money is tight, this is something that you can turn to and I think that is why you see it as so popular. |
+| 30 | 180.56 | 187.00 | Christine Cochran | Consumers, especially in the United States, are looking for smaller, more convenient portions. |
+| 31 | 187.24 | 191.64 | Christine Cochran | They're not always going to be able to sit down and have three meals a day, right? |
+| 32 | 191.76 | 192.88 | Christine Cochran | So they're eating on the go. |
+| 33 | 193.00 | 198.52 | Christine Cochran | And the other thing that you see is this desire for very specific functional ingredients, right? |
+| 34 | 198.60 | 204.28 | Christine Cochran | So mental clarity, gut health, muscle development, these sorts of things. |
+| 35 | 204.44 | 207.92 | Christine Cochran | Again, they're nicely packaged in snack sizes. |
 | 36 | 208.50 | 218.10 | Beth | Snacks are often seen as a little luxury, but to be successful, a snack must also be affordable an adjective meaning not expensive. |
 | 37 | 218.82 | 228.34 | Neil | Snacks which are cheap enough for most people to buy will sell even if money is tight, a phrase used to describe a situation where there's only just enough money to live on. |
 | 38 | 228.74 | 233.30 | Beth | Thanks to snacks, today fewer people sit down to eat a proper meal. |
@@ -61,7 +61,7 @@
 | 44 | 260.20 | 263.82 | Beth | 。 such as the bag of crisps and chocolate bars which fill our shops. |
 | 45 | 264.54 | 269.98 | Beth | Originally from Argentina, Barbara Oyavari now lives in Florida, USA. |
 | 46 | 270.50 | 278.22 | Beth | Here, Barbara tells BBC World Services The Food Chain how she encourages her nine year old son to choose more natural snacks. |
-| 47 | 278.82 | 297.60 | Beth | Personally, I enjoy cooking and eating more natural, simpler snacks, but of course I can't swim against the current and if my nine year old wants to eat the little baked snacks that have cheddar… ironically, it is something baked with cheese in it, which is similar to what I enjoy it's just the modern twist to it. |
+| 47 | 278.82 | 297.60 | Barbara Oievari | Personally, I enjoy cooking and eating more natural, simpler snacks, but of course I can't swim against the current and if my nine year old wants to eat the little baked snacks that have cheddar… ironically, it is something baked with cheese in it, which is similar to what I enjoy it's just the modern twist to it. |
 | 48 | 298.12 | 304.16 | Neil | Barbara wants her son to eat healthy, homemade food, although he prefers modern packaged snacks. |
 | 49 | 304.76 | 307.92 | Neil | Barbara complains she can't swim against the current. |
 | 50 | 308.32 | 314.64 | Neil | The idiom swim against the current means to act differently from other people, often because you do not mind being different. |

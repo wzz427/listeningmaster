@@ -1044,7 +1044,7 @@
       "speaker": "Georgie",
       "start": 29.53,
       "end": 34.21,
-      "text": "Now, you probably know the word well being it's a general feeling of health and happiness.",
+      "text": "Now, you probably know the word 'wellbeing' it's a general feeling of health and happiness.",
       "words": [
         {
           "text": "Now,",
@@ -1083,16 +1083,10 @@
           "key": "word"
         },
         {
-          "text": "well",
+          "text": "'wellbeing'",
           "start": 31.11,
-          "end": 31.35,
-          "key": "well"
-        },
-        {
-          "text": "being",
-          "start": 31.35,
           "end": 31.79,
-          "key": "being"
+          "key": "'wellbeing'"
         },
         {
           "text": "it's",
@@ -1143,7 +1137,7 @@
           "key": "happiness"
         }
       ],
-      "zh": "你可能知道 well being 这个词，它是指一种整体的健康和快乐的感觉。",
+      "zh": "你应该知道 wellbeing 这个词吧，它就是一种整体的健康和快乐的感觉。",
       "notes": [
         {
           "words": [
@@ -1152,7 +1146,7 @@
           "text": "Now",
           "pos": "adv.",
           "ipa": "/naʊ/",
-          "zh": "那么（引出话题）",
+          "zh": "那么（引出下文）",
           "more": true
         },
         {
@@ -1207,18 +1201,17 @@
         },
         {
           "words": [
-            6,
-            7
+            6
           ],
-          "text": "well being",
+          "text": "'wellbeing'",
           "pos": "n.",
-          "ipa": "/ˌwel ˈbiːɪŋ/",
-          "zh": "幸福安康",
+          "ipa": "/ˌwelˈbiːɪŋ/",
+          "zh": "幸福；健康",
           "more": true
         },
         {
           "words": [
-            8
+            7
           ],
           "text": "it's",
           "pos": "缩写",
@@ -1228,7 +1221,7 @@
         },
         {
           "words": [
-            9
+            8
           ],
           "text": "a",
           "pos": "art.",
@@ -1238,7 +1231,7 @@
         },
         {
           "words": [
-            10
+            9
           ],
           "text": "general",
           "pos": "adj.",
@@ -1248,7 +1241,7 @@
         },
         {
           "words": [
-            11
+            10
           ],
           "text": "feeling",
           "pos": "n.",
@@ -1258,7 +1251,7 @@
         },
         {
           "words": [
-            12
+            11
           ],
           "text": "of",
           "pos": "prep.",
@@ -1268,7 +1261,7 @@
         },
         {
           "words": [
-            13
+            12
           ],
           "text": "health",
           "pos": "n.",
@@ -1278,7 +1271,7 @@
         },
         {
           "words": [
-            14
+            13
           ],
           "text": "and",
           "pos": "conj.",
@@ -1288,7 +1281,7 @@
         },
         {
           "words": [
-            15
+            14
           ],
           "text": "happiness",
           "pos": "n.",
@@ -6341,7 +6334,7 @@
     },
     {
       "id": 39,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 158.22,
       "end": 168.41,
       "text": "Some of the sort of headlines were high-income countries, so Sweden, the USA, for example, scored higher on some of the more material aspects of flourishing, so things like finance.",
@@ -6815,7 +6808,7 @@
     },
     {
       "id": 40,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 168.63,
       "end": 177.17,
       "text": "Middle-income countries, so Mexico, for example, scored more highly on things like meaning of relationships and kindness and social cohesion.",
@@ -9323,7 +9316,7 @@
     },
     {
       "id": 50,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 227.51,
       "end": 230.77,
       "text": "Well, there's a few things that we can do, and they are supported by research as well.",
@@ -9580,7 +9573,7 @@
     },
     {
       "id": 51,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 230.77,
       "end": 245.89,
       "text": "So things that are simple is just practicing gratitude, Being thankful for what we have as a way of increasing the amount of flourishing that we have in our lives, Showing kindness, which helps us to develop connection with other people, And just celebrating our own accomplishments.",
@@ -10344,7 +10337,7 @@
     },
     {
       "id": 52,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 245.89,
       "end": 248.34,
       "text": "I think we've spoken on the program before about savoring.",
@@ -10672,7 +10665,7 @@
     },
     {
       "id": 54,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 250.37,
       "end": 253.97,
       "text": "Exactly, Just taking the time to really appreciate some of those small wins.",
@@ -17519,6 +17512,9 @@
     },
     "your": {
       "hard": false
+    },
+    "'wellbeing'": {
+      "hard": false
     }
   },
   "warmup": {
@@ -17529,7 +17525,7 @@
         "zh": "过得红火、全面兴旺（不只是开心，生活各方面都好）",
         "sentence": "My grandma is flourishing — she exercises every day and has many friends.",
         "sentenceZh": "我奶奶过得可红火了——她每天锻炼，朋友也多。",
-        "termAudio": "tts/bailian_emily/flourishing.mp3",
+        "termAudio": "tts/google_en-GB/flourishing.mp3",
         "sentenceAudio": "tts/bailian_emily/warmup_flourishing.mp3"
       },
       {
@@ -17538,7 +17534,7 @@
         "zh": "流行词、热词（大家老挂在嘴边的词）",
         "sentence": "“Green” is a buzzword at my school now.",
         "sentenceZh": "“环保”现在是我们学校的热词。",
-        "termAudio": "tts/bailian_emily/buzzword.mp3",
+        "termAudio": "tts/google_en-GB/buzzword.mp3",
         "sentenceAudio": "tts/bailian_emily/warmup_buzzword.mp3"
       },
       {
@@ -17547,7 +17543,7 @@
         "zh": "（有用的）小碎片、小金块儿（比如 nugget of wisdom 一句金句）",
         "sentence": "My teacher gave me a nugget of advice: read a little every day.",
         "sentenceZh": "老师给了我一句金玉良言：每天读一点。",
-        "termAudio": "tts/bailian_emily/nugget.mp3",
+        "termAudio": "tts/google_en-GB/nugget.mp3",
         "sentenceAudio": "tts/bailian_emily/warmup_nugget.mp3"
       },
       {
@@ -17556,7 +17552,7 @@
         "zh": "感激、感恩（心里觉得谢谢）",
         "sentence": "I wrote a card to show my gratitude to my coach.",
         "sentenceZh": "我写了张卡片，向教练表达感谢。",
-        "termAudio": "tts/bailian_emily/gratitude.mp3",
+        "termAudio": "tts/google_en-GB/gratitude.mp3",
         "sentenceAudio": "tts/bailian_emily/warmup_gratitude.mp3"
       },
       {
@@ -17565,7 +17561,7 @@
         "zh": "慢慢享受、细细品味（不着急，好好感受）",
         "sentence": "On Sunday I savour a slow breakfast with my family.",
         "sentenceZh": "周日我会慢慢享受和家人的早餐。",
-        "termAudio": "tts/bailian_emily/savour.mp3",
+        "termAudio": "tts/google_en-GB/savour.mp3",
         "sentenceAudio": "tts/bailian_emily/warmup_savour.mp3"
       },
       {

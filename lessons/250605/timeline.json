@@ -783,7 +783,7 @@
     },
     {
       "id": 16,
-      "speaker": "Beth",
+      "speaker": "Michael Rosen",
       "start": 49.4,
       "end": 56.85,
       "text": "Recently, this is how it went a boy was walking past me in the street, stopped and said, \"Hey, your thingy in it.",
@@ -907,7 +907,7 @@
     },
     {
       "id": 17,
-      "speaker": "Beth",
+      "speaker": "Michael Rosen",
       "start": 57.24,
       "end": 62.56,
       "text": "Now that one seems to break all the rules, And because it broke the rules, it gave me a problem.",
@@ -1016,7 +1016,7 @@
     },
     {
       "id": 18,
-      "speaker": "Beth",
+      "speaker": "Michael Rosen",
       "start": 62.9,
       "end": 64.16,
       "text": "How do I answer it?",
@@ -2481,7 +2481,7 @@
     },
     {
       "id": 38,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 154.36,
       "end": 157.59,
       "text": "I think the crucial thing there is in how you've perceived it.",
@@ -2550,7 +2550,7 @@
     },
     {
       "id": 39,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 157.62,
       "end": 162.02,
       "text": "So obviously he's not giving us the conventional, \"Oh, good afternoon, Mr.",
@@ -2619,7 +2619,7 @@
     },
     {
       "id": 40,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 162.03,
       "end": 163.53,
       "text": "Rosen,\", or a more formal approach.",
@@ -2658,7 +2658,7 @@
     },
     {
       "id": 41,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 163.63,
       "end": 167.99,
       "text": "It's very, very informal… and he can't remember your name, and he's saying in it.",
@@ -2742,7 +2742,7 @@
     },
     {
       "id": 42,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 168.06,
       "end": 172.0,
       "text": "Now, that has been interpreted by you as non-threatening to you.",
@@ -2806,7 +2806,7 @@
     },
     {
       "id": 43,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 172.25,
       "end": 177.32,
       "text": "You don't see him as insulting you, and you're actually quite kindly disposed to that person.",
@@ -2895,7 +2895,7 @@
     },
     {
       "id": 44,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 177.35,
       "end": 180.2,
       "text": "So you haven't interpreted it as offensive or aggressive.",
@@ -2949,7 +2949,7 @@
     },
     {
       "id": 45,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 180.38,
       "end": 182.93,
       "text": "You said, I think you described it as being quite civil, actually.",
@@ -3872,7 +3872,7 @@
     },
     {
       "id": 57,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 239.25,
       "end": 240.98,
       "text": "The cook looks so disappointed.",
@@ -3906,7 +3906,7 @@
     },
     {
       "id": 58,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 241.21,
       "end": 250.74,
       "text": "And as I mentioned in the book, it felt to me like there were lots of other children skipping and jumping past, going, \"Hello!\", being really friendly children and my daughter was just there.",
@@ -4085,7 +4085,7 @@
     },
     {
       "id": 59,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 250.74,
       "end": 254.09,
       "text": "And we started to make excuses for her, like, \"Oh, she's tired.",
@@ -4154,7 +4154,7 @@
     },
     {
       "id": 60,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 254.38,
       "end": 255.38,
       "text": "Oh, she's teething.",
@@ -4178,7 +4178,7 @@
     },
     {
       "id": 61,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 255.38,
       "end": 258.62,
       "text": "She's this and she's that,\" because the embarrassment was so strong.",
@@ -4242,7 +4242,7 @@
     },
     {
       "id": 62,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 258.62,
       "end": 261.5,
       "text": "And I felt awful walking back past the kitchen on my way out.",
@@ -4316,7 +4316,7 @@
     },
     {
       "id": 63,
-      "speaker": "Beth",
+      "speaker": "Louise Mullany",
       "start": 261.5,
       "end": 265.47,
       "text": "I was almost trying to hide my face, going, \"I'm the one with the really rude child.\".",
@@ -6083,5 +6083,5 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.0"
+  "engine": "slicing/1.1.1"
 }

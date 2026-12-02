@@ -1,11 +1,12 @@
 # 对齐报告 · 251009
 
-- 识别出的词：1036　讲稿的词：1071　两边对上的词：927（占讲稿 87%）
-- 识别出但讲稿里没有的词：109 个（片头片尾、口头语、识别错的）
-- 讲稿里有但没对上的词：144 个（讲稿不是逐字稿）
+- 识别出的词：1033　讲稿的词：1063　两边对上的词：930（占讲稿 87%）
+- 识别出但讲稿里没有的词：103 个（片头片尾、口头语、识别错的）
+- 讲稿里有但没对上的词：133 个（讲稿不是逐字稿）
 
 - 粘成一块的相邻词拆开：5 处，多对上 10 个词
-- 说话人倒退按噪声修正的词：0 个，并回上一句的碎片：15 处
+- 断成两半的词并回：3 处（识别丢了缩略词的撇号）
+- 说话人倒退按噪声修正的词：0 个，并回上一句的碎片：14 处
 
 - 识别给出 83 句，按说话人切开后 74 句，其中正文 67 句、片头片尾 7 句
 
@@ -32,9 +33,9 @@
 | 16 | 65.26 | 66.74 | Neil | I think they're good citizens. |
 | 17 | 67.34 | 77.74 | Neil | Now, being a citizen, a member of society who enjoys certain rights in return for having certain responsibilities, is an old idea that's been in the news a lot recently. |
 | 18 | 78.06 | 84.38 | Neil | It's something that interests Myra Anubi, presenter of BBC World Service programme People Fixing the World. |
-| 19 | 86.59 | 88.51 | Neil | What do you think makes a good citizen? |
-| 20 | 88.71 | 92.27 | Neil | Is it someone who follows the laws of the land and pays their taxes? |
-| 21 | 92.67 | 99.39 | Neil | Well, some people might say it should go beyond that and a good citizen is one who tries to improve the place where they live. |
+| 19 | 86.59 | 88.51 | Myra Anubi | What do you think makes a good citizen? |
+| 20 | 88.71 | 92.27 | Myra Anubi | Is it someone who follows the laws of the land and pays their taxes? |
+| 21 | 92.67 | 99.39 | Myra Anubi | Well, some people might say it should go beyond that and a good citizen is one who tries to improve the place where they live. |
 | 22 | 99.79 | 105.87 | Georgie | A good citizen obeys the law of the land, a term for the set of rules and laws that exist in a country. |
 | 23 | 106.15 | 108.03 | Georgie | But should there be more to it than that? |
 | 24 | 108.43 | 117.36 | Neil | Around the world, young people today are less likely to vote and many people aged 18 to 30 say they feel ignored by politicians. |
@@ -52,16 +53,16 @@
 | 36 | 176.18 | 184.02 | Georgie | Local politicians also attend listening to the children's ideas and responding by giving their support or explaining why not. |
 | 37 | 184.02 | 194.09 | Neil | The project was started by founder Bernardo gonsalves when he was in his 20s because he was disappointed by interactions between political parties and young people. |
 | 38 | 194.49 | 199.05 | Neil | Here's Bernardo telling more to BBC World Service programme, People Fixing the World. |
-| 39 | 199.77 | 210.57 | Neil | We have seen a quick erosion in the trust of the population on the democratic institutions such as the National Parliament, such as the government in office. |
-| 40 | 210.97 | 219.76 | Neil | We need to find new ways to connect children and young citizens to democratic institutions otherwise, the gap will get bigger and bigger. |
-| 41 | 220.28 | 222.24 | Neil | This is very dangerous for democracy. |
+| 39 | 199.77 | 210.57 | Bernardo Goncalves | We have seen a quick erosion in the trust of the population on the democratic institutions such as the National Parliament, such as the government in office. |
+| 40 | 210.97 | 219.76 | Bernardo Goncalves | We need to find new ways to connect children and young citizens to democratic institutions otherwise, the gap will get bigger and bigger. |
+| 41 | 220.28 | 222.24 | Bernardo Goncalves | This is very dangerous for democracy. |
 | 42 | 222.88 | 234.20 | Georgie | Bernardo thinks Portugal has seen an erosion of trust, a term for the gradual weakening of people's confidence in political and economic institutions and the government in office. |
-| 43 | 234.60 | 240.00 | Georgie | A government in office means the government in power at the present time my polis |
-| 44 | 240.00 | 247.50 | Neil | mirrors the political activities that children will need as adult citizens things like voting and holding politicians accountable. |
+| 43 | 234.60 | 238.56 | Georgie | A government in office means the government in power at the present time. |
+| 44 | 239.12 | 247.50 | Neil | MyPolis mirrors the political activities that children will need as adult citizens things like voting and holding politicians accountable. |
 | 45 | 248.22 | 260.50 | Neil | Reporter Alison Roberts visited schools around the Portuguese capital Lisbon and was impressed by what she saw, as she explains here to Myra Anubi, presenter of BBC World Services People Fixing the World. |
-| 46 | 261.18 | 268.46 | Neil | Another benefit is my polis has designed the program so it can be included as part of the national curriculum rather than as an add on. |
-| 47 | 268.70 | 277.66 | Neil | Well, it's good to know that this is happening in other places, but the thing that also really strikes me here is that politicians are actually listening to these kids and taking them seriously. |
-| 48 | 277.78 | 282.55 | Neil | 。 giving them answers because politicians, as we know, can be hard to pin down. |
+| 46 | 261.18 | 268.46 | Alison Roberts | Another benefit is MyPolis has designed the program so it can be included as part of the national curriculum rather than as an add-on. |
+| 47 | 268.70 | 277.66 | Myra Anubi | Well, it's good to know that this is happening in other places, but the thing that also really strikes me here is that politicians are actually listening to these kids and taking them seriously. |
+| 48 | 277.78 | 282.55 | Myra Anubi | 。 giving them answers because politicians, as we know, can be hard to pin down. |
 | 49 | 282.95 | 293.63 | Georgie | The MyPolis programme is designed as part of the whole school curriculum and not just an add-on, meaning something extra that is added later instead of being planned in from the start. |
 | 50 | 294.11 | 298.35 | Neil | Myra was impressed that local politicians take the school children seriously. |
 | 51 | 298.83 | 303.91 | Neil | If you take someone or something seriously, you think it's important and deserves attention. |

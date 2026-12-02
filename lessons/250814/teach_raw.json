@@ -12,7 +12,7 @@
     "9": "Phil，你还有小时候的玩具吗？",
     "10": "嗯，",
     "11": "有几个，但我给我孩子了。",
-    "12": "现在，大人玩玩具比你想象的更常见。",
+    "12": "其实现在啊，大人玩玩具这事儿，比你想象的常见多了。",
     "13": "最近的估计说，给自己买儿童玩具的成年人占了整个玩具市场的 30% 到 40%，多到广告商给他们起了个名字：kidults，就是喜欢儿童玩具和游戏的成年人。",
     "14": "光去年十月到十二月，美国的 kidults 就给自己花了超过 15 亿美元买玩具。",
     "15": "最受欢迎的有 plush toys，简称 plushies，就是用布做的、里面塞软材料的玩具娃娃或动物。",
@@ -1253,6 +1253,9 @@
     },
     "youtube": {
       "hard": false
+    },
+    "grownups": {
+      "hard": false
     }
   },
   "sections": [
@@ -1338,7 +1341,7 @@
       "zh": "疫情，大流行病",
       "sentence": "Many people stayed home during the pandemic.",
       "sentenceZh": "疫情期间很多人都待在家里。",
-      "termAudio": "tts/bailian_emily/pandemic.mp3",
+      "termAudio": "tts/google_en-GB/pandemic.mp3",
       "sentenceAudio": "tts/bailian_emily/warmup_pandemic.mp3"
     }
   ]

@@ -1201,7 +1201,7 @@
     },
     {
       "id": 18,
-      "speaker": "Phil",
+      "speaker": "Adam Chandler",
       "start": 94.91,
       "end": 100.77,
       "text": "At the heart of the story of fast food is a very anyone can do this sense.",
@@ -1295,7 +1295,7 @@
     },
     {
       "id": 19,
-      "speaker": "Phil",
+      "speaker": "Adam Chandler",
       "start": 101.16,
       "end": 115.44,
       "text": "A lot of the company founders didn't have a college degree, who didn't have a high school degree in a lot of instances, didn't come from money, were oftentimes just people who were ready to plug themselves into a system that would work for them.",
@@ -1529,7 +1529,7 @@
     },
     {
       "id": 20,
-      "speaker": "Phil",
+      "speaker": "Adam Chandler",
       "start": 115.81,
       "end": 116.9,
       "text": "And it did.",
@@ -1553,7 +1553,7 @@
     },
     {
       "id": 21,
-      "speaker": "Phil",
+      "speaker": "Adam Chandler",
       "start": 117.16,
       "end": 126.15,
       "text": "It made opportunity very, very easy in a time when that was a new part of the American experience.",
@@ -1657,7 +1657,7 @@
     },
     {
       "id": 22,
-      "speaker": "Phil",
+      "speaker": "Adam Chandler",
       "start": 126.15,
       "end": 132.17,
       "text": "So it was the American dream in a very small way that became the American dream in a very big way.",
@@ -2851,7 +2851,7 @@
     },
     {
       "id": 33,
-      "speaker": "Beth",
+      "speaker": "Andie Sophia Fontaine",
       "start": 219.28,
       "end": 223.84,
       "text": "There's been a long-standing burger culture in Iceland.",
@@ -2900,7 +2900,7 @@
     },
     {
       "id": 34,
-      "speaker": "Beth",
+      "speaker": "Andie Sophia Fontaine",
       "start": 223.85,
       "end": 238.2,
       "text": "They have their own take on a hamburger, wherein they'll use lettuce and raw cucumbers and a type of fry sauce that's called a shop burger and that's been around for ages.",
@@ -3069,7 +3069,7 @@
     },
     {
       "id": 35,
-      "speaker": "Beth",
+      "speaker": "Andie Sophia Fontaine",
       "start": 238.45,
       "end": 242.17,
       "text": "Yeah, so McDonald's, they struggled to try to maintain a market.",
@@ -3133,7 +3133,7 @@
     },
     {
       "id": 36,
-      "speaker": "Beth",
+      "speaker": "Andie Sophia Fontaine",
       "start": 242.17,
       "end": 249.62,
       "text": "The final nail in the coffin was the global financial crisis in two thousand eight, two thousand nine.",
@@ -5267,5 +5267,5 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.0"
+  "engine": "slicing/1.1.1"
 }

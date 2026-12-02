@@ -395,7 +395,7 @@
       "speaker": "Georgie",
       "start": 29.53,
       "end": 34.21,
-      "text": "Now, you probably know the word well being it's a general feeling of health and happiness.",
+      "text": "Now, you probably know the word 'wellbeing' it's a general feeling of health and happiness.",
       "words": [
         {
           "text": "Now,",
@@ -428,13 +428,8 @@
           "end": 31.11
         },
         {
-          "text": "well",
+          "text": "'wellbeing'",
           "start": 31.11,
-          "end": 31.35
-        },
-        {
-          "text": "being",
-          "start": 31.35,
           "end": 31.79
         },
         {
@@ -2325,7 +2320,7 @@
     },
     {
       "id": 39,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 158.22,
       "end": 168.41,
       "text": "Some of the sort of headlines were high-income countries, so Sweden, the USA, for example, scored higher on some of the more material aspects of flourishing, so things like finance.",
@@ -2484,7 +2479,7 @@
     },
     {
       "id": 40,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 168.63,
       "end": 177.17,
       "text": "Middle-income countries, so Mexico, for example, scored more highly on things like meaning of relationships and kindness and social cohesion.",
@@ -3354,7 +3349,7 @@
     },
     {
       "id": 50,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 227.51,
       "end": 230.77,
       "text": "Well, there's a few things that we can do, and they are supported by research as well.",
@@ -3448,7 +3443,7 @@
     },
     {
       "id": 51,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 230.77,
       "end": 245.89,
       "text": "So things that are simple is just practicing gratitude, Being thankful for what we have as a way of increasing the amount of flourishing that we have in our lives, Showing kindness, which helps us to develop connection with other people, And just celebrating our own accomplishments.",
@@ -3692,7 +3687,7 @@
     },
     {
       "id": 52,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 245.89,
       "end": 248.34,
       "text": "I think we've spoken on the program before about savoring.",
@@ -3805,7 +3800,7 @@
     },
     {
       "id": 54,
-      "speaker": "Claudia Hammond",
+      "speaker": "Dr Peter Olusoga",
       "start": 250.37,
       "end": 253.97,
       "text": "Exactly, Just taking the time to really appreciate some of those small wins.",
@@ -5812,5 +5807,5 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.0"
+  "engine": "slicing/1.1.1"
 }

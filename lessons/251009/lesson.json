@@ -3013,7 +3013,7 @@
     },
     {
       "id": 19,
-      "speaker": "Neil",
+      "speaker": "Myra Anubi",
       "start": 86.46,
       "end": 88.55,
       "text": "What do you think makes a good citizen?",
@@ -3135,7 +3135,7 @@
     },
     {
       "id": 20,
-      "speaker": "Neil",
+      "speaker": "Myra Anubi",
       "start": 88.66,
       "end": 92.27,
       "text": "Is it someone who follows the laws of the land and pays their taxes?",
@@ -3371,7 +3371,7 @@
     },
     {
       "id": 21,
-      "speaker": "Neil",
+      "speaker": "Myra Anubi",
       "start": 92.63,
       "end": 99.28,
       "text": "Well, some people might say it should go beyond that and a good citizen is one who tries to improve the place where they live.",
@@ -7876,7 +7876,7 @@
     },
     {
       "id": 39,
-      "speaker": "Neil",
+      "speaker": "Bernardo Goncalves",
       "start": 199.28,
       "end": 210.5,
       "text": "We have seen a quick erosion in the trust of the population on the democratic institutions such as the National Parliament, such as the government in office.",
@@ -8275,7 +8275,7 @@
     },
     {
       "id": 40,
-      "speaker": "Neil",
+      "speaker": "Bernardo Goncalves",
       "start": 210.89,
       "end": 219.77,
       "text": "We need to find new ways to connect children and young citizens to democratic institutions otherwise, the gap will get bigger and bigger.",
@@ -8637,7 +8637,7 @@
     },
     {
       "id": 41,
-      "speaker": "Neil",
+      "speaker": "Bernardo Goncalves",
       "start": 220.16,
       "end": 222.13,
       "text": "This is very dangerous for democracy.",
@@ -9198,8 +9198,8 @@
       "id": 43,
       "speaker": "Georgie",
       "start": 234.54,
-      "end": 240.0,
-      "text": "A government in office means the government in power at the present time my polis",
+      "end": 238.49,
+      "text": "A government in office means the government in power at the present time.",
       "words": [
         {
           "text": "A",
@@ -9274,25 +9274,13 @@
           "key": "present"
         },
         {
-          "text": "time",
+          "text": "time.",
           "start": 238.12,
           "end": 238.56,
           "key": "time"
-        },
-        {
-          "text": "my",
-          "start": 239.12,
-          "end": 239.44,
-          "key": "my"
-        },
-        {
-          "text": "polis",
-          "start": 239.44,
-          "end": 240.0,
-          "key": "polis"
         }
       ],
-      "zh": "A government in office意思是现在掌权的政府。MyPolis",
+      "zh": "in office 就是现在掌权的政府。",
       "notes": [
         {
           "words": [
@@ -9313,7 +9301,7 @@
           "text": "government in office",
           "pos": "词组",
           "ipa": "/ˈɡʌvənmənt ɪn ˈɒfɪs/",
-          "zh": "执政的政府",
+          "zh": "执政政府",
           "more": true
         },
         {
@@ -9333,7 +9321,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个",
+          "zh": "（特指）那个",
           "more": true
         },
         {
@@ -9359,35 +9347,33 @@
         },
         {
           "words": [
-            9,
-            10,
+            9
+          ],
+          "text": "at",
+          "pos": "prep.",
+          "ipa": "/æt/",
+          "zh": "在（某时）",
+          "more": true
+        },
+        {
+          "words": [
+            10
+          ],
+          "text": "the",
+          "pos": "art.",
+          "ipa": "/ðə/",
+          "zh": "（特指）那个",
+          "more": true
+        },
+        {
+          "words": [
             11,
             12
           ],
-          "text": "at the present time",
+          "text": "present time",
           "pos": "词组",
-          "ipa": "/ət ðə ˈpreznt taɪm/",
+          "ipa": "/ˌpreznt ˈtaɪm/",
           "zh": "目前",
-          "more": true
-        },
-        {
-          "words": [
-            13
-          ],
-          "text": "my",
-          "pos": "pron.",
-          "ipa": "/maɪ/",
-          "zh": "我的",
-          "more": true
-        },
-        {
-          "words": [
-            14
-          ],
-          "text": "polis",
-          "pos": "n.",
-          "ipa": "/ˈpɒlɪs/",
-          "zh": "城邦",
           "more": true
         }
       ]
@@ -9395,10 +9381,16 @@
     {
       "id": 44,
       "speaker": "Neil",
-      "start": 240.0,
+      "start": 239.0,
       "end": 247.39,
-      "text": "mirrors the political activities that children will need as adult citizens things like voting and holding politicians accountable.",
+      "text": "MyPolis mirrors the political activities that children will need as adult citizens things like voting and holding politicians accountable.",
       "words": [
+        {
+          "text": "MyPolis",
+          "start": 239.12,
+          "end": 240.0,
+          "key": "mypolis"
+        },
         {
           "text": "mirrors",
           "start": 240.0,
@@ -9508,11 +9500,21 @@
           "key": "accountable"
         }
       ],
-      "zh": "模仿了孩子们作为成年公民需要的政治活动，比如投票和让政客承担责任。",
+      "zh": "MyPolis 模拟了孩子们长大当公民后需要的政治活动，比如投票，还有让政客 accountable，就是负起责任来。",
       "notes": [
         {
           "words": [
             0
+          ],
+          "text": "MyPolis",
+          "pos": "名字",
+          "ipa": "/maɪˈpɒlɪs/",
+          "zh": "平台名",
+          "more": false
+        },
+        {
+          "words": [
+            1
           ],
           "text": "mirrors",
           "pos": "v.",
@@ -9522,17 +9524,17 @@
         },
         {
           "words": [
-            1
+            2
           ],
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这、那",
+          "zh": "这（些）",
           "more": true
         },
         {
           "words": [
-            2
+            3
           ],
           "text": "political",
           "pos": "adj.",
@@ -9542,7 +9544,7 @@
         },
         {
           "words": [
-            3
+            4
           ],
           "text": "activities",
           "pos": "n.",
@@ -9552,7 +9554,7 @@
         },
         {
           "words": [
-            4
+            5
           ],
           "text": "that",
           "pos": "pron.",
@@ -9562,17 +9564,17 @@
         },
         {
           "words": [
-            5
+            6
           ],
           "text": "children",
           "pos": "n.",
           "ipa": "/ˈtʃɪldrən/",
-          "zh": "儿童",
+          "zh": "孩子们",
           "more": true
         },
         {
           "words": [
-            6
+            7
           ],
           "text": "will",
           "pos": "aux.",
@@ -9582,7 +9584,7 @@
         },
         {
           "words": [
-            7
+            8
           ],
           "text": "need",
           "pos": "v.",
@@ -9592,7 +9594,7 @@
         },
         {
           "words": [
-            8
+            9
           ],
           "text": "as",
           "pos": "prep.",
@@ -9602,7 +9604,7 @@
         },
         {
           "words": [
-            9
+            10
           ],
           "text": "adult",
           "pos": "adj.",
@@ -9612,7 +9614,7 @@
         },
         {
           "words": [
-            10
+            11
           ],
           "text": "citizens",
           "pos": "n.",
@@ -9622,7 +9624,7 @@
         },
         {
           "words": [
-            11
+            12
           ],
           "text": "things",
           "pos": "n.",
@@ -9632,17 +9634,17 @@
         },
         {
           "words": [
-            12
+            13
           ],
           "text": "like",
           "pos": "prep.",
           "ipa": "/laɪk/",
-          "zh": "像、例如",
+          "zh": "像",
           "more": true
         },
         {
           "words": [
-            13
+            14
           ],
           "text": "voting",
           "pos": "n.",
@@ -9652,7 +9654,7 @@
         },
         {
           "words": [
-            14
+            15
           ],
           "text": "and",
           "pos": "conj.",
@@ -9662,32 +9664,32 @@
         },
         {
           "words": [
-            15
+            16
           ],
           "text": "holding",
           "pos": "v.",
           "ipa": "/ˈhəʊldɪŋ/",
-          "zh": "使（某人）负责",
-          "more": true
-        },
-        {
-          "words": [
-            16
-          ],
-          "text": "politicians",
-          "pos": "n.",
-          "ipa": "/ˌpɒləˈtɪʃnz/",
-          "zh": "政治家",
+          "zh": "使保持",
           "more": true
         },
         {
           "words": [
             17
           ],
+          "text": "politicians",
+          "pos": "n.",
+          "ipa": "/ˌpɒləˈtɪʃnz/",
+          "zh": "政客",
+          "more": true
+        },
+        {
+          "words": [
+            18
+          ],
           "text": "accountable",
           "pos": "adj.",
           "ipa": "/əˈkaʊntəbl/",
-          "zh": "负有责任的",
+          "zh": "负责任的",
           "more": true
         }
       ]
@@ -10171,10 +10173,10 @@
     },
     {
       "id": 46,
-      "speaker": "Neil",
+      "speaker": "Alison Roberts",
       "start": 260.77,
       "end": 268.45,
-      "text": "Another benefit is my polis has designed the program so it can be included as part of the national curriculum rather than as an add on.",
+      "text": "Another benefit is MyPolis has designed the program so it can be included as part of the national curriculum rather than as an add-on.",
       "words": [
         {
           "text": "Another",
@@ -10195,16 +10197,10 @@
           "key": "is"
         },
         {
-          "text": "my",
+          "text": "MyPolis",
           "start": 262.26,
-          "end": 262.5,
-          "key": "my"
-        },
-        {
-          "text": "polis",
-          "start": 262.5,
           "end": 262.94,
-          "key": "polis"
+          "key": "mypolis"
         },
         {
           "text": "has",
@@ -10321,19 +10317,13 @@
           "key": "an"
         },
         {
-          "text": "add",
+          "text": "add-on.",
           "start": 267.98,
-          "end": 268.1,
-          "key": "add"
-        },
-        {
-          "text": "on.",
-          "start": 268.1,
           "end": 268.46,
-          "key": "on"
+          "key": "addon"
         }
       ],
-      "zh": "另一个好处是MyPolis把这个项目设计成可以包含在国家课程里，而不是一个add-on。",
+      "zh": "另一个好处是，MyPolis 把这个项目设计成能放进国家课程里，而不是当个 add-on，就是额外加的东西。",
       "notes": [
         {
           "words": [
@@ -10369,35 +10359,25 @@
           "words": [
             3
           ],
-          "text": "my",
-          "pos": "pron.",
-          "ipa": "/maɪ/",
-          "zh": "我的",
-          "more": true
+          "text": "MyPolis",
+          "pos": "名字",
+          "ipa": "/maɪˈpɒlɪs/",
+          "zh": "平台名",
+          "more": false
         },
         {
           "words": [
             4
           ],
-          "text": "polis",
-          "pos": "n.",
-          "ipa": "/ˈpɒlɪs/",
-          "zh": "城邦",
+          "text": "has",
+          "pos": "aux.",
+          "ipa": "/hæz/",
+          "zh": "已经（构成完成时）",
           "more": true
         },
         {
           "words": [
             5
-          ],
-          "text": "has",
-          "pos": "aux.",
-          "ipa": "/hæz/",
-          "zh": "已经",
-          "more": true
-        },
-        {
-          "words": [
-            6
           ],
           "text": "designed",
           "pos": "v.",
@@ -10407,7 +10387,7 @@
         },
         {
           "words": [
-            7
+            6
           ],
           "text": "the",
           "pos": "art.",
@@ -10417,17 +10397,17 @@
         },
         {
           "words": [
-            8
+            7
           ],
           "text": "program",
           "pos": "n.",
           "ipa": "/ˈprəʊɡræm/",
-          "zh": "项目",
+          "zh": "项目；课程",
           "more": true
         },
         {
           "words": [
-            9
+            8
           ],
           "text": "so",
           "pos": "conj.",
@@ -10437,7 +10417,7 @@
         },
         {
           "words": [
-            10
+            9
           ],
           "text": "it",
           "pos": "pron.",
@@ -10447,7 +10427,7 @@
         },
         {
           "words": [
-            11
+            10
           ],
           "text": "can",
           "pos": "aux.",
@@ -10457,27 +10437,27 @@
         },
         {
           "words": [
-            12
+            11
           ],
           "text": "be",
           "pos": "v.",
           "ipa": "/biː/",
-          "zh": "被",
+          "zh": "被（构成被动）",
+          "more": true
+        },
+        {
+          "words": [
+            12
+          ],
+          "text": "included",
+          "pos": "v.",
+          "ipa": "/ɪnˈkluːdɪd/",
+          "zh": "被包括",
           "more": true
         },
         {
           "words": [
             13
-          ],
-          "text": "included",
-          "pos": "v.",
-          "ipa": "/ɪnˈkluːdɪd/",
-          "zh": "包括",
-          "more": true
-        },
-        {
-          "words": [
-            14
           ],
           "text": "as",
           "pos": "prep.",
@@ -10487,27 +10467,18 @@
         },
         {
           "words": [
+            14,
             15
           ],
-          "text": "part",
-          "pos": "n.",
-          "ipa": "/pɑːt/",
-          "zh": "部分",
+          "text": "part of",
+          "pos": "词组",
+          "ipa": "/pɑːt əv/",
+          "zh": "……的一部分",
           "more": true
         },
         {
           "words": [
             16
-          ],
-          "text": "of",
-          "pos": "prep.",
-          "ipa": "/əv/",
-          "zh": "的",
-          "more": true
-        },
-        {
-          "words": [
-            17
           ],
           "text": "the",
           "pos": "art.",
@@ -10517,7 +10488,7 @@
         },
         {
           "words": [
-            18
+            17
           ],
           "text": "national",
           "pos": "adj.",
@@ -10527,7 +10498,7 @@
         },
         {
           "words": [
-            19
+            18
           ],
           "text": "curriculum",
           "pos": "n.",
@@ -10537,8 +10508,8 @@
         },
         {
           "words": [
-            20,
-            21
+            19,
+            20
           ],
           "text": "rather than",
           "pos": "词组",
@@ -10548,7 +10519,7 @@
         },
         {
           "words": [
-            22
+            21
           ],
           "text": "as",
           "pos": "prep.",
@@ -10558,7 +10529,7 @@
         },
         {
           "words": [
-            23
+            22
           ],
           "text": "an",
           "pos": "art.",
@@ -10568,20 +10539,19 @@
         },
         {
           "words": [
-            24,
-            25
+            23
           ],
-          "text": "add on",
-          "pos": "词组",
+          "text": "add-on",
+          "pos": "n.",
           "ipa": "/ˈæd ɒn/",
-          "zh": "附加物",
+          "zh": "附加部分",
           "more": true
         }
       ]
     },
     {
       "id": 47,
-      "speaker": "Neil",
+      "speaker": "Myra Anubi",
       "start": 268.66,
       "end": 277.63,
       "text": "Well, it's good to know that this is happening in other places, but the thing that also really strikes me here is that politicians are actually listening to these kids and taking them seriously.",
@@ -11110,7 +11080,7 @@
     },
     {
       "id": 48,
-      "speaker": "Neil",
+      "speaker": "Myra Anubi",
       "start": 277.63,
       "end": 282.5,
       "text": "。 giving them answers because politicians, as we know, can be hard to pin down.",

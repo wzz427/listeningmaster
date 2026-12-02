@@ -2465,7 +2465,7 @@
     },
     {
       "id": 10,
-      "speaker": "Phil",
+      "speaker": "Anita Rani",
       "start": 66.0,
       "end": 77.73,
       "text": "The manosphere consists of online communities and influencers that promote the idea that emotional control, material wealth, physical appearance, and dominance, especially over women, are markers of male worth.",
@@ -6687,7 +6687,7 @@
     },
     {
       "id": 25,
-      "speaker": "Georgie",
+      "speaker": "Will Adolphy",
       "start": 176.71,
       "end": 179.49,
       "text": "I didn't quite fit in the box you know, I was doing ballet.",
@@ -6889,7 +6889,7 @@
     },
     {
       "id": 26,
-      "speaker": "Georgie",
+      "speaker": "Will Adolphy",
       "start": 179.49,
       "end": 180.65,
       "text": "I wanted to be an actor.",
@@ -6997,7 +6997,7 @@
     },
     {
       "id": 27,
-      "speaker": "Georgie",
+      "speaker": "Will Adolphy",
       "start": 180.66,
       "end": 183.15,
       "text": "I wrote poetry, and I was an easy target.",
@@ -7153,7 +7153,7 @@
     },
     {
       "id": 28,
-      "speaker": "Georgie",
+      "speaker": "Will Adolphy",
       "start": 183.2,
       "end": 188.85,
       "text": "By the time I got to 14 years old, if you look at pictures of me, you can see bravado you can see a mask.",
@@ -7538,7 +7538,7 @@
     },
     {
       "id": 29,
-      "speaker": "Georgie",
+      "speaker": "Will Adolphy",
       "start": 188.85,
       "end": 189.35,
       "text": "I see it.",
@@ -7598,7 +7598,7 @@
     },
     {
       "id": 30,
-      "speaker": "Georgie",
+      "speaker": "Will Adolphy",
       "start": 189.38,
       "end": 200.6,
       "text": "I unknowingly did my best to adhere to what we call the man box, which is a kind of rigid set of ideals and rules that I may feel pressure as a boy to follow in order to be a quote unquote real man.",
@@ -10364,7 +10364,7 @@
     },
     {
       "id": 38,
-      "speaker": "Georgie",
+      "speaker": "Will Adolphy",
       "start": 251.92,
       "end": 269.58,
       "text": "When I went online to search for answers, I had an influencer telling me \"The world hates men,\", which really felt true And it kind of distorted my worldview where it got painted over this whole brush… where I started to feel that was really true, that everyone hates men so it was an us versus them.",
@@ -17771,7 +17771,7 @@
         "zh": "网红（在网上有很多粉丝、能影响别人的人）",
         "sentence": "She wants to be an influencer and make videos about clothes.",
         "sentenceZh": "她想当网红，拍关于衣服的视频。",
-        "termAudio": "tts/bailian_emily/influencer.mp3",
+        "termAudio": "tts/google_en-GB/influencer.mp3",
         "sentenceAudio": "tts/bailian_emily/warmup_influencer.mp3"
       },
       {
@@ -17780,7 +17780,7 @@
         "zh": "装出来的勇敢（其实心里可能很怕）",
         "sentence": "He talked with a lot of bravado, but I think he was scared.",
         "sentenceZh": "他说话很逞强，但我觉得他其实害怕。",
-        "termAudio": "tts/bailian_emily/bravado.mp3",
+        "termAudio": "tts/google_en-GB/bravado.mp3",
         "sentenceAudio": "tts/bailian_emily/warmup_bravado.mp3"
       },
       {
@@ -17798,7 +17798,7 @@
         "zh": "扭曲的（被弄歪了，不真实了）",
         "sentence": "The photo looked distorted because the mirror was old.",
         "sentenceZh": "照片看起来怪怪的，因为镜子太旧了。",
-        "termAudio": "tts/bailian_emily/distorted.mp3",
+        "termAudio": "tts/google_en-GB/distorted.mp3",
         "sentenceAudio": "tts/bailian_emily/warmup_distorted.mp3"
       },
       {

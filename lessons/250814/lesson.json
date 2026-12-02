@@ -2077,7 +2077,7 @@
       "speaker": "Beth",
       "start": 51.92,
       "end": 56.85,
-      "text": "Well, nowadays, grown ups playing with toys is more common than you might think.",
+      "text": "Well, nowadays, grown-ups playing with toys is more common than you might think.",
       "words": [
         {
           "text": "Well,",
@@ -2092,16 +2092,10 @@
           "key": "nowadays"
         },
         {
-          "text": "grown",
+          "text": "grown-ups",
           "start": 53.36,
-          "end": 53.56,
-          "key": "grown"
-        },
-        {
-          "text": "ups",
-          "start": 53.56,
           "end": 53.88,
-          "key": "ups"
+          "key": "grownups"
         },
         {
           "text": "playing",
@@ -2164,7 +2158,7 @@
           "key": "think"
         }
       ],
-      "zh": "现在，大人玩玩具比你想象的更常见。",
+      "zh": "其实现在啊，大人玩玩具这事儿，比你想象的常见多了。",
       "notes": [
         {
           "words": [
@@ -2188,18 +2182,17 @@
         },
         {
           "words": [
-            2,
-            3
+            2
           ],
-          "text": "grown ups",
+          "text": "grown-ups",
           "pos": "n.",
-          "ipa": "/ˈɡrəʊn ʌps/",
+          "ipa": "/ˈɡrəʊnʌps/",
           "zh": "成年人",
           "more": true
         },
         {
           "words": [
-            4
+            3
           ],
           "text": "playing",
           "pos": "v.",
@@ -2209,17 +2202,17 @@
         },
         {
           "words": [
-            5
+            4
           ],
           "text": "with",
           "pos": "prep.",
           "ipa": "/wɪð/",
-          "zh": "用；和……一起",
+          "zh": "用……玩",
           "more": true
         },
         {
           "words": [
-            6
+            5
           ],
           "text": "toys",
           "pos": "n.",
@@ -2229,7 +2222,7 @@
         },
         {
           "words": [
-            7
+            6
           ],
           "text": "is",
           "pos": "v.",
@@ -2239,7 +2232,7 @@
         },
         {
           "words": [
-            8
+            7
           ],
           "text": "more",
           "pos": "adv.",
@@ -2249,7 +2242,7 @@
         },
         {
           "words": [
-            9
+            8
           ],
           "text": "common",
           "pos": "adj.",
@@ -2259,7 +2252,7 @@
         },
         {
           "words": [
-            10
+            9
           ],
           "text": "than",
           "pos": "conj.",
@@ -2269,7 +2262,7 @@
         },
         {
           "words": [
-            11
+            10
           ],
           "text": "you",
           "pos": "pron.",
@@ -2279,7 +2272,7 @@
         },
         {
           "words": [
-            12
+            11
           ],
           "text": "might",
           "pos": "aux.",
@@ -2289,7 +2282,7 @@
         },
         {
           "words": [
-            13
+            12
           ],
           "text": "think",
           "pos": "v.",
@@ -6746,7 +6739,7 @@
     },
     {
       "id": 29,
-      "speaker": "Phil",
+      "speaker": "Lise Lee",
       "start": 169.83,
       "end": 184.65,
       "text": "Once I kind of had a stable job with disposable income, I kind of rediscovered my love for soft toys and I started buying them again because I've always loved collecting things because, you know, they bring me happiness, they bring me joy.",
@@ -7419,7 +7412,7 @@
     },
     {
       "id": 30,
-      "speaker": "Phil",
+      "speaker": "Lise Lee",
       "start": 184.65,
       "end": 196.02,
       "text": "And I think also a big pillar of my channel and my content is reconnecting with my childhood and healing that inner child and I think the toys also play a part in that.",
@@ -9908,7 +9901,7 @@
     },
     {
       "id": 38,
-      "speaker": "Beth",
+      "speaker": "Jay Glatfelter",
       "start": 244.72,
       "end": 250.66,
       "text": "And then what happened was a whole bunch of new collectors kind of jumped into toy collecting.",
@@ -10174,7 +10167,7 @@
     },
     {
       "id": 39,
-      "speaker": "Beth",
+      "speaker": "Jay Glatfelter",
       "start": 250.66,
       "end": 266.67,
       "text": "And for those of us that were into it before, we saw the prices, the secondary market prices, like explode once the pandemic happened because you had people that had time on their hands maybe they had extra money because they're not spending it by going out and now they're putting it into collecting toys.",
@@ -17296,6 +17289,9 @@
     },
     "youtube": {
       "hard": false
+    },
+    "grownups": {
+      "hard": false
     }
   },
   "warmup": {
@@ -17360,7 +17356,7 @@
         "zh": "疫情，大流行病",
         "sentence": "Many people stayed home during the pandemic.",
         "sentenceZh": "疫情期间很多人都待在家里。",
-        "termAudio": "tts/bailian_emily/pandemic.mp3",
+        "termAudio": "tts/google_en-GB/pandemic.mp3",
         "sentenceAudio": "tts/bailian_emily/warmup_pandemic.mp3"
       }
     ]
@@ -17496,6 +17492,7 @@
       "going": "tts/google_en-GB/going.mp3",
       "goodbye": "tts/google_en-GB/goodbye.mp3",
       "grown": "tts/google_en-GB/grown.mp3",
+      "grownups": "tts/google_en-GB/grownups.mp3",
       "guess": "tts/google_en-GB/guess.mp3",
       "had": "tts/google_en-GB/had.mp3",
       "hands": "tts/google_en-GB/hands.mp3",
