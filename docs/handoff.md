@@ -6,6 +6,16 @@
 
 ## 现在在哪（最新在上）
 
+### 2026-12-02 · BBC 6 Minute English 嘉宾说话人修复与 5 角色配色上线
+
+- 根因：10 集 BBC 6 Minute English 里有 9 集的插播嘉宾录音被标成了主持人（如 `251009` 三位嘉宾全标 Neil、`250807` 三次出现的 `Dr Peter Olusoga` 全标 Claudia Hammond），原因是 `pipeline/slicing/transcript.py` 旧规则硬要求说话人出现 ≥3 次且仅限 1–2 个纯英文字母词。
+- 修复：
+  - `pipeline/slicing/transcript.py`：PDF 正文区（首位高频说话人到 `VOCABULARY` 之前）结合字体粗细，把所有整行加粗独立短行与 `Clip from …` 标记认作说话人；`.txt` 冒号格式放宽到 1–4 词及头衔点号并直接认作说话人。
+  - `pipeline/slicing/align.py`：补 `_attach_leading_unmatched` 换人句首保护，修 `250918` 第 25 句 `Abby,` 误裂给 Neil 且不动 `260821`/`261009` 句号；引擎版本 `1.1.0→1.1.1`（`specs/SPEC-003-asr-align.md` R11）。
+  - `web/style.css`、`web/app.js`：角色色扩为 5 套（`a–e`），进度条、头像、图例、全文列表按角色区分。
+  - 回刷受影响 9 集（及 `260821`/`261009` 对齐引擎号），`tests/test_slicing.py` 增 A96a–A96e；切片 24、播放器 103、对外前端 29、文档 36 项全过，5 角色课 `251009` 截图肉眼复核通过。
+- 下一步从哪接：**已钉体验版并上线**（`e308991`，体验版已同步切到 `e308991`，线上镜像 `listening-app:e308991a`＋12 集公共课库已覆盖同步，旧镜像 `ab6d1489` 保留回滚），线上验证全过，细账见部署手册 §7 当日行。
+
 ### 2026-12-02 · 预热按钮小声波穿框修复
 
 - 根因：预热页「听读音」「听这句话」两个按钮里 14px 高的小声波（`.warm-listen .eq`）复用了「正在更新」全屏弹窗大声波（54px 高）的 `@keyframes eq`（10px→46px），且贴底对齐，播放时中间竖条直接捅穿按钮上沿。
