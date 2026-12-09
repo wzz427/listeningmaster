@@ -6,12 +6,16 @@
 #   docker compose -f deploy/docker-compose.yml up -d
 # name 必须显式写：不写的话项目名取目录名 deploy，和网关栈、羊了个词的 compose 撞名——
 # 撞上后这边跑 down/--remove-orphans 会把别人的容器当孤儿清掉。
+# 内存上限也必须显式写（统一部署文档 07 §三第 3 条）：机器 8G 几家共用，不设的话这里一旦漏内存会拖死整机、
+# 连门卫一起；设了，超了只掐我们这一个容器（自动重起）。1g = 实测备课最重时约 350MB 的近三倍（2026-12-09 加）。
+# 只改了本文件、没改代码也要发：做法见 docs/deploy-listen-app.md §5「只换启动文件」。
 name: listening
 services:
   listeningapp:
     image: listening-app:TAG
     container_name: listeningapp
     restart: unless-stopped
+    mem_limit: 1g        # 依据见文件头
     logging:
       driver: json-file
       options:

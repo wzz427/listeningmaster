@@ -11,6 +11,7 @@
 - **花钱的一步**：服务器上备真材料会调百炼识别和 DeepSeek（几毛钱一集），跑之前跟 owner 说一声。
 - **不碰别人的站**：这台机器跑着 TinkerCode 网关栈、羊了个词全家和 focus-miao（2026-11-06 接入）。网关 Caddyfile 改前先备份、改完先 validate 再 reload；羊了个词和别的容器一概不动。
 - **compose 项目名**：我们的 compose 必须带 `name: listening`——不写会取目录名 `deploy`，和网关栈、羊了个词撞项目名，`down`/`--remove-orphans` 会把别人的容器当孤儿清掉（2026-10-28 部署时撞见，已修）。
+- **内存上限**：我们的容器必须带 `mem_limit`（07 §三第 3 条），现在是 `1g`（2026-12-09 补）。依据是实测：网站程序平时 100MB 左右，备课最重时约 350MB（程序自己再涨 100 多 MB＋切音频的小工具最重 127MB）。有上限，超了只掐我们这一个容器、自动重起；没有上限，一次漏内存会拖死整机、连门卫一起。
 - 服务器上这些永不入库、不外发：`api-keys.txt`、`server-config.json`、`server-data/`（各家资料库＋公共课库）。**各家账号里的材料不进公共库**（R14 红线）。**邀请码也不写进仓库里任何文件**：仓库是公开的（D51），2026-10-28 那次把邀请码明文记进了交接文档，2026-11-02 换了码。
 - 这台机器的规矩正本是统一部署文档 07（《AI-Project-Guide》`advanced/07-aliyun-deployment-shared-server.md`，owner 本机、没有远端）。它含服务器地址与凭据**位置**，**不得复制进本仓或任何别的仓库、不得外传**。旧的《服务器部署指南》v1.3 和本仓 `docs/refs/服务器部署指南.md` 快照 2026-12-09 已作废，那两处只留一行指针；本文只写我们这一摊。
 
@@ -100,6 +101,22 @@ docker exec deploy-caddy-1 caddy reload  --config /etc/caddy/Caddyfile
 
 - **看日志**：`docker logs -f listeningapp`（json-file 自带 20m×3 轮转）。备课卡在哪：看 `server-data/<账号id>/materials/<材料id>/meta.json` 的 `state` 和 `failed_step`；备课台（诊断现场）在 `/opt/listening/materials/`、`/opt/listening/lessons/`，失败不拆。
 - **重启**：`docker restart listeningapp`（会话落盘，在线用户不掉线）。
+- **只换启动文件**（2026-12-09 立例：改了 `deploy/docker-compose.yml` 里跟代码无关的设置——内存上限、日志上限这类）：不重建镜像、不铺代码，程序还是线上现在那一版；启动文件换成体验版停的那一版里的那一份，镜像 tag 那一行保持线上现在的。先照常提交、钉到体验版并换过去（`stable_copy.py invite` → `apply-update`），换之前确认没人在备课（`server-data/*/materials/*/meta.json` 里没有 `state` 为 `prepping` 的），再：
+  ```bash
+  TRIAL=$(git -C ../ListeningMaster-stable rev-parse HEAD)     # 体验版当前停的那一版（启动文件只认它的）
+  LIVE=$(ssh -i ~/.ssh/tinkercode_deploy root@182.92.206.53 "grep -o 'listening-app:[0-9a-f]*' /opt/listening/deploy/docker-compose.yml")
+  git show $TRIAL:deploy/docker-compose.yml | sed "s/listening-app:TAG/$LIVE/" \
+    | ssh -i ~/.ssh/tinkercode_deploy root@182.92.206.53 "cat > /opt/listening/deploy/docker-compose.yml.new"
+  ssh -i ~/.ssh/tinkercode_deploy root@182.92.206.53 \
+    "cd /opt/listening && mkdir -p /root/listening-config-backups \
+     && diff deploy/docker-compose.yml deploy/docker-compose.yml.new; \
+     docker compose -f deploy/docker-compose.yml.new config --quiet \
+     && cp -p deploy/docker-compose.yml /root/listening-config-backups/docker-compose.yml.bak-\$(date +%Y%m%d)-<原因> \
+     && mv deploy/docker-compose.yml.new deploy/docker-compose.yml \
+     && docker compose -f deploy/docker-compose.yml up -d \
+     && docker inspect -f 'mem={{.HostConfig.Memory}} log={{.HostConfig.LogConfig.Config}}' listeningapp"
+  ```
+  `diff` 只该多出这次加的那几行——有差异时它不返回 0，所以后面用 `;` 接下去、不是 `&&`；多出别的差异就停下，先照 07 §6.4 第 0 步弄清。备份放 `/opt/listening/` **之外**（放进去会被下次 `docker build` 打进镜像）。换容器会断几秒，换完照 §4 验一遍；以后的常规发版照旧走下面「更新代码」，铺过去的启动文件自然带着这一行。
 - **更新代码**（2026-11-02 起，D55：线上没有「更新」，刷新就是新的；发的版本只认体验版）：
   ```bash
   # 发体验版当前停的那一版（owner 在它上面验过、说过「上」；不是开发版最新的提交）
@@ -126,6 +143,7 @@ docker exec deploy-caddy-1 caddy reload  --config /etc/caddy/Caddyfile
 | 出问题的层 | 回滚动作 |
 |---|---|
 | 应用（代码） | `sed` 把 compose 里的 tag 换回旧镜像 tag → `docker compose -f deploy/docker-compose.yml up -d`（旧镜像别删就有得回；数据卷不动） |
+| 启动文件（内存上限这类，没换镜像） | 把备份换回去再起：`cp /root/listening-config-backups/docker-compose.yml.bak-<…> /opt/listening/deploy/docker-compose.yml && cd /opt/listening && docker compose -f deploy/docker-compose.yml up -d` |
 | 网关配置 | `cp /opt/tinkercode/deploy/Caddyfile.bak-<…> /opt/tinkercode/deploy/Caddyfile && docker exec deploy-caddy-1 caddy validate --config /etc/caddy/Caddyfile && … caddy reload …` |
 | 下线整站 | 网关 Caddyfile 里删掉 listening 那个站点块 reload（域名打不开：HTTPS 握手失败、浏览器报连接错误，不是 404——2026-12-09 拿没有站点块的子域名实测）；不删块、只 `docker stop listeningapp` 也行 |
 
