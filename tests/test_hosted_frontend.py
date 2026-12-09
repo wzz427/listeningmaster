@@ -262,6 +262,7 @@ def trial_part(page, errors: list[str]) -> None:
     page.wait_for_function("document.getElementById('title').textContent === 'Coffee'")
     page.wait_for_selector("#updateBtn", state="visible", timeout=5000)
     grey = page.evaluate("document.getElementById('updateBtn').classList.contains('idle')")
+    quit_shown = page.is_visible("#quitBtn")
     sidebar = page.is_visible("#libBtn") or page.is_visible("#libPanel")
     state["answer"] = {**state["answer"], "update": {"waiting": True, "what": "资料库里多了一集"}}
     page.evaluate("document.dispatchEvent(new Event('visibilitychange')); 0")
@@ -276,10 +277,13 @@ def trial_part(page, errors: list[str]) -> None:
     page.wait_for_function("document.getElementById('title').textContent === 'Coffee'")
     page.wait_for_timeout(400)
     online_hidden = page.is_hidden("#updateBtn")
+    online_quit_hidden = page.is_hidden("#quitBtn")
     page.unroute("**/api/version")
     check("A80 体验版的网站：资料库照常、右上角「更新」没有新版本灰着、钉了新版本亮起来；线上的网站没有「更新」",
           sidebar and grey and lit and online_hidden,
           f"侧边栏 {sidebar}、灰 {grey}、亮 {lit}、线上没有 {online_hidden}")
+    check("A104 体验版的网站右上角有「退出」，线上的网站没有它", quit_shown and online_quit_hidden,
+          f"体验版有 {quit_shown}、线上没有 {online_quit_hidden}")
     check("体验版这一段页面没有报错", not errors, "; ".join(errors[:2]))
 
 

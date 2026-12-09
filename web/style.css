@@ -540,11 +540,13 @@ body.playing .t-btn.play .t-icon { animation: breathe 2.4s ease-in-out infinite;
   body.drawer-open .stage { transform: translateX(-230px); }
 }
 
-/* ---------- 换版本（SPEC-008） ----------
+/* ---------- 换版本、退出（SPEC-008） ----------
  * 「更新」只在体验版里有，是收音机面板上的一盏指示灯：平时灯灭、只剩一圈轮廓，按钮灰着点不动；
  * claude 交了新版本，灯亮起来、琥珀色一下一下地呼吸。灯从灭到亮就是全部动静——它一直在那儿，
  * 不做进场动画，也不因为亮了就变宽挤动旁边的按钮（owner 讨厌界面跳动）。
- * 两条提示浮在顶上正中，不推开下面的东西；「正在更新」像换台时指针划过刻度。 */
+ * 「退出」是旁边的电源开关：和「全文」同一个样子，不抢灯的戏（退出不丢东西，犯不着做成红色的）。
+ * 两条提示浮在顶上正中，不推开下面的东西；「正在更新」像换台时指针划过刻度，「正在退出」像断了电：
+ * 走着的声浪落成一条暗线。 */
 
 .update-btn {
   display: inline-flex; align-items: center; gap: 9px;
@@ -602,7 +604,12 @@ body.playing .t-btn.play .t-icon { animation: breathe 2.4s ease-in-out infinite;
 .retune-dial i:nth-child(4) { animation-delay: -.1s; }
 .retune-dial i:nth-child(5) { animation-delay: -.8s; }
 .retune h2 { margin: 16px 0 6px; font: 600 21px/1.3 var(--cn); color: var(--cream); letter-spacing: .04em; }
-.retune p { margin: 0; font-size: 14.5px; color: var(--cream-2); text-wrap: balance; }
+.retune p { margin: 0; font-size: 14.5px; color: var(--cream-2); text-wrap: balance; white-space: pre-line; }   /* 文字里可以自己断行（退出了那句：图标的名字不拆开） */
+/* 退出（R13）：同一块遮罩。off 一加上，走着的声浪停下来、落成一条暗线——收音机断了电 */
+.retune.off .retune-dial i {
+  height: 3px; background: var(--line-2); animation: none;
+  transition: height .5s ease, background .8s ease;
+}
 
 /* ---------- 预热（SPEC-010）：开台试音 ----------
  * 第一次开一课先进：一页一词，词先过耳朵（听读音），听完一句话才滑入、默认只有声音，

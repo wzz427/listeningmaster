@@ -25,6 +25,9 @@
     </div>
   </div>
   <div class="top-actions">
+    <!-- 只在体验版里有（SPEC-008 R13）：关掉体验版的网站。没有黑窗口以后，「关窗口」这条退路没有了。
+         放在最左边、紧挨着「更新」：这两颗管的是体验版本身，右边三颗管的是这一课；离「全文」「设置」远一点，别点错 -->
+    <button id="quitBtn" class="ghost-btn" hidden title="关掉体验版的网站。下次再用，双击桌面上的「听力体验版」。">退出</button>
     <!-- 只在体验版里有（SPEC-008 R5）：平时灰着，claude 钉了新版本亮起来；悬停写着多了什么。开发版和线上没有 -->
     <button id="updateBtn" class="update-btn idle" aria-disabled="true" hidden><i class="lamp" aria-hidden="true"></i>更新</button>
     <!-- 预热（SPEC-010 R8）：这一课有预热词才亮；第一次开课已经自动进过，这是随时再看的小入口 -->
@@ -285,7 +288,7 @@
 <!-- 资料库里某条材料补传讲稿用（＋讲稿按钮点开的就是它） -->
 <input id="rowScriptInput" type="file" accept=".txt,.pdf,.md" hidden>
 
-<!-- 换版本（SPEC-008）：这一页旧了（R8）、上一次没换成（R6）、正在更新（R5） -->
+<!-- 换版本（SPEC-008）：这一页旧了（R8）、上一次没换成（R6）、正在更新（R5）、正在退出（R13） -->
 <div id="notices" class="notices">
   <div id="stale" class="notice" role="status" hidden>
     <i class="lamp" aria-hidden="true"></i>
@@ -300,7 +303,7 @@
 <div id="updating" class="retune" role="alert" hidden>
   <div class="retune-card">
     <div class="retune-dial" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-    <h2>正在更新</h2>
+    <h2 id="updatingTitle">正在更新</h2>
     <p id="updatingText">几秒钟就好。换完页面会自己回来，停在刚才那一句。</p>
   </div>
 </div>

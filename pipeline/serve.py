@@ -9,6 +9,8 @@
 
 本地模式还管换版本（SPEC-008）：/api/version 告诉页面服务是哪一版、有没有钉着一版等 owner 点「更新」；
 /api/update 是那颗「更新」：服务以退出码 7 停下，启动它的循环（pipeline/stable_copy.py run）换版本再起回来。
+体验版的网站还有那颗「退出」：/api/quit，服务以退出码 8 停下、不再起（没有黑窗口可关，SPEC-008 R13）。
+这两个会停服务的接口认 Origin：只听本网站页面自己的请求，别的网页借他的浏览器发来的一律 403（R15）。
 
 对外模式（--hosted，SPEC-009 v7）：
 - 访客直接用：不登录就能进页面、听公共库（server-data/shared/lessons/）的课、点词现查；
@@ -16,7 +18,7 @@
 - /lessons/ 按身份指路：已登录先看自己的目录（各账号互不可见），没有的课落公共库；匿名只有公共库；
 - 所有响应带 X-Robots-Tag: noindex（不被搜索引擎收录）；
 - POST 接口按 IP 限流（每分钟 30 次；经反代时取 X-Forwarded-For 的第一个）——访客点词也在这层保护里；
-- 线上（目录里没有体验版标记）换版本机制整个关掉：/api/version 恒报 hosted、无「更新」，/api/update 404。
+- 线上（目录里没有体验版标记）换版本机制整个关掉：/api/version 恒报 hosted、无「更新」，/api/update 和 /api/quit 都 404。
   体验版（owner 本机测新版本那份，SPEC-008 v2）跑的也是对外模式：报 stable、照样有「更新」；
   它的公共库是这一版仓库里的 lessons/（配置 shared_root: "."），课跟着版本走。
 
@@ -28,7 +30,7 @@ Linux（对外模式部署）保持默认开，重启才不卡在 TIME_WAIT。
       <python> pipeline/serve.py --hosted [--port N] [--open] [--managed]
                  （对外模式：读仓库根的 server-config.json——invite、port、data_dir、shared_root、secure_cookie）
   --port     换端口（对外模式默认用配置里的；开发版看网站用 8791，8790 留给体验版）
-  --open     起来以后打开浏览器（双击 start-trial.bat 时第一次起用）
+  --open     起来以后打开浏览器（双击 start-trial.bat 或桌面图标「听力体验版」时第一次起用）
   --managed  由 stable_copy.py run 起的：有人负责换完版本把它拉起来，「更新」才能用
 """
 
@@ -313,9 +315,14 @@ class RangeHandler(SimpleHTTPRequestHandler):
     def do_POST(self) -> None:  # noqa: N802
         """对外模式：注册/登录/登出（pipeline/accounts.py）。
         两边都有：点词时现查（pipeline/explain.py）——/api/explain 那一行，/api/more 展开的，/api/speak 现读。
-        密钥只在这里用，不给网页。/api/update 是体验版页面上那颗「更新」（本地模式、体验版的网站都有，线上没有）。"""
-        if self.path == "/api/update" and (not self.server.hosted or stable_copy.is_stable(ROOT)):
-            self.update()
+        密钥只在这里用，不给网页。/api/update、/api/quit 是体验版页面上那两颗会停服务的按钮
+        （「更新」本地模式也有；线上都没有，走到下面拿 404）。"""
+        trial = self.server.hosted and stable_copy.is_stable(ROOT)     # 体验版的网站
+        if self.path in ("/api/update", "/api/quit") and (trial or self.path == "/api/update" and not self.server.hosted):
+            if self.from_other_site():      # 别的网页借他的浏览器也能往 localhost 发 POST（SPEC-008 R15）
+                self.send_json(403, {"error": "只听这个网站自己的页面发来的请求。"})
+                return
+            self.quit() if self.path == "/api/quit" else self.update()
             return
         if self.server.hosted:
             if not self.server.rate_ok(self.client_ip()):
@@ -328,8 +335,8 @@ class RangeHandler(SimpleHTTPRequestHandler):
             if self.path == "/api/logout":
                 self.handle_logout()
                 return
-            if self.path == "/api/update":
-                self.send_json(404, {"error": "没有这个接口"})  # 线上没有换版本（SPEC-009 R4）；体验版在上面已经接走
+            if self.path in ("/api/update", "/api/quit"):
+                self.send_json(404, {"error": "没有这个接口"})  # 线上没有换版本和退出（SPEC-009 R4）；体验版在上面已经接走
                 return
             post_path = self.path.split("?")[0]
             if post_path == "/api/prep":
@@ -631,6 +638,24 @@ class RangeHandler(SimpleHTTPRequestHandler):
         self.send_json(202, {"ok": True})
         threading.Thread(target=server.shutdown, daemon=True).start()  # 在别的线程里等 serve_forever 收摊
 
+    def quit(self) -> None:
+        """他点了「退出」（SPEC-008 R13）：先回话，再停服务，退出码 8 告诉 stable_copy.py run 别再把它拉起来。
+        正在备课时不退：服务一停，备课的子进程没人管，这份材料的状态就永远停在「备课中」（重试、删除都被挡住）。"""
+        server: Server = self.server  # type: ignore[assignment]
+        if server.prep_queue is not None and server.prep_queue.unfinished_tasks:
+            self.send_json(409, {"error": "正在备课，等它备完再退出。"})
+            return
+        server.exit_code = stable_copy.EXIT_QUIT
+        self.send_json(202, {"ok": True})
+        threading.Thread(target=server.shutdown, daemon=True).start()
+
+    def from_other_site(self) -> bool:
+        """这个 POST 是不是别的网站的页面借他的浏览器发来的（SPEC-008 R15）。浏览器发的 POST 带 Origin，
+        不是本站的 Origin 就是别的网页；命令行工具（curl、stable_copy.py stop）不带，照旧放行。
+        比的是「主机:端口」，不比 http/https——体验版只在 http 上，线上根本没有这两个接口。"""
+        origin = self.headers.get("Origin")
+        return bool(origin) and origin.rsplit("://", 1)[-1] != self.headers.get("Host")
+
     # ---------- 应答的小工具 ----------
 
     def serve_file_bytes(self, path: Path, ctype: str) -> None:
@@ -710,7 +735,8 @@ def port_arg(argv: list[str]) -> int | None:
 
 
 if __name__ == "__main__":
-    sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
+    if sys.stdout is not None:        # pythonw 起的话没有 stdout，reconfigure 会报错（实验三）
+        sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)  # type: ignore[attr-defined]
     argv = sys.argv[1:]
     hosted = "--hosted" in argv
     hosted_config = None
@@ -728,10 +754,11 @@ if __name__ == "__main__":
     try:
         server = make_server(port, managed="--managed" in argv, hosted_config=hosted_config)
     except OSError:
-        print(f"{port} 端口被别的服务占着，多半是还开着一个黑窗口。把它关掉再起。")
+        print(f"{port} 端口被别的服务占着，多半是体验版或者播放器还开着。把它关了再起。")
         sys.exit(1)
     if hosted:
-        print(f"网站已起：http://localhost:{port}/　（访客直接进，不用登录；登录页在 /login。关掉这个窗口就停止）")
+        how = "页面右上角「退出」就停止" if "--managed" in argv else "关掉这个窗口就停止"
+        print(f"网站已起：http://localhost:{port}/　（访客直接进，不用登录；登录页在 /login。{how}）")
     else:
         print(f"播放器地址：http://localhost:{port}/web/　（关掉这个窗口就停止）")
     if "--open" in argv:

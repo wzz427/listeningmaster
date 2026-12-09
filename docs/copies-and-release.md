@@ -11,20 +11,23 @@
 | 体验版 | 旁边的 `ListeningMaster-stable`（git worktree，**一个字不手改**） | owner 测新版本 | claude 钉住、owner 点过「更新」的那一版 | 自己一份 `server-data/`（不进仓库） |
 | 正式版 | 线上 https://listening.app.bayescode.com （182.92.206.53 容器） | 孩子和各家 | owner 在体验版上验过、说「上」的那一版 | 服务器的 `server-data/` |
 
-入口：开发版和体验版根上都有 `start-trial.bat`（双击开体验版网站，http://localhost:8790/ ，两边双击哪个都进体验版）；口语实验页 `start-speak-lab.bat` 与三版无关。claude 自己看效果：网站 `<pywork python> pipeline/serve.py --hosted`（8791，公共课就是仓库里的课）、播放器 `<pywork python> pipeline/serve.py 8766`。开发版不许占 8790（那是体验版的地址，owner 的记录按它存）。
+入口：**桌面图标「听力体验版」**——双击直接打开网页，中间没有黑窗口（2026-12-09 起，D62）；图标没了、或者换了电脑，`<pywork python> pipeline/stable_copy.py shortcut` 重放一个。备用入口是开发版和体验版根上都有的 `start-trial.bat`（黑窗口里起，关窗口就是退出），两边双击哪个都进体验版，地址都是 http://localhost:8790/ 。从图标起的体验版不点页面上的「退出」就一直开着（常驻两个后台程序，约 66 MB），下次再双击只是再开一次网页。口语实验页 `start-speak-lab.bat` 与三版无关。claude 自己看效果：网站 `<pywork python> pipeline/serve.py --hosted`（8791，公共课就是仓库里的课）、播放器 `<pywork python> pipeline/serve.py 8766`。开发版不许占 8790（那是体验版的地址，owner 的记录按它存）。
 
 ## 日常循环：改 → 测 → 交 → 验 → 上
 
 1. **改**：只改开发版，提交。体验版一个字不手改，换版本只经 `pipeline/stable_copy.py`。
 2. **测**：改了播放器或本地服务跑 `tests/test_player.py`；改了网站（serve.py 对外模式、`web/library.js`、`web/login.html`）跑 `tests/test_hosted_frontend.py`——两份全过时各自记下代码指纹，这是交版的前提（少一份都钉不住）。改了句子边界或停法另跑 `tests/test_audio.py`（交版不查这条，靠自己）。
 3. **交版**：`<pywork python> pipeline/stable_copy.py invite --what "<一句人话：这一版多了什么>"`（60 字以内，不许带提交号、规格号这类内部词）。钉完体验版页面的「更新」亮起来。
-4. **owner 验**：跟他说「可以更新了：多了 X。体验版右上角的『更新』亮了，点一下。」他点后服务停几秒、换到钉住的那一版、页面自己回来停在原来那句，按钮灰回去。`<pywork python> pipeline/stable_copy.py status` 随时看他在哪一版、点了没有、服务开没开。
+4. **owner 验**：跟他说「可以更新了：多了 X。体验版右上角的『更新』亮了，点一下。」他点后服务停几秒、换到钉住的那一版、页面自己回来停在原来那句，按钮灰回去。「更新」旁边的「退出」是把体验版的网站关掉，下次再双击图标；正在备课时它不退（页面会照实说）。`<pywork python> pipeline/stable_copy.py status` 随时看他在哪一版、点了没有、服务开没开。
 5. **上线**（他全部确认、亲口说「上」才动）：照 `docs/deploy-listen-app.md` §5——**发的是体验版当前停的那一版**，不是开发版最新的提交；镜像 tag 用那一版的提交短号。上线、发网址给谁，发起权都在 owner。
 6. **记账**：发版记进部署手册 §7 的发版记录；欠账表、交接页照节奏动。
 
 ## 出问题
 
 - **他反馈新版本有问题**：`<pywork python> pipeline/stable_copy.py rollback` 把上一版钉回去，再请他点「更新」回去；然后在开发版修，重新交版。
+- **体验版的网站开着，claude 要手动换版本**（`apply-update` 要求它没开）：从图标起的它没有窗口可关——`<pywork python> pipeline/stable_copy.py stop` 关掉再换。他正用着就先说一声，或者干脆照常请他点「更新」。
+- **双击图标没反应、弹了对话框**：启动器和网站说的话都在体验版根上的 `.stable-run.log`（一次启动一段），看最后一段的末尾；对话框上通常已经带着最后几行。
+- **体验版起不来，说 8790 被占**：`status` 看 8790 上是谁——多半是还开着的 `start-trial.bat` 黑窗口，关掉它再双击图标。
 - **换版本中途失败**：机制自己退回原来那一版、服务照常起，页面留一句人话（「还是原来那一版，照常能用」）。claude 看 `status` 里「上一次换版本」处理。
 - **开发版正做一半、又要修体验版上的问题**：从体验版所在的提交拉临时分支 `git switch -c stable-fix <提交>` → 修 → 测 → 提交 → `invite` → 回 master `git cherry-pick` 这个修复 → 下次正常交版后删掉临时分支。
 - **线上出问题**：回滚动作在部署手册 §6（compose 里的 tag 换回旧镜像、数据卷不动；旧镜像别删）。
@@ -38,4 +41,4 @@
 
 ## 换电脑、体验版目录丢了
 
-`<pywork python> pipeline/stable_copy.py setup` 在旁边重建（要求两份测试对当前提交全过）。整目录搬家后 worktree 的绝对指针要修（`docs/lessons.md` 2026-10-25 那条）。完整的从零搭建见 `docs/environment.md`。
+`<pywork python> pipeline/stable_copy.py setup` 在旁边重建（要求两份测试对当前提交全过），再 `shortcut` 把图标放回桌面。整目录搬家后 worktree 的绝对指针要修（`docs/lessons.md` 2026-10-25 那条）。完整的从零搭建见 `docs/environment.md`。

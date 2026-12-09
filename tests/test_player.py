@@ -512,8 +512,9 @@ def update_part(page, shots: Path | None) -> None:
     接口 /api/version、/api/update 的回答在这里伪造（page.route）；真服务怎么停、怎么换版本在 tests/test_stable_copy.py。"""
     print("\n【换版本】")
     real = page.evaluate("myVersion")
-    check("A30 开发版上看不到「更新」，也没有别的提示",
-          page.is_hidden("#updateBtn") and page.is_hidden("#stale") and page.is_hidden("#updateFailed"),
+    check("A30 开发版上看不到「更新」和「退出」，也没有别的提示",
+          page.is_hidden("#updateBtn") and page.is_hidden("#quitBtn")
+          and page.is_hidden("#stale") and page.is_hidden("#updateFailed"),
           f"服务报的版本{'有' if real else '说不清'}")
 
     v1, v2 = "1a2b3c4d5e6f7a8b9c0d1a2b3c4d5e6f7a8b9c0d", "9f8e7d6c5b4a3f2e1d0c9f8e7d6c5b4a3f2e1d0c"
@@ -639,6 +640,44 @@ def update_part(page, shots: Path | None) -> None:
     seen += texts()
     leaked = [v[:7] for v in (real, v1, v2) if v and v[:7] in seen]
     check("A39 屏幕上和悬停提示里都找不到版本号", not leaked, "、".join(leaked))
+
+    print("\n【退出】")     # 放在最后：退出以后这一页就不再响应了
+    answer(v2)
+    settle()
+    asked = {"status": 409, "why": "正在备课，等它备完再退出。", "posted": 0}
+
+    def fake_quit(route):
+        asked["posted"] += 1
+        route.fulfill(status=asked["status"], json={"ok": True} if asked["status"] == 202 else {"error": asked["why"]})
+
+    page.route("**/api/quit", fake_quit)
+    left_of_update = page.evaluate("document.getElementById('quitBtn').getBoundingClientRect().right "
+                                   "< document.getElementById('updateBtn').getBoundingClientRect().left")
+    page.click("#quitBtn")
+    page.wait_for_selector("#updateFailed", state="visible", timeout=3000)
+    refused = page.inner_text("#updateFailedText")
+    check("A103 体验版里「退出」在右上角、「更新」的左边；正在备课时点它：页面照常能用，顶上照实说服务的那句话",
+          left_of_update and refused == asked["why"] and page.is_hidden("#updating")
+          and not page.evaluate("updating") and asked["posted"] == 1, refused)
+    page.click("#updateFailedClose")
+    asked.update(status=202, why="")
+    page.click("#quitBtn")
+    page.wait_for_selector("#updating", state="visible", timeout=3000)
+    first = page.inner_text("#updatingTitle")
+    state["down"] = True                                  # 服务停了
+    page.wait_for_function("document.getElementById('updatingTitle').textContent === '体验版已经退出'", timeout=10000)
+    final, note = page.inner_text("#updatingTitle"), page.inner_text("#updatingText")
+    page.wait_for_timeout(700)
+    shot(page, shots, "11-quit")
+    seen += texts()
+    check("A103 点「退出」：先写「正在退出」，服务停下后写「体验版已经退出」，告诉他下次双击桌面上的图标、这个页签可以关了；"
+          "两下一共只发出去两个请求",
+          first == "正在退出" and final == "体验版已经退出" and "桌面上的「听力体验版」" in note and "页签" in note
+          and asked["posted"] == 2, f"{first} → {final}；{note}")
+    seen += texts()
+    leaked += [v[:7] for v in (real, v1, v2) if v and v[:7] in seen]
+    check("退出前后的文字和悬停提示里也找不到版本号", not leaked, "、".join(leaked))
+    page.unroute("**/api/quit")
     page.unroute("**/api/version")
     page.unroute("**/api/update")
 

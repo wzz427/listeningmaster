@@ -1115,21 +1115,24 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
-/* ---------- 换版本（SPEC-008） ----------
+/* ---------- 换版本、退出（SPEC-008） ----------
  * - 服务换了版本，一直开着的这一页照样能用，只是新做的东西安静地不在，看的人会以为「这个功能没做」。
  *   所以页面记下打开时服务是哪一版，每分钟问一次、切回这个页签马上问一次，换了就在顶上挂一条提示。
  *   不自动刷新：可能正听着（R8，决策 D35）。问不到（服务正在重启）、说不清是哪一版，都不挂。
  * - 「更新」只在体验版里有（R5，决策 D55）：一直在右上角，平时灰着点不动；claude 钉了一版、还没换过去时亮起来。
  *   体验版只有 owner 一个人用，灰着的按钮告诉他「现在就是最新的」；开发版和线上没有这颗按钮。
  *   点了服务停几秒、换完起回来，页面自己刷新，回到刚才那一句。
+ * - 「退出」也只在体验版里有（R13，决策 D62）：没有黑窗口以后，「关窗口」这条退路没有了。点了服务停下、不再起来，
+ *   这一页留着告诉他下次怎么再开。正在备课时服务会拒绝（那一下会把备课拦腰打断），它那句话照实转给他，页面照常用。
  * - 服务报的版本只拿来比，不显示（R9）。
  */
 
 const ASK_EVERY = 60000;
 const RESUME = `listening:${LESSON}:resume`;
 let myVersion;            // 这一页打开时服务是哪一版：undefined 还没问到，null 说不清
-let updating = false;
+let updating = false;     // 正在换版本或者退出：这一页不再响应播放的按键，也不再问版本
 let failedClosed = '';    // 他关掉过的那句「没换成」，同一句不再挂
+let quitSent = false;     // 「退出」已经发出去了，别发第二遍
 
 async function askVersion() {
   try {
@@ -1137,6 +1140,17 @@ async function askVersion() {
     return r.ok ? await r.json() : null;
   } catch {
     return null;
+  }
+}
+
+/* 「更新」「退出」都是叫服务停下：发请求，带回状态码和服务说的那句话（换不了、退不了的原因都是人话）。
+   联系不上服务时 status 是 0 */
+async function postToStop(path) {
+  try {
+    const r = await fetch(path, { method: 'POST' });
+    return { status: r.status, why: (await r.json().catch(() => ({}))).error || '' };
+  } catch {
+    return { status: 0, why: '' };
   }
 }
 
@@ -1151,6 +1165,7 @@ async function checkVersion() {
   const waiting = trial && Boolean(v.update && v.update.waiting);
   const btn = $('updateBtn');
   btn.hidden = !trial;
+  $('quitBtn').hidden = !trial;
   btn.classList.toggle('idle', !waiting);
   btn.setAttribute('aria-disabled', String(!waiting));
   btn.title = waiting ? `有新版本：${v.update.what}\n点一下换过去，几秒钟后页面自己回来。`
@@ -1181,11 +1196,10 @@ function backToPlace() {
 async function update() {
   if ($('updateBtn').classList.contains('idle')) return;   // 灰着：没有新版本，点了什么都不做
   $('updateBtn').disabled = true;
-  let r = null;
-  try { r = await fetch('/api/update', { method: 'POST' }); } catch { /* 下面一起说 */ }
-  if (!r || r.status !== 202) {
+  const r = await postToStop('/api/update');
+  if (r.status !== 202) {
     $('updateBtn').disabled = false;
-    $('updateFailedText').textContent = '现在换不了。关掉那个黑窗口，重新双击 start-trial.bat，再点一次「更新」。';
+    $('updateFailedText').textContent = r.why || '现在换不了。把桌面上的「听力体验版」再双击一次；还不行就告诉 claude。';
     $('updateFailed').hidden = false;
     checkVersion();
     return;
@@ -1193,6 +1207,8 @@ async function update() {
   updating = true;
   audio.pause();
   $('wordbox').hidden = true;
+  $('updatingTitle').textContent = '正在更新';
+  $('updating').classList.remove('off');
   $('updating').hidden = false;
   // 服务先停、再起回来。起回来的标志：中间断过一次，或者报的版本变了（停得太快、一次都没问到断的时候）
   const deadline = Date.now() + 180000;
@@ -1203,11 +1219,51 @@ async function update() {
     if (!v) { sawDown = true; continue; }
     if (sawDown || v.version !== myVersion) { reloadHere(); return; }
   }
-  $('updatingText').textContent = '等了三分钟它还没回来。看一眼那个黑窗口，或者关掉它、重新双击 start-trial.bat。';
+  $('updatingText').textContent = '等了三分钟它还没回来。把桌面上的「听力体验版」再双击一次；还不行就告诉 claude。';
+}
+
+async function quit() {
+  if (quitSent) return;
+  quitSent = true;
+  const r = await postToStop('/api/quit');
+  if (r.status !== 202) {
+    quitSent = false;
+    $('updateFailedText').textContent = r.why || (r.status ? '现在退不了。告诉 claude。'
+      : '联系不上体验版的服务。把桌面上的「听力体验版」再双击一次；还不行就告诉 claude。');
+    $('updateFailed').hidden = false;
+    return;
+  }
+  updating = true;                 // 这一页到此为止：不再响应播放的按键，也不再问版本
+  audio.pause();
+  $('wordbox').hidden = true;
+  $('stale').hidden = true;        // 服务都没了，「刷新」「没换成」这些条留着也没用
+  $('updateFailed').hidden = true;
+  $('updatingTitle').textContent = '正在退出';
+  $('updatingText').textContent = '几秒钟就好。';
+  $('updating').hidden = false;
+  requestAnimationFrame(() => requestAnimationFrame(() => $('updating').classList.add('off')));  // 等它画出来再断电，看得到声浪落下去
+  // 服务停下＝问不到它了
+  const deadline = Date.now() + 15000;
+  let gone = false;
+  while (Date.now() < deadline) {
+    await new Promise((ok) => setTimeout(ok, 500));
+    if (!(await askVersion())) { gone = true; break; }
+  }
+  if (gone) {
+    $('updatingTitle').textContent = '体验版已经退出';
+    $('updatingText').textContent = '下次再用，双击桌面上的「听力体验版」。\n这个页签可以关了。';
+    return;
+  }
+  updating = false;                // 它没退：页面照常用，话照实说
+  quitSent = false;
+  $('updating').hidden = true;
+  $('updateFailedText').textContent = '它没有退出。先这么用着，回头告诉 claude。';
+  $('updateFailed').hidden = false;
 }
 
 function watchVersion() {
   $('updateBtn').addEventListener('click', update);
+  $('quitBtn').addEventListener('click', quit);
   $('staleRefresh').addEventListener('click', reloadHere);
   $('updateFailedClose').addEventListener('click', () => {
     failedClosed = $('updateFailedText').textContent;
@@ -1222,7 +1278,7 @@ function watchVersion() {
 
 /* 启动：本地模式直接进播放器。网站（服务报 hosted：线上、体验版都是）先让 library.js 接手——
  * 选哪一课、空库的待机画面、资料库侧边栏都是它的事；它回 false（跳去别的课、或一节课都没有）就不进播放器，
- * 但「更新」照样要亮：体验版里一节课都没有时，也得能点它换到有课的新版本 */
+ * 但「更新」「退出」照样要在：体验版里一节课都没有时，也得能点「更新」换到有课的新版本 */
 async function startPage() {
   const v = (await askVersion()) || {};   // 问不到当本地模式
   const hosted = Boolean(v.hosted) || v.copy === 'hosted';

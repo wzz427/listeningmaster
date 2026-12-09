@@ -32,7 +32,7 @@
 
 | 端口 | 谁用 |
 |---|---|
-| 8790 | **体验版**的网站：双击 `start-trial.bat`，owner 测新版本用（D55）。登录和学习记录按 `localhost:8790` 存在浏览器里，不能换。开发版旁边有体验版时拿 8790 会被拒绝；服务器上也用这个端口（Caddy 反代过来） |
+| 8790 | **体验版**的网站：双击桌面图标「听力体验版」（备用入口 `start-trial.bat`），owner 测新版本用（D55、D62）。登录和学习记录按 `localhost:8790` 存在浏览器里，不能换。开发版旁边有体验版时拿 8790 会被拒绝；服务器上也用这个端口（Caddy 反代过来） |
 | 8766 | claude 在开发版里自己看播放器：`pipeline/serve.py 8766`（本地模式，`tests/test_player.py` 同款） |
 | 8791 | claude 在开发版里自己看网站：`pipeline/serve.py --hosted`（读仓库根 gitignore 的 server-config.json，公共课就是仓库里的 lessons/） |
 | 8799 | `tests/test_player.py` 自己起的服务 |
@@ -50,8 +50,8 @@
 3. 装 Google Chrome（验声音要用）。
 4. 拷仓库；在根目录放 `api-keys.txt`，里面 `#qwen` 下一行是百炼的密钥、`#deepseek` 下一行是 DeepSeek 的。只在程序里读，不许打印、不许 cat（CLAUDE.md 红线）。
 5. 发音词典：直接把旧电脑的 `WordsAudio/` 整个拷过来最省事；没有就开翻墙跑 `<pywork python> pipeline/tts.py library --top 50000`（实测约 2.5 小时、587MB，断了重跑接着取）。
-6. 自检：`tests/test_docs.py`（不到 1 秒）→ `tests/test_player.py`（不到 1 分钟，全过）→ `tests/test_hosted_frontend.py`（约 20 秒）→ `tests/test_stable_copy.py`（约半分钟）。要验声音再跑 `tests/test_audio.py`。
-7. 建体验版：`<pywork python> pipeline/stable_copy.py setup`（要求上一步两份测试全过）。之后双击 `start-trial.bat` 打开体验版网站（8790）。
+6. 自检：`tests/test_docs.py`（不到 1 秒）→ `tests/test_player.py`（不到 1 分钟，全过）→ `tests/test_hosted_frontend.py`（约 20 秒）→ `tests/test_stable_copy.py`（约一分钟）。要验声音再跑 `tests/test_audio.py`。
+7. 建体验版：`<pywork python> pipeline/stable_copy.py setup`（要求上一步两份测试全过），再 `shortcut` 把「听力体验版」图标放到桌面。之后双击图标打开体验版网站（8790）。
 8. 本机网站的配置：仓库根放一份 `server-config.json`（照 `deploy/server-config.example.json`，gitignore 挡着）——claude 看网站（8791）用它，体验版那份 setup 自己建。
 
 家长和孩子那边只要浏览器，用线上 https://listening.app.bayescode.com ，不用在他们电脑上装任何东西（D55：用户全用线上版）。
