@@ -275,11 +275,20 @@ def make_repo(tmp: Path) -> Path:
     return dev
 
 
+def stop_strays(folder: Path) -> None:
+    """保险：这份检查收尾时，把它临时目录里起的进程都收掉。掐掉启动器，它下面的网站不会跟着走（Windows），
+    留在后台一直开到关电脑——2026-12-10 收尾时发现攒了八个。按命令行里带不带这个临时目录的路径来认，别的进程不碰。"""
+    sc.run_powershell("$needle = '" + str(folder).replace("'", "''") + "'\n"
+                      "Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -and $_.CommandLine.Contains($needle) } | "
+                      "ForEach-Object { Stop-Process -Id $_.ProcessId -ErrorAction SilentlyContinue }\n")
+
+
 def main() -> int:
     tmp = Path(tempfile.mkdtemp(prefix="lm-stable-test-"))
     try:
         run(tmp)
     finally:
+        stop_strays(tmp)      # 先收进程再删目录：进程占着的文件删不掉，留着它就一直开到关电脑
         shutil.rmtree(tmp, ignore_errors=True)
     print(f"\n通过 {len(passes)} 项，未通过 {len(failures)} 项")
     if failures:
@@ -428,8 +437,15 @@ def run(tmp: Path) -> None:
             time.sleep(0.3)
         lessons_after = lessons_on(port) if back else []
     finally:
-        loop.terminate()
-        loop.wait(10)
+        try:
+            post(port, "/api/quit")     # 让启动循环自己收摊（它认退出码 8）：掐掉启动器，它下面的网站不会跟着走
+        except OSError:
+            pass
+        try:
+            loop.wait(15)
+        except subprocess.TimeoutExpired:
+            loop.kill()
+            loop.wait(10)
     check("A45 钉完又提交了一笔（做了一半），点更新换过去的仍是钉住的那一版；启动循环把网站起回来了，「更新」灰回去",
           first == c1 and clicked == 202 and back is not None and back.get("version") == pinned == c2b
           and sc.head(stable) == c2b and not back.get("update", {}).get("waiting"),
