@@ -1,17 +1,18 @@
 # listening.app 上线手册（阿里云 ECS 182.92.206.53，容器形态）
 
 > 答什么：把对外版发布到 `listening.app.bayescode.com`（182.92.206.53）的完整操作——上代码、共享发音词库、起容器、接网关、验证、日常运维、回滚。谁读：claude 部署时照着做；owner 想看自己那几步（验收、发网址）也读这份。
+> **别的应用的 agent 来这台机器部署：不读这份，读统一部署文档**——《AI-Project-Guide》的 `advanced/07-aliyun-deployment-shared-server.md`（在 `C:\Users\wzzpk\Desktop\AI-Project-Guide\`，下文简称 07；owner 2026-12-09 定，各应用上线都用它，D60。它的前身《服务器部署指南》v1.3 当天作废，focus-miao 2026-11-06 是照那份旧指南接入的）。这份是听力站自己的上线手册，只有「服务器是什么形状」「3. 网关加站点块」和红线里通用的几条对别的应用成立；其余（目录、容器名、端口、密钥、验证清单、发版记录）照抄会抄错。
 > 状态：2026-10-28 随首次部署改版：机器从轻量 39.105.73.114 换到 BayesCode 统一部署机 182.92.206.53（owner 给了《服务器部署指南》，兄弟软件「羊了个词」已在这台上；`*.app.bayescode.com` 泛解析已指向它，**DNS 一条都不用加**），形态从宿主机 systemd 换成应用容器（网关统一按容器名反代）。首次部署已按本手册完成，见文末发版记录。规格出处 `specs/SPEC-009-hosted-trial.md` R10 到 R14。
-> 密钥规矩：本手册**一个密钥都不含**。SSH 钥匙按《服务器部署指南》§7 用 `~/.ssh/tinkercode_deploy`（内容永不入库）；模型密钥用仓库根的 `api-keys.txt` 原样拷过去（600）。
+> 密钥规矩：本手册**一个密钥都不含**。SSH 钥匙按 07 §八 用 `~/.ssh/tinkercode_deploy`（内容永不入库）；模型密钥用仓库根的 `api-keys.txt` 原样拷过去（600）。
 
 ## 红线（先读）
 
 - **上线动作**：owner 在体验版上验收（双击 `start-trial.bat`，8790）说「上」之后才动服务器，**发的是体验版当前停的那一版**——不是开发版最新的提交（D54、D55；SPEC-008 R12）；网址发不发出去、发给谁，发起权在 owner。邀请码只发给要上传材料的熟人（SPEC-009 R13、D53）。
 - **花钱的一步**：服务器上备真材料会调百炼识别和 DeepSeek（几毛钱一集），跑之前跟 owner 说一声。
-- **不碰别人的站**：这台机器跑着 TinkerCode 网关栈和羊了个词全家。网关 Caddyfile 改前先备份、改完先 validate 再 reload；羊了个词和别的容器一概不动。
+- **不碰别人的站**：这台机器跑着 TinkerCode 网关栈、羊了个词全家和 focus-miao（2026-11-06 接入）。网关 Caddyfile 改前先备份、改完先 validate 再 reload；羊了个词和别的容器一概不动。
 - **compose 项目名**：我们的 compose 必须带 `name: listening`——不写会取目录名 `deploy`，和网关栈、羊了个词撞项目名，`down`/`--remove-orphans` 会把别人的容器当孤儿清掉（2026-10-28 部署时撞见，已修）。
 - 服务器上这些永不入库、不外发：`api-keys.txt`、`server-config.json`、`server-data/`（各家资料库＋公共课库）。**各家账号里的材料不进公共库**（R14 红线）。**邀请码也不写进仓库里任何文件**：仓库是公开的（D51），2026-10-28 那次把邀请码明文记进了交接文档，2026-11-02 换了码。
-- 《服务器部署指南》正本在兄弟软件仓 `SheepAndWord/.ai-local/docs/`（owner 私有区，永不入库、不外传）；本仓 `docs/refs/服务器部署指南.md` 留了份同样 gitignore 的快照（现 v1.2，2026-10-31，以正本为准）；本文只写我们这一摊。
+- 这台机器的规矩正本是统一部署文档 07（《AI-Project-Guide》`advanced/07-aliyun-deployment-shared-server.md`，owner 本机、没有远端）。它含服务器地址与凭据**位置**，**不得复制进本仓或任何别的仓库、不得外传**。旧的《服务器部署指南》v1.3 和本仓 `docs/refs/服务器部署指南.md` 快照 2026-12-09 已作废，那两处只留一行指针；本文只写我们这一摊。
 
 ## 服务器是什么形状（和 39.105.73.114 不同在哪）
 
@@ -49,7 +50,7 @@ cd server-data/shared && tar -cf - lessons \
 ```bash
 ssh -i ~/.ssh/tinkercode_deploy root@182.92.206.53
 cd /opt/listening
-docker build -f deploy/Dockerfile -t listening-app:$(git 不在服务器上，用开发机的 git 短 sha) .   # 例 listening-app:934f5488
+docker build -f deploy/Dockerfile -t listening-app:<开发机的 git 短 sha> .   # 服务器上没有 git；例 listening-app:934f5488
 sed -i "s/:TAG/:<同一个sha>/" deploy/docker-compose.yml
 docker compose -f deploy/docker-compose.yml config --quiet   # 配置没毛病再起
 docker compose -f deploy/docker-compose.yml up -d
@@ -72,7 +73,7 @@ docker exec deploy-caddy-1 caddy reload  --config /etc/caddy/Caddyfile
 
 块内容（也存了一份在仓库 `deploy/caddy-listen-app.conf`）：`listening.app.bayescode.com { encode zstd gzip; reverse_proxy listeningapp:8790 }`。证书自动签：**新域名首签要几十秒**，这期间 curl 连不上不是挂了，等等再试。DNS 不用动（泛解析已指这台）。
 
-改完必须回写两件（《服务器部署指南》v1.2 §6.3，owner 2026-10-31 定——改配置的应用会话**当场**做，不攒给 TinkerCode 会话事后收口；10-23~28 三次部署没这步，16 行网关配置一度成服务器孤本）：
+改完必须回写两件（规矩 2026-10-31 由《服务器部署指南》v1.2 立、现在在 07 §7.4；owner 定——改配置的应用会话**当场**做，不攒给 TinkerCode 会话事后收口；10-23~28 三次部署没这步，16 行网关配置一度成服务器孤本）：
 
 1. **片段入本仓**：`deploy/caddy-listen-app.conf` 就是本应用网关块的仓库副本，块内容变了就改它、随本仓提交。
 2. **完整版回填 TinkerCode 仓**：把服务器现行 `/opt/tinkercode/deploy/Caddyfile` 拉回来覆盖 `TinkerCode 仓 deploy/Caddyfile` 并提交，说明写清哪个应用、哪次部署、改了什么——**仓库版是重建服务器时的单源**。
@@ -82,16 +83,18 @@ docker exec deploy-caddy-1 caddy reload  --config /etc/caddy/Caddyfile
 | # | 验什么 | 怎么验 | 2026-10-28 结果 |
 |---|---|---|---|
 | 1 | 站开得起来、不被收录 | `curl -I https://listening.app.bayescode.com` → 303 到 /web/ 且有 `X-Robots-Tag: noindex` | ✅ |
-| 2 | **访客不登录直接听** | 无痕窗口打开：侧边栏四集、点开能播、点词出讲解；界面没有上传按钮、底部有「登录」 | ✅（Playwright 无头：真播放 26.5s→29.5s、零 JS 报错） |
+| 2 | **访客不登录直接听** | 无痕窗口打开：侧边栏列出公共课（2026-10-28 是四集，现在 12 集）、点开能播、点词出讲解；界面没有上传按钮、底部有「登录」 | ✅（Playwright 无头：真播放 26.5s→29.5s、零 JS 报错） |
 | 3 | **密钥和配置摸不到** | 匿名/登录 GET＋HEAD `/api-keys.txt`、`/server-config.json`、`/server-data/`、`/materials/`、`/pipeline/*` → 全 404（2026-10-28 堵的洞，serve.py GET/HEAD 白名单） | ✅ |
 | 4 | 访客碰不到账号里的材料 | 匿名 POST `/api/upload` → 401；拿账号里的课名拼 URL 匿名打不开 | ✅（401 实测；课名指路是老检查，hosted 测试 29 项盖着） |
 | 5 | 注册要邀请码、错码进不来 | 从侧边栏「登录」进注册页走一遍 | ✅（curl：错码「邀请码不对」、对码发 Secure+HttpOnly 会话） |
 | 6 | 音频拖动 | `curl -H "Range: bytes=100-200" …/lessons/260821/audio.m4a` → 206 | ✅ |
 | 7 | 登录态会话 | 注册/登录后 `/api/library` 的 `user` 是邮箱、自己的课和公共课都在 | ✅（探针账号 deploy-probe@bayescode.local） |
 | 8 | **真材料备课六步（花钱，先跟 owner 说）** | 传一集 mp3＋讲稿，点「备课」，几分钟后变课、能播、点词能查 | 首次部署没跑（四集是开发机备好传的）；下次有新材料时在服务器上首跑 |
-| 9 | 兄弟站无恙 | `curl -I https://sheep-and-word.app.bayescode.com` → 200 | ✅ |
+| 9 | 兄弟站无恙 | `curl -I https://sheep-and-word.app.bayescode.com` → 200；focus-miao 测试站 `https://focus-miao.test.bayescode.com` → 200（2026-11-06 接入） | ✅ |
 
-真浏览器全流程回归（不花钱）：开发机 `<pywork python>` 跑一份打生产站的 Playwright 检查（本次用的脚本存过 `C:\Users\wzzpk\AppData\Local\Temp\prod_play_check.py` 的形状：进站→侧边栏四集→Escape 收起→播《Coffee》→currentTime 前进→零报错）。
+兄弟站的名单会变：发版前先在服务器 `docker ps` 看一眼现有谁的容器，发完逐个探活，别只认表里写的两个。
+
+真浏览器全流程回归（不花钱）：开发机 `<pywork python>` 现写一份打生产站的 Playwright 检查——脚本不入库，照这个形状写：进站→侧边栏列出公共课→Escape 收起→播《Coffee》→currentTime 前进→零 JS 报错（2026-11-03 加了预热那次走的是：预热卡图出→7 个词→横摊→精听卡→播放器 currentTime 前进）。
 
 ## 5. 日常运维
 
@@ -101,6 +104,7 @@ docker exec deploy-caddy-1 caddy reload  --config /etc/caddy/Caddyfile
   ```bash
   # 发体验版当前停的那一版（owner 在它上面验过、说过「上」；不是开发版最新的提交）
   TRIAL=$(git -C ../ListeningMaster-stable rev-parse HEAD)
+  ssh -i ~/.ssh/tinkercode_deploy root@182.92.206.53 "rm -rf /opt/listening/pipeline /opt/listening/web"   # 先清上一版的两个代码目录（缘由见代码块下面）
   git -c core.autocrlf=false archive --format=tar $TRIAL | ssh -i ~/.ssh/tinkercode_deploy root@182.92.206.53 "tar -x -C /opt/listening"
   git -c core.autocrlf=false archive --format=tar $TRIAL lessons | ssh -i ~/.ssh/tinkercode_deploy root@182.92.206.53 "tar -x -C /opt/listening/server-data/shared"   # 公共课有新内容（预热、读音文件）时一起盖过去
   ssh -i ~/.ssh/tinkercode_deploy root@182.92.206.53 \
@@ -109,6 +113,7 @@ docker exec deploy-caddy-1 caddy reload  --config /etc/caddy/Caddyfile
      && docker compose -f deploy/docker-compose.yml config --quiet \
      && docker compose -f deploy/docker-compose.yml up -d"
   ```
+  **先清 `pipeline`、`web` 再盖**（2026-12-09 补进手册；2026-12-02 发 `ab6d148` 时当场就是这么做的）：`tar -x` 直接盖在旧目录上，上一版删掉或改过名的文件会留在原地，被 `docker build` 的 `COPY . .` 打进新镜像——那次切割引擎刚收进 `pipeline/slicing/`，为防旧 `pipeline/*.py` 残留，先清了这两个目录才盖。只清这两个代码目录：密钥、配置、`server-data/`、`materials/`、`lessons/` 都不在里面，动不着；旧容器跑的是镜像里自带的那份代码，清宿主机目录时站照常开着。
   sed 兼顾两种旧写法（2026-10-28 首次部署后 compose 里留的是字面 `:TAG`，不是短 sha——2026-11-03 就是被它绊了一脚）。**上线后别立刻连跑浏览器回归**：serve.py 有按 IP 的限流，两轮全链连打第二把会被拦（页面缺元素像出大事，其实等半分钟就恢复）。
   发版前提照 `docs/copies-and-release.md`：那一版在体验版上待过、两份测试（player、hosted_frontend）对它全过。镜像 tag 用那一版的提交短号——回滚时对着 tag 就知道退到哪一版。
   `api-keys.txt`、`server-config.json`、`server-data/`、`materials/`、`lessons/` 都不在镜像里，覆盖代码不影响它们。
@@ -122,7 +127,7 @@ docker exec deploy-caddy-1 caddy reload  --config /etc/caddy/Caddyfile
 |---|---|
 | 应用（代码） | `sed` 把 compose 里的 tag 换回旧镜像 tag → `docker compose -f deploy/docker-compose.yml up -d`（旧镜像别删就有得回；数据卷不动） |
 | 网关配置 | `cp /opt/tinkercode/deploy/Caddyfile.bak-<…> /opt/tinkercode/deploy/Caddyfile && docker exec deploy-caddy-1 caddy validate --config /etc/caddy/Caddyfile && … caddy reload …` |
-| 下线整站 | 网关 Caddyfile 里删掉 listening 那个站点块 reload（域名就 404 了）；容器留着 `docker stop listeningapp` 也行 |
+| 下线整站 | 网关 Caddyfile 里删掉 listening 那个站点块 reload（域名打不开：HTTPS 握手失败、浏览器报连接错误，不是 404——2026-12-09 拿没有站点块的子域名实测）；不删块、只 `docker stop listeningapp` 也行 |
 
 ## 7. 发版记录
 
@@ -142,4 +147,4 @@ docker exec deploy-caddy-1 caddy reload  --config /etc/caddy/Caddyfile
 
 统一部署机定了 182.92.206.53 后旧机作废：上面还有 2026-09-28 部署的 systemd 版 `listening` 服务和 `/opt/listening`、`/opt/WordsAudio`。旧域名 `listen-app.bayescode.com` 的 DNS 已删。
 
-**2026-11-02 服务已停**（`systemctl disable --now listening`）：DNS 删了，但按 IP 强连（`curl --resolve listen-app.bayescode.com:443:39.105.73.114 …`）匿名取 `/api-keys.txt` 仍是 200——老代码没有 GET 白名单。停后三条路径都 502，同机的 bayescourse.gewucode.cn 无恙。要临时拉回来：`systemctl enable --now listening`（别拉，它带着洞）。**剩下的清目录（`/opt/listening` 里还有一份旧密钥文件、`/opt/WordsAudio`）和删网关里 listen-app 那块，等 owner 发话再做**——那台还跑着别人的站，动网关要照《服务器部署指南》备份、validate、回写。
+**2026-11-02 服务已停**（`systemctl disable --now listening`）：DNS 删了，但按 IP 强连（`curl --resolve listen-app.bayescode.com:443:39.105.73.114 …`）匿名取 `/api-keys.txt` 仍是 200——老代码没有 GET 白名单。停后三条路径都 502，同机的 bayescourse.gewucode.cn 无恙。要临时拉回来：`systemctl enable --now listening`（别拉，它带着洞）。**剩下的清目录（`/opt/listening` 里还有一份旧密钥文件、`/opt/WordsAudio`）和删网关里 listen-app 那块，等 owner 发话再做**——那台还跑着别人的站，动网关要先备份、改完先 validate 再 reload（做法同 07 §7.2）。

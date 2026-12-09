@@ -75,7 +75,7 @@
 | 交一版给 owner 试、体验版出了问题、退回上一版 | `docs/copies-and-release.md`（三版管理与发版的操作手册） |
 | 口语实验页（听力材料当话题，A/B 两个千问实时语音模型，D52） | 双击 `start-speak-lab.bat`（或 `<pywork python> pipeline/speak_lab.py`），开 http://localhost:8770/ ；陪练提示词在 `speak_lab.py` 的 `build_prompt`，改完自己先试聊两轮；两个模型配置差异和 smart_turn 的坑见 `docs/handoff.md` 2026-10-12 |
 | 验收网站的新功能（对外模式的任何改动） | owner 在体验版上验：双击 `start-trial.bat`，开 http://localhost:8790/ ——访客直接进、能登录能上传，账号数据是体验版自己的。改了对外模式（serve.py 对外模式、library.js、login.html）跑 `tests/test_hosted_frontend.py`；钉版本也要它全过（SPEC-008 R4） |
-| 把对外版发布到阿里云 / 上线后的日常运维（日志、更新、备份、找回密码） | `docs/deploy-listen-app.md`；物料在 `deploy/`、依赖清单 `requirements.txt` |
+| 把对外版发布到阿里云 / 上线后的日常运维（日志、更新、备份、找回密码） | `docs/deploy-listen-app.md`；物料在 `deploy/`、依赖清单 `requirements.txt`。**别的应用要上这台机器**：给它统一部署文档《AI-Project-Guide》`advanced/07-aliyun-deployment-shared-server.md`（在 `C:\Users\wzzpk\Desktop\AI-Project-Guide\`，D60），不给本仓手册 |
 | 改点词讲解的提示词（`specs/SPEC-006-word-card.md`） | `pipeline/explain.py`：那一行的规则在 `RULES`（备课整句写用 `LINES`，漏了补查用 `LINE`），改完 `teach.py <课> --renote`；展开的在 `MORE`，改完删 `lessons/<课>/explain_cache.json`。抽查 `explain.py sample <课> <句数> --more` |
 | 改界面 | 先加载 frontend-design 技能再动手（ZCode 里就有；owner 2026-09-28 验收上传面板「设计得真难看」后定的），按真正的前端设计标准做（owner 2026-09-21 要求）；改完跑 `tests/test_player.py --shots <目录>` 看截图 |
 | 句子边界切得准不准 | `specs/SPEC-004-sentence-bounds.md`；先听：`tests/test_audio.py`；再量：`pipeline/measure_bounds.py`（只看音量，会被骗） |

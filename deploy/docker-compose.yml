@@ -28,7 +28,8 @@ services:
       - /opt/listening/server-data:/opt/listening/server-data
       - /opt/listening/materials:/opt/listening/materials
       - /opt/listening/lessons:/opt/listening/lessons
-      # 共享发音词库的 base 层（服务器部署指南 §4.1，/opt/bayescode/audio）：
+      # 共享发音词库的 base 层（/opt/bayescode/audio；规矩在维护方 WordsStudy 仓 specs/SPEC-INFRA-002 起，
+      # 机器现况见《AI-Project-Guide》advanced/07 §十一）：
       # 备课拷词只读这一层；词典里没有的词点的时候百炼现读、存进课里，不写词库
       - /opt/bayescode/audio/base/google_en-GB:/opt/WordsAudio/google_en-GB:ro
     networks:
