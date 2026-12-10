@@ -17,6 +17,7 @@ import json
 import os
 import shutil
 import socket
+import stat
 import subprocess
 import sys
 import tempfile
@@ -285,13 +286,22 @@ def stop_strays(folder: Path) -> None:
                       "ForEach-Object { Stop-Process -Id $_.ProcessId -ErrorAction SilentlyContinue }\n")
 
 
+def wipe(folder: Path) -> None:
+    """删掉临时目录。git 把自己的对象文件设成只读，Windows 上普通的 rmtree 碰到就跳过、不吭声——每跑一次在 Temp 里
+    留一个目录（2026-12-10 收尾时数到 15 个）。所以先把只读去掉再删，删不掉要报出来，不许悄悄留。"""
+    def loosen(func, path, _exc):
+        os.chmod(path, stat.S_IWRITE)
+        func(path)
+    shutil.rmtree(folder, onexc=loosen)
+
+
 def main() -> int:
     tmp = Path(tempfile.mkdtemp(prefix="lm-stable-test-"))
     try:
         run(tmp)
     finally:
         stop_strays(tmp)      # 先收进程再删目录：进程占着的文件删不掉，留着它就一直开到关电脑
-        shutil.rmtree(tmp, ignore_errors=True)
+        wipe(tmp)
     print(f"\n通过 {len(passes)} 项，未通过 {len(failures)} 项")
     if failures:
         print("未通过：" + "、".join(failures))
