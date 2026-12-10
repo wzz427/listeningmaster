@@ -519,7 +519,7 @@ def update_part(page, shots: Path | None) -> None:
 
     v1, v2 = "1a2b3c4d5e6f7a8b9c0d1a2b3c4d5e6f7a8b9c0d", "9f8e7d6c5b4a3f2e1d0c9f8e7d6c5b4a3f2e1d0c"
     what = "单词卡上多了例句的朗读"
-    state = {"answer": {}, "down": False, "posted": 0}
+    state = {"answer": {}, "down": False, "posted": 0, "refuse": ""}   # refuse 有字：服务说现在换不了，回那句话
 
     def answer(version, waiting=False, failed=None):
         state["answer"] = {"version": version, "copy": "stable", "hosted": False, "failed": failed,
@@ -533,6 +533,9 @@ def update_part(page, shots: Path | None) -> None:
 
     def fake_update(route):
         state["posted"] += 1
+        if state["refuse"]:
+            route.fulfill(status=409, json={"error": state["refuse"]})
+            return
         route.fulfill(status=202, json={"ok": True})
 
     page.route("**/api/version", fake_version)
@@ -640,6 +643,29 @@ def update_part(page, shots: Path | None) -> None:
     seen += texts()
     leaked = [v[:7] for v in (real, v1, v2) if v and v[:7] in seen]
     check("A39 屏幕上和悬停提示里都找不到版本号", not leaked, "、".join(leaked))
+
+    print("\n【更新：正在备课时被拒绝】")
+    busy = "正在备课，等它备完再更新。"
+    answer(v1, waiting=True)
+    settle()
+    sent = state["posted"]
+    state["refuse"] = busy
+    page.click("#updateBtn")
+    page.wait_for_selector("#updateFailed", state="visible", timeout=3000)
+    settle()                                       # 页面被拒以后自己会问一次版本，切回页签也会：那句话不许被冲掉
+    said = page.inner_text("#updateFailedText")
+    still_lit = page.is_enabled("#updateBtn") and not idle()
+    page.wait_for_timeout(700)                     # 等淡入走完再截图
+    shot(page, shots, "9b-update-refused")
+    check("A110 正在备课时点「更新」：服务拒绝，页面照常能用（不进「正在更新」），顶上照实说服务的那句话、问过版本以后还在；"
+          "「更新」照样亮着，等它备完还能再点；只发出去一个请求",
+          said == busy and page.is_visible("#updateFailed") and page.is_hidden("#updating")
+          and not page.evaluate("updating") and still_lit and state["posted"] == sent + 1, said)
+    if page.is_visible("#updateFailed"):           # 上面那条没过时这句话可能已经被冲掉：那就没什么可关的，接着往下查
+        page.click("#updateFailedClose")
+        settle()
+    check("关掉那句话以后，问版本不会把它再挂出来", page.is_hidden("#updateFailed"))
+    state["refuse"] = ""
 
     print("\n【退出】")     # 放在最后：退出以后这一页就不再响应了
     answer(v2)

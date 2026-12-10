@@ -176,6 +176,23 @@ def materials_of(port: int, cookie: str) -> list:
         return json.loads(r.read().decode("utf-8")).get("materials") or []
 
 
+def materials_if_up(port: int, cookie: str):
+    """同上；服务已经停了（问不到）回 None。要停服务的接口在备课时没拒绝的话，服务会在备课中途停掉——
+    检查要接着往下走、照实报未通过，不是在这里崩掉（后面的检查就都看不到了）。"""
+    try:
+        return materials_of(port, cookie)
+    except OSError:
+        return None
+
+
+def posted(port: int, path: str) -> int:
+    """点一下这个接口，回状态码；服务已经停了回 0。"""
+    try:
+        return json_call(port, path)[0]
+    except OSError:
+        return 0
+
+
 def check(name: str, ok: bool, detail: str = "") -> None:
     (passes if ok else failures).append(name)
     print(f"  {'通过' if ok else '未通过'}　{name}" + (f"　{detail}" if detail else ""))
@@ -678,9 +695,9 @@ def icon_path(tmp: Path, dev: Path, stable: Path, online_quit: int) -> None:
         foreign_update, _, _ = json_call(q, "/api/update", headers=other)
         own_quit, _, _ = json_call(q, "/api/quit", headers=own)
         own_update, _, _ = json_call(q, "/api/update", headers=own)
-        finished = wait_until(lambda: materials_of(q, cookie) == [], 40)
+        finished = wait_until(lambda: materials_if_up(q, cookie) == [], 40)
         time.sleep(0.3)                            # 备课线程把「做完了」记到队列上就在写完文件之后的一瞬
-        quit, _, _ = json_call(q, "/api/quit")
+        quit = posted(q, "/api/quit")
         loop.join(20)
         exit_code, down = server.exit_code, sc.ask_version(q) is None
     finally:
@@ -695,6 +712,51 @@ def icon_path(tmp: Path, dev: Path, stable: Path, online_quit: int) -> None:
           and online_quit == 404,
           f"备课中 {bool(prepping)}；退出 {busy}「{busy_why.get('error', '')}」；"
           f"别的网站来点 {foreign_quit}/{foreign_update}；本站来点 {own_quit}/{own_update}；备完后退 {quit}、退出码 {exit_code}")
+
+    print("\n【更新接口：备课时拒绝】")
+    invite_file = stable / sc.INVITE
+    was_invite = invite_file.read_bytes() if invite_file.is_file() else None
+    write(invite_file, json.dumps({"at": "now", "commit": "f" * 40, "what": "考卷里钉的一版"}))   # 钉的那一版不是现在这一版：「更新」亮着
+    serve_mod.ROOT = stable
+    server = serve_mod.make_server(port=0, managed=True, hosted_config={
+        "invite": "x", "data_dir": stable / sc.DATA_DIR, "prep_command": [sys.executable, str(fake)],
+        "materials_root": tmp / "stage_materials", "lessons_root": tmp / "stage_lessons"})
+    loop = threading.Thread(target=server.serve_forever, daemon=True)
+    loop.start()
+    q = server.server_address[1]
+    try:
+        _, _, cookie = json_call(q, "/api/register", {"email": "p@example.com", "password": "passwd123", "invite": "x"})
+        _, up, _ = json_call(q, "/api/upload?filename=slow.mp3&title=slow-again", b"FAKE_AUDIO", cookie)
+        mid = (up.get("material") or {}).get("id")
+        lit = ((get(q, "/api/version")[1] or {}).get("update") or {}).get("waiting")
+        server.exit_code = sc.EXIT_UPDATE           # 装作「更新」刚点下去、服务还没停完
+        early, early_why, _ = json_call(q, "/api/prep", {"id": mid}, cookie)
+        server.exit_code = 0
+        unqueued = server.prep_queue.unfinished_tasks == 0
+        json_call(q, "/api/prep", {"id": mid}, cookie)
+        prepping = wait_until(lambda: any(m.get("state") == "prepping" for m in materials_if_up(q, cookie) or []), 10)
+        busy, busy_why, _ = json_call(q, "/api/update")
+        still = sc.ask_version(q)
+        finished = wait_until(lambda: materials_if_up(q, cookie) == [], 40)
+        time.sleep(0.3)                            # 备课线程把「做完了」记到队列上就在写完文件之后的一瞬
+        done = posted(q, "/api/update")
+        loop.join(20)
+        exit_code, down = server.exit_code, sc.ask_version(q) is None
+    finally:
+        server.shutdown()
+        server.server_close()
+        serve_mod.ROOT = real_root
+        if was_invite is None:
+            invite_file.unlink(missing_ok=True)
+        else:
+            invite_file.write_bytes(was_invite)
+    check("A109 「更新」亮着的时候正在备课：点它回 409、带着「正在备课」那句话、服务照跑；备完了回 202、服务以退出码 7 停下。"
+          "反过来，服务刚决定要停的那一小会儿点「备课」：回 409、不收进队列，这一集不会变成没人跑的「备课中」",
+          lit is True and prepping and busy == 409 and "备课" in (busy_why.get("error") or "") and "更新" in (busy_why.get("error") or "")
+          and still is not None and finished and done == 202 and exit_code == sc.EXIT_UPDATE and down and not loop.is_alive()
+          and early == 409 and "备课" in (early_why.get("error") or "") and unqueued,
+          f"亮着 {lit}；备课中 {bool(prepping)}；点更新 {busy}「{busy_why.get('error', '')}」；服务还在 {still is not None}；"
+          f"备完 {bool(finished)}、点更新 {done}、退出码 {exit_code}；要停的时候点备课 {early}「{early_why.get('error', '')}」、没进队列 {unqueued}")
 
     print("\n【放桌面图标】")
     launcher_file = stable / "pipeline" / "stable_copy.py"

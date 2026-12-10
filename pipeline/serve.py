@@ -10,6 +10,8 @@
 本地模式还管换版本（SPEC-008）：/api/version 告诉页面服务是哪一版、有没有钉着一版等 owner 点「更新」；
 /api/update 是那颗「更新」：服务以退出码 7 停下，启动它的循环（pipeline/stable_copy.py run）换版本再起回来。
 体验版的网站还有那颗「退出」：/api/quit，服务以退出码 8 停下、不再起（没有黑窗口可关，SPEC-008 R13）。
+正在备课时这两个都拒绝（服务一停，备课的子进程没人管，材料会永远停在「备课中」）；反过来，服务已经决定要停的那一小会儿
+也不收新的备课。
 这两个会停服务的接口认 Origin：只听本网站页面自己的请求，别的网页借他的浏览器发来的一律 403（R15）。
 
 对外模式（--hosted，SPEC-009 v7）：
@@ -167,6 +169,7 @@ class Server(ThreadingHTTPServer):
     accounts = None               # 对外模式下的账号管理（pipeline/accounts.py 的实例）
     hosted_config: dict = {}      # 对外模式的配置（invite、data_dir、secure_cookie、max_upload_mb、prep_command、materials_root/lessons_root）
     prep_queue: "queue.Queue | None" = None   # 备课任务队列（对外模式起服务时建）
+    stop_lock = threading.Lock()              # 「停服务」和「收下备课」互斥（SPEC-008 R13）：两头同时发生，收下的那集就没人跑了
     secure_cookie = False         # 对外模式在 HTTPS 后面时给 cookie 加 Secure
     shared_root = None            # 公共课库 <data_dir>/shared（SPEC-009 R14）：匿名访客听的就是它
     _rl_lock = threading.Lock()
@@ -503,8 +506,12 @@ class RangeHandler(SimpleHTTPRequestHandler):
             self.send_json(400, {"error": "这集已经备好了"})
             return
         meta.update({"state": "prepping", "prepping_since": int(time.time()), "error": None})
-        _write_json(mdir / "meta.json", meta)
-        self.server.prep_queue.put((email, mid))
+        with self.server.stop_lock:   # 和「更新」「退出」决定停下互斥：服务已经要停了还收，这一集就没人跑、永远停在「备课中」
+            if self.server.exit_code:
+                self.send_json(409, {"error": "体验版正在更新或者退出，现在不收备课，回头再点一次"})
+                return
+            _write_json(mdir / "meta.json", meta)
+            self.server.prep_queue.put((email, mid))
         self.send_json(200, {"ok": True})
 
     def handle_material_delete(self, email: str) -> None:
@@ -633,21 +640,27 @@ class RangeHandler(SimpleHTTPRequestHandler):
         if not self.version_state()["update"]["waiting"]:
             self.send_json(409, {"error": "现在没有要换的新版本。"})
             return
-        server: Server = self.server  # type: ignore[assignment]
-        server.exit_code = stable_copy.EXIT_UPDATE
-        self.send_json(202, {"ok": True})
-        threading.Thread(target=server.shutdown, daemon=True).start()  # 在别的线程里等 serve_forever 收摊
+        self.stop_service(stable_copy.EXIT_UPDATE, "更新")
 
     def quit(self) -> None:
-        """他点了「退出」（SPEC-008 R13）：先回话，再停服务，退出码 8 告诉 stable_copy.py run 别再把它拉起来。
-        正在备课时不退：服务一停，备课的子进程没人管，这份材料的状态就永远停在「备课中」（重试、删除都被挡住）。"""
+        """他点了「退出」（SPEC-008 R13）：先回话，再停服务，退出码 8 告诉 stable_copy.py run 别再把它拉起来。"""
+        self.stop_service(stable_copy.EXIT_QUIT, "退出")
+
+    def stop_service(self, code: int, action: str) -> None:
+        """「更新」「退出」是同一个动作：先回话，再让服务以退出码 code 停下。
+        正在备课就不停（R13）：服务一停，备课的子进程没人管，这份材料的状态就永远停在「备课中」（重试、删除都被挡住）。
+        查「有没有在备课」和记下「要停了」在锁里一口气做完，handle_prep 收备课也在同一把锁里——两头同时发生，
+        要么备课先进来、这里拒绝，要么这里先决定停、备课不收；不会有「收下了却没人跑」的那一集。"""
         server: Server = self.server  # type: ignore[assignment]
-        if server.prep_queue is not None and server.prep_queue.unfinished_tasks:
-            self.send_json(409, {"error": "正在备课，等它备完再退出。"})
+        with server.stop_lock:
+            prepping = server.prep_queue is not None and server.prep_queue.unfinished_tasks
+            if not prepping:
+                server.exit_code = code
+        if prepping:
+            self.send_json(409, {"error": f"正在备课，等它备完再{action}。"})
             return
-        server.exit_code = stable_copy.EXIT_QUIT
         self.send_json(202, {"ok": True})
-        threading.Thread(target=server.shutdown, daemon=True).start()
+        threading.Thread(target=server.shutdown, daemon=True).start()  # 在别的线程里等 serve_forever 收摊
 
     def from_other_site(self) -> bool:
         """这个 POST 是不是别的网站的页面借他的浏览器发来的（SPEC-008 R15）。浏览器发的 POST 带 Origin，

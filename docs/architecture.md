@@ -81,7 +81,7 @@
 | `tests/test_hosted_upload.py` | 上传、资料库、删材料的自动检查：真上传假音频字节——类型和大小闸、标题讲稿落盘、两账号隔离、课路径按账号指路 | SPEC-009 |
 | `tests/test_hosted_prep.py` | 备课任务的自动检查：假备课命令跑通状态机（排队、备课中挡重复点、成功变课、失败人话原因、重试） | SPEC-009 |
 | `tests/test_hosted_frontend.py` | 资料库前端整条用户路的自动检查（Playwright 开真页面）：匿名直接进站听公共课 → 登录注册进站空库待机 → 上传（选错文件的人话）→ 备课轮询到变课高亮 → 点课切换 → 进度点 → 失败重试 → 删除 → 登出 → 体验版网站的「更新」「退出」在、线上没有。全过时把代码指纹记在 `.site-tests-passed.json`（钉版本要它，SPEC-008 R4） | SPEC-009 R8、SPEC-008 R12 |
-| `tests/test_stable_copy.py` | 换版本的自动检查：临时目录里造真的仓库和体验版，真的切版本、真的起网站、真的走一遍「点更新 → 停 → 换 → 起回来」；桌面图标那条路也真走一遍（照双击的方式起 pythonw，盯着整棵进程树看有没有看得见的窗口）、只开一份、点退出收摊、放图标、出错不悄悄死掉；图标文件本身也查（尺寸齐全、让开小箭头、和生成脚本画的一样，再让系统照画桌面的取法真取一遍）。对话框换成记下来的桩——不在他屏幕上弹东西。只能在这台 Windows 上跑 | SPEC-008 |
+| `tests/test_stable_copy.py` | 换版本的自动检查：临时目录里造真的仓库和体验版，真的切版本、真的起网站、真的走一遍「点更新 → 停 → 换 → 起回来」；桌面图标那条路也真走一遍（照双击的方式起 pythonw，盯着整棵进程树看有没有看得见的窗口）、只开一份、点退出收摊、备课时点「更新」「退出」都被拒绝、服务要停时不收备课、放图标、出错不悄悄死掉；图标文件本身也查（尺寸齐全、让开小箭头、和生成脚本画的一样，再让系统照画桌面的取法真取一遍）。对话框换成记下来的桩——不在他屏幕上弹东西。只能在这台 Windows 上跑 | SPEC-008 |
 | `start-trial.bat` | 备用入口：旁边有体验版就转去体验版，然后调 `pipeline/stable_copy.py run` 起体验版的网站（8790）并打开浏览器；服务已开着就只开一页浏览器。黑窗口里起，关窗口就是退出。只放英文字符。平时用的入口是桌面图标「听力体验版」（`stable_copy.py shortcut` 放的，没有黑窗口） | SPEC-008 R2 |
 | `start-speak-lab.bat` | 双击：起口语实验页（`pipeline/speak_lab.py`）并打开浏览器，关窗口就停。实验件，只放英文字符 | —（D52 实验） |
 | `requirements.txt` | 服务器上要装的 Python 包（版本是开发机验证过的一组；wordfreq 只有重建发音词典才要，没列） | SPEC-009 R10 |
@@ -139,7 +139,7 @@
   - 出错只回 `{"error": 错误的种类}`，不回详情：详情里可能带着请求头（SPEC-000 R2）。
 - 换版本、退出的三个接口（SPEC-008），不带 `lesson`：
   - `GET /api/version` → `{version, copy, hosted, update: {waiting, what}, failed}`：服务起来时是哪个提交（页面拿它判断自己旧没旧，不显示）、是体验版还是开发版还是线上、是不是网站（页面拿它决定要不要叫资料库侧边栏）、有没有一版等 owner 点「更新」和那一版多了什么、上一次没换成的那句话。钉住的是哪个提交不给。
-  - `POST /api/update` → 202 后服务以退出码 7 停下；没有要换的、或者服务不是 `--managed` 起的，回 409。体验版的网站有它；线上 404。
+  - `POST /api/update` → 202 后服务以退出码 7 停下；没有要换的、正在备课的、或者服务不是 `--managed` 起的，回 409。体验版的网站有它；线上 404。
   - `POST /api/quit` → 202 后服务以退出码 8 停下、不再起；正在备课时回 409（那一下会把备课拦腰打断）。只有体验版的网站有；开发版和线上 404。`stable_copy.py stop` 调的就是它。
   - 这两个 POST 认 Origin：带着别的网站的 Origin 来的一律 403——体验版的网站只在本机听，可他的浏览器里开着别的网页，别的网页也能往 `localhost:8790` 发请求。命令行工具不带 Origin，照旧放行。
 - 命令行：`serve.py [端口] [--open] [--managed]`（本地模式）、`serve.py --hosted [--port N] ...`（对外模式）。`--open` 起来后打开浏览器；`--managed` 表示有 `stable_copy.py run` 负责换完版本把它拉起来。开发版旁边有体验版时，开发版拿 8790 当场拒绝（看网站用 8791、播放器用 8766）。
@@ -149,6 +149,7 @@
   - 按身份指路：已登录 `/lessons/` 先指自己账号目录（`server-data/<账号id>/lessons/`，互不可见）、没有的课落公共库；匿名只有公共库；点词接口的课目录同一套逻辑。
   - `/api/library` 返回 `{user（null＝匿名）, materials（匿名恒空）, lessons（已登录＝自己的＋公共库，重名自己优先）}`。
   - 要会话的（匿名 401）：注册/登录/登出（`pipeline/accounts.py`）、上传、备课、删材料、补讲稿。
+  - 备课 `POST /api/prep {id}` 回 409 的两种情况：这份材料正在备课（不用重复点）；体验版的网站已经决定要停（「更新」「退出」刚点下去、还没停完——这时候收下也没人跑）。查「有没有在备课」和记下「要停了」在 `Server.stop_lock` 这一把锁里做完，两头同时发生不会漏出一集没人跑的（SPEC-008 R13）。
   - 所有响应带 `X-Robots-Tag: noindex`；POST 每 IP 每分钟 30 次（反代下取 X-Forwarded-For 第一段）；线上 `/api/version` 报 hosted、`/api/update` 和 `/api/quit` 都 404——体验版除外（报 stable、有「更新」和「退出」，SPEC-008 R12、R13）。
   - 完整需求在 `specs/SPEC-009-hosted-trial.md`；上线手册 `docs/deploy-listen-app.md`（域名 `listening.app.bayescode.com`）。
 
@@ -159,14 +160,14 @@
 - 声音走 Web Audio 的音量节点，停之前在上面做渐弱（SPEC-001 R16）；验声音时在同一个节点后面接录音（`tests/test_audio.py`）。
 - 学习记录和设置存在浏览器本地（`localStorage`，按课名分开），「导出」存成文件（决策 D9）。另有按课记的一次性开关：`warmup-done`（这课预热过没有，SPEC-010）、`listen-intro-done`（这课过没过「精听」节目卡，SPEC-011）。
 - 字体全在 `web/fonts/`，中文用系统字体（决策 D19）。
-- 换版本（SPEC-008）：每分钟、切回页签时问一次 `/api/version`；服务换了版本挂「这一页旧了」；「更新」「退出」只在体验版里有——「更新」平时灰着、钉了新版本亮起来（D55），「退出」点一下网站就关、页面留着告诉他下次双击桌面图标（D62）。刷新前把当前句子记在 `sessionStorage`，刷新后回到这一句。
+- 换版本（SPEC-008）：每分钟、切回页签时问一次 `/api/version`；服务换了版本挂「这一页旧了」；「更新」「退出」只在体验版里有——「更新」平时灰着、钉了新版本亮起来（D55），「退出」点一下网站就关、页面留着告诉他下次双击桌面图标（D62）。正在备课时两颗都被服务拒绝，它那句话挂在顶上、留到他关掉。刷新前把当前句子记在 `sessionStorage`，刷新后回到这一句。
 
 ## 三个住处、一套代码（SPEC-008 v3，D55、D62）
 
 - 开发版：这个仓库目录，claude 改（随时可能改到一半）。体验版：旁边的 `ListeningMaster-stable`（两份同在 `BayesAPP/` 下，2026-10-25 搬家），这个仓库的第二个工作目录（`git worktree`，不挂分支），owner 测新版本用的，一个字不手改。正式版：线上网站（`listening.app.bayescode.com`），孩子和各家用，只发体验版验过的那一版。三份共用一个 git 仓库，体验版能切到开发版里的任何提交。
 - 双击桌面图标「听力体验版」（`stable_copy.py shortcut` 放的：`pythonw.exe "<体验版>\pipeline\stable_copy.py" run`）或者任何一份里的 `start-trial.bat`，起的都是体验版的网站，地址 http://localhost:8790/ ：访客直接听、能登录能上传，配置（`server-config.json`）和账号数据（`server-data/`）是体验版自己的一份（不进仓库，`stable_copy.py` 补齐），公共课就是这一版仓库里的 `lessons/`。
 - 图标这条路上没有黑窗口（2026-12-09，D62）：图标用 pythonw 起启动器，启动器发现自己没有窗口（`sys.stdout` 是 None），就把自己再起一份——`python.exe … run --background`，带一个看不见的控制台；网站、git、ffmpeg 都挂在这个看不见的控制台上，谁也不另开窗口。黑窗口原来兼的三件事另有去处：说的字写进体验版根上的 `.stable-run.log`（运行记录，一次启动一段）；`.stable-run.lock` 保证只开一份（锁在离开头 64 字节的地方，文件开头记着谁占着——进程号；进程一死系统自动放锁）；要他看见的话弹对话框。这两个文件不进仓库，也不算「体验版被改过」。
-- 新版本怎么过去：claude `stable_copy.py invite` 钉一版（要求 `tests/test_player.py` 和 `tests/test_hosted_frontend.py` 都对这份代码全过，全过时把代码指纹记在开发版根上的 `.player-tests-passed.json`、`.site-tests-passed.json`）→ 钉的记录写在体验版根上的 `.stable-invite.json` → 页面右上角的「更新」亮起来 → owner 点 → 服务以 7 退出 → `stable_copy.py run` 换版本（`git checkout`）、在空闲端口试起一次、失败就退回 → 再起服务。他点「退出」则服务以 8 退出、循环收摊。结果写 `.stable-outcome.json`，每换一次记一行 `.stable-history.jsonl`。这几个文件都不进仓库。
+- 新版本怎么过去：claude `stable_copy.py invite` 钉一版（要求 `tests/test_player.py` 和 `tests/test_hosted_frontend.py` 都对这份代码全过，全过时把代码指纹记在开发版根上的 `.player-tests-passed.json`、`.site-tests-passed.json`）→ 钉的记录写在体验版根上的 `.stable-invite.json` → 页面右上角的「更新」亮起来 → owner 点 → 服务以 7 退出 → `stable_copy.py run` 换版本（`git checkout`）、在空闲端口试起一次、失败就退回 → 再起服务。他点「退出」则服务以 8 退出、循环收摊；正在备课时这两个按钮都被拒绝（D64），备完再点。结果写 `.stable-outcome.json`，每换一次记一行 `.stable-history.jsonl`。这几个文件都不进仓库。
 - owner 用出来的数据住在体验版里：`lessons/<课>/explain_cache.json` 里点词补查和展开查到的、`lessons/<课>/tts/` 下现读的、上传材料点备课时留下的备课台（`materials/<材料号>/` 等）。换版本时留下（SPEC-008 R7）；账号和上传的材料在体验版自己的 `server-data/` 里，换版本碰不到。登录和学习记录在浏览器里，按 `localhost:8790` 存。
 - 密钥：体验版里的 `api-keys.txt` 是起服务和换版本时从开发版拷的（只比字节）。发音词典 `WordsAudio/` 两份共用（和两个目录并排）。
 - 日常操作（交版、点「更新」、退回、上线发哪一版）：手册在 `docs/copies-and-release.md`。

@@ -1123,7 +1123,9 @@ document.addEventListener('keydown', (e) => {
  *   体验版只有 owner 一个人用，灰着的按钮告诉他「现在就是最新的」；开发版和线上没有这颗按钮。
  *   点了服务停几秒、换完起回来，页面自己刷新，回到刚才那一句。
  * - 「退出」也只在体验版里有（R13，决策 D62）：没有黑窗口以后，「关窗口」这条退路没有了。点了服务停下、不再起来，
- *   这一页留着告诉他下次怎么再开。正在备课时服务会拒绝（那一下会把备课拦腰打断），它那句话照实转给他，页面照常用。
+ *   这一页留着告诉他下次怎么再开。
+ * - 正在备课时「更新」和「退出」服务都拒绝（那一下会把备课拦腰打断）：它那句话照实转给他、挂在顶上，留到他关掉为止，
+ *   页面照常用。问版本不冲掉这句话——「更新」被拒以后，页面紧接着就会问一次版本。
  * - 服务报的版本只拿来比，不显示（R9）。
  */
 
@@ -1132,6 +1134,7 @@ const RESUME = `listening:${LESSON}:resume`;
 let myVersion;            // 这一页打开时服务是哪一版：undefined 还没问到，null 说不清
 let updating = false;     // 正在换版本或者退出：这一页不再响应播放的按键，也不再问版本
 let failedClosed = '';    // 他关掉过的那句「没换成」，同一句不再挂
+let refused = '';         // 服务刚拒绝的那句话（正在备课，换不了、退不了）：挂着的时候问版本不动顶上这一条
 let quitSent = false;     // 「退出」已经发出去了，别发第二遍
 
 async function askVersion() {
@@ -1154,6 +1157,13 @@ async function postToStop(path) {
   }
 }
 
+/* 服务说「现在停不了」：那句话挂到顶上，留到他关掉 */
+function showRefusal(why) {
+  refused = why;
+  $('updateFailedText').textContent = why;
+  $('updateFailed').hidden = false;
+}
+
 async function checkVersion() {
   if (updating) return;
   const v = await askVersion();
@@ -1170,9 +1180,11 @@ async function checkVersion() {
   btn.setAttribute('aria-disabled', String(!waiting));
   btn.title = waiting ? `有新版本：${v.update.what}\n点一下换过去，几秒钟后页面自己回来。`
     : '现在就是最新的版本。有新版本时这里会亮起来。';
-  const failed = v.failed || '';
-  $('updateFailedText').textContent = failed;
-  $('updateFailed').hidden = !failed || failed === failedClosed;
+  if (!refused) {                      // 服务刚拒绝的那句话还挂着：别拿「上一次没换成」冲掉它
+    const failed = v.failed || '';
+    $('updateFailedText').textContent = failed;
+    $('updateFailed').hidden = !failed || failed === failedClosed;
+  }
 }
 
 /* 刷新前记下在哪一句，刷新后回到这一句（只在这个页签里记，关了就没了） */
@@ -1199,9 +1211,8 @@ async function update() {
   const r = await postToStop('/api/update');
   if (r.status !== 202) {
     $('updateBtn').disabled = false;
-    $('updateFailedText').textContent = r.why || '现在换不了。把桌面上的「听力体验版」再双击一次；还不行就告诉 claude。';
-    $('updateFailed').hidden = false;
-    checkVersion();
+    showRefusal(r.why || '现在换不了。把桌面上的「听力体验版」再双击一次；还不行就告诉 claude。');
+    checkVersion();                    // 按钮亮不亮照旧跟着服务走；顶上这句话留着
     return;
   }
   updating = true;
@@ -1228,15 +1239,15 @@ async function quit() {
   const r = await postToStop('/api/quit');
   if (r.status !== 202) {
     quitSent = false;
-    $('updateFailedText').textContent = r.why || (r.status ? '现在退不了。告诉 claude。'
-      : '联系不上体验版的服务。把桌面上的「听力体验版」再双击一次；还不行就告诉 claude。');
-    $('updateFailed').hidden = false;
+    showRefusal(r.why || (r.status ? '现在退不了。告诉 claude。'
+      : '联系不上体验版的服务。把桌面上的「听力体验版」再双击一次；还不行就告诉 claude。'));
     return;
   }
   updating = true;                 // 这一页到此为止：不再响应播放的按键，也不再问版本
   audio.pause();
   $('wordbox').hidden = true;
   $('stale').hidden = true;        // 服务都没了，「刷新」「没换成」这些条留着也没用
+  refused = '';
   $('updateFailed').hidden = true;
   $('updatingTitle').textContent = '正在退出';
   $('updatingText').textContent = '几秒钟就好。';
@@ -1257,8 +1268,7 @@ async function quit() {
   updating = false;                // 它没退：页面照常用，话照实说
   quitSent = false;
   $('updating').hidden = true;
-  $('updateFailedText').textContent = '它没有退出。先这么用着，回头告诉 claude。';
-  $('updateFailed').hidden = false;
+  showRefusal('它没有退出。先这么用着，回头告诉 claude。');
 }
 
 function watchVersion() {
@@ -1267,6 +1277,7 @@ function watchVersion() {
   $('staleRefresh').addEventListener('click', reloadHere);
   $('updateFailedClose').addEventListener('click', () => {
     failedClosed = $('updateFailedText').textContent;
+    refused = '';                  // 关掉的是服务刚拒绝的那句时，下次问版本才轮到「上一次没换成」那句话
     $('updateFailed').hidden = true;
   });
   checkVersion();
