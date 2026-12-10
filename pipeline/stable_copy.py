@@ -30,6 +30,8 @@
 - 体验版用出来的数据（点词补查、展开查到的讲解，现读的词组朗读，上传材料备课时的备课台）换版本时留下，
   也不算「体验版被改过」（R7）。账号和上传的材料在不进仓库的 server-data/ 里，换版本根本碰不到。
 - 体验版网站的公共课就是这一版仓库里的 lessons/：课跟着版本走，点了「更新」新课才出现（R11）。
+- 换版本换了图标的文件（`web/art/trial-shortcut.ico`）：叫资源管理器把它存的图标作废重读（`icons_changed`）。
+  它把每个图标的图存在自己内存里，文件换了它不知道，桌面上还是旧图（SPEC-008 实验六）。
 - 屏幕上不出现提交号：给页面的回答里没有钉住的那个提交，「一句话」里也不许带（R9）。
 - 桌面图标那条路上没有窗口，黑窗口原来兼的三件事另有去处（R14）：说的字写进 .stable-run.log；
   用 .stable-run.lock 保证只开一份；要他看见的话弹对话框。pythonw 里 print 是空操作、报错也没地方印
@@ -73,6 +75,7 @@ RUN_LOG_MAX = 256 * 1024            # 运行记录涨到这么大就清掉重来
 SETTLE_SECONDS = 30                 # 前一份还在起时，后双击的那一份最多等它这么久
 SHORTCUT_NAME = "听力体验版"          # 桌面图标的名字
 ICON = "web/art/trial-shortcut.ico"  # 桌面图标的图案（琥珀色的耳机）：pipeline/draw_shortcut_icon.py 画出来存的
+ICONS_GONE = 0x08000000           # SHCNE_ASSOCCHANGED：系统在「文件关联变了」时发的通知，资源管理器收到就把存的图标作废重读
 OUTCOME = ".stable-outcome.json"    # 上一次换版本成没成、给他看的那句话（在体验版根上）
 HISTORY = ".stable-history.jsonl"   # 每换一次一行，rollback 靠它找上一版（在体验版根上）
 TESTED = ".player-tests-passed.json"     # tests/test_player.py 全过时记下的代码指纹（在开发版根上）
@@ -396,6 +399,16 @@ def outcome(stable: Path, ok: bool, said: str) -> None:
     write_json(stable / OUTCOME, {"at": now(), "ok": ok, "said": said})
 
 
+def icons_changed() -> None:
+    """叫资源管理器把它存的图标作废重读（桌面和任务栏上的图标会闪一下）。换版本换了图标的文件以后必须叫一次：
+    资源管理器把每个图标的图存在自己内存里，文件换了它不知道，桌面上还是旧图。2026-12-10 试过不管用的——
+    只通知那一个快捷方式、让它重画图标、把快捷方式重放一遍、SHUpdateImageW。图标列表里「第几号图标」是每个进程
+    自己编的（量过：同一个快捷方式，一个进程里是 359、另一个进程里是 357），从外面按号找不到资源管理器那一份，
+    估计就是这个原因。管用的是这一个（SPEC-008 实验六）。"""
+    if sys.platform == "win32":
+        ctypes.windll.shell32.SHChangeNotify(ICONS_GONE, 0, None, None)
+
+
 def apply_update(stable: Path = ROOT, check_running: bool = True) -> bool:
     """换到钉住的那一版。任何一步不成都回到原来那一版，并留下一句给他看的话（R6）。"""
     if not is_stable(stable):
@@ -414,6 +427,7 @@ def apply_update(stable: Path = ROOT, check_running: bool = True) -> bool:
         outcome(stable, False, "体验版里有文件被改过，这次没有换，还是原来那一版。告诉 claude，他来处理。")
         return False
     saved = save_runtime(stable, old)
+    icon_was = (stable / ICON).read_bytes() if (stable / ICON).is_file() else None
     try:
         switch(stable, new)
         kept = merge_runtime(stable, saved)
@@ -430,6 +444,8 @@ def apply_update(stable: Path = ROOT, check_running: bool = True) -> bool:
             say(f"退回原来那一版也没成：{back}。体验版现在停在哪一版说不清，告诉 claude。")
         outcome(stable, False, "新版本没有换成，还是原来那一版，照常能用。告诉 claude，他来处理。")
         return False
+    if (stable / ICON).is_file() and (stable / ICON).read_bytes() != icon_was:    # 图标的文件换了：资源管理器得重读
+        icons_changed()
     with (stable / HISTORY).open("a", encoding="utf-8") as f:
         f.write(json.dumps({"at": now(), "from": old, "to": new, "what": what}, ensure_ascii=False) + "\n")
     outcome(stable, True, f"已经换好了：{what}")

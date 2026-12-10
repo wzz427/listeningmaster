@@ -499,6 +499,29 @@ def run(tmp: Path) -> None:
           back_to != before and invite.get("what") == "退回上一版" and sc.head(stable) == back_to,
           f"{before[:7]} → {str(sc.head(stable))[:7]}")
 
+    print("\n【换了图标的文件】")
+    told: list[str] = []
+    real_tell = sc.icons_changed
+    sc.icons_changed = lambda: told.append(sc.head(stable))       # 不真去叫：那会让整台电脑桌面和任务栏的图标闪一下
+    try:
+        icon_kept = (dev / sc.ICON).read_bytes()
+        write(dev / "web" / "app.js", "// 图标没变的一版")
+        commit(dev, "图标没变的一版")
+        sc.invite("图标没变的一版", dev)
+        sc.apply_update(stable, check_running=False)
+        icon.draw(256).save(dev / sc.ICON, format="ICO")          # 图标换了图案
+        redrawn = commit(dev, "图标换了")
+        sc.invite("图标换了", dev)
+        sc.apply_update(stable, check_running=False)
+        (dev / sc.ICON).write_bytes(icon_kept)                    # 又换回去：也算换了
+        commit(dev, "图标换回来了")
+        sc.invite("图标换回来了", dev)
+        sc.apply_update(stable, check_running=False)
+    finally:
+        sc.icons_changed = real_tell
+    check("A108 换版本换了图标的文件，才叫资源管理器把它存的图标作废重读（不叫的话桌面上还是旧图）；图标没变的那次不叫",
+          len(told) == 2 and told[0] == redrawn, f"叫了 {len(told)} 次：{[t[:7] for t in told]}")
+
     print("\n【图标文件】")
     icon_file(tmp)
     icon_path(tmp, dev, stable, online_quit)
