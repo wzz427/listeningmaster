@@ -17,6 +17,7 @@
 | wordfreq 3.1 | pywork 里 | 发音词典的常用词排名 |
 | imageio-ffmpeg 0.6 | pywork 里，自带一个独立的 ffmpeg | 转音频、切片段。**不要** `conda install ffmpeg`（见「坑」） |
 | playwright 1.59 + chromium | pywork 里，chromium 已下载 | 播放器自动检查 `tests/test_player.py` |
+| Pillow 12.2 | pywork 里（2026-12-10 前是别的包顺带装的，本仓从这天起自己用它，所以写进来） | 画桌面图标的图案 `pipeline/draw_shortcut_icon.py`（`tests/test_stable_copy.py` 也读它） |
 | websockets 16.0 | pywork 里 | 口语实验 `pipeline/speak_lab.py` 的桥：一头接浏览器的页、一头连百炼 Realtime |
 | Google Chrome | `C:\Program Files\Google\Chrome\Application\chrome.exe` | 验声音 `tests/test_audio.py` 用真的 Chrome（和 owner 一样） |
 | fonttools 4.62 + brotli 1.2 | pywork 里 | 查字体里有没有某个字符、裁字体（做音标字体用的，见下） |
@@ -46,7 +47,7 @@
 ## 换一台电脑从零搭
 
 1. 装 Miniconda（或 Anaconda），建环境：`conda create -n pywork python=3.12`。
-2. 装包：`<pywork python> -m pip install dashscope openai pypdf numpy wordfreq imageio-ffmpeg playwright fonttools brotli websockets`，再 `<pywork python> -m playwright install chromium`。装完 `<pywork python> -m pip check`，要显示没有冲突。
+2. 装包：`<pywork python> -m pip install dashscope openai pypdf numpy wordfreq imageio-ffmpeg playwright fonttools brotli websockets pillow`，再 `<pywork python> -m playwright install chromium`。装完 `<pywork python> -m pip check`，要显示没有冲突。
 3. 装 Google Chrome（验声音要用）。
 4. 拷仓库；在根目录放 `api-keys.txt`，里面 `#qwen` 下一行是百炼的密钥、`#deepseek` 下一行是 DeepSeek 的。只在程序里读，不许打印、不许 cat（CLAUDE.md 红线）。
 5. 发音词典：直接把旧电脑的 `WordsAudio/` 整个拷过来最省事；没有就开翻墙跑 `<pywork python> pipeline/tts.py library --top 50000`（实测约 2.5 小时、587MB，断了重跑接着取）。

@@ -62,6 +62,7 @@
 | `pipeline/speak_lab.py` | 口语实验页的服务端（决策 D52，实验件、不进播放器和对外版）：8770 出页面和陪练提示词（拿 `lesson.json` 的标题、分段、生词、几句原话拼，教学规矩也在提示词里）；8771 当 WebSocket 桥，网页 ⇄ 百炼 Realtime 原样转发，密钥只在这一个进程；`mock` 假模型不花钱走整条事件链；`--selftest omni38\|audio31` 连真模型放一段课程音频验证 | —（实验，正式规格等 A/B 结论） |
 | `pipeline/accounts.py` | 邮箱账号（对外版地基）：注册要邀请码、登录发会话、连错锁、密码只存 PBKDF2 哈希；数据住 `server-data/`（不进 git），布局 `server-data/<账号id>/{materials/<材料id>/{audio.*, script.txt, meta.json}, lessons/<课>/}`——材料 meta.json 的 state 就是 SPEC-009 的状态机（new/prepping/done/failed） | SPEC-009 |
 | `pipeline/stable_copy.py` | 体验版和开发版：建体验版（自带网站配置和数据目录）、钉版本（要两份测试全过）、换版本（失败退回、留下用出来的数据）、退回上一版、双击后起网站的循环（服务因「更新」停下就换版本再起，因「退出」停下就收摊）；`stop` 关掉开着的体验版网站；`shortcut` 在桌面放「听力体验版」图标；桌面图标那条路上没有窗口——字写进运行记录、用锁保证只开一份、要他看见的话弹对话框；见下面「三个住处、一套代码」 | SPEC-008 |
+| `pipeline/draw_shortcut_icon.py` | 画出桌面图标「听力体验版」的图案（琥珀色的耳机，整机抬在 Windows 盖给快捷方式的小箭头以上），写 `web/art/trial-shortcut.ico`（十一档尺寸，桌面显示的 96 像素那一档是照原样画的）；`--preview <png>` 让系统自己合成一张「桌面上会画成什么样」（带着小箭头）——改图案先拿它给 owner 看，他点头再重写 | SPEC-008 R2、决策 D63 |
 | `pipeline/compare_models.py` | 一次性：比较两个模型写的中文和生词判断，出 `model_compare.md` | SPEC-005 |
 | `pipeline/ablation_no_transcript.py` | 一次性（2026-11-03）：无讲稿消融——识别原样（`asr_raw.json`）对金样 `timeline.json` 逐词逐句比对，说话人／巨词／预告漏进／碎句四个指标；离线不花钱，细账出 `ablation/`（不进仓库） | —（实验，结论住 `docs/research/2026-11-03-no-transcript-ablation.md`） |
 | `web/index.html`、`web/style.css`、`web/app.js` | 播放器，见下面「播放器」 | SPEC-001 |
@@ -69,7 +70,7 @@
 | `web/library.js` | 资料库侧边栏、上传面板（拖放区主角＋讲稿文件）、空库的播放器（不挡路，卡片里一句邀请）（对外模式专用）：app.js 只在服务报 `copy=hosted` 时进来（hostedStart/hostedLessonMissing 两个入口）；两区四状态、备课轮询、材料变课的高亮和通知、进度点（读 app.js 的学习记录键）、「＋讲稿」补传、登出。v7 匿名态（`/api/library` 的 `user` 为 null）：只见课区（标题「听力材料」＝公共库）、没有上传和材料区、底部小「登录」。本地模式一个字节都不执行 | SPEC-009 R8 |
 | `web/speak-lab.html` | 口语实验页（决策 D52，自包含单文件）：两个实时语音模型 A/B 一键切换、孩子/大人两种口吻、麦克风收发（AudioWorklet，上行 16k 下行 24k）、实时转写、每轮「接话」延迟、10 分钟封顶、聊完存转写（文本和 JSON）、「事件」面板看原始事件（协议排错用）。只连本地 8771 的桥，不直接连百炼 | —（实验，同 `pipeline/speak_lab.py`） |
 | `web/fonts/` | 放在本地的字体：Literata（英文正文）、DM Mono（数字）、Noto Serif 裁出来的音标字体，各带许可证 | SPEC-001 R22、SPEC-006 R8 |
-| `web/art/` | 环节进入页（节目卡）的两张固定配图：`warmup.jpg`（开场：调频）、`listen.jpg`（正片：夜听），百炼 qwen-image 生成后转 jpg；换图＝换这两个文件。`trial-shortcut.ico` 是桌面图标「听力体验版」的图案：从 `warmup.jpg` 上裁的刻度盘特写，七档尺寸（16 到 256），`stable_copy.py shortcut` 指过去 | SPEC-011 R1、SPEC-008 R2 |
+| `web/art/` | 环节进入页（节目卡）的两张固定配图：`warmup.jpg`（开场：调频）、`listen.jpg`（正片：夜听），百炼 qwen-image 生成后转 jpg；换图＝换这两个文件。`trial-shortcut.ico` 是桌面图标「听力体验版」的图案，`pipeline/draw_shortcut_icon.py` 画出来存的（换图案＝改那个脚本、重跑），`stable_copy.py shortcut` 指过去 | SPEC-011 R1、SPEC-008 R2 |
 | `tests/test_player.py` | 播放器的自动检查（Playwright），编号对应各规格的 A 编号 | `docs/workflow.md` |
 | `tests/test_audio.py` | 验声音：录下真的 Chrome 放出来的声音，对时间、机器耳朵听、出试听页 | SPEC-004 R7 |
 | `tests/test_slicing.py` | 切割引擎的金样考卷：四课离线重放，timeline 逐句对标准答案，另带咬人自检；无讲稿路同四课对 `tests/fixtures/free/` 的 free 金样（识别＋大模型缓存都在那，不联网）；改 `pipeline/slicing/` 必过 | SPEC-012、SPEC-013 |
@@ -80,7 +81,7 @@
 | `tests/test_hosted_upload.py` | 上传、资料库、删材料的自动检查：真上传假音频字节——类型和大小闸、标题讲稿落盘、两账号隔离、课路径按账号指路 | SPEC-009 |
 | `tests/test_hosted_prep.py` | 备课任务的自动检查：假备课命令跑通状态机（排队、备课中挡重复点、成功变课、失败人话原因、重试） | SPEC-009 |
 | `tests/test_hosted_frontend.py` | 资料库前端整条用户路的自动检查（Playwright 开真页面）：匿名直接进站听公共课 → 登录注册进站空库待机 → 上传（选错文件的人话）→ 备课轮询到变课高亮 → 点课切换 → 进度点 → 失败重试 → 删除 → 登出 → 体验版网站的「更新」「退出」在、线上没有。全过时把代码指纹记在 `.site-tests-passed.json`（钉版本要它，SPEC-008 R4） | SPEC-009 R8、SPEC-008 R12 |
-| `tests/test_stable_copy.py` | 换版本的自动检查：临时目录里造真的仓库和体验版，真的切版本、真的起网站、真的走一遍「点更新 → 停 → 换 → 起回来」；桌面图标那条路也真走一遍（照双击的方式起 pythonw，盯着整棵进程树看有没有看得见的窗口）、只开一份、点退出收摊、放图标、出错不悄悄死掉。对话框换成记下来的桩——不在他屏幕上弹东西。只能在这台 Windows 上跑 | SPEC-008 |
+| `tests/test_stable_copy.py` | 换版本的自动检查：临时目录里造真的仓库和体验版，真的切版本、真的起网站、真的走一遍「点更新 → 停 → 换 → 起回来」；桌面图标那条路也真走一遍（照双击的方式起 pythonw，盯着整棵进程树看有没有看得见的窗口）、只开一份、点退出收摊、放图标、出错不悄悄死掉；图标文件本身也查（尺寸齐全、让开小箭头、和生成脚本画的一样，再让系统照画桌面的取法真取一遍）。对话框换成记下来的桩——不在他屏幕上弹东西。只能在这台 Windows 上跑 | SPEC-008 |
 | `start-trial.bat` | 备用入口：旁边有体验版就转去体验版，然后调 `pipeline/stable_copy.py run` 起体验版的网站（8790）并打开浏览器；服务已开着就只开一页浏览器。黑窗口里起，关窗口就是退出。只放英文字符。平时用的入口是桌面图标「听力体验版」（`stable_copy.py shortcut` 放的，没有黑窗口） | SPEC-008 R2 |
 | `start-speak-lab.bat` | 双击：起口语实验页（`pipeline/speak_lab.py`）并打开浏览器，关窗口就停。实验件，只放英文字符 | —（D52 实验） |
 | `requirements.txt` | 服务器上要装的 Python 包（版本是开发机验证过的一组；wordfreq 只有重建发音词典才要，没列） | SPEC-009 R10 |

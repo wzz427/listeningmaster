@@ -29,8 +29,10 @@ from pathlib import Path
 
 REAL = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REAL / "pipeline"))
+import draw_shortcut_icon as icon  # noqa: E402
 import serve as serve_mod  # noqa: E402
 import stable_copy as sc  # noqa: E402
+from PIL import Image, ImageChops, ImageStat  # noqa: E402
 
 LOCAL = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 PYTHONW = str(Path(sys.executable).with_name("pythonw.exe"))   # 桌面图标指的就是它
@@ -497,7 +499,42 @@ def run(tmp: Path) -> None:
           back_to != before and invite.get("what") == "退回上一版" and sc.head(stable) == back_to,
           f"{before[:7]} → {str(sc.head(stable))[:7]}")
 
+    print("\n【图标文件】")
+    icon_file(tmp)
     icon_path(tmp, dev, stable, online_quit)
+
+
+def icon_file(tmp: Path) -> None:
+    """图标文件本身（查的是仓库里那一份，临时目录只用来放一个指着的快捷方式）。桌面显示的那一档得有原图——owner 的
+    屏幕 200% 缩放，桌面图标是 96 像素；耳机得让开 Windows 盖在快捷方式左下角的小箭头（横 0–41%、竖 59–100%，
+    量法在 pipeline/draw_shortcut_icon.py 里）；文件得就是生成脚本现在画出来的——脚本改了没重跑、或者反过来，
+    都在这里露出来。最后让系统照画桌面的取法真取一遍：画出来的得是文件里那一档原图，只多了左下角的箭头。"""
+    with Image.open(REAL / sc.ICON) as ico:
+        have = sorted(w for w, _ in ico.ico.sizes())
+        stored = {w: ico.ico.getimage((w, w)).convert("RGBA") for w in have}
+    drawn = dict(icon.frames())
+    drift = max((sum(ImageStat.Stat(ImageChops.difference(stored[s], drawn[s])).mean) / 4
+                 for s in have if s in drawn), default=255.0)
+    amber = lambda px: px[3] > 64 and px[0] > 200 and px[1] > 120 and px[2] < 140
+    under_arrow = (sum(1 for y in range(57, 96) for x in range(40) if amber(stored[96].load()[x, y]))
+                   if 96 in stored else -1)
+    view = icon.shell_view(icon.link_to(REAL / sc.ICON, tmp))
+    desk = max(s for s in view if s <= 96)              # 桌面用的那一档（200% 的屏上是 96）
+    box = ImageChops.difference(stored[desk], view[desk]).getbbox() if desk in stored else None
+    wrong = []
+    if have != sorted(icon.SIZES):
+        wrong.append(f"文件里的档是 {have}")
+    if drift >= 1:
+        wrong.append(f"和脚本画的平均差 {drift:.2f}")
+    if under_arrow != 0:
+        wrong.append(f"箭头那块里有 {under_arrow} 个耳机的像素")
+    if desk not in stored:
+        wrong.append(f"桌面用 {desk} 像素，文件里没有这一档原图")
+    elif box and (box[2] > desk * 0.45 or box[1] < desk * 0.55):
+        wrong.append(f"系统画出来的和文件里那一档差在 {box}，不只是左下角的箭头")
+    check("A107 图标文件：十一档尺寸都在（桌面显示的 96 像素那一档是照原样画的）、耳机让开了 Windows 盖在快捷方式左下角的"
+          "小箭头、和生成脚本现在画出来的一样；让系统照画桌面的取法取一遍，画出来的是那一档原图、只多了小箭头",
+          not wrong, "；".join(wrong))
 
 
 def icon_path(tmp: Path, dev: Path, stable: Path, online_quit: int) -> None:
