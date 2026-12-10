@@ -3,7 +3,8 @@
 v7 起先走匿名访客路（不注册进站直接听公共课），再走完整登录用户路：
 注册（邀请码）→ 落在公共课（自己的库空）→ 上传（选错文件的人话提示）→ 未备课材料（备课／删除）→
 备课中（转圈＋已用时）→ 变课的那一刻（材料区消失、课区高亮、顶部通知）→ 点课切换 →
-进度点 → 失败重试 → 登出。最后看体验版的网站（SPEC-008 v2）：右上角的「更新」灰着、亮起来，线上没有它。
+进度点 → 失败重试 → 登出 → 被中断的备课（服务重起来以后那一集说「备课被中断了」，点「重试」备成课）→
+最后看体验版的网站（SPEC-008 v2）：右上角的「更新」灰着、亮起来，线上没有它。
 不连网、不烧识别和模型的钱；音频和课都是假字节。
 全过时记下这份代码的指纹：体验版跑的是网站，钉版本要它和 tests/test_player.py 都对这一版全过（SPEC-008 R4）。
 用例名开头的 A 编号在规格里写着；tests/test_docs.py 核对两边对得上。
@@ -23,6 +24,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "pipeline"))
+import accounts as accounts_mod  # noqa: E402
 import serve as serve_mod  # noqa: E402
 import stable_copy  # noqa: E402
 
@@ -75,6 +77,20 @@ shared.mkdir(parents=True, exist_ok=True)
     ],
 }, ensure_ascii=False), encoding="utf-8")
 (shared / "audio.m4a").write_bytes(b"FAKE_M4A")
+
+# 被中断的备课（SPEC-009 R7）：这个账号有一份材料在服务起来之前就停在「备课中」——上一份服务备到一半停了，
+# 留下的就是这个样子（状态还写着备课中，备课台里留着半成品）。服务一起来该把它改成「没备成」。
+STUCK_EMAIL, STUCK_MID, STUCK_TITLE = "stuck@example.com", "261209230000-0a0a0a", "被打断的那一集"
+stuck_acc = accounts_mod.Accounts(tmp / "data", invite_code="测试邀请码")
+stuck_acc.register(STUCK_EMAIL, "passwd123", "测试邀请码")
+stuck_dir = tmp / "data" / stuck_acc.account_id(STUCK_EMAIL) / "materials" / STUCK_MID
+stuck_dir.mkdir(parents=True)
+(stuck_dir / "audio.mp3").write_bytes(b"FAKE_AUDIO")
+(stuck_dir / "meta.json").write_text(json.dumps({
+    "id": STUCK_MID, "title": STUCK_TITLE, "state": "prepping", "prepping_since": 1,
+    "error": None, "lesson": None, "uploaded_at": 1}, ensure_ascii=False), encoding="utf-8")
+(tmp / "stage_materials" / STUCK_MID).mkdir(parents=True)
+(tmp / "stage_materials" / STUCK_MID / "half.json").write_text("{", encoding="utf-8")
 
 server = serve_mod.make_server(port=0, hosted_config={
     "invite": "测试邀请码", "data_dir": tmp / "data", "secure_cookie": False,
@@ -246,6 +262,35 @@ def run(page) -> None:
           page.is_hidden("#row-invite") and page.input_value('input[name="email"]') == EMAIL
           and page.evaluate("document.activeElement === document.querySelector('input[name=password]')"))
     check("全程页面没有报错", not errors, "; ".join(errors[:2]))
+
+    print("\n【被中断的备课：服务重起来以后，那一集说「备课被中断了」、点「重试」就好】")
+    page.fill('input[name="email"]', STUCK_EMAIL)
+    page.fill('input[name="password"]', "passwd123")
+    page.click("#submit")
+    page.wait_for_url(f"{BASE}/web/?lesson=DAY1")
+    if page.is_hidden("#libPanel"):
+        page.click("#libBtn")
+    interrupted = page.locator("#libMaterialList .lib-row.failed").filter(has_text=STUCK_TITLE)
+    try:
+        interrupted.wait_for(state="visible", timeout=8000)
+    except Exception:  # noqa: BLE001  没出现就是没出现，照实报未通过
+        pass
+    said = interrupted.locator(".lib-sub").inner_text() if interrupted.count() == 1 else ""
+    spinning = page.locator("#libMaterialList .lib-row.prepping").count()
+    check("A113 被中断的那一集（上一份服务备到一半停了）：资料库里不再转圈，这一行写着「备课被中断了，点「重试」就好」、有「重试」，备课台拆了",
+          said == serve_mod.PREP_INTERRUPTED and spinning == 0
+          and interrupted.locator(".mini-btn", has_text="重试").count() == 1
+          and not (tmp / "stage_materials" / STUCK_MID).exists(), said or "没有这一行")
+    if interrupted.count() == 1:
+        interrupted.locator(".mini-btn", has_text="重试").click()
+    try:
+        page.locator("#libLessonList .lib-row.lesson").filter(has_text=STUCK_TITLE).wait_for(state="visible", timeout=10000)
+    except Exception:  # noqa: BLE001
+        pass
+    check("被中断的那一集点「重试」：备成了课", page.locator("#libLessonList .lib-row.lesson").filter(has_text=STUCK_TITLE).count() == 1)
+    check("这一段页面没有报错", not errors, "; ".join(errors[:2]))
+    page.click("#logoutBtn")
+    page.wait_for_url(f"{BASE}/login")
 
     trial_part(page, errors)
 

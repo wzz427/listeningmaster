@@ -568,12 +568,12 @@ def desktop_folder() -> Path:
     return Path(buf.value)
 
 
-def run_powershell(script: str) -> str:
+def run_powershell(script: str, timeout: float = 60.0) -> str:
     """不弹窗口地跑一小段 PowerShell，回它印出来的字。脚本走 -EncodedCommand（UTF-16 的 base64）：
-    路径里的反斜杠、引号和中文名都不会在命令行上被改写。"""
+    路径里的反斜杠、引号和中文名都不会在命令行上被改写。timeout 给网站起来时问的那几次用：等太久就挡着网站起来了。"""
     done = subprocess.run(["powershell", "-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-EncodedCommand",
                            base64.b64encode(script.encode("utf-16-le")).decode("ascii")],
-                          capture_output=True, timeout=60, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+                          capture_output=True, timeout=timeout, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     if done.returncode != 0:
         raise StepFailed(f"PowerShell 没成（{done.returncode}）：{done.stderr.decode('utf-8', errors='replace').strip()[:300]}")
     return done.stdout.decode("utf-8", errors="replace")

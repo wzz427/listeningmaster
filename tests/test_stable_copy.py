@@ -5,6 +5,8 @@ start-trial.bat、.gitignore），在它旁边建真的体验版，真的切版�
 真的走一遍「点更新 → 服务停 → 换版本 → 起回来」。只有网页三个文件、课程文件是小样子（服务要取得到，内容无所谓）。
 v3 起还走桌面图标那条路：照双击图标的方式（资源管理器那条路起 pythonw）真的起一遍，看这一整棵进程树上
 有没有看得见的窗口、运行记录里有没有字，再点「退出」看它收不收摊。对话框换成记下来的桩——不在他屏幕上弹东西。
+还查服务起来先清账（上一份服务备到一半停了，卡住的材料改成没备成、没死的备课子进程收掉），和带着请求体的请求被拒时
+那句回绝送得到。
 不碰这台电脑上真的体验版、桌面和 8790 端口。
 
 跑法：<pywork python> tests/test_stable_copy.py   （约一分钟，不连网）
@@ -33,6 +35,7 @@ sys.path.insert(0, str(REAL / "pipeline"))
 import draw_shortcut_icon as icon  # noqa: E402
 import serve as serve_mod  # noqa: E402
 import stable_copy as sc  # noqa: E402
+import accounts as accounts_mod  # noqa: E402
 from PIL import Image, ImageChops, ImageStat  # noqa: E402
 
 LOCAL = urllib.request.build_opener(urllib.request.ProxyHandler({}))
@@ -63,6 +66,10 @@ for _step in (K32.Process32FirstW, K32.Process32NextW):
     _step.restype = wintypes.BOOL
 U32.GetWindowThreadProcessId.argtypes = [wintypes.HWND, ctypes.POINTER(wintypes.DWORD)]
 U32.IsWindowVisible.argtypes = [wintypes.HWND]
+K32.OpenProcess.restype = wintypes.HANDLE
+K32.OpenProcess.argtypes = [wintypes.DWORD, wintypes.BOOL, wintypes.DWORD]
+K32.WaitForSingleObject.restype = wintypes.DWORD
+K32.WaitForSingleObject.argtypes = [wintypes.HANDLE, wintypes.DWORD]
 _ENUM = ctypes.WINFUNCTYPE(wintypes.BOOL, wintypes.HWND, wintypes.LPARAM)
 U32.EnumWindows.argtypes = [_ENUM, wintypes.LPARAM]
 
@@ -92,6 +99,19 @@ def family(pid: int | None) -> set[int]:
         if not more:
             return out & set(table)
         out |= more
+
+
+def alive(pid: int | None) -> bool:
+    """这个进程号的进程还在不在（退了、或者从来没起过，都是不在）。"""
+    if not pid:
+        return False
+    handle = K32.OpenProcess(0x00100000, False, pid)     # SYNCHRONIZE：只为了问它退了没有
+    if not handle:
+        return False
+    try:
+        return K32.WaitForSingleObject(handle, 0) == 0x102   # WAIT_TIMEOUT：还没退
+    finally:
+        K32.CloseHandle(handle)
 
 
 def visible_windows(pids: set[int]) -> list[int]:
@@ -148,7 +168,8 @@ def wait_until(test, seconds: float):
 
 
 def call(port: int, path: str, body: bytes = b"", cookie: str = "", headers: dict | None = None):
-    """对一个测试里的网站发请求，回（状态码, 回的话, 发来的 cookie）。"""
+    """对一个测试里的网站发请求，回（状态码, 回的话, 发来的 cookie）。网站没应答（服务停了、卡住了）回 0：
+    检查接着往下走、照实报未通过——崩掉的话，后面每一条都看不到了。"""
     req = urllib.request.Request(f"http://127.0.0.1:{port}{path}", data=body, method="POST")
     for k, v in {"Content-Type": "application/json", **({"Cookie": cookie} if cookie else {}), **(headers or {})}.items():
         req.add_header(k, v)
@@ -157,6 +178,8 @@ def call(port: int, path: str, body: bytes = b"", cookie: str = "", headers: dic
             return r.status, r.read().decode("utf-8"), (r.headers.get("Set-Cookie") or "").split(";")[0]
     except urllib.error.HTTPError as e:
         return e.code, e.read().decode("utf-8"), ""
+    except OSError:
+        return 0, "{}", ""
 
 
 def json_call(port: int, path: str, data=None, cookie: str = "", headers: dict | None = None):
@@ -183,6 +206,17 @@ def materials_if_up(port: int, cookie: str):
         return materials_of(port, cookie)
     except OSError:
         return None
+
+
+def library_of(port: int, cookie: str) -> dict:
+    """这位账号看得到的资料库（材料和课）。"""
+    req = urllib.request.Request(f"http://127.0.0.1:{port}/api/library")
+    req.add_header("Cookie", cookie)
+    try:
+        with LOCAL.open(req, timeout=5) as r:
+            return json.loads(r.read().decode("utf-8"))
+    except OSError:
+        return {}
 
 
 def posted(port: int, path: str) -> int:
@@ -273,6 +307,23 @@ def site(root: Path, *extra: str) -> tuple[subprocess.Popen, int]:
     port = sc.free_port()
     proc = subprocess.Popen([sys.executable, str(root / "pipeline" / "serve.py"), "--hosted", "--port", str(port), *extra],
                             cwd=root, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    return proc, port
+
+
+def boot_site(boot: Path, config: dict) -> tuple[subprocess.Popen, int]:
+    """在另一个进程里真起一份网站（对外模式），配置从命令行给——serve.py --hosted 只认仓库根那份配置，
+    考卷里要另指数据目录和备课台。它起来以后把自己的端口单独印成一行（前面可能先说清账的话）。回 (进程, 端口)。"""
+    proc = subprocess.Popen([sys.executable, str(boot), str(REAL / "pipeline"), json.dumps(config, default=str)], cwd=REAL,
+                            stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
+    port = 0
+    for line in proc.stdout:                       # 读到文件末尾还没有端口那一行：它没起来
+        if line.strip().isdigit():
+            port = int(line)
+            break
+    if not port:
+        proc.kill()
+        proc.wait(timeout=10)
+        raise RuntimeError("网站在另一个进程里没起来（没印出端口）")
     return proc, port
 
 
@@ -757,6 +808,172 @@ def icon_path(tmp: Path, dev: Path, stable: Path, online_quit: int) -> None:
           and early == 409 and "备课" in (early_why.get("error") or "") and unqueued,
           f"亮着 {lit}；备课中 {bool(prepping)}；点更新 {busy}「{busy_why.get('error', '')}」；服务还在 {still is not None}；"
           f"备完 {bool(finished)}、点更新 {done}、退出码 {exit_code}；要停的时候点备课 {early}「{early_why.get('error', '')}」、没进队列 {unqueued}")
+
+    print("\n【服务起来先清账：卡在「备课中」的材料】")
+    settle = tmp / "settle"
+    sdata, s_m, s_l = settle / "data", settle / "stage_materials", settle / "stage_lessons"
+    sacc = accounts_mod.Accounts(sdata, invite_code="x")
+    sacc.register("s@example.com", "passwd123", "x")
+    sbase = sdata / sacc.account_id("s@example.com")
+
+    def left_prepping(mid: str, title: str) -> Path:
+        """放一份「上一份服务备到一半停了」留下的材料：状态停在备课中，备课台里留着半成品。"""
+        mdir = sbase / "materials" / mid
+        mdir.mkdir(parents=True)
+        (mdir / "audio.mp3").write_bytes(b"FAKE_AUDIO")
+        write(mdir / "meta.json", json.dumps({"id": mid, "title": title, "state": "prepping", "prepping_since": 1,
+                                              "error": None, "lesson": None, "uploaded_at": 1}, ensure_ascii=False))
+        write(s_m / mid / "half.json", "{")      # 备课台里的半成品：不许变成课，要拆掉
+        write(s_l / mid / "lesson.json", json.dumps({"title": "半成品", "sentences": []}, ensure_ascii=False))
+        return mdir
+
+    def own_lessons(port: int, cookie: str) -> list:
+        return [x.get("lesson") for x in library_of(port, cookie).get("lessons") or []]
+
+    retry_mid, delete_mid = "261209210000-0000aa", "261209210001-0000bb"
+    m_retry, m_delete = left_prepping(retry_mid, "被掐断的那一集"), left_prepping(delete_mid, "不要了的那一集")
+    server = serve_mod.make_server(port=0, hosted_config={
+        "invite": "x", "data_dir": sdata, "prep_command": [sys.executable, str(fake)],
+        "materials_root": s_m, "lessons_root": s_l})
+    loop = threading.Thread(target=server.serve_forever, daemon=True)
+    loop.start()
+    q = server.server_address[1]
+    try:
+        after = sc.read_json(m_retry / "meta.json") or {}
+        _, _, scookie = json_call(q, "/api/login", {"email": "s@example.com", "password": "passwd123"})
+        shown = next((m for m in library_of(q, scookie).get("materials") or [] if m.get("id") == retry_mid), {})
+        retry = json_call(q, "/api/prep", {"id": retry_mid}, scookie)[0]
+        delete = json_call(q, "/api/material/delete", {"id": delete_mid}, scookie)[0]
+        became = wait_until(lambda: retry_mid in own_lessons(q, scookie), 20)
+    finally:
+        server.shutdown()
+        server.server_close()
+    check("A111 服务一起来先清账：上一份服务停在备课时留在「备课中」的材料改成「没备成」、写着「备课被中断了，点「重试」就好」，"
+          "不再报已用时，备课台拆掉（半成品不会变成课）；从这以后点「备课」回 200、真的备成课，删除也回 200、材料没了",
+          after.get("state") == "failed" and after.get("error") == serve_mod.PREP_INTERRUPTED
+          and shown.get("state") == "failed" and "备课被中断了" in (shown.get("error") or "") and "prepping_for" not in shown
+          and not (s_m / retry_mid).exists() and not (s_l / retry_mid).exists()
+          and retry == 200 and became and delete == 200 and not m_delete.exists(),
+          f"材料 {after.get('state')}「{after.get('error', '')}」；资料库里 {shown.get('state')}「{shown.get('error', '')}」、"
+          f"已用时 {shown.get('prepping_for')}；台子拆了 {not (s_m / retry_mid).exists() and not (s_l / retry_mid).exists()}；"
+          f"点备课 {retry}、备成课 {bool(became)}；删除 {delete}、材料没了 {not m_delete.exists()}")
+
+    print("\n【服务被掐在备课时：下一份服务收掉没死的备课子进程】")
+    boot = tmp / "boot_site.py"
+    write(boot, "import json, sys\n"
+                "sys.path.insert(0, sys.argv[1])\n"
+                "import serve\n"
+                "server = serve.make_server(port=0, hosted_config=json.loads(sys.argv[2]))\n"
+                "print(server.server_address[1], flush=True)\n"
+                "server.serve_forever()\n")
+    ghost = tmp / "ghost_prep.py"        # 假的备课：把自己的进程号写进备课台，然后一直睡（像识别跑得久的那一步）
+    write(ghost, "import os, sys, time\n"
+                 "from pathlib import Path\n"
+                 "mid, mr = sys.argv[1], Path(sys.argv[2])\n"
+                 "(mr / mid).mkdir(parents=True, exist_ok=True)\n"
+                 "(mr / mid / 'ghost.pid').write_text(str(os.getpid()))\n"
+                 "time.sleep(120)\n")
+    gdata, g_m, g_l = settle / "ghost-data", settle / "ghost_materials", settle / "ghost_lessons"
+    one, port1 = boot_site(boot, {"invite": "x", "data_dir": gdata, "prep_command": [sys.executable, str(ghost)],
+                                  "materials_root": g_m, "lessons_root": g_l})
+    try:
+        json_call(port1, "/api/register", {"email": "g@example.com", "password": "passwd123", "invite": "x"})
+        _, _, gcookie = json_call(port1, "/api/login", {"email": "g@example.com", "password": "passwd123"})
+        _, up, _ = json_call(port1, "/api/upload?filename=ghost.mp3&title=ghost", b"FAKE_AUDIO", gcookie)
+        gmid = (up.get("material") or {}).get("id")
+        json_call(port1, "/api/prep", {"id": gmid}, gcookie)
+        pid_file = g_m / gmid / "ghost.pid"
+        wait_until(pid_file.is_file, 15)
+    finally:
+        one.kill()                       # 服务被掐了（任务管理器、崩溃）：它带起来的备课子进程不会跟着走
+        one.wait(timeout=10)
+        one.stdout.close()
+    gpid = int(pid_file.read_text()) if pid_file.is_file() else None
+    orphaned = alive(gpid)               # 先证明前提成立：服务死了，备课的子进程还活着
+    gdir = gdata / accounts_mod.Accounts(gdata, invite_code="x").account_id("g@example.com") / "materials" / gmid
+    two, port2 = boot_site(boot, {"invite": "x", "data_dir": gdata, "prep_command": [sys.executable, str(fake)],
+                                  "materials_root": g_m, "lessons_root": g_l})
+    try:
+        reaped = wait_until(lambda: not alive(gpid), 15)
+        after = sc.read_json(gdir / "meta.json") or {}
+        retry = json_call(port2, "/api/prep", {"id": gmid}, gcookie)[0]
+        became = wait_until(lambda: gmid in own_lessons(port2, gcookie), 20)
+    finally:
+        two.kill()
+        two.wait(timeout=10)
+        two.stdout.close()
+        if alive(gpid):
+            subprocess.run(["taskkill", "/PID", str(gpid), "/T", "/F"], capture_output=True)
+
+    print("\n【另有一份活着的服务正在备的：不碰】")
+    held_mid = "261209220000-0000cc"
+    m_held = left_prepping(held_mid, "别人正在备的那一集")
+    holder = settle / "held-mid.txt"
+    write(holder, held_mid)      # 材料号走文件：那份「活着的服务」自己的命令行里不能有它，只在它带的子进程的命令行里
+    parent = subprocess.Popen([sys.executable, "-c",
+                               "import subprocess, sys, time\n"
+                               "from pathlib import Path\n"
+                               "subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(120)', "
+                               "Path(sys.argv[1]).read_text().strip()])\n"
+                               "time.sleep(120)\n", str(holder), "pipeline/serve.py"],   # 命令行里有本服务：在系统眼里它就是一份活着的服务
+                              stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        sleeper = wait_until(lambda: next((p for p, _, line in serve_mod._command_lines()
+                                           if held_mid in line and p != parent.pid), None), 15)
+        server = serve_mod.make_server(port=0, hosted_config={
+            "invite": "x", "data_dir": sdata, "prep_command": [sys.executable, str(fake)],
+            "materials_root": s_m, "lessons_root": s_l})
+        loop = threading.Thread(target=server.serve_forever, daemon=True)
+        loop.start()
+        try:
+            kept = sc.read_json(m_held / "meta.json") or {}
+        finally:
+            server.shutdown()
+            server.server_close()
+        still = alive(sleeper)
+    finally:
+        subprocess.run(["taskkill", "/PID", str(parent.pid), "/T", "/F"], capture_output=True)
+        parent.wait(timeout=10)
+    check("A112 服务被掐在备课时，它带起来的备课子进程不会跟着走（还活着、还在花钱）：下一份服务起来把它收掉，"
+          "材料照常改成「没备成」、点「备课」回 200 真的备成课。另有一份活着的服务正在备的那一集不碰：子进程还在、状态还是「备课中」",
+          orphaned and reaped and after.get("state") == "failed" and after.get("error") == serve_mod.PREP_INTERRUPTED
+          and not pid_file.exists() and retry == 200 and became
+          and bool(sleeper) and still and kept.get("state") == "prepping" and (s_m / held_mid / "half.json").is_file(),
+          f"服务被掐后子进程还活着 {orphaned}；下一份起来收掉 {bool(reaped)}、材料 {after.get('state')}「{after.get('error', '')}」、"
+          f"台子拆了 {not pid_file.exists()}；点备课 {retry}、备成课 {bool(became)}；"
+          f"别人在备的：子进程 {sleeper} 还在 {still}、状态 {kept.get('state')}")
+
+    print("\n【拒绝的话要送得到：请求体没读完就回话，会被冲掉】")
+    plain = serve_mod.make_server(port=0)        # 开发版的播放器服务（本地模式）：没钉版本时点「更新」它回绝，不读请求体
+    loop = threading.Thread(target=plain.serve_forever, daemon=True)
+    loop.start()
+    q = plain.server_address[1]
+    try:
+        head = (f"POST /api/update HTTP/1.0\r\nHost: 127.0.0.1:{q}\r\nContent-Type: application/json\r\n"
+                "Content-Length: 2\r\n\r\n").encode()
+        arrived = []
+        for _ in range(3):
+            with socket.create_connection(("127.0.0.1", q), timeout=5) as s:
+                s.sendall(head)
+                time.sleep(0.05)                 # 请求头、请求体分两段发（Python 自带的 http 客户端就是这么发的）
+                s.sendall(b"{}")
+                time.sleep(0.3)                  # 回话早到了，先不读：看它还在不在
+                try:
+                    got = b""
+                    while True:
+                        chunk = s.recv(4096)
+                        if not chunk:
+                            break
+                        got += chunk
+                except OSError:
+                    got = b""
+                arrived.append(got.startswith(b"HTTP/1.0 409"))
+    finally:
+        plain.shutdown()
+        plain.server_close()
+    check("A114 回绝以前先把请求体读完：带着请求体来的请求被拒（没钉版本时点「更新」），那句回绝稳稳到得了发请求的一方——"
+          "请求头和请求体分两段发的、隔一点才到的都到（不读完就关连接，Windows 会把刚回的话冲掉）",
+          len(arrived) == 3 and all(arrived), f"三次里到了 {sum(arrived)} 次")
 
     print("\n【放桌面图标】")
     launcher_file = stable / "pipeline" / "stable_copy.py"

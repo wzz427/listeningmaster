@@ -130,6 +130,7 @@ docker exec deploy-caddy-1 caddy reload  --config /etc/caddy/Caddyfile
      && docker compose -f deploy/docker-compose.yml config --quiet \
      && docker compose -f deploy/docker-compose.yml up -d"
   ```
+  **发以前看一眼有没有人在备课**（2026-12-10 起）：`grep -l '"state": "prepping"' /opt/listening/server-data/*/materials/*/meta.json`——有就等它备完再发。换了容器，备到一半的那一集就断了，服务重起来会把它改成「备课被中断了，点「重试」就好」，那位家长得重备一遍（再花一次钱）。
   **先清 `pipeline`、`web` 再盖**（2026-12-09 补进手册；2026-12-02 发 `ab6d148` 时当场就是这么做的）：`tar -x` 直接盖在旧目录上，上一版删掉或改过名的文件会留在原地，被 `docker build` 的 `COPY . .` 打进新镜像——那次切割引擎刚收进 `pipeline/slicing/`，为防旧 `pipeline/*.py` 残留，先清了这两个目录才盖。只清这两个代码目录：密钥、配置、`server-data/`、`materials/`、`lessons/` 都不在里面，动不着；旧容器跑的是镜像里自带的那份代码，清宿主机目录时站照常开着。
   sed 兼顾两种旧写法（2026-10-28 首次部署后 compose 里留的是字面 `:TAG`，不是短 sha——2026-11-03 就是被它绊了一脚）。**上线后别立刻连跑浏览器回归**：serve.py 有按 IP 的限流，两轮全链连打第二把会被拦（页面缺元素像出大事，其实等半分钟就恢复）。
   发版前提照 `docs/copies-and-release.md`：那一版在体验版上待过、两份测试（player、hosted_frontend）对它全过。镜像 tag 用那一版的提交短号——回滚时对着 tag 就知道退到哪一版。

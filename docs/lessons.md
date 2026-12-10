@@ -7,6 +7,8 @@
 
 | 症状 | 一句话因 | 修法 |
 |---|---|---|
+| 请求被拒却收不到那句回话：客户端报 `ConnectionAbortedError` 10053 / `ConnectionResetError`，十回里偶发一回多（2026-12-10 自动检查 A99 一天两次「莫名失败」） | 网站没读完请求体就回话并关连接，Windows 发「重置」、把刚回的话冲掉。请求头和请求体分两段发的必中（Python 自带的 http 客户端就这么发），一起发的偶发（量过：3000 次里 17 次） | 网站回话以前先把请求体读完（`pipeline/serve.py` 的 `drain_body`）。要重现就分两段发、中间隔 50 毫秒（A114）；别拿「偶发」当借口不查——偶发的先想办法变成必现 |
+| 所有备课一起来就失败，材料的 `meta.json` 里 `failed_step` 是 `NameError`；自动检查不报未通过、崩在 `TimeoutError: timed out`（2026-12-10） | 顺手抽了一个小函数（`_prep_roots`），把原函数后面还在用的一个局部变量（`cfg`）带走了；检查里「网站没应答」是直接抛异常，后面的检查全看不到 | 抽完小函数把原函数体从头读一遍，先跑一遍再往下写；检查里网站没应答回 0、照实报未通过（`tests/test_stable_copy.py` 的 `call`） |
 | 起了第二个本地服务，端口明明被占着却不报错，请求一会儿到新的、一会儿到旧的 | Python 自带的 HTTPServer 打开了「地址可复用」，在 Windows 上等于允许两个服务同时占一个端口 | `pipeline/serve.py` 的 `Server` 在 Windows 上关掉它；起服务前先看端口有没有人 |
 | bat 跑完一个程序后执行出乱码命令，`'ng' is not recognized as an internal or external command` | 那个程序改写了 bat 自己，命令行按旧的字节位置接着读 | 调程序那一行末尾加 `& exit /b`；要循环就放进 Python |
 | 播放器点播放没反应，没有任何报错 | `app.js` 里新加的函数和已有的同名（`resume`），后写的把先写的盖掉了 | 加函数前先搜一下这个名字；`tests/test_player.py` 当场抓到 |

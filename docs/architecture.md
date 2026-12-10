@@ -58,7 +58,7 @@
 | `pipeline/tts_check.html` | `tts.py check` 用的抽听页模板 | SPEC-007 |
 | `pipeline/llm.py` | 调大模型的统一口：deepseek 开头走 DeepSeek，qwen 开头走百炼兼容接口；关掉 deepseek 的思考模式 | SPEC-000 R5 |
 | `pipeline/keys.py` | 从 `api-keys.txt` 读密钥，只读进内存 | SPEC-000 R2 |
-| `pipeline/serve.py` | 本地服务，见下面「本地服务」；`--hosted` 起对外模式（SPEC-009 v7，线上、体验版、开发版看网站都是它）：**访客免登录直接听公共课库**（线上 `server-data/shared/lessons/`，本机两份就是仓库里的 `lessons/`，R14）、点词现查开放；注册/登录/登出、上传/资料库/删材料、讲稿补传（TXT/PDF/MD 文件，`/api/material/script`）、备课任务（串行队列：切割引擎一条命令＋`teach.py`，SPEC-012；或配置 `prep_command` 换假命令测试）仍要登录会话 | SPEC-001 R12、SPEC-009 |
+| `pipeline/serve.py` | 本地服务，见下面「本地服务」；`--hosted` 起对外模式（SPEC-009 v7，线上、体验版、开发版看网站都是它）：**访客免登录直接听公共课库**（线上 `server-data/shared/lessons/`，本机两份就是仓库里的 `lessons/`，R14）、点词现查开放；注册/登录/登出、上传/资料库/删材料、讲稿补传（TXT/PDF/MD 文件，`/api/material/script`）、备课任务（串行队列：切割引擎一条命令＋`teach.py`，SPEC-012；或配置 `prep_command` 换假命令测试）仍要登录会话；服务一起来先清账——上一份服务停在备课时留在「备课中」的材料改成「失败」（SPEC-009 R7） | SPEC-001 R12、SPEC-009 |
 | `pipeline/speak_lab.py` | 口语实验页的服务端（决策 D52，实验件、不进播放器和对外版）：8770 出页面和陪练提示词（拿 `lesson.json` 的标题、分段、生词、几句原话拼，教学规矩也在提示词里）；8771 当 WebSocket 桥，网页 ⇄ 百炼 Realtime 原样转发，密钥只在这一个进程；`mock` 假模型不花钱走整条事件链；`--selftest omni38\|audio31` 连真模型放一段课程音频验证 | —（实验，正式规格等 A/B 结论） |
 | `pipeline/accounts.py` | 邮箱账号（对外版地基）：注册要邀请码、登录发会话、连错锁、密码只存 PBKDF2 哈希；数据住 `server-data/`（不进 git），布局 `server-data/<账号id>/{materials/<材料id>/{audio.*, script.txt, meta.json}, lessons/<课>/}`——材料 meta.json 的 state 就是 SPEC-009 的状态机（new/prepping/done/failed） | SPEC-009 |
 | `pipeline/stable_copy.py` | 体验版和开发版：建体验版（自带网站配置和数据目录）、钉版本（要两份测试全过）、换版本（失败退回、留下用出来的数据）、退回上一版、双击后起网站的循环（服务因「更新」停下就换版本再起，因「退出」停下就收摊）；`stop` 关掉开着的体验版网站；`shortcut` 在桌面放「听力体验版」图标；换版本换了图标的文件就叫资源管理器把存的图标作废重读（`icons_changed`，它不会自己发现文件变了）；桌面图标那条路上没有窗口——字写进运行记录、用锁保证只开一份、要他看见的话弹对话框；见下面「三个住处、一套代码」 | SPEC-008 |
@@ -80,8 +80,8 @@
 | `tests/test_hosted_server.py` | 对外模式的自动检查：真起服务真发请求——访客免登录（公共课、点词）、上传等账号接口挡 401、注册登录登出、noindex、限流、无「更新」接口 | SPEC-009 |
 | `tests/test_hosted_upload.py` | 上传、资料库、删材料的自动检查：真上传假音频字节——类型和大小闸、标题讲稿落盘、两账号隔离、课路径按账号指路 | SPEC-009 |
 | `tests/test_hosted_prep.py` | 备课任务的自动检查：假备课命令跑通状态机（排队、备课中挡重复点、成功变课、失败人话原因、重试） | SPEC-009 |
-| `tests/test_hosted_frontend.py` | 资料库前端整条用户路的自动检查（Playwright 开真页面）：匿名直接进站听公共课 → 登录注册进站空库待机 → 上传（选错文件的人话）→ 备课轮询到变课高亮 → 点课切换 → 进度点 → 失败重试 → 删除 → 登出 → 体验版网站的「更新」「退出」在、线上没有。全过时把代码指纹记在 `.site-tests-passed.json`（钉版本要它，SPEC-008 R4） | SPEC-009 R8、SPEC-008 R12 |
-| `tests/test_stable_copy.py` | 换版本的自动检查：临时目录里造真的仓库和体验版，真的切版本、真的起网站、真的走一遍「点更新 → 停 → 换 → 起回来」；桌面图标那条路也真走一遍（照双击的方式起 pythonw，盯着整棵进程树看有没有看得见的窗口）、只开一份、点退出收摊、备课时点「更新」「退出」都被拒绝、服务要停时不收备课、放图标、出错不悄悄死掉；图标文件本身也查（尺寸齐全、让开小箭头、和生成脚本画的一样，再让系统照画桌面的取法真取一遍）。对话框换成记下来的桩——不在他屏幕上弹东西。只能在这台 Windows 上跑 | SPEC-008 |
+| `tests/test_hosted_frontend.py` | 资料库前端整条用户路的自动检查（Playwright 开真页面）：匿名直接进站听公共课 → 登录注册进站空库待机 → 上传（选错文件的人话）→ 备课轮询到变课高亮 → 点课切换 → 进度点 → 失败重试 → 删除 → 登出 → 被中断的备课在服务重起来以后说「备课被中断了」、点重试备成课 → 体验版网站的「更新」「退出」在、线上没有。全过时把代码指纹记在 `.site-tests-passed.json`（钉版本要它，SPEC-008 R4） | SPEC-009 R8、SPEC-008 R12 |
+| `tests/test_stable_copy.py` | 换版本的自动检查：临时目录里造真的仓库和体验版，真的切版本、真的起网站、真的走一遍「点更新 → 停 → 换 → 起回来」；桌面图标那条路也真走一遍（照双击的方式起 pythonw，盯着整棵进程树看有没有看得见的窗口）、只开一份、点退出收摊、备课时点「更新」「退出」都被拒绝、服务要停时不收备课、服务起来先清账（卡在「备课中」的材料改成没备成、没死的备课子进程收掉）、回绝的话带请求体也送得到、放图标、出错不悄悄死掉；图标文件本身也查（尺寸齐全、让开小箭头、和生成脚本画的一样，再让系统照画桌面的取法真取一遍）。对话框换成记下来的桩——不在他屏幕上弹东西。只能在这台 Windows 上跑 | SPEC-008 |
 | `start-trial.bat` | 备用入口：旁边有体验版就转去体验版，然后调 `pipeline/stable_copy.py run` 起体验版的网站（8790）并打开浏览器；服务已开着就只开一页浏览器。黑窗口里起，关窗口就是退出。只放英文字符。平时用的入口是桌面图标「听力体验版」（`stable_copy.py shortcut` 放的，没有黑窗口） | SPEC-008 R2 |
 | `start-speak-lab.bat` | 双击：起口语实验页（`pipeline/speak_lab.py`）并打开浏览器，关窗口就停。实验件，只放英文字符 | —（D52 实验） |
 | `requirements.txt` | 服务器上要装的 Python 包（版本是开发机验证过的一组；wordfreq 只有重建发音词典才要，没列） | SPEC-009 R10 |
@@ -150,6 +150,8 @@
   - `/api/library` 返回 `{user（null＝匿名）, materials（匿名恒空）, lessons（已登录＝自己的＋公共库，重名自己优先）}`。
   - 要会话的（匿名 401）：注册/登录/登出（`pipeline/accounts.py`）、上传、备课、删材料、补讲稿。
   - 备课 `POST /api/prep {id}` 回 409 的两种情况：这份材料正在备课（不用重复点）；体验版的网站已经决定要停（「更新」「退出」刚点下去、还没停完——这时候收下也没人跑）。查「有没有在备课」和记下「要停了」在 `Server.stop_lock` 这一把锁里做完，两头同时发生不会漏出一集没人跑的（SPEC-008 R13）。
+  - 服务一起来先清账（`settle_interrupted_preps`，SPEC-009 R7）：起对外模式、端口占上以后，把所有账号里停在「备课中」的材料改成「失败」（`error` 是「备课被中断了，点「重试」就好」，`failed_step` 是「备课被中断」），拆掉它们的备课台；Windows 上按命令行里的材料号找到没死的备课子进程、连它带起来的一起收掉（起它的那份服务还活着的不算孤儿，不动）。清了哪几集各印一行；任何一步出岔子都不挡服务起来。
+  - 所有 JSON 回话（`send_json`）回以前先把还没读的请求体读完（`drain_body`：最多 4MB、最多等 10 秒，更大的改成关连接）：不读完就关连接，Windows 发「重置」，刚回的那句话会被冲掉（SPEC-008 R13）。
   - 所有响应带 `X-Robots-Tag: noindex`；POST 每 IP 每分钟 30 次（反代下取 X-Forwarded-For 第一段）；线上 `/api/version` 报 hosted、`/api/update` 和 `/api/quit` 都 404——体验版除外（报 stable、有「更新」和「退出」，SPEC-008 R12、R13）。
   - 完整需求在 `specs/SPEC-009-hosted-trial.md`；上线手册 `docs/deploy-listen-app.md`（域名 `listening.app.bayescode.com`）。
 

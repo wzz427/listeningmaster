@@ -10,8 +10,8 @@
 本地模式还管换版本（SPEC-008）：/api/version 告诉页面服务是哪一版、有没有钉着一版等 owner 点「更新」；
 /api/update 是那颗「更新」：服务以退出码 7 停下，启动它的循环（pipeline/stable_copy.py run）换版本再起回来。
 体验版的网站还有那颗「退出」：/api/quit，服务以退出码 8 停下、不再起（没有黑窗口可关，SPEC-008 R13）。
-正在备课时这两个都拒绝（服务一停，备课的子进程没人管，材料会永远停在「备课中」）；反过来，服务已经决定要停的那一小会儿
-也不收新的备课。
+正在备课时这两个都拒绝（服务一停，备课的子进程没人管）；反过来，服务已经决定要停的那一小会儿也不收新的备课。
+真停在了备课时（关黑窗口、重启电脑、进程被掐），下一份服务一起来先清账：那份材料改成「没备成」、能重试（settle_interrupted_preps）。
 这两个会停服务的接口认 Origin：只听本网站页面自己的请求，别的网页借他的浏览器发来的一律 403（R15）。
 
 对外模式（--hosted，SPEC-009 v7）：
@@ -61,6 +61,9 @@ SESSION_MAX_AGE = 30 * 86400                  # 会话 30 天（SPEC-009 R1）
 RATE_LIMIT = 30                               # 每 IP 每分钟 POST 次数（SPEC-009 R6）
 PREP_STEPS = ["slicing/run.py", "teach.py"]   # 切割引擎一条命令（SPEC-012）＋内容生成
 PREP_TIMEOUT = 900                            # 单步最长 15 分钟（正常一步几十秒）
+PREP_INTERRUPTED = "备课被中断了，点「重试」就好"   # 服务停在备课时留下的材料，下一份服务起来时说的那句（SPEC-009 R7）
+DRAIN_LIMIT = 4 * 1024 * 1024                 # 回话以前最多读完这么大的请求体（讲稿文件最大 2MB）；再大的是音频上传，不读、关连接
+DRAIN_SECONDS = 10                            # 等对方把请求体发完最多这么久：说了有、却不发完的，不陪它等
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import stable_copy  # noqa: E402
 
@@ -99,6 +102,12 @@ def _prep_classify(step: str, code: int = 0) -> str:
     return "备课没成功，稍后再试或换一份材料"
 
 
+def _prep_roots(cfg: dict) -> tuple[Path, Path]:
+    """备课台的两个根：材料台 materials/<材料号>、课台 lessons/<材料号>。_run_prep 往里写、备好了搬进账号目录；
+    备到一半服务停了的，下一份服务起来时拆（settle_interrupted_preps）。"""
+    return Path(cfg.get("materials_root") or ROOT / "materials"), Path(cfg.get("lessons_root") or ROOT / "lessons")
+
+
 def _run_prep(server: "Server", email: str, mid: str) -> None:
     """备课任务（SPEC-009 R7、SPEC-002 流程）：材料搬进备课台（materials/<课>），
     跑切割引擎一条命令＋teach.py（或配置里的自定义命令），成了把 lessons/<课> 搬进该账号、拆台；
@@ -106,9 +115,7 @@ def _run_prep(server: "Server", email: str, mid: str) -> None:
     acc = server.accounts
     aid = acc.account_id(email)
     mdir = Path(acc.dir) / aid / "materials" / mid
-    cfg = server.hosted_config
-    materials_root = Path(cfg.get("materials_root") or ROOT / "materials")
-    lessons_root = Path(cfg.get("lessons_root") or ROOT / "lessons")
+    materials_root, lessons_root = _prep_roots(server.hosted_config)
     stage_m, stage_l = materials_root / mid, lessons_root / mid
     meta = _read_meta(mdir)
     meta.update({"state": "prepping", "prepping_since": int(time.time()), "error": None})
@@ -125,7 +132,7 @@ def _run_prep(server: "Server", email: str, mid: str) -> None:
             shutil.copy2(mdir / "script.pdf", stage_m / "transcript.pdf")  # PDF 讲稿 pipeline 本来就认
         if (mdir / "meta.json").exists():
             shutil.copy2(mdir / "meta.json", stage_m / "meta.json")        # 标题、来源：teach.py 从这读（R9）
-        cmd = cfg.get("prep_command")
+        cmd = server.hosted_config.get("prep_command")
         if cmd:  # 自定义命令（测试用假命令，不烧识别和模型的钱）：参数＝课名、材料台、课台
             proc = subprocess.run([*cmd, mid, str(materials_root), str(lessons_root)],
                                   capture_output=True, timeout=PREP_TIMEOUT)
@@ -160,6 +167,101 @@ def _prep_worker(server: "Server") -> None:
             server.prep_queue.task_done()
 
 
+def _command_lines() -> list[tuple[int, int, str]]:
+    """这台电脑上现在跑着的进程，各是 (进程号, 起它的进程的进程号, 命令行)。问系统一遍，不弹窗口。"""
+    rows = json.loads(stable_copy.run_powershell(
+        "[Console]::OutputEncoding = [System.Text.Encoding]::UTF8\n"
+        "ConvertTo-Json -Compress -InputObject @(Get-CimInstance Win32_Process | Select-Object ProcessId,ParentProcessId,CommandLine)\n",
+        timeout=30).strip().lstrip("\ufeff"))
+    return [(int(r["ProcessId"]), int(r["ParentProcessId"]), r.get("CommandLine") or "") for r in rows]
+
+
+def _wait_gone(pids: list[int], seconds: float = 5.0) -> None:
+    """等这些进程真的退了（最多 seconds 秒）：被掐到消失有一小会儿，得等它不再往备课台里写，才能拆台。"""
+    import ctypes
+    from ctypes import wintypes
+    kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
+    kernel32.OpenProcess.restype = wintypes.HANDLE
+    kernel32.OpenProcess.argtypes = [wintypes.DWORD, wintypes.BOOL, wintypes.DWORD]
+    kernel32.WaitForSingleObject.argtypes = [wintypes.HANDLE, wintypes.DWORD]
+    kernel32.CloseHandle.argtypes = [wintypes.HANDLE]
+    deadline = time.time() + seconds
+    for pid in pids:
+        handle = kernel32.OpenProcess(0x00100000, False, pid)   # SYNCHRONIZE：只为了等它退
+        if handle:
+            kernel32.WaitForSingleObject(handle, int(max(0.0, deadline - time.time()) * 1000))
+            kernel32.CloseHandle(handle)
+
+
+def _clear_prep_processes(mids: list[str]) -> set[str]:
+    """收掉没死的备课子进程，回「另有一份活着的服务正在备」的那些材料号——那些不是孤儿，不动。
+    认备课子进程看命令行里有没有这一集的材料号（切割、生成两步都带着它，切音频的小工具的路径里也有）；
+    认孤儿看起它的那份服务还在不在——命令行里有本服务的（pipeline/serve.py）才算服务，本进程也算（检查里服务
+    就住在同一个进程里）。在，就说明人家在正经备课，两份服务看同一个数据目录时不该互相掐。
+    只在 Windows 上做：线上跑在容器里，容器一重启里面的进程一个不剩，没有孤儿可收。"""
+    if sys.platform != "win32":
+        return set()
+    rows = _command_lines()
+    servers = {os.getpid()} | {pid for pid, _, line in rows if "pipeline/serve.py" in line.replace("\\", "/").lower()}
+    orphans: list[int] = []
+    keep: set[str] = set()
+    for pid, parent, line in rows:
+        mid = next((m for m in mids if m in line), None)
+        if not mid or pid == os.getpid():
+            continue
+        if parent in servers:
+            keep.add(mid)
+        else:
+            orphans.append(pid)
+    for pid in orphans:
+        subprocess.run(["taskkill", "/PID", str(pid), "/T", "/F"], capture_output=True, timeout=15,
+                       creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))   # /T：连它带起来的一起（切音频的小工具）
+    _wait_gone(orphans)
+    return keep
+
+
+def settle_interrupted_preps(server: "Server") -> list[str]:
+    """服务一起来先清账（SPEC-009 R7）：上一份服务停在有人备课时——关了黑窗口、重启电脑、进程被掐——备课的子进程
+    没人管了，材料的状态却还写着「备课中」：重试、删除、换讲稿都被「正在备课」挡着，页面上转圈的计时一直走。
+    现在把每一份这样的材料改成「没备成」、说清楚点「重试」就好，拆掉它的备课台；Windows 上先收掉还没死的备课子进程
+    （不收，它接着烧识别和模型的钱、往刚拆掉的备课台里写）。回清了哪几集。
+    任何一步出岔子都不许挡着服务起来：那一集照旧卡着，记一行，服务照常起。只在端口占上以后调（make_server 里）：
+    第二份服务连端口都没占上就退了，不能让它把第一份正备着的课当成卡住的。"""
+    settled: list[str] = []
+    try:
+        base = Path(server.accounts.dir)
+        stuck = []   # (材料目录, 材料号, meta)
+        for meta_file in sorted(base.glob("*/materials/*/meta.json")):
+            mid = meta_file.parent.name
+            meta = _read_json(meta_file)
+            if meta.get("state") == "prepping" and LESSON_NAME.fullmatch(mid):
+                stuck.append((meta_file.parent, mid, meta))
+        if not stuck:
+            return settled
+        keep = set()
+        if sys.platform == "win32":
+            try:
+                keep = _clear_prep_processes([mid for _, mid, _ in stuck])
+            except Exception as e:  # noqa: BLE001  没找到还没死的备课进程：材料照改，服务照起
+                print(f"清账：没找到还没死的备课进程（{type(e).__name__}），材料照常改成「没备成」。", file=sys.stderr)
+        materials_root, lessons_root = _prep_roots(server.hosted_config)
+        for mdir, mid, meta in stuck:
+            if mid in keep:
+                continue
+            try:
+                shutil.rmtree(materials_root / mid, ignore_errors=True)
+                shutil.rmtree(lessons_root / mid, ignore_errors=True)
+                meta.update({"state": "failed", "error": PREP_INTERRUPTED, "failed_step": "备课被中断", "prepping_since": None})
+                _write_json(mdir / "meta.json", meta)
+                settled.append(mid)
+                print(f"上一份服务停在备课时：{mid} 改成「没备成」，他点「重试」就好。")
+            except Exception as e:  # noqa: BLE001
+                print(f"清账：{mid} 没改成（{type(e).__name__}），它还卡在「备课中」。", file=sys.stderr)
+    except Exception as e:  # noqa: BLE001  清账是顺手的活，不许它挡着服务起来
+        print(f"清账没做成（{type(e).__name__}），服务照常起。", file=sys.stderr)
+    return settled
+
+
 class Server(ThreadingHTTPServer):
     allow_reuse_address = sys.platform != "win32"   # 见文件开头「独占端口」
     version: str | None = None    # 起来时这份代码是哪个提交；换版本一定会重启，所以起来时记一次就对
@@ -187,8 +289,63 @@ class Server(ThreadingHTTPServer):
             return count <= RATE_LIMIT
 
 
+class _BodyCounter:
+    """套在请求的输入口外面，数它一共读了多少字（RangeHandler.drain_body 靠它知道请求体还剩多少没读）。"""
+
+    def __init__(self, inner):
+        self._inner, self.total = inner, 0
+
+    def read(self, size: int = -1) -> bytes:
+        data = self._inner.read(size)
+        self.total += len(data)
+        return data
+
+    def readline(self, size: int = -1) -> bytes:
+        data = self._inner.readline(size)
+        self.total += len(data)
+        return data
+
+    def close(self) -> None:
+        self._inner.close()
+
+
 class RangeHandler(SimpleHTTPRequestHandler):
     """支持 Range 的静态文件服务；对外模式给 /lessons/ 按身份指路、访客也能听公共库（SPEC-009）。"""
+
+    def setup(self) -> None:
+        super().setup()
+        self.rfile = _BodyCounter(self.rfile)
+        self._body_start: int | None = None
+
+    def parse_request(self) -> bool:
+        ok = super().parse_request()
+        self._body_start = self.rfile.total    # 请求头到此为止；后面从输入口读走的都是请求体
+        return ok
+
+    def drain_body(self, close: bool) -> bool:
+        """回话以前把还没读的请求体读完，回这一回要不要关连接（SPEC-008 R13）。
+        请求体还堆在门口就关连接，Windows 不发「关」、发「重置」，刚回出去的那句话被它冲掉——发请求的一方
+        看到的是「连接被中止」，拒绝的话就没送到。请求头和请求体分两段发的都会中（2026-12-10 量：6 次里 6 次）；
+        一起发的偶发（3000 次里 17 次）。页面上的「更新」「退出」不带请求体，所以它没事；带一句 `{}` 的工具和检查会中。
+        体太大（音频上传）不读，改成关连接，和「没登录就上传」一样；对方说了有却不发完，也不陪它等。"""
+        if self._body_start is None or self.command != "POST":
+            return close
+        try:
+            left = int(self.headers.get("Content-Length") or 0) - (self.rfile.total - self._body_start)
+        except ValueError:
+            return True
+        if left <= 0:
+            return close
+        if left > DRAIN_LIMIT:
+            return True
+        self.connection.settimeout(DRAIN_SECONDS)
+        try:
+            self.rfile.read(left)
+        except OSError:                        # 超时、断线：读不完
+            return True
+        finally:
+            self.connection.settimeout(None)
+        return close
 
     def end_headers(self) -> None:
         self.send_header("Accept-Ranges", "bytes")
@@ -506,7 +663,7 @@ class RangeHandler(SimpleHTTPRequestHandler):
             self.send_json(400, {"error": "这集已经备好了"})
             return
         meta.update({"state": "prepping", "prepping_since": int(time.time()), "error": None})
-        with self.server.stop_lock:   # 和「更新」「退出」决定停下互斥：服务已经要停了还收，这一集就没人跑、永远停在「备课中」
+        with self.server.stop_lock:   # 和「更新」「退出」决定停下互斥：服务已经要停了还收，这一集就没人跑、停在「备课中」
             if self.server.exit_code:
                 self.send_json(409, {"error": "体验版正在更新或者退出，现在不收备课，回头再点一次"})
                 return
@@ -648,7 +805,8 @@ class RangeHandler(SimpleHTTPRequestHandler):
 
     def stop_service(self, code: int, action: str) -> None:
         """「更新」「退出」是同一个动作：先回话，再让服务以退出码 code 停下。
-        正在备课就不停（R13）：服务一停，备课的子进程没人管，这份材料的状态就永远停在「备课中」（重试、删除都被挡住）。
+        正在备课就不停（R13）：服务一停，备课的子进程没人管，这份材料的状态就停在「备课中」（重试、删除都被挡住），
+        要等下一份服务起来才清账（settle_interrupted_preps）。
         查「有没有在备课」和记下「要停了」在锁里一口气做完，handle_prep 收备课也在同一把锁里——两头同时发生，
         要么备课先进来、这里拒绝，要么这里先决定停、备课不收；不会有「收下了却没人跑」的那一集。"""
         server: Server = self.server  # type: ignore[assignment]
@@ -685,6 +843,7 @@ class RangeHandler(SimpleHTTPRequestHandler):
 
     def send_json(self, code: int, data: dict, cookie: str | None = None, raw_cookie: str | None = None,
                   close: bool = False) -> None:
+        close = self.drain_body(close)         # 没读的请求体先读完，不然拒绝的那句话可能到不了
         raw = json.dumps(data, ensure_ascii=False).encode("utf-8")
         self.send_response(code)
         self.send_header("Content-Type", "application/json; charset=utf-8")
@@ -724,6 +883,7 @@ def make_server(port: int = stable_copy.DEV_PORT, managed: bool = False, hosted_
         server.secure_cookie = bool(hosted_config.get("secure_cookie"))
         shared = hosted_config.get("shared_root")
         server.shared_root = Path(shared) if shared else Path(server.accounts.dir) / "shared"  # 公共课库（R14）：匿名访客听的就是它
+        settle_interrupted_preps(server)   # 端口已经占上了：这份才是正主，上一份留在「备课中」的由它清（SPEC-009 R7）
         server.prep_queue = queue.Queue()
         threading.Thread(target=_prep_worker, args=(server,), daemon=True).start()
     return server
