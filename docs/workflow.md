@@ -76,7 +76,7 @@
 | 备课每一步 | 各步的报告和打印（`align_report.md`、`bounds_report.md`、`ear_report.md`、`teach.py` 打印的分段和覆盖数） | 每接一集 | 随备课 | SPEC-002 操作手册里每一步列的数，和第一集比 |
 | 模型写的内容 | `pipeline/explain.py sample <课> <句数> --more`；翻 `lesson.json` 里的 `zh`、`sections`、`notes` | 改了提示词；每换一批材料 | 一次几秒、几厘钱 | 通读：意思对不对、有没有复述句子、音标是不是英音、词组认没认出来。发现一类错改提示词 |
 | 朗读 | `pipeline/tts.py check` 出抽听页，机器耳朵听着不对的排前面 | 每集建完（可选）；owner 说某个词读得不对 | 一两分钟、几分钱 | 人耳听；机器耳朵单听一个词不可靠，只用来排先后 |
-| 换版本、桌面图标 | `tests/test_stable_copy.py`：临时目录里造真的仓库和体验版，真的切版本、真的起网站、真的走一遍「点更新 → 停 → 换 → 起回来」；照双击图标的方式起一遍，盯着整棵进程树看有没有看得见的窗口 | 改了 `pipeline/stable_copy.py`、`pipeline/serve.py`、`start-trial.bat` | 约一分钟、不连网 | 「通过 N 项，未通过 0 项」 |
+| 换版本、桌面图标 | `tests/test_stable_copy.py`：临时目录里造真的仓库和体验版，真的切版本、真的起网站、真的走一遍「点更新 → 停 → 换 → 起回来」；照双击图标的方式起一遍，盯着整棵进程树看有没有看得见的窗口；服务起来先清账、回绝的话送得到 | 改了 `pipeline/stable_copy.py`、`pipeline/serve.py`、`start-trial.bat` | 约两分钟、不连网 | 「通过 N 项，未通过 0 项」 |
 | 文档和代码对不对得上 | `tests/test_docs.py` | 改了文档、加删文件、改了课程文件格式 | 不到 1 秒、不连网 | 全部通过：文档里写到的文件都在；代码文件都写进了 `docs/architecture.md`；自动检查的编号和规格对得上；课程文件的字段都在；课目录的「进/不进」和 git、.gitignore 双向对账 |
 | 网站整条用户路 | `tests/test_hosted_frontend.py`：Playwright 开真页面走匿名进站、注册上传备课、体验版「更新」「退出」在而线上没有 | 改了对外模式（serve.py `--hosted`）、`library.js`、`login.html`、`app.js` 的启动 | 约 20 秒、不连网、不烧钱 | 「通过 N 项，未通过 0 项」；全过时记下指纹（钉版本要它） |
 | owner 的眼和耳 | 体验版里「全文」点 20 句听开头结尾；他自己用一集 | 每一版交给 owner 之前钉好（`stable_copy.py invite`），他点「更新」就是新的 | — | 只有人做得出的：听着对不对、用得顺不顺 |

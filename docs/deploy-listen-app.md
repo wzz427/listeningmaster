@@ -135,6 +135,11 @@ docker exec deploy-caddy-1 caddy reload  --config /etc/caddy/Caddyfile
   sed 兼顾两种旧写法（2026-10-28 首次部署后 compose 里留的是字面 `:TAG`，不是短 sha——2026-11-03 就是被它绊了一脚）。**上线后别立刻连跑浏览器回归**：serve.py 有按 IP 的限流，两轮全链连打第二把会被拦（页面缺元素像出大事，其实等半分钟就恢复）。
   发版前提照 `docs/copies-and-release.md`：那一版在体验版上待过、两份测试（player、hosted_frontend）对它全过。镜像 tag 用那一版的提交短号——回滚时对着 tag 就知道退到哪一版。
   `api-keys.txt`、`server-config.json`、`server-data/`、`materials/`、`lessons/` 都不在镜像里，覆盖代码不影响它们。
+  **带新代码的发版，镜像建好先别急着换容器**（2026-12-10 立例）：上面那条拆成两段——先只跑到 `docker build`，拿新镜像起一个一次性容器，在服务器自己的 Linux 上把新代码真跑一遍，过了再接着换启动文件、起容器：
+  ```bash
+  docker run --rm -i --network none --entrypoint python listening-app:<短sha> - < 彩排脚本.py
+  ```
+  不连网、不挂任何真数据、跑完即焚。脚本照 `tests/` 里相应检查的形状写（临时目录里造假数据、调 `pipeline/serve.py` 里的函数、打印结果），不入库。它替不了 owner 在体验版上的亲验，只是上线前多一道机器验证。
 - **备份**：`server-data/` 是各家上传的资料库＋公共课库，丢了无法重建。定期打包拉回开发机：`ssh … 'cd /opt/listening && tar -czf - server-data' > server-data-$(date +%F).tar.gz`。
 - **找回密码**：没有自助（SPEC-009 不做），家长找 owner、owner 转给 claude：照 `pipeline/accounts.py` 的 `register` 写法生成 PBKDF2 哈希，在服务器 `server-data/accounts.json` 里重写该邮箱那条，顺手清它的旧会话。
 - **换邀请码**：改 `/opt/listening/server-config.json` 的 `invite` 后 `docker restart listeningapp`。新码只告诉 owner，不写进仓库。换前把旧配置备份到构建目录**之外**（`/root/listening-config-backups/`）——放在 `/opt/listening/` 下会被下次 `docker build` 打进镜像。验新码不用建账号：拿一位数密码去注册，新码报「密码至少 6 位」、旧码报「邀请码不对」（先验邀请码、后验密码长度）。
