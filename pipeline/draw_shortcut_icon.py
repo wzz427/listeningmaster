@@ -1,8 +1,11 @@
 """画出桌面图标「听力体验版」的图案，写进 web/art/trial-shortcut.ico；也能先看「桌面上会画成什么样」。
 
 为什么要有（2026-12-10）：第一版图标是从预热配图上裁的一块照片，owner 说「太难看了，换个简洁一点的」；
-四版纯图形的候选里他挑了耳机（D63）。图案是照网站的配色用代码现画的：深墨圆角底＋琥珀色耳机。以后要改
+四版纯图形的候选里他挑了耳机（D63）。图案是照网站的配色用代码现画的：深墨圆角底＋琥珀色线描耳机。以后要改
 粗细、改颜色、挪位置，改这个文件、重跑一条命令，不用再拿图去裁。
+
+2026-12-11：他看了桌面上真画出来的效果说「很难看，优化一下」——粗在头梁太粗、耳罩方。照旧配色出四版候选
+（精修实心、线描、渐变暖光、奶白），他回「B」：改线描，头梁一条弧线、耳罩描边不填色，比实心的轻。
 
 怎么画：一切在 24×24 的格子上量，先放大 k 倍画、再缩回真实尺寸，边缘就平滑了（不用矢量库）。
 每一档尺寸都是照自己的尺寸现画的，不是从大图缩的：小尺寸下线条要加粗才看得清。
@@ -17,7 +20,6 @@
 
 import base64
 import ctypes
-import math
 import shutil
 import subprocess
 import sys
@@ -44,12 +46,12 @@ TILE_RADIUS = 5.6                 # 圆角底的圆角
 # 所以整机抬到这条线以上（tests/test_stable_copy.py 的 A107 守着这一点）。
 CX = 12.0                         # 左右居中
 BOTTOM = 13.7                     # 耳罩的下沿（箭头从 14.2 起，留一点缝）
-BAND_X, BAND_Y = 7.3, 5.6         # 头梁：开口朝下的半个椭圆，量的是线条的中心（横半径、竖半径）
-DROP = 5.05                       # 耳罩从椭圆中心往下垂这么多
-STROKE = 2.4                      # 头梁的线宽
-CUP_OUT, CUP_IN = 0.1, 2.5        # 耳罩：比头梁的外沿再多出去一点、往里多出这么多（合起来是耳罩的宽）
-CUP_JOIN = 0.6                    # 耳罩的上沿比头梁的端点高这么多，把端头接住
-CUP_RADIUS = 1.8                  # 耳罩的圆角
+BAND_X, BAND_Y = 6.9, 5.3         # 头梁：开口朝下的半个椭圆弧，量的是弧线中心的横半径、竖半径
+BAND_CY = 8.8                     # 头梁两端所在的水平线（弧线从这行起、往上拱）
+STROKE = 1.9                      # 线宽；48/24 像素以下另加粗（headphones 里）
+CUP_W = 3.6                       # 耳罩：描边的竖长圆角胶囊，宽这么多，中心对齐头梁的端点
+CUP_TOP = 8.2                     # 耳罩的上沿，比头梁端点高一点，往上把弧线的端头盖住
+CUP_RADIUS = 1.7                  # 耳罩的圆角
 
 
 class _Pen:
@@ -78,16 +80,6 @@ class _Pen:
         self.m.rounded_rectangle((x0, y0, x1, y1), radius=TILE_RADIUS * self.s, fill=255)
         self.img.paste(column.resize((self.n, self.n)), (0, 0), self.mask)
 
-    def band(self, cx, cy, rx, ry, w):
-        """有宽度的半个椭圆（上半圈）：外沿从左到右走一遍，内沿从右往左走回来，围成一条线。"""
-        angles = [math.pi * (1 + i / 360) for i in range(361)]
-        outer = [self._pt(cx + (rx + w / 2) * math.cos(a), cy + (ry + w / 2) * math.sin(a)) for a in angles]
-        inner = [self._pt(cx + (rx - w / 2) * math.cos(a), cy + (ry - w / 2) * math.sin(a)) for a in angles]
-        self.d.polygon(outer + inner[::-1], fill=AMBER)
-
-    def cup(self, x0, y0, x1, y1, radius):
-        self.d.rounded_rectangle((*self._pt(x0, y0), *self._pt(x1, y1)), radius=radius * self.s, fill=AMBER)
-
     def finish(self):
         small = self.img.resize((self.size, self.size), Image.LANCZOS)
         alpha = self.mask.resize((self.size, self.size), Image.LANCZOS)
@@ -96,13 +88,14 @@ class _Pen:
 
 def headphones(p):
     stroke = STROKE + (0.3 if p.size < 48 else 0) + (0.2 if p.size < 24 else 0)
-    cy = BOTTOM - DROP
-    p.band(CX, cy, BAND_X, BAND_Y, stroke)
-    for side in (-1, 1):                                      # 左耳罩、右耳罩
-        end = CX + side * BAND_X                              # 头梁这一端的中心
-        x_out = end - side * (stroke / 2 + CUP_OUT)
-        x_in = end + side * (stroke / 2 + CUP_IN)
-        p.cup(min(x_out, x_in), cy - CUP_JOIN, max(x_out, x_in), BOTTOM, CUP_RADIUS)
+    w = max(1, round(stroke * p.s))
+    box = (*p._pt(CX - BAND_X, BAND_CY - BAND_Y), *p._pt(CX + BAND_X, BAND_CY + BAND_Y))
+    p.d.arc(box, start=180, end=360, fill=AMBER, width=w)     # 头梁：上半圈弧线
+    for side in (-1, 1):                                      # 左耳罩、右耳罩：描边的竖长圆角胶囊
+        x0 = CX + side * BAND_X - CUP_W / 2
+        x1 = CX + side * BAND_X + CUP_W / 2
+        p.d.rounded_rectangle((*p._pt(x0, CUP_TOP), *p._pt(x1, BOTTOM)),
+                              radius=CUP_RADIUS * p.s, outline=AMBER, width=w)
 
 
 def draw(size):
