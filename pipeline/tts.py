@@ -10,6 +10,8 @@
 
 - 发音词典：放在仓库外、和仓库并排的 WordsAudio/，常用 5 万词一次取好，以后备课不用翻墙（owner 2026-09-22 同意从 2 万扩到 5 万）。
   <pywork python> pipeline/tts.py library [--top 50000]    断了重跑会接着取，已有的不重取
+  **2026-12-14 起公共核心冻结（决策 D66）**：这条命令不带 --allow-write 会拒绝运行、退出码 2，只打一段话说该走哪条路；
+  维护方审阅、owner 批准之后要重建才带。补音、另定读法去本仓自己的定制区 WordsAudio/ListeningMaster/bailian_emily/。
   词表用 wordfreq 的常见程度排名（综合字幕、书、网页、维基百科），收的是实际出现的形式，finished、cups 也算。
   光靠常见程度盖不住每集教的词：decaf 排第 4.5 万、phrasal 排第 9 万。
 - 每集的朗读：teach.py 建课程文件时调 build()，把这集用到的词从词典拷到 lessons/<课>/tts/（拷几百个文件，一两秒）。
@@ -33,7 +35,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LIBRARY = ROOT.parent / "WordsAudio"   # 和仓库并排；两个文件夹一起拷走就能用
+LIBRARY = ROOT.parent / "WordsAudio"   # 和仓库并排；两个文件夹一起拷走就能用。google_en-GB/ 是冻结的公共核心（只读，D66），ListeningMaster/bailian_emily/ 是本仓的定制区
 LABEL = "单词：谷歌翻译英音；词组和词典里没有的词：百炼 Emily 英音"
 WORKERS = 4                            # 4 路时 60 个词 11 秒、一个没失败（2026-09-22 试的）
 # 谷歌什么都读，拼不出来的乱码它也一个字母一个字母念
@@ -80,8 +82,19 @@ def save(source: str, key: str, body: bytes) -> Path:
     return path
 
 
-def library(top: int) -> None:
-    """把常用的 top 个词的谷歌朗读取进发音词典。"""
+def library(top: int, allow_write: bool = False) -> bool:
+    """把常用的 top 个词的谷歌朗读取进发音词典。返回 True＝取了；False＝拒绝运行。
+
+    公共核心 2026-12-14 起冻结（决策 D66），而这条命令会往里写：没带 allow_write（命令行 --allow-write）就拒绝，
+    只打一段话说清为什么、该走哪条路。维护方审阅、owner 批准之后要重建才带。"""
+    if not allow_write:
+        print(
+            "拒绝运行：发音库的公共核心已冻结（2026-12-14 维护方核对过 50,005 个文件；规矩见 WordsAudio 根上的 AGENTS.md）\n"
+            f"  这条命令会往 {LIBRARY} 里写：取谷歌英音进 google_en-GB/，并覆盖库根的 words.txt、README.txt\n"
+            "  要补单词、词组、句子的读音或另定读法：存进本仓自己的定制区 WordsAudio/ListeningMaster/bailian_emily/，自己调百炼\n"
+            "  要改公共核心：经收件箱向维护方（WordsStudy）提，owner 批准\n"
+            "  确实获批、要重建：加 --allow-write 再跑")
+        return False
     from wordfreq import top_n_list
 
     words = [w for w in top_n_list("en", top * 2) if WORD.fullmatch(w)][:top]
@@ -107,6 +120,7 @@ def library(top: int) -> None:
         "google_en-GB/ 里一个词一个 mp3，文件名是词里的非字母数字换成下划线。\n"
         "只在家里和熟人之间用，不公开传播。\n", encoding="utf-8")
     print(f"取完：成功 {len(todo) - len(failed)} 个，失败 {len(failed)} 个" + (f"：{failed[:20]}" if failed else ""))
+    return True
 
 
 def synthesize(text: str, tries: int = 5) -> bytes:
@@ -181,7 +195,9 @@ if __name__ == "__main__":
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if args[:1] == ["library"]:
-        library(int(sys.argv[sys.argv.index("--top") + 1]) if "--top" in sys.argv else 50000)
+        took = library(int(sys.argv[sys.argv.index("--top") + 1]) if "--top" in sys.argv else 50000,
+                       allow_write="--allow-write" in sys.argv)
+        sys.exit(0 if took else 2)
     elif args[:1] == ["check"]:
         check_page(args[1] if len(args) > 1 else "260821")
     else:

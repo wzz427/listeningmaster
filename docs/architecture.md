@@ -54,7 +54,7 @@
 | `pipeline/measure_bounds.py` | 只看音量量句子边界干不干净，比较改边界前后 | SPEC-004 |
 | `pipeline/teach.py` | 备课最后一步：每句中文、挑生词、调 `explain.prepare` 写那一行、分段、调 `tts.build` 拷朗读，写 `lesson.json`、`teach_raw.json` | SPEC-005 |
 | `pipeline/explain.py` | 单词卡的内容：备课时整句写那一行；点词时补查、展开、词组现读；缓存 | SPEC-006 |
-| `pipeline/tts.py` | 发音词典（建、查、拷进课程文件夹）、百炼 Emily 合成、抽听页 | SPEC-007 |
+| `pipeline/tts.py` | 发音词典（建、查、拷进课程文件夹）、百炼 Emily 合成、抽听页。建库命令 `library` 会往冻结的公共核心里写，不带 `--allow-write` 拒绝运行、退出码 2（决策 D66） | SPEC-007 |
 | `pipeline/tts_check.html` | `tts.py check` 用的抽听页模板 | SPEC-007 |
 | `pipeline/llm.py` | 调大模型的统一口：deepseek 开头走 DeepSeek，qwen 开头走百炼兼容接口；关掉 deepseek 的思考模式 | SPEC-000 R5 |
 | `pipeline/keys.py` | 从 `api-keys.txt` 读密钥，只读进内存 | SPEC-000 R2 |
@@ -73,6 +73,7 @@
 | `web/art/` | 环节进入页（节目卡）的两张固定配图：`warmup.jpg`（开场：调频）、`listen.jpg`（正片：夜听），百炼 qwen-image 生成后转 jpg；换图＝换这两个文件。`trial-shortcut.ico` 是桌面图标「听力体验版」的图案，`pipeline/draw_shortcut_icon.py` 画出来存的（换图案＝改那个脚本、重跑），`stable_copy.py shortcut` 指过去 | SPEC-011 R1、SPEC-008 R2 |
 | `tests/test_player.py` | 播放器的自动检查（Playwright），编号对应各规格的 A 编号 | `docs/workflow.md` |
 | `tests/test_audio.py` | 验声音：录下真的 Chrome 放出来的声音，对时间、机器耳朵听、出试听页 | SPEC-004 R7 |
+| `tests/test_tts_library_lock.py` | 建库命令的锁：临时目录里跑 `tts.py library`，不带 `--allow-write` 要拒绝、退出码 2、一个文件不写、话里指了两条路；带钥匙真往临时库里写；不连网、不碰真的发音库 | SPEC-007、决策 D66 |
 | `tests/test_slicing.py` | 切割引擎的金样考卷：四课离线重放，timeline 逐句对标准答案，另带咬人自检；无讲稿路同四课对 `tests/fixtures/free/` 的 free 金样（识别＋大模型缓存都在那，不联网）；改 `pipeline/slicing/` 必过 | SPEC-012、SPEC-013 |
 | `tests/make_free_fixtures.py` | 造无讲稿考卷的考题和答案（调一次大模型、几分钱）：识别考题＋`llm_cache`＋free 金样写进 `tests/fixtures/free/`；改了无讲稿的提示词或规则后重跑 | SPEC-013 |
 | `tests/test_docs.py` | 文档和代码对不对得上 | `docs/workflow.md` |
