@@ -14,6 +14,8 @@
 - 按④核了本仓（只读代码）：全仓碰 `WordsAudio` 的只有 `pipeline/tts.py`。备课（`teach.py` 调 `tts.build`）只往外拷进课程文件夹；点词现读的 Emily 声音存课程文件夹（`pipeline/explain.py`）；线上容器只读挂 base 层（`deploy/docker-compose.yml` 的 `:ro`）。**唯一往共享库里写的是手动命令 `tts.py library`**：取音进 `google_en-GB/`，并且每次都覆盖库根的 `words.txt`、`README.txt`——词都齐了的时候跑它也会覆盖后两个文件。它只在 2026-09-22／23 建库时跑过，2026-10-29 换电脑是整个拷过来的。
 - 做了什么：四封都登记了回执（①③④「已处理」，②「暂缓」，核出来的事实写在各自的回执备注里）；没有另发信——没有缺音要报，也不发多余的「收到」。改了两处文档，堵住「照着文档做就把冻结的库写了」这条道：`CLAUDE.md`「环境与命令」发音词典那行、`docs/environment.md` 的表和「从零搭」第 5 步——写明库是冻结的共用资产、`library` 不许擅跑、换电脑拷不重取。`tests/test_docs.py` 36 项全过。
 - 没做、等 owner（`docs/debts.md`）：给 `tts.py library` 加一道锁——不带明确的开关就拒绝写、打印原因和该走的路；是代码改动，方案写在对话里等他文字拍板。`specs/SPEC-007-pronunciation.md` 的 R5 还写着建库命令，等锁的方案一起定。
+- **owner 同日下午补了规则（D66）**：发音库分两层——公共核心 `WordsAudio/google_en-GB/` 只读；本仓自己的定制区 `WordsAudio/ListeningMaster/bailian_emily/`（音频）和 `WordsData/apps/ListeningMaster/`（文本）自己写，缺的音和另定的读法自己调百炼。规则早就在维护方的规格（WordsStudy 的 SPEC-INFRA-002）和 `WordsAudio` 根上的 AGENTS.md 里，本仓没记过；`CLAUDE.md`、`docs/environment.md` 当天上午先写成了「整个 `WordsAudio/` 只读、缺音找维护方」，写过头，已改正，D66 记进 `docs/decisions.md`。核过的现状：定制区占位 2026-11-13 建的，现在是空的；本仓现读的 Emily 声音存课内（维护方 12-14 信里认可照旧）；全仓没有「另定读法」的机制。
+- 顺手查出、没动（在 `docs/debts.md`）：公共核心一个拼写只有一个文件；本机 15 个课目录（12 集公共课＋owner 自备 3 课）的词卡上有一词两读的词 10 种 33 处（use 8、live 7、survey 4、content 3、object 3、progress 3、project 2，insult、present、increase 各 1），词卡音标按这句里的用法注，读音只能是那一个文件。哪些真对不上，claude 听不出来，未核。另有一处出入没动：`WordsAudio` 根上 AGENTS.md 的约定写的是各应用补音经 WordsData 的统一补音接口生成（维护方在做，未交付），owner 今天说的是各仓库自己调百炼；本仓现在自己直接调（`pipeline/explain.py`），照旧，等维护方整套交付信到了再定。
 - 下一步从哪接：新会话开工照旧先 `peek`。维护方发来整套接口的交付信时，先核附件指纹，再按信里的版本和测试说明、在本仓授权范围内评估并回信。owner 回「加」就给 `library` 加锁。
 
 ### 2026-12-22 · 给同事看的功能介绍写好了：`docs/project-feature-introduction.md`，等 owner 过目后转发

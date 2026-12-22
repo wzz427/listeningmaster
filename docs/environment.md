@@ -24,7 +24,7 @@
 | git 2.52 | Git for Windows | 版本管理。本地分支 master |
 | Gitee 备份 | 远端 `gitee`：私有库 `wzz427/listening-master-backup`（owner 2026-09-28 建），走 `~/.ssh/config` 里专门的 `gitee_wzz427` 钥匙（和服务器钥匙不共用） | 异地备份（双远端之一）：提交后顺手 `git push gitee master && git push github master`（/wrap 第 4 步含它）。密钥和 server-data 不在 git 里，推上去的不泄密 |
 | GitHub 备份 | 远端 `github`：**公开库** `wzz427/listeningmaster`（owner 2026-09-29 建，拍板公开：仓库里的 BBC 素材定位是 sample，D51），走专门的 `github_wzz` 钥匙（GitHub 上登记名 agent-access） | 异地备份（双远端之二）。owner 自建的听力材料库不进这个仓库（D51） |
-| 发音词典 | 仓库外并排的 `WordsAudio/`（和 `ListeningMaster/` 同在 `BayesAPP/` 下，2026-10-25 搬家后的大本营） | 5 万词的谷歌英音，备课时拷用（SPEC-007 R5）。2026-12-14 起是两个应用共用、维护方 WordsStudy 管的冻结资产，本仓只读；会往里写的 `tts.py library` 不许擅跑（`CLAUDE.md`「环境与命令」） |
+| 发音词典 | 仓库外并排的 `WordsAudio/`（和 `ListeningMaster/` 同在 `BayesAPP/` 下，2026-10-25 搬家后的大本营） | 5 万词的谷歌英音，备课时拷用（SPEC-007 R5）。分两层（D66）：`google_en-GB/` 是冻结的公共核心，本仓只读；`ListeningMaster/bailian_emily/` 是本仓自己的定制区，可以写。会往冻结核心里写的 `tts.py library` 不许擅跑（`CLAUDE.md`「环境与命令」） |
 | 密钥文件 | 仓库根目录 `api-keys.txt`，不进仓库 | 百炼、DeepSeek 的密钥（`docs/architecture.md`「密钥」）。另有一份全机开发密钥总账 `开发密钥.md`（owner 2026-09-29 要的，第二版按平台重组：SSH 四把、OSS 两对、网关/哨兵凭证、恢复用私钥原文；大模型钥匙只记位置不收值；同在 .gitignore 第一区，不入仓库） |
 | 翻墙工具 | 这台电脑上有 | **只**在建发音词典时要用；别的一律不许依赖（SPEC-000 R1） |
 | ZCode | owner 用它和 AI 一起开发（2026-09-26 从 Claude Code 移交过来） | 自动读仓库根的 `AGENTS.md`（指针和红线，决策 D36）；收尾命令 `/wrap` 在 `.zcode/commands/wrap.md`；改界面按真正的前端设计标准做（CLAUDE.md） |
@@ -50,7 +50,7 @@
 2. 装包：`<pywork python> -m pip install dashscope openai pypdf numpy wordfreq imageio-ffmpeg playwright fonttools brotli websockets pillow`，再 `<pywork python> -m playwright install chromium`。装完 `<pywork python> -m pip check`，要显示没有冲突。
 3. 装 Google Chrome（验声音要用）。
 4. 拷仓库；在根目录放 `api-keys.txt`，里面 `#qwen` 下一行是百炼的密钥、`#deepseek` 下一行是 DeepSeek 的。只在程序里读，不许打印、不许 cat（CLAUDE.md 红线）。
-5. 发音词典：把 `WordsAudio/` 整个拷过来（旧电脑上那份；没有旧电脑就经收件箱向维护方 WordsStudy 要一份）。**不要跑 `pipeline/tts.py library` 重取**：这个库 2026-12-14 起是两个应用共用、维护方管着的冻结资产，那条命令会往里写；真要动它得维护方审阅加 owner 批准（`CLAUDE.md`「环境与命令」）。
+5. 发音库：把 `WordsAudio/` 整个拷过来（旧电脑上那份；没有旧电脑就经收件箱向维护方 WordsStudy 要一份）。**不要跑 `pipeline/tts.py library` 重取**：它往冻结的公共核心 `google_en-GB/` 里写，真要动公共核心得维护方审阅加 owner 批准；本仓自己的定制区 `ListeningMaster/bailian_emily/` 随 `WordsAudio/` 一起拷过来（`CLAUDE.md`「环境与命令」）。
 6. 自检：`tests/test_docs.py`（不到 1 秒）→ `tests/test_player.py`（不到 1 分钟，全过）→ `tests/test_hosted_frontend.py`（约 20 秒）→ `tests/test_stable_copy.py`（约一分钟）。要验声音再跑 `tests/test_audio.py`。
 7. 建体验版：`<pywork python> pipeline/stable_copy.py setup`（要求上一步两份测试全过），再 `shortcut` 把「听力体验版」图标放到桌面。之后双击图标打开体验版网站（8790）。
 8. 本机网站的配置：仓库根放一份 `server-config.json`（照 `deploy/server-config.example.json`，gitignore 挡着）——claude 看网站（8791）用它，体验版那份 setup 自己建。
