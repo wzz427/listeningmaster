@@ -290,6 +290,11 @@
 
 <!-- 换版本（SPEC-008）：这一页旧了（R8）、上一次没换成（R6）、正在更新（R5）、正在退出（R13） -->
 <div id="notices" class="notices">
+  <div id="saveWarning" class="notice bad" role="alert" hidden>
+    <span id="saveMessage"></span>
+    <button id="retrySave" class="notice-btn">重试</button>
+    <button id="rescueExport" class="notice-btn">导出记录</button>
+  </div>
   <div id="stale" class="notice" role="status" hidden>
     <i class="lamp" aria-hidden="true"></i>
     <span>网页换了新版本，这一页还是旧的。</span>
@@ -309,6 +314,7 @@
 </div>
 
 <audio id="audio" preload="auto"></audio>
+<script src="listening-progress.js"></script>
 <script src="library.js"></script>
 <script src="record-locations.js"></script>
 <script src="app.js"></script>

@@ -49,12 +49,39 @@ import sys
 import threading
 import time
 import webbrowser
-from functools import partial
+from functools import lru_cache, partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+@lru_cache(maxsize=256)
+def _listening_bounds(course: Path, version: tuple) -> dict:
+    """SPEC-009 R12，D69。侧栏也按当前正文核算。课件或音频换过才重新读录音。"""
+    from slicing.revision import identify
+    data = json.loads(course.read_bytes())
+    identify(data, course.parent)
+    starts = {section["first"] for section in data.get("sections") or []}
+    sections = []
+    for s in data["sentences"]:
+        if s["id"] in starts or not sections:
+            sections.append([])
+        if s.get("speaker") != "片头片尾":
+            sections[-1].append([s["start"], s["end"]])
+    return {"recording": data["recording"], "timelineVersion": data["timelineVersion"],
+            "bounds": [rows for rows in sections if rows]}
+
+
+def _progress_info(course: Path) -> dict:
+    try:
+        stats = (course.stat(), (course.parent / "audio.m4a").stat())
+        return _listening_bounds(course, tuple((s.st_ino, s.st_size, s.st_mtime_ns, s.st_ctime_ns) for s in stats))
+    except (KeyError, ValueError, TypeError, OSError):
+        return {}  # 仍列出这节课，点开时由播放器说明缺课件或录音不符。
+
+
 CHUNK = 64 * 1024
 LESSON_NAME = re.compile(r"[0-9A-Za-z_-]+")   # 课名只许这些字符，防止借路径读到别的文件
 SESSION_COOKIE = "lm_session"
@@ -476,6 +503,8 @@ class RangeHandler(SimpleHTTPRequestHandler):
                 self.send_json(409, {"error": "课程和录音不一致，请核对后重新备课"})
                 return
             data["lessonVersion"] = hashlib.sha256(raw).hexdigest()
+            if self.server.hosted and email and course.parent.parent != self.server.shared_root / "lessons":
+                data["privateScope"] = self.server.accounts.account_id(email)
             self.send_json(200, data)
             return
         if not range_header or os.path.isdir(path_fs):
@@ -788,7 +817,7 @@ class RangeHandler(SimpleHTTPRequestHandler):
         lessons = []
         names = set()
 
-        def collect_lessons(ldir: Path) -> None:
+        def collect_lessons(ldir: Path, private_scope: str = "") -> None:
             if not ldir.is_dir():
                 return
             for lesson_file in sorted(ldir.glob("*/lesson.json")):
@@ -800,6 +829,8 @@ class RangeHandler(SimpleHTTPRequestHandler):
                     continue
                 sentences = d.get("sentences") or []
                 lessons.append({
+                    **_progress_info(lesson_file),
+                    **({"privateScope": private_scope} if private_scope else {}),
                     "lesson": lesson_file.parent.name,
                     "title": d.get("title") or lesson_file.parent.name,
                     "source": d.get("source") or "",
@@ -823,7 +854,7 @@ class RangeHandler(SimpleHTTPRequestHandler):
                     meta["has_script"] = any((meta_file.parent / f"script.{e}").exists() for e in ("txt", "pdf"))
                     materials.append(meta)
             materials.sort(key=lambda m: (order.get(m.get("state"), 9), -(m.get("uploaded_at") or 0)))
-            collect_lessons(base / "lessons")
+            collect_lessons(base / "lessons", accounts.account_id(email))
         collect_lessons(self.server.shared_root / "lessons")
         return {"user": email, "materials": materials, "lessons": lessons}
 

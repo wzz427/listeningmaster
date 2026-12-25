@@ -760,7 +760,7 @@ def sections_part(page, shots: Path | None, body: list[dict]) -> None:
           f"停在 {stopped:.3f} 秒，这段结束在 {end1:.3f} 秒")
     check("A25b 停之前音量渐弱到零", page.evaluate("window.__gainAtPause") < 0.05)
     check("A25c 卡片上换成「这段再听一遍」「听下一段」",
-          page.is_visible("#sectionEnd") and page.inner_text("#endTitle") == "第 1 段听完了"
+          page.is_visible("#sectionEnd") and page.inner_text("#endTitle") == "已到第 1 段末尾"
           and page.is_hidden("#textBtn"), page.inner_text("#endTitle"))
     check("A25d 播放键写着「下一段」", page.inner_text("#playLabel") == "下一段", page.inner_text("#playLabel"))
     page.wait_for_timeout(500)  # 等淡入动画走完再截图
@@ -788,8 +788,8 @@ def sections_part(page, shots: Path | None, body: list[dict]) -> None:
     _, plast = nth[max(nth)]
     page.evaluate(f"playFrom({plast['last']})")
     wait_paused(page, timeout=15000)
-    check("A28 最后一段播完写「这集听完了」，按钮是「从第 1 段开始」",
-          page.inner_text("#endTitle") == "这集听完了"
+    check("A28 跳到最后一句只报到达段末，按钮是「从第 1 段开始」",
+          page.inner_text("#endTitle") == f"已到第 {max(nth)} 段末尾"
           and page.inner_text("#nextSectionBtn").startswith("从第 1 段开始"),
           f"{page.inner_text('#endTitle')} / {page.inner_text('#nextSectionBtn')}")
 
@@ -988,10 +988,8 @@ def warmup_run(page, shots: Path | None) -> None:
 
 
 def saved_actions(page) -> dict:
-    saved = page.evaluate(f"JSON.parse(localStorage.getItem('listening:{LESSON}:origins') || '{{}}')")
-    audio_id, version = page.evaluate("[lesson.recording, lesson.timelineVersion]")
-    return {str(row["source"]["id"]): row["actions"] for row in saved.get(audio_id, {}).values()
-            if row["source"]["timelineVersion"] == version}
+    # 从落盘数据重新读取，不能只检查本页内存。
+    return page.evaluate("new RecordLocations(lesson, recordKey()).exportData().records")
 
 
 def main() -> int:

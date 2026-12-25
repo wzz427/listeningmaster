@@ -3,8 +3,7 @@
  * 本地模式没有账号和上传，这层整个不动。
  * 给 app.js 的两个入口：hostedStart()（开页选课——回 false 表示不进播放器：跳去别的课、或一节课都没有）、
  * hostedLessonMissing()（要播的课不在了，换个去处）。
- * 学习记录的键跟 app.js 一致：listening:<课名>:origins（旧课只有 listening:<课名>）、listening:<课名>:done（整集听完，app.js 在最后一段
- * 播完时写下）——进度点：空心没开始 / 半满进行中 / 实心听完。
+ * D69：与播放器共用当前录音的实际播放区间，旧段末标志不能证明整课听完。
  *
  * 2026-09-28 owner 验收后的五条（SPEC-009 v6）：登录只问邮箱密码（记住邮箱，第二次只输密码）；
  * 空库不挡路——播放器照常进场，卡片里给一句邀请，没有遮罩没有「必须先上传」；
@@ -186,19 +185,41 @@ function renderLibrary() {
   schedulePolling();
 }
 
+function updateLessonProgress(row, x) {
+  const key = 'listening:' + x.lesson;
+  const prefix = historyPrefix(key, x);
+  const current = locations?.history.prefix === prefix;
+  const ranges = current ? locations.history.ranges() : readHistory(prefix).sessions.flatMap(s => s.played);
+  const p = listeningProgress(x.bounds || [], ranges);
+  const done = p.state === 'complete', started = p.state === 'started';
+  const dot = row.querySelector('.dot');
+  dot.className = 'dot' + (done ? ' full' : started ? ' half' : '');
+  const label = done ? '整集听完' : started ? '在听' :
+    safeGet(key + ':done') === '1' ? '旧进度无法确认' : '未开始';
+  const detail = done || started ? ' · 已听完 ' + p.completedSections + ' 段，共 ' + p.sections.length + ' 段' : '';
+  row.querySelector('.lib-progress').textContent = label + detail;
+  row.title = x.title + ' · ' + label + detail;
+}
+
+function updateLibraryProgress(key) {
+  document.querySelectorAll('#libLessonList .lesson').forEach(row => {
+    const x = lib.lessons.find(item => item.lesson === row.dataset.lesson);
+    if (x && (!key || key.startsWith('listening:' + x.lesson + ':'))) updateLessonProgress(row, x);
+  });
+}
+
 function lessonRow(x, pageLesson) {
   const row = document.createElement('div');
-  const done = safeGet(`listening:${x.lesson}:done`) === '1';
-  const started = !done && !!(safeGet(`listening:${x.lesson}:origins`) || safeGet(`listening:${x.lesson}`));
+  row.dataset.lesson = x.lesson;
   row.className = 'lib-row lesson' + (x.lesson === pageLesson ? ' current' : '')
     + (freshLessons.has(x.lesson) ? ' fresh' : '');
   row.innerHTML =
-    `<span class="dot ${done ? 'full' : started ? 'half' : ''}"></span>` +
-    '<span class="lib-title"></span>' +
+    '<span class="dot"></span>' +
+    '<span class="lib-lesson-name"><span class="lib-title"></span><span class="lib-progress"></span></span>' +
     (x.lesson === pageLesson ? '<span class="now-bars" title="正在听这一集"><i></i><i></i><i></i></span>' : '') +
     `<span class="lib-meta">${fmtClock(x.duration)}</span>`;
   row.querySelector('.lib-title').textContent = x.title;
-  row.title = x.title;
+  updateLessonProgress(row, x);
   row.onclick = () => { setLibraryOpen(false); goLesson(x.lesson); };
   return row;
 }

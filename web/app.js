@@ -36,6 +36,7 @@ let body = [];            // 正文句子（不含片头片尾）
 let idx = 0;              // 当前是 lesson.sentences 的第几句
 let rate = 1;
 let locations;
+let playback;
 let stopAt = null;        // 这次播放要在哪一秒停（null 表示不停）
 let stopKind = null;      // 'sentence'：只播一句，停在句末
 let fadedFor = null;      // 已经为哪个停点安排过渐弱
@@ -84,6 +85,10 @@ async function boot() {
   document.title = lesson.title ? `${lesson.title} · 听力练习` : '听力练习';  // 标签页上认得出在听哪一集
   $('source').textContent = lesson.source || '';
   locations = new RecordLocations(lesson, recordKey());
+  locations.bounds = parts.filter(p => p.kind === 'section').map(p =>
+    lesson.sentences.slice(p.first, p.last + 1).filter(s => s.speaker !== OUTSIDE).map(s => [s.start, s.end]));
+  playback = new PlaybackLog(audio, locations, visibleHints, recordChanged);
+  recordChanged();
   buildLegend();
   buildFullText();
   idx = Math.max(0, lesson.sentences.indexOf(body[0]));
@@ -107,10 +112,34 @@ const cls = (s) => (s.speaker === OUTSIDE ? 'o' : speakerClass[s.speaker] || 'o'
 const part = (i = idx) => parts[partOf[i]];
 const isSectionLast = (i = idx) => part(i).kind === 'section' && part(i).last === i;
 
-function record(patch) {
-  locations.record(idx, patch);
-  markStuck();
+function visibleHints() {
+  return ['text', 'zh', 'wordbox', 'fullPanel'].filter(name => !$(name).hidden).join(',');
 }
+
+function recordChanged() {
+  const failed = locations.history.pending || locations.readFailed;
+  $('saveWarning').hidden = !failed && !locations.damaged;
+  $('saveMessage').textContent = failed ? '记录还没存好，关闭前请先导出' : '部分旧记录无法读取，已保留原件';
+  $('retrySave').hidden = !failed;
+  updateLibraryProgress(recordKey() + ':');
+}
+
+function record(details) {
+  const event = locations.record(idx, details);
+  markStuck();
+  recordChanged();
+  return event;
+}
+
+window.addEventListener('storage', ({ key }) => {
+  if (key && !key.startsWith('listening:')) return;
+  if (locations && (!key || key.startsWith(recordKey() + ':') || key === recordKey())) {
+    locations.refresh();
+    markStuck();
+    recordChanged();
+    if (atSectionEnd) render();
+  } else updateLibraryProgress(key);
+});
 
 /* ---------- 分段：片头、正文各段、片尾 ---------- */
 
@@ -163,7 +192,8 @@ function rampGain(to, seconds) {
   gain.gain.linearRampToValueAtTime(to, now + Math.max(0.005, seconds));
 }
 
-function start(seconds, { stop = null, kind = null } = {}) {
+function start(seconds, { stop = null, kind = null, replay = null } = {}) {
+  playback.end();
   ensureGraph();
   atSentenceEnd = false;
   atSectionEnd = false;
@@ -173,11 +203,14 @@ function start(seconds, { stop = null, kind = null } = {}) {
   if (gain) gain.gain.setValueAtTime(0, ctx.currentTime);
   audio.currentTime = seconds;
   audio.playbackRate = rate;
+  playback.begin(seconds, replay ? 'replay' : kind ? 'single' : 'flow', replay);
   audio.play();
   rampGain(1, FADE_IN);
 }
 
 function resume() {
+  playback.end();
+  playback.begin(audio.currentTime, 'flow');
   ensureGraph();
   if (stopKind === 'sentence') {  // 按播放就是连续播：只播一句的停点作废
     stopAt = null;
@@ -225,15 +258,13 @@ function tick() {
 function reachStop() {
   const kind = stopKind || 'flow';  // 'flow'：连续播时停下（看着文字，或到了段末）
   audio.pause();
+  playback.end();
   stopAt = null;
   stopKind = null;
   fadedFor = null;
   atSentenceEnd = true;
   // 一段听完才换成「这段再听一遍 / 听下一段」；一句一句听到段末不换，免得挡住看文字
   atSectionEnd = kind === 'flow' && isSectionLast();
-  if (atSectionEnd) {  // 整集听完：记一笔，资料库侧边栏的进度点画实心（web/library.js 读）
-    try { localStorage.setItem(`listening:${LESSON}:done`, '1'); } catch { /* 存不下就当没听完 */ }
-  }
   render();
 }
 
@@ -265,8 +296,10 @@ function replayCurrent() {
     idx -= 1;  // 刚换句就按，说明想听的是刚才那句
     hideText();
   }
-  record((old) => ({ replays: old.replays + 1 }));
-  start(cur().start, { stop: cur().end, kind: 'sentence' });  // 重听只播这一句
+  playback.end();
+  const replay = record({ type: 'replay', rate, afterText: !!locations.records[cur().id]?.sawText,
+    completed: false, unassisted: false });
+  start(cur().start, { stop: cur().end, kind: 'sentence', replay });
   render();
   flashSegment(idx);
 }
@@ -275,6 +308,7 @@ function replayCurrent() {
 function togglePlay() {
   if (!audio.paused) {
     audio.pause();
+    playback.end();
   } else if (atSectionEnd) {
     playFrom(nextSection().first);  // 一段听完，按播放就是听下一段
   } else if (atSentenceEnd) {
@@ -286,6 +320,7 @@ function togglePlay() {
 }
 
 function setRate(value) {
+  playback?.capture();
   rate = value;
   audio.playbackRate = rate;
   document.querySelectorAll('.speed-btn').forEach((b) => {
@@ -329,7 +364,7 @@ function render() {
       : !$('text').hidden ? ['这句播完会停', true]
       : isSectionLast() ? ['这段播完会停', true]
       : ['连续播放', false])
-    : (atSectionEnd ? ['这段听完了', true]
+    : (atSectionEnd ? ['已到段末', true]
       : atSentenceEnd ? ['停在这句末尾', true]
       : ['暂停中', false]);
   tag.textContent = label;
@@ -341,8 +376,17 @@ function render() {
   $('cardActions').hidden = ending;
   $('hint').hidden = ending || !$('text').hidden;
   if (ending) {
-    $('endTitle').textContent = last ? '这集听完了' : `第 ${p.n} 段听完了`;
-    $('endNext').textContent = last ? '想再练哪一段，点下面的段号' : `下一段：${nextSection().title}`;
+    const progress = locations.progress();
+    const missing = progress.sections.find(s => !s.complete);
+    const covered = progress.sections[p.n - 1]?.complete;
+    $('sectionEnd').querySelector('.end-mark path').setAttribute('d',
+      covered ? 'M5 12.5l4.5 4.5L19 7.5' : 'M9 6v12M15 6v12');
+    $('endTitle').textContent = last && !missing ? '这集听完了'
+      : covered ? `第 ${p.n} 段听完了` : `已到第 ${p.n} 段末尾`;
+    const firstGap = missing && clock(missing.firstMissingStart - parts.find(x => x.n === missing.number).t0);
+    $('endNext').textContent = missing && (!covered || last)
+      ? `第 ${missing.number} 段还有 ${missing.total - missing.count} 句没听全，打开全文从 ${firstGap} 补听`
+      : last ? '想再练哪一段，可以打开全文' : `下一段：${nextSection().title}`;
     $('nextSectionBtn').innerHTML = `${last ? '从第 1 段开始' : '听下一段'} <kbd>空格</kbd>`;
   }
 
@@ -374,6 +418,7 @@ function clock(seconds) {
 }
 
 function showText() {
+  playback.capture();
   const s = cur();
   const el = $('text');
   el.innerHTML = '';
@@ -396,12 +441,13 @@ function showText() {
   replay.classList.add('nudge');
   $('zhBtn').hidden = false;
   $('textBtn').innerHTML = '收起文字 <kbd>T</kbd>';
-  record(() => ({ sawText: true }));
+  record({ type: 'showText' });
   // 看了文字说明卡在这句了：连续播时这句播完就停（在 tick 里判断），让他读、点词、重听
   render();
 }
 
 function hideText() {
+  playback.capture();
   $('text').hidden = true;
   $('zh').hidden = true;
   $('hint').hidden = false;
@@ -555,6 +601,7 @@ function moveScrub(e) {
     atSentenceEnd = false;  // 状态牌别再写「停在这句末尾」
     atSectionEnd = false;
     audio.pause();
+    playback.end();
     $('wordbox').hidden = true;
     document.body.classList.add('scrubbing');
   }
@@ -633,25 +680,42 @@ function warmWord(i, tag) {
   askWord(warmSentence(warmIdx), i, tag);
 }
 
-function askWord(s, i, tag) {
+function askWord(s, i, tag, lookup = null) {
+  playback.capture();
   const w = s.words[i];
   const clean = w.text.replace(/^[^A-Za-z']+|[^A-Za-z']+$/g, '');
   const ticket = ++asking;
   showNote(s, i, { words: [i], text: clean, loading: true });
   $('wordbox').hidden = false;
   placeWordbox(tag);
-  if (!s.warm) record((old) => ({ words: old.words.indexOf(w.key) < 0 ? old.words.concat(w.key) : old.words }));
+  if (!s.warm) {
+    if (!lookup) lookup = record({ type: 'lookup', index: i, key: w.key, word: w.text,
+      tokens: s.words.map(word => word.text), attempts: 1, shown: false });
+    else {
+      lookup.attempts++;
+      locations.history.save();
+      recordChanged();
+    }
+  }
+  const display = note => {
+    showNote(s, i, note);
+    if (!lookup) return;
+    lookup.shown = true;
+    lookup.card = { text: note.text, words: note.words, zh: note.zh };
+    locations.history.save();
+    recordChanged();
+  };
   const store = s.warm ? warmNotes : notes;
   const known = store[`${s.id}:${i}`];
-  if (known) { showNote(s, i, known); return; }
+  if (known) { display(known); return; }
   api('/api/explain', { sentence: s.id, word: i }).then((note) => {
     note.words.forEach((k) => { store[`${s.id}:${k}`] = note; });
-    if (ticket === asking && shown && shown.s === s && shown.i === i && !$('wordbox').hidden) showNote(s, i, note);
+    if (ticket === asking && shown && shown.s === s && shown.i === i && !$('wordbox').hidden) display(note);
   }).catch((error) => {
     if (ticket !== asking || !shown || shown.s !== s || shown.i !== i) return;
     $('wordZh').textContent = error.status === 409 ? '课程已更新，点这里刷新' : '没查到，点这里再试一次';
     $('wordZh').className = 'word-zh retry';
-    $('wordZh').onclick = error.status === 409 ? reloadHere : () => askWord(s, i, tag);
+    $('wordZh').onclick = error.status === 409 ? reloadHere : () => askWord(s, i, tag, lookup);
   });
 }
 
@@ -1029,11 +1093,12 @@ $('textBtn').onclick = () => {
   if ($('text').hidden) showText(); else { hideText(); render(); }
 };
 $('zhBtn').onclick = () => {
+  playback.capture();
   const el = $('zh');
   el.textContent = cur().zh || '（这句没有中文）';
   el.hidden = !el.hidden;
   $('zhBtn').textContent = el.hidden ? '看中文' : '收起中文';
-  if (!el.hidden) record(() => ({ sawZh: true }));
+  if (!el.hidden) record({ type: 'showZh' });
 };
 document.querySelectorAll('.speed-btn').forEach((b) => {
   b.onclick = () => setRate(Number(b.dataset.rate));
@@ -1046,14 +1111,23 @@ $('settingsBtn').onclick = (e) => {
   $('settingsBtn').setAttribute('aria-expanded', String(!panel.hidden));
 };
 $('settings').onclick = (e) => e.stopPropagation();
-$('exportBtn').onclick = () => {
+$('retrySave').onclick = () => {
+  if (locations.history.pending) locations.history.save();
+  locations.refresh();
+  markStuck();
+  recordChanged();
+};
+$('rescueExport').onclick = $('exportBtn').onclick = () => {
+  playback.capture();
   const blob = new Blob([JSON.stringify({ lesson: LESSON, ...locations.exportData() }, null, 2)], { type: 'application/json' });
   const link = document.createElement('a');
   link.href = URL.createObjectURL(blob);
   link.download = `listening-${LESSON}.json`;
   link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
 };
 function setDrawer(open) {
+  playback?.capture();
   $('fullPanel').hidden = !open;
   $('fullBtn').classList.toggle('on', open);
   document.body.classList.toggle('drawer-open', open);  // 宽屏时播放器往左让开，别被挡住
@@ -1062,7 +1136,12 @@ function setDrawer(open) {
 }
 $('fullBtn').onclick = () => setDrawer($('fullPanel').hidden);
 $('fullClose').onclick = () => setDrawer(false);
-$('wordClose').onclick = () => { $('wordbox').hidden = true; };
+function closeWord() {
+  if ($('wordbox').hidden) return;
+  playback?.capture();
+  $('wordbox').hidden = true;
+}
+$('wordClose').onclick = closeWord;
 
 document.addEventListener('click', (e) => {
   if (!$('settings').hidden && !e.target.closest('#settings')) {
@@ -1070,7 +1149,7 @@ document.addEventListener('click', (e) => {
     $('settingsBtn').setAttribute('aria-expanded', 'false');
   }
   if (!$('wordbox').hidden && !e.target.closest('#wordbox') && e.target.tagName !== 'W') {
-    $('wordbox').hidden = true;
+    closeWord();
   }
 });
 
@@ -1106,7 +1185,7 @@ document.addEventListener('keydown', (e) => {
     R: replayCurrent,
     t: () => $('textBtn').click(),
     T: () => $('textBtn').click(),
-    Escape: () => { $('wordbox').hidden = true; $('settings').hidden = true; setDrawer(false); },
+    Escape: () => { closeWord(); $('settings').hidden = true; setDrawer(false); },
   };
   if (actions[e.key]) {
     e.preventDefault();

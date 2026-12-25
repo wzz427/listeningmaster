@@ -803,6 +803,12 @@ body.introing #warmBtn { display: none; }   /* 环节还没进，不给回头入
 .lib-row.lesson { cursor: pointer; }
 .lib-row.lesson:hover { background: var(--surface-2); }
 .lib-row.lesson.current { background: rgba(242, 169, 78, .12); }
+.lib-lesson-name { flex: 1; min-width: 0; }
+.lib-lesson-name .lib-title { display: block; }
+.lib-progress { display: block; margin-top: 4px; font-size: 12px; color: var(--muted); }
+.lib-row.current .lib-progress { color: var(--amber-2); }
+#saveWarning button { flex: none; }
+#retrySave { background: transparent; color: inherit; border: 1px solid currentColor; }
 .lib-row.fresh { animation: fresh 2.4s ease both; }
 .lib-title {
   flex: 1; min-width: 0;

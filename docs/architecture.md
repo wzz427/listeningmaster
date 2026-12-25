@@ -78,6 +78,7 @@
 | `pipeline/compare_models.py` | 一次性：比较两个模型写的中文和生词判断，出 `model_compare.md` | SPEC-005 |
 | `pipeline/ablation_no_transcript.py` | 一次性（2026-11-03）：无讲稿消融——识别原样（`asr_raw.json`）对金样 `timeline.json` 逐词逐句比对，说话人／巨词／预告漏进／碎句四个指标；离线不花钱，细账出 `ablation/`（不进仓库） | —（实验，结论住 `docs/research/2026-11-03-no-transcript-ablation.md`） |
 | `web/index.html`、`web/style.css`、`web/app.js` | 播放器，见下面「播放器」 | SPEC-001 |
+| `web/listening-progress.js` | 合并录音的实际播放区间，按当前正文判断每段和整课进度，分页面保存播放与求助记录 | SPEC-001、009 |
 | `web/record-locations.js` | 本机学习动作与原句快照，查找重切后的对应句，恢复位置和导出 | SPEC-001 |
 | `web/login.html` | 登录页（对外模式专用）：注册（要邀请码）／登录（只要邮箱密码，记住了邮箱第二次只输密码），注册成功即登录；底部「先直接体验」直达 /web/（v7：访客默认不经过这页）；自包含样式，不依赖 style.css | SPEC-009 |
 | `web/library.js` | 网站模式含体验版。`web/app.js` 依据 `hosted` 或 `copy=hosted` 调用。资料库、选课、账号入口、上传和补讲稿、备课轮询、进度点 | SPEC-009 |
@@ -89,7 +90,7 @@
 | `tests/test_tts_library_lock.py` | 建库命令的锁：临时目录里跑 `tts.py library`，不带 `--allow-write` 要拒绝、退出码 2、一个文件不写、话里指了两条路；带钥匙真往临时库里写；不连网、不碰真的发音库 | SPEC-007、决策 D66 |
 | `tests/test_slicing.py` | 临时目录离线重放。有讲稿比完整时间轴，无讲稿比对齐输出。另查人工修订、嘉宾归属与检查能否捕获退步 | SPEC-012、013、003 |
 | `tests/test_slicing_safety.py` | 用真实样例与模拟服务核对失败提示、单句、正文、人工修订、拆并、同名替换和失败回退 | SPEC-012 |
-| `tests/test_resegment.py` | 临时网站重切《Coffee》，用无头浏览器验播放位置、圆点、导出、换版、词卡和旧数据 | SPEC-001、006、012 |
+| `tests/test_resegment.py` | 临时网站重切《Coffee》，用无头浏览器验播放位置、圆点、导出、换版、词卡和旧数据，另验多页保存、实播进度、慢听及登录前后连续性 | SPEC-001、006、012 |
 | `tests/make_free_fixtures.py` | 造无讲稿考卷的考题和答案（调一次大模型、几分钱）：识别考题＋`llm_cache`＋free 金样写进 `tests/fixtures/free/`；改了无讲稿的提示词或规则后重跑 | SPEC-013 |
 | `tests/test_docs.py` | 文档和代码对不对得上 | `docs/workflow.md` |
 | `tests/test_accounts.py` | 账号模块的单元检查（注册、登录、会话、连错锁、密码不落盘），临时目录里跑 | SPEC-009 |
@@ -166,7 +167,7 @@
 - **网站模式**（`serve.py --hosted`）读取不入库的本地配置。开发网站用 8791，体验版网站用 8790，正式版见[上线手册](deploy-listen-app.md)。
   - **访客免登录**：`/web/` 页面、`/lessons/` 音频、`GET /api/library`、点词三个接口（explain/more/speak）匿名放行——课指到公共库 `server-data/shared/lessons/`（R14，只放 owner 拍板可公开的课）。
   - 按身份指路：已登录 `/lessons/` 先指自己账号目录（`server-data/<账号id>/lessons/`，互不可见）、没有的课落公共库；匿名只有公共库；点词接口的课目录同一套逻辑。
-  - `/api/library` 返回 `{user（null＝匿名）, materials（匿名恒空）, lessons（已登录＝自己的＋公共库，重名自己优先）}`。
+  - `/api/library` 返回 `{user（null＝匿名）, materials（匿名恒空）, lessons（已登录＝自己的＋公共库，重名自己优先）}`。课行附 `recording`、`timelineVersion` 和 `bounds`（每段正文的各句起止秒数）。个人课另有 `privateScope`，与取课时一致。课程或录音不符时不推断进度。
   - 注册、登录、登出由账号模块处理，注册需邀请码。上传、备课、删除未成课材料、补讲稿要求会话，未登录返回 401。详见 `pipeline/accounts.py` 和 `pipeline/serve.py`。
   - 备课 `POST /api/prep {id}` 回 409 的两种情况：这份材料正在备课（不用重复点）；体验版的网站已经决定要停（「更新」「退出」刚点下去、还没停完——这时候收下也没人跑）。查「有没有在备课」和记下「要停了」在 `Server.stop_lock` 这一把锁里做完，两头同时发生不会漏出一集没人跑的（SPEC-008 R13）。
   - 服务一起来先清账（`settle_interrupted_preps`，SPEC-009 R7）：起对外模式、端口占上以后，把所有账号里停在「备课中」的材料改成「失败」（`error` 是「备课被中断了，点「重试」就好」，`failed_step` 是「备课被中断」），拆掉它们的备课台；Windows 上按命令行里的材料号找到没死的备课子进程、连它带起来的一起收掉（起它的那份服务还活着的不算孤儿，不动）。清了哪几集各印一行；任何一步出岔子都不挡服务起来。
@@ -179,8 +180,10 @@
 - 纯 HTML、JavaScript 和 CSS，无构建步骤。核心页面 `web/index.html` 使用 `web/style.css` 和 `web/app.js`。网站另用 `web/library.js` 和 `web/login.html`。口语实验独立运行。
 - `app.js` 按功能分块，块头有注释：启动、分段、声音（渐强渐弱、准点停）、跳句（两种播法）、画面、进度条、单词、全文、按钮和键盘。开头写着几条要记住的理由。
 - 声音走 Web Audio 的音量节点，停之前在上面做渐弱（SPEC-001 R16）；验声音时在同一个节点后面接录音（`tests/test_audio.py`）。
-- 同一浏览器来源下，`listening:<课>:origins` 先按播放文件摘要、再按时间轴摘要和原编号分组。每项存原句快照 `source` 和累积动作 `actions`（重听次数、是否看英文和中文、按拼写去重的词）。旧键 `listening:<课>` 原样保留。另有 `:warmup-done`、`:listen-intro-done` 和 `:done` 标记。登录身份没有写入这些键。现有缺口见[待办表](debts.md)。
-- 导出只列当前录音的有依据记录和本课未定的旧编号。以 `origins` 为准，各项的 `sentenceIds` 给当前对应句，无法确定时为空且 `status` 为 `unknown`。兼容汇总 `records` 只含能落到单句的动作，不能与原始动作相加。旧编号放在 `unknown.legacy`，不画点。拆成多句时各句画点，原动作只算一次。并入更长的句子仍保留原始起止秒数，点该句仍按新版整句播放。
+- 同一浏览器来源下，新键为 `listening:<课>:history:<来源>:<录音>:<页面>`。公共课统一用 `public`，个人课用服务端随课程返回的资料库标识。每个页面只更新自己的一份，按录音合并所有页面的实播区间，收到其他页的存储通知即重读。每次跳转前、暂停、段末、离页及播放中定期保存。写失败保留本页副本，提示重试或导出。浏览器数据由本机使用者管理，不做跨设备同步。
+- 旧的 `listening:<课>:origins` 按播放文件摘要、时间轴和原编号保存原句与累积求助。沿用可信的重听标记，只读旧键，保留 `listening:<课>` 的旧编号及 `:done`，不把它们当播放证据。预热和进入页仍用 `:warmup-done`、`:listen-intro-done`。
+- 导出第 2 版的 `played` 是去重范围，`progress` 按当前正文计算，`events` 是有顺序的新明细，含播放速度、屏幕提示、动作及实际展示的卡片。选择速度但未播放没有实播明细。每次重听按键另有完成情况。词位从零数，重切后须核实原词序才能给出当前位置。参见[实播与导出示例](research/2026-12-26-learning-records-verification.md)。
+- 导出只列当前录音的有依据记录和本课未定的旧编号。按原句汇总时以 `origins` 为准，各项的 `sentenceIds` 给当前对应句，无法确定时为空且 `status` 为 `unknown`。兼容汇总 `records` 只含能落到单句的动作，不能与原始动作相加。旧编号放在 `unknown.legacy`，不画点。拆成多句时各句画点，原动作只算一次。并入更长的句子仍保留原始起止秒数，点该句仍按新版整句播放。
 - 字体全在 `web/fonts/`，中文用系统字体（决策 D19）。
 - 换版本（SPEC-008）：每分钟、切回页签时问一次 `/api/version`；服务换了版本挂「这一页旧了」；「更新」「退出」只在体验版里有——「更新」平时灰着、钉了新版本亮起来（D55），「退出」点一下网站就关、页面留着告诉他下次双击桌面图标（D62）。正在备课时两颗都被服务拒绝，它那句话挂在顶上、留到他关掉。刷新前把当前句子记在 `sessionStorage`，刷新后回到这一句。
 

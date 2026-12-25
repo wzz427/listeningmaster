@@ -28,7 +28,7 @@
 | 重听、变速、进度条、全文、键盘或布局 | [播放器](../specs/SPEC-001-player.md) | 查 [`web/index.html`](../web/index.html)、[`web/app.js`](../web/app.js)、[`web/style.css`](../web/style.css)。改界面先读 frontend-design，跑 [`tests/test_player.py`](../tests/test_player.py) 并看截图 |
 | 点词解释错、词组没认出、展开不对 | [词卡](../specs/SPEC-006-word-card.md) | 查 [`pipeline/explain.py`](../pipeline/explain.py) 和课程中的 `notes`。分别验预写、补查、展开，详见[提示词验证](workflow.md) |
 | 标的音标对，点朗读却读错，或要补音 | [读音和公共库边界](../specs/SPEC-007-pronunciation.md) | 对照词卡音标、实际播放文件和节目整句。查 [`pipeline/tts.py`](../pipeline/tts.py) 与 `speakKey`。公共核心只读，跨仓沟通按 [AGENTS.md](../AGENTS.md) 的收件箱指针 |
-| 第一段就显示听完、导出缺动作、换设备看不到记录 | [播放器 R9](../specs/SPEC-001-player.md) → [资料库进度](../specs/SPEC-009-hosted-trial.md) → [第二阶段](slicing-and-learning-plan.md) | 查 [`web/app.js`](../web/app.js) 的 `record`、`reachStop` 和 [`web/library.js`](../web/library.js) 的 `lessonRow`。要实际播到段末、刷新、导出，不能只预置进度点 |
+| 第一段就显示听完、导出缺动作、换设备看不到记录 | [播放器 R9](../specs/SPEC-001-player.md) → [资料库进度](../specs/SPEC-009-hosted-trial.md) → [第二阶段](slicing-and-learning-plan.md) | 查[播放区间](../web/listening-progress.js)、[原句和词位](../web/record-locations.js)、[播放器](../web/app.js)和[侧栏](../web/library.js)。按[实播复验](research/2026-12-26-learning-records-verification.md)播到段末、刷新和导出，跑[重切与记录检查](../tests/test_resegment.py) |
 | 课后出什么题、KET／PET／FCE 怎么选 | [课程方案](listening-led-course.md) → [第三阶段](slicing-and-learning-plan.md) | 先比较材料、学习目标和个人卡点，带样题讨论。尚无正式练习规格 |
 | 口语陪练、换模型、判断说完一轮的时机 | [口语实验说明](project-feature-introduction.md) → [架构](architecture.md) | 独立实验 [`pipeline/speak_lab.py`](../pipeline/speak_lab.py) 的 `build_prompt` 与 [`web/speak-lab.html`](../web/speak-lab.html)。启动入口 [`start-speak-lab.bat`](../start-speak-lab.bat)，真聊涉及费用，两个模型的历史差异见[旧交接](history/handoff-2026-09-22-to-12-22.md) 10 月 12 日 |
 

@@ -5,6 +5,10 @@
 
 > 找当前做法先看[场景索引](task-guide.md)。本页供按症状、报错或日期追溯，旧模型、端口、建库命令和上线方式均以现行规格与手册为准。尚未解决的问题看[待办表](debts.md)。
 
+## 2026-12-26 · 换版检查读中文报 UnicodeDecodeError
+
+Windows 下只给父进程加 `-X utf8`，`tests/test_stable_copy.py` 读临时网站的中文启动消息时报 `'utf-8' codec can't decode byte 0xc9`。子进程仍在用系统编码。当前 PowerShell 进程先设 `$env:PYTHONUTF8='1'` 再跑，让临时网站也用 UTF-8。复验 28 项通过。
+
 ## 最容易撞的
 
 | 症状 | 一句话因 | 修法 |

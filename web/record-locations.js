@@ -13,10 +13,8 @@ class RecordLocations {
       for (const word of this.tokens(row.text)) this.stream.push({ word, index });
     });
     this.offsets.push(this.stream.length);
-    this.saved = {};
-    this.unsaved = false;
-    this.read();
-    this.project();
+    this.history = new ListeningHistory(lesson, key);
+    this.refresh();
   }
 
   tokens(text) {
@@ -43,6 +41,10 @@ class RecordLocations {
       const s = this.rows.find(row => row.id === source.id);
       return s && s.start === source.start && s.end === source.end && s.text === source.text ? [s.id] : [];
     }
+    // D69：邻句校订不能使唯一、同一时刻的同一句原话失去位置。
+    const exact = this.rows.filter(row => row.start === source.start && row.end === source.end &&
+      row.text === source.text && source.speaker && row.speaker === source.speaker);
+    if (exact.length) return exact.length === 1 ? [exact[0].id] : [];
     // 以连续词序检查前后文，允许句号移动和重新断句。时间与文字均须吻合。
     const words = this.tokens(source.text);
     if (!words.length) return [];
@@ -64,42 +66,107 @@ class RecordLocations {
     return found;
   }
 
-  read() {
-    // 同课可能另有页签开着。每次追加前重读，避免旧页把新记录冲掉。
-    if (this.unsaved) return;
-    try {
-      const saved = JSON.parse(localStorage.getItem(this.storageKey)) || {};
-      const group = saved[this.lesson.recording];
-      if (typeof saved !== 'object' || Array.isArray(saved) ||
-          (group && Object.values(group).some(row => !row?.source || !Array.isArray(row.actions?.words)))) {
-        this.unsaved = true;
-        return;
+  // 旧版两种文件都只读，不把仅有编号的动作强行配给新版。
+  refresh() {
+    this.history.read();
+    this.unknown = {};
+    this.old = [];
+    this.readFailed = this.history.failed;
+    const read = (key, name) => {
+      let raw;
+      try { raw = localStorage.getItem(key); }
+      catch { this.readFailed = true; return null; }
+      if (raw === null) return null;
+      try {
+        const parsed = JSON.parse(raw);
+        if (parsed !== null) return parsed;
+        this.unknown[name] = raw;
+        this.damaged = true;
+        return null;
       }
-      this.saved = saved;
-    } catch { this.unsaved = true; }
-  }
-
-  record(index, patch) {
-    this.read();
-    const source = this.snapshot(index);
-    const group = this.saved[source.recording] ||= {};
-    const key = source.timelineVersion + ':' + source.id;
-    const old = group[key]?.actions || { replays: 0, sawText: false, sawZh: false, words: [] };
-    group[key] = { source, actions: { ...old, ...patch(old) } };
-    if (!this.unsaved) {
-      try { localStorage.setItem(this.storageKey, JSON.stringify(this.saved)); }
-      catch { this.unsaved = true; } // 空间不足时仍可播放、标记、导出本页的记录。
+      catch { this.unknown[name] = raw; this.damaged = true; return null; }
+    };
+    this.damaged = !!this.history.invalid.length;
+    if (this.damaged) this.unknown.sessions = this.history.invalid;
+    const legacy = read(this.key, 'legacy');
+    if (legacy !== null) this.unknown.legacy = legacy;
+    const done = read(this.key + ':done', 'done');
+    if (done !== null) this.unknown.done = done;
+    const saved = read(this.storageKey, 'origins');
+    if (saved !== null) {
+      const group = saved?.[this.lesson.recording];
+      const object = value => value && typeof value === 'object' && !Array.isArray(value);
+      if (!object(saved) || Object.keys(saved).some(id => !/^[a-f0-9]{64}$/.test(id)) ||
+          (group !== undefined && !object(group))) {
+        this.unknown.origins = saved;
+        this.damaged = true;
+      } else {
+        for (const row of Object.values(group || {})) {
+          const a = row?.actions;
+          if (row?.source?.recording === this.lesson.recording && Array.isArray(a?.words) &&
+              Number.isInteger(a.replays) && a.replays >= 0) this.old.push(row);
+          else {
+            (this.unknown.invalidRows ||= []).push(row);
+            this.damaged = true;
+          }
+        }
+      }
     }
     this.project();
   }
 
+  record(index, details) {
+    const data = this.history.data;
+    const { id } = this.rows[index];
+    data.sources[id] ||= this.snapshot(index);
+    const event = { at: Date.now(), id, ...details };
+    data.events.push(event);
+    this.history.save();
+    this.project();
+    return event;
+  }
+
+  // 只在原句的词序能唯一、逐词复原时提供新位置。单词跨句拆分时保留点击时的词卡。
+  wordPosition(event, sentenceIds) {
+    const words = this.rows.filter(s => sentenceIds.includes(s.id)).flatMap(s =>
+      (s.words || []).map((w, index) => ({ id: s.id, index, text: w.text })));
+    const tokens = event.tokens;
+    if (!tokens?.length || tokens[event.index] !== event.word) return null;
+    const matches = [];
+    for (let i = 0; i + tokens.length <= words.length; i++) {
+      if (tokens.every((word, k) => word === words[i + k].text)) matches.push(i);
+    }
+    if (matches.length !== 1) return null;
+    const { id, index } = words[matches[0] + event.index];
+    return { id, index };
+  }
+
   project() {
+    const groups = new Map();
+    const groupFor = source => {
+      const key = source.timelineVersion + ':' + source.id;
+      if (!groups.has(key)) groups.set(key, { source, actions: {
+        replays: 0, sawText: false, sawZh: false, words: [],
+      } });
+      return groups.get(key);
+    };
+    for (const row of this.old) groupFor(row.source).actions = { ...row.actions, words: [...row.actions.words] };
+    for (const session of this.history.sessions) {
+      for (const e of session.events) {
+        if (e.type === 'play') continue;
+        const a = groupFor(session.sources[e.id]).actions;
+        if (e.type === 'replay') a.replays++;
+        if (e.type === 'showText') a.sawText = true;
+        if (e.type === 'showZh') a.sawZh = true;
+        if (e.type === 'lookup' && !a.words.includes(e.key)) a.words.push(e.key);
+      }
+    }
     this.marked = new Set();
     this.records = {};
-    this.origins = Object.values(this.saved[this.lesson.recording] || {}).map(({ source, actions }) => {
+    this.origins = [...groups.values()].map(({ source, actions }) => {
       const sentenceIds = this.locate(source);
       if (actions.replays) sentenceIds.forEach(id => this.marked.add(id));
-      // 只有唯一落在一句上的动作才能汇入该句。跨句的原动作只在 origins 中保留一份。
+      // 跨句原动作只在 origins 中保留一份。
       if (sentenceIds.length === 1) {
         const id = sentenceIds[0];
         const old = this.records[id] || { replays: 0, words: [] };
@@ -111,13 +178,22 @@ class RecordLocations {
     });
   }
 
+  progress() {
+    return listeningProgress(this.bounds || [], this.history.ranges());
+  }
+
   exportData() {
-    this.read();
-    this.project();
-    const { recording, timelineVersion } = this.lesson;
-    let legacy = null;
-    try { legacy = JSON.parse(localStorage.getItem(this.key)); } catch { /* 旧原件不动 */ }
-    return { recording, timelineVersion, records: this.records, origins: this.origins,
-      unknown: legacy ? { legacy } : {} };
+    this.refresh();
+    const { recording, timelineVersion, lessonVersion } = this.lesson;
+    const events = this.history.sessions.flatMap(session => session.events.map(e => {
+      const { id, tokens, sentenceStart, sentenceEnd, ...details } = e;
+      const source = e.type === 'play' ? { id, start: sentenceStart, end: sentenceEnd,
+        recording, timelineVersion: session.timelineVersion } : session.sources[id];
+      if (e.type === 'lookup') details.currentPosition = this.wordPosition(e, this.locate(source));
+      return { ...details, source, lessonVersion: session.lessonVersion };
+    })).sort((a, b) => a.at - b.at);
+    return { formatVersion: 2, recording, timelineVersion, lessonVersion,
+      played: this.history.ranges(), progress: this.progress(), events,
+      records: this.records, origins: this.origins, unknown: this.unknown, unsaved: this.history.pending };
   }
 }

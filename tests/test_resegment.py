@@ -4,6 +4,7 @@ import contextlib
 import copy
 import io
 import json
+import secrets
 import shutil
 import sys
 import tempfile
@@ -16,6 +17,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "pipeline"))
+import accounts  # noqa: E402
 import explain  # noqa: E402
 import serve  # noqa: E402
 from slicing.quality import check_sentences  # noqa: E402
@@ -75,7 +77,7 @@ class RecutSite(unittest.TestCase):
         pw = stack.enter_context(sync_playwright())
         browser = pw.chromium.launch(headless=True, args=["--autoplay-policy=no-user-gesture-required"])
         stack.callback(browser.close)
-        self.page = browser.new_page()
+        self.page = browser.new_context().new_page()
         self.page.add_init_script("""
             localStorage.setItem('listening:260821:warmup-done', '1');
             localStorage.setItem('listening:260821:listen-intro-done', '1');
@@ -104,6 +106,199 @@ class RecutSite(unittest.TestCase):
         with self.page.expect_download() as download:
             self.page.evaluate("document.getElementById('exportBtn').click()")
         return json.loads(download.value.path().read_text("utf8"))
+
+    def test_A131_jump_and_fill(self):
+        # 用原声的最后两句做两段极短的课，完整走播放器、侧栏、下载和跨页累计。
+        p = self.page
+        p.evaluate("playFrom(parts.filter(x=>x.kind==='section').at(-1).last-1)")
+        p.wait_for_function("atSectionEnd && audio.paused")
+        self.assertNotIn("听完了", p.inner_text("#endTitle"))
+        self.assertIn("第 1 段还有 40 句没听全", p.inner_text("#endNext"))
+        self.assertIn("0:00", p.inner_text("#endNext"))
+        progress = self.export()["progress"]
+        self.assertEqual(progress["completedSentences"], 2)
+        self.assertEqual(progress["sections"][0]["firstMissingStart"], 20.92)
+        short = copy.deepcopy(ORIGINAL)
+        short["sentences"] = [s for s in short["sentences"] if s["speaker"] != "片头片尾"][-2:]
+        short["sections"] = [dict(first=s["id"], last=s["id"], title=str(i))
+                             for i, s in enumerate(short["sentences"])]
+        self.marks(short)
+        self.assertEqual(self.export()["progress"]["state"], "complete")  # 同录音重切
+        self.assertEqual(p.locator(".lib-row.current .dot.full").count(), 1)
+        p.evaluate("localStorage.clear()")
+        self.marks(short)
+        p.evaluate("showText(); hideText(); setRate(0.6)")
+        self.assertEqual(self.export()["progress"]["state"], "empty")
+        for _ in range(2):
+            p.evaluate("playFrom(0)")
+            p.wait_for_function("atSectionEnd && audio.paused")
+            self.assertEqual(p.inner_text("#endTitle"), "第 1 段听完了")
+            self.assertEqual(p.locator(".lib-row.current .dot.half").count(), 1)
+            self.assertEqual(self.export()["progress"]["completedSections"], 1)
+        self.marks(short)
+        p.evaluate("playFrom(1)")
+        p.wait_for_function("atSectionEnd && audio.paused")
+        self.assertEqual(p.inner_text("#endTitle"), "这集听完了")
+        shutil.copy2(ROOT / "lessons" / "250123" / "audio.m4a", self.ld)
+        self.marks(short)
+        self.assertEqual(self.export()["progress"]["state"], "empty")
+        self.assertEqual(p.locator(".lib-row.current .dot.full").count(), 0)
+        self.assertEqual(p.evaluate("""() => {
+            const rows = [[[0, 1], [1, 2]]];
+            return [[[0, .4],[.41, 2]], [[.049, 1], [1, 1.96]], [[0, 1.9]]]
+              .map(ranges => listeningProgress(rows, ranges).completedSentences);
+        }"""), [1, 2, 1])
+
+    def test_A132_parallel_and_retry(self):
+        p = self.page
+        p.evaluate("""() => {
+            localStorage.setItem(recordKey()+':origins', '{bad')
+            window.write = Storage.prototype.setItem
+            Storage.prototype.setItem = () => {throw Error('quota')}
+        }""")
+        self.replay()
+        self.assertTrue(p.is_visible("#saveWarning"))
+        self.assertEqual(self.export()["records"]["65"]["replays"], 1)
+        p.evaluate("Storage.prototype.setItem = window.write; $('retrySave').click()")
+        self.assertEqual(p.evaluate("localStorage.getItem(recordKey()+':origins')"), "{bad")
+        self.assertEqual(self.marks(ORIGINAL), [65])
+        self.assertEqual(self.export()["unknown"]["origins"], "{bad")
+        q = p.context.new_page()
+        q.goto(p.url)
+        q.wait_for_function("lesson && audio.readyState >= 2")
+        q.evaluate("idx=65; replayCurrent()")
+        q.wait_for_function("audio.currentTime > 222.95")
+        self.replay()
+        p.wait_for_selector(".lib-row.current .dot.half", state="attached")
+        self.assertEqual(self.export()["records"]["65"]["replays"], 3)
+        self.assertEqual(q.evaluate("locations.exportData().records[65].replays"), 3)
+
+    def test_A132_restore_v1_and_export_pending(self):
+        p = self.page
+        p.evaluate("""() => {
+            const source = locations.snapshot(65);
+            const actions = {replays: 2, words: ['down'], sawText: true, sawZh: false};
+            localStorage.setItem(recordKey()+':origins', JSON.stringify({
+              [lesson.recording]: {old: {source, actions}}
+            }));
+        }""")
+        self.assertEqual(self.marks(ORIGINAL), [65])
+        self.assertEqual(self.export()["events"], [])
+        p.evaluate("window.write = Storage.prototype.setItem; Storage.prototype.setItem = () => {throw Error()}; 0")
+        self.replay()
+        with p.expect_download() as download:
+            p.locator("#rescueExport").click()
+        saved = json.loads(download.value.path().read_text("utf8"))
+        self.assertTrue(saved["unsaved"])
+        self.assertEqual(saved["records"]["65"]["replays"], 3)
+        p.evaluate("Storage.prototype.setItem = window.write; $('retrySave').click()")
+        self.assertTrue(p.is_hidden("#saveWarning"))
+        self.marks(ORIGINAL)
+        self.assertEqual(self.export()["records"]["65"]["replays"], 3)
+
+    def test_A133_speed_and_replay(self):
+        p = self.page
+        p.evaluate("setRate(0.6)")
+        self.assertEqual(self.export()["events"], [])
+        p.evaluate("playFrom(65)")
+        p.wait_for_function("idx === 66 && audio.currentTime > cur().start + .15")
+        p.evaluate("setRate(1)")
+        p.wait_for_timeout(250)
+        p.evaluate("togglePlay(); idx=65; showText(); hideText(); replayCurrent()")
+        p.wait_for_function("atSentenceEnd")
+        p.evaluate("replayCurrent(); setDrawer(true)")
+        p.wait_for_function("atSentenceEnd")
+        p.evaluate("setDrawer(false); replayCurrent()")
+        p.wait_for_timeout(180)
+        p.evaluate("togglePlay()")
+        events = self.export()["events"]
+        slow = [e["source"]["id"] for e in events if e["type"] == "play" and e["rate"] == .6]
+        self.assertEqual(set(slow), {65, 66})
+        replays = [e for e in events if e["type"] == "replay"]
+        self.assertEqual([e["completed"] for e in replays], [True, True, False])
+        self.assertEqual([e["unassisted"] for e in replays], [True, False, False])
+
+    def test_A134_word_positions(self):
+        p = self.page
+        for lesson_id, sentence, positions, titles in [
+            ("260821", 67, [6, 14, 6], ["cut down on"] * 3),
+            ("250821", 60, [2, 11], ["money is tight", "money"]),
+        ]:
+            if lesson_id == "250821":
+                data = json.loads((ROOT / "lessons" / lesson_id / "lesson.json").read_text("utf8"))
+                shutil.copy2(ROOT / "lessons" / lesson_id / "audio.m4a", self.ld)
+                self.marks(data)
+            p.evaluate("n => {idx=n; showText()}", sentence)
+            for i in positions:
+                p.evaluate("i => document.querySelectorAll('#text w')[i].click()", i)
+            clicks = [e for e in self.export()["events"] if e["type"] == "lookup"]
+            self.assertEqual([e["index"] for e in clicks], positions)
+            self.assertEqual([e["card"]["text"].lower() for e in clicks], titles)
+            self.assertTrue(all(e["shown"] and e["index"] in e["card"]["words"] for e in clicks))
+
+    def test_A135_retry_and_late_reply(self):
+        p = self.page
+        p.evaluate("""() => {
+            idx=65; showText(); delete notes['65:7'];
+            window.answer = () => ({words:[6,7,8],text:'cut down on',zh:'减少'});
+            api = async () => {throw Error()};
+            window.lookup = () => document.querySelectorAll('#text w')[7].click();
+            lookup();
+        }""")
+        p.wait_for_function("$('wordZh').classList.contains('retry')")
+        self.assertFalse(self.export()["events"][-1]["shown"])
+        p.evaluate("api=async()=>answer(); $('wordZh').click()")
+        p.wait_for_function("$('wordZh').textContent==='减少'")
+        p.evaluate("""delete notes['65:7']; api=()=>new Promise(r=>window.finish=r);
+                      lookup(); $('wordClose').click(); finish(answer())""")
+        clicks = [e for e in self.export()["events"] if e["type"] == "lookup"]
+        self.assertEqual([e["shown"] for e in clicks], [True, False])
+        self.assertEqual(clicks[0]["attempts"], 2)
+
+    def test_A136_preserve_original_words(self):
+        p = self.page
+        p.evaluate("idx=65; showText(); document.querySelectorAll('#text w')[7].click()")
+        self.marks(recut("merge", 7))
+        event = self.export()["events"][-1]
+        self.assertEqual(event["currentPosition"], dict(id=64, index=7))
+        self.assertEqual(event["source"]["id"], 65)
+        self.assertEqual(event["card"]["words"], [6, 7, 8])
+        altered = copy.deepcopy(ORIGINAL)
+        altered["sentences"][65]["words"][7]["text"] = "different"
+        self.marks(altered)
+        event = self.export()["events"][-1]
+        self.assertIsNone(event["currentPosition"])
+        self.assertEqual(event["word"], "down")
+
+    def test_A137_guest_and_accounts(self):
+        p = self.page
+        url = p.url.split("/web")[0]
+        self.replay()
+        for name in ("one", "two"):
+            self.assertTrue(p.request.post(url + "/api/register", data=dict(email=name+"@example.invalid",
+                            password=secrets.token_hex(16), invite="")).ok)
+            self.assertEqual(self.marks(ORIGINAL), [65])
+            if name == "two":
+                self.replay()
+            self.assertTrue(p.request.post(url + "/api/logout").ok)
+            self.assertEqual(self.marks(ORIGINAL), [65])
+        self.assertEqual(self.export()["records"]["65"]["replays"], 2)
+
+    def test_A137_public_and_private_same_name(self):
+        p = self.page
+        url = p.url.split("/web")[0]
+        self.replay()
+        self.assertTrue(p.request.post(url + "/api/register", data=dict(email="own@example.invalid",
+                        password=secrets.token_hex(16), invite="")).ok)
+        root = self.ld.parents[1] / "data"
+        aid = accounts.Accounts(root, "").account_id("own@example.invalid")
+        shutil.copytree(self.ld, root / aid / "lessons" / self.ld.name)
+        self.assertEqual(self.marks(ORIGINAL), [])
+        self.assertTrue(p.evaluate("lesson.privateScope && lesson.privateScope===lib.lessons[0].privateScope"))
+        p.evaluate("idx=65; showText()")
+        self.assertTrue(p.request.post(url + "/api/logout").ok)
+        self.assertEqual(self.marks(ORIGINAL), [65])
+        self.assertFalse(self.export()["records"]["65"]["sawText"])
 
     def test_A125_moved_twice(self):
         self.replay()
@@ -173,6 +368,8 @@ class RecutSite(unittest.TestCase):
         self.replay()
         changed = copy.deepcopy(ORIGINAL)
         changed["sentences"][64]["text"] = "A different context."
+        self.assertEqual(self.marks(changed), [65])  # A136 邻句修改，原句和角色时间都没变
+        changed["sentences"][65]["speaker"] = "Other"
         self.assertEqual(self.marks(changed), [])
         data = self.export()
         self.assertEqual(data["unknown"]["legacy"], legacy)

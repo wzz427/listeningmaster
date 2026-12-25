@@ -221,8 +221,8 @@ def run(page) -> None:
     page.evaluate(f"localStorage.setItem('listening:{mid1}:done', '1'); 0")
     page.click("#libClose")
     page.click("#libBtn")
-    page.wait_for_selector("#libLessonList .lib-row.current .dot.full", timeout=5000)   # 打开时轮询重画，等它画完
-    check("整集听过的画实心点", True)
+    page.wait_for_selector("#libLessonList .lib-row.current :text('旧进度无法确认')", timeout=5000)
+    check("A137 旧段末标志无法确认整集听完", not page.locator(".lib-row.current .dot.full").count())
 
     print("\n【没讲稿的材料：就地补传、删除】")
     mid2 = upload_through_panel(page, "news.mp3")
