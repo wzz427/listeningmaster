@@ -3,31 +3,34 @@
   "title": "Are you flourishing?",
   "source": "BBC Learning English · 6 Minute English",
   "audio": "audio.m4a",
+  "engine": "slicing/1.2.0",
+  "recording": "30eb80b08d3aa5b459bc197a72c32643284aaf5957536821bf5ccc6eeb7c02ac",
+  "timelineVersion": "5a0d80c3a6dfc07d299d586c1b533bec1114883d729e85b22822d7370d4d758c",
   "bodyStart": 23.22,
   "sections": [
     {
       "first": 4,
-      "last": 22,
+      "last": 23,
       "title": "什么是 flourishing"
     },
     {
-      "first": 23,
-      "last": 40,
+      "first": 24,
+      "last": 41,
       "title": "全球繁荣研究和问题"
     },
     {
-      "first": 41,
-      "last": 54,
+      "first": 42,
+      "last": 56,
       "title": "研究发现和男女差异"
     },
     {
-      "first": 55,
-      "last": 69,
+      "first": 57,
+      "last": 71,
       "title": "怎样让自己更繁荣"
     },
     {
-      "first": 70,
-      "last": 79,
+      "first": 72,
+      "last": 80,
       "title": "复习词汇和道别"
     }
   ],
@@ -1859,7 +1862,7 @@
           "key": "evidence"
         }
       ],
-      "zh": "这是另一个心理学 buzzword，而且有更多证据支持。",
+      "zh": "这是另一个心理学热词，而且有更多证据支持。",
       "notes": [
         {
           "words": [
@@ -1886,7 +1889,7 @@
             2
           ],
           "text": "another",
-          "pos": "pron.",
+          "pos": "det.",
           "ipa": "/əˈnʌðə(r)/",
           "zh": "另一个",
           "more": true
@@ -1898,7 +1901,7 @@
           "text": "psychological",
           "pos": "adj.",
           "ipa": "/ˌsaɪkəˈlɒdʒɪkl/",
-          "zh": "心理学的",
+          "zh": "心理的",
           "more": true
         },
         {
@@ -1908,7 +1911,7 @@
           "text": "buzzword",
           "pos": "n.",
           "ipa": "/ˈbʌzwɜːd/",
-          "zh": "流行术语",
+          "zh": "流行词",
           "more": true
         },
         {
@@ -1947,8 +1950,8 @@
       "id": 12,
       "speaker": "Claudia Hammond",
       "start": 51.62,
-      "end": 58.04,
-      "text": "Now, if you've not heard that term before, it's not just about wellbeing, it's about your whole life being good flourishing",
+      "end": 56.84,
+      "text": "Now, if you've not heard that term before, it's not just about wellbeing, it's about your whole life being good.",
       "words": [
         {
           "text": "Now,",
@@ -2065,19 +2068,13 @@
           "key": "being"
         },
         {
-          "text": "good",
+          "text": "good.",
           "start": 56.6,
           "end": 56.92,
           "key": "good"
-        },
-        {
-          "text": "flourishing",
-          "start": 57.48,
-          "end": 58.04,
-          "key": "flourishing"
         }
       ],
-      "zh": "如果你以前没听过这个词，它不只是关于幸福，而是关于你整个生活都很好——flourishing。",
+      "zh": "如果你以前没听过这个词，它不只是说 wellbeing（健康幸福），而是说你的整个生活都很好。",
       "notes": [
         {
           "words": [
@@ -2086,7 +2083,7 @@
           "text": "Now",
           "pos": "adv.",
           "ipa": "/naʊ/",
-          "zh": "那么（引出话题）",
+          "zh": "那么，好了",
           "more": true
         },
         {
@@ -2116,7 +2113,7 @@
           "text": "not",
           "pos": "adv.",
           "ipa": "/nɒt/",
-          "zh": "不",
+          "zh": "不，没有",
           "more": true
         },
         {
@@ -2126,7 +2123,7 @@
           "text": "heard",
           "pos": "v.",
           "ipa": "/hɜːd/",
-          "zh": "听说",
+          "zh": "听说，听到",
           "more": true
         },
         {
@@ -2134,7 +2131,7 @@
             5
           ],
           "text": "that",
-          "pos": "adj.",
+          "pos": "det.",
           "ipa": "/ðæt/",
           "zh": "那个",
           "more": true
@@ -2146,7 +2143,7 @@
           "text": "term",
           "pos": "n.",
           "ipa": "/tɜːm/",
-          "zh": "术语",
+          "zh": "术语，词语",
           "more": true
         },
         {
@@ -2186,7 +2183,7 @@
           "text": "just",
           "pos": "adv.",
           "ipa": "/dʒʌst/",
-          "zh": "仅仅",
+          "zh": "仅仅，只是",
           "more": true
         },
         {
@@ -2205,8 +2202,8 @@
           ],
           "text": "wellbeing",
           "pos": "n.",
-          "ipa": "/ˌwelˈbiːɪŋ/",
-          "zh": "幸福安康",
+          "ipa": "/ˈwelbiːɪŋ/",
+          "zh": "健康幸福",
           "more": true
         },
         {
@@ -2256,7 +2253,7 @@
           "text": "life",
           "pos": "n.",
           "ipa": "/laɪf/",
-          "zh": "生活",
+          "zh": "生活，人生",
           "more": true
         },
         {
@@ -2266,7 +2263,7 @@
           "text": "being",
           "pos": "v.",
           "ipa": "/ˈbiːɪŋ/",
-          "zh": "是（be 的现在分词）",
+          "zh": "是，成为",
           "more": true
         },
         {
@@ -2278,26 +2275,22 @@
           "ipa": "/ɡʊd/",
           "zh": "好的",
           "more": true
-        },
-        {
-          "words": [
-            20
-          ],
-          "text": "flourishing",
-          "pos": "adj.",
-          "ipa": "/ˈflʌrɪʃɪŋ/",
-          "zh": "繁荣的；蓬勃发展的",
-          "more": true
         }
       ]
     },
     {
       "id": 13,
       "speaker": "Phil",
-      "start": 58.04,
+      "start": 57.02,
       "end": 67.27,
-      "text": "is a psychological buzzword, a word or phrase that has become fashionable and is being used a lot, especially on television and in newspapers.",
+      "text": "flourishing is a psychological buzzword, a word or phrase that has become fashionable and is being used a lot, especially on television and in newspapers.",
       "words": [
+        {
+          "text": "flourishing",
+          "start": 57.48,
+          "end": 58.04,
+          "key": "flourishing"
+        },
         {
           "text": "is",
           "start": 58.04,
@@ -2443,11 +2436,21 @@
           "key": "newspapers"
         }
       ],
-      "zh": "是个心理学 buzzword，也就是一个词或短语变得很流行、被大量使用，尤其是在电视和报纸上。",
+      "zh": "flourishing 是个心理学热词，就是变得很时髦、被用很多的词或短语，尤其在电视和报纸上。",
       "notes": [
         {
           "words": [
             0
+          ],
+          "text": "flourishing",
+          "pos": "n.",
+          "ipa": "/ˈflʌrɪʃɪŋ/",
+          "zh": "蓬勃发展；兴旺",
+          "more": true
+        },
+        {
+          "words": [
+            1
           ],
           "text": "is",
           "pos": "v.",
@@ -2457,7 +2460,7 @@
         },
         {
           "words": [
-            1
+            2
           ],
           "text": "a",
           "pos": "art.",
@@ -2467,17 +2470,17 @@
         },
         {
           "words": [
-            2
+            3
           ],
           "text": "psychological",
           "pos": "adj.",
           "ipa": "/ˌsaɪkəˈlɒdʒɪkl/",
-          "zh": "心理学的",
+          "zh": "心理的",
           "more": true
         },
         {
           "words": [
-            3
+            4
           ],
           "text": "buzzword",
           "pos": "n.",
@@ -2487,7 +2490,7 @@
         },
         {
           "words": [
-            4
+            5
           ],
           "text": "a",
           "pos": "art.",
@@ -2497,7 +2500,7 @@
         },
         {
           "words": [
-            5
+            6
           ],
           "text": "word",
           "pos": "n.",
@@ -2507,17 +2510,17 @@
         },
         {
           "words": [
-            6
+            7
           ],
           "text": "or",
           "pos": "conj.",
           "ipa": "/ɔː(r)/",
-          "zh": "或",
+          "zh": "或者",
           "more": true
         },
         {
           "words": [
-            7
+            8
           ],
           "text": "phrase",
           "pos": "n.",
@@ -2527,37 +2530,37 @@
         },
         {
           "words": [
-            8
+            9
           ],
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "那个（引导从句）",
-          "more": true
-        },
-        {
-          "words": [
-            9
-          ],
-          "text": "has",
-          "pos": "aux.",
-          "ipa": "/hæz/",
-          "zh": "已经（构成完成时）",
+          "zh": "那；引导定语从句",
           "more": true
         },
         {
           "words": [
             10
           ],
-          "text": "become",
-          "pos": "v.",
-          "ipa": "/bɪˈkʌm/",
-          "zh": "变成",
+          "text": "has",
+          "pos": "aux.",
+          "ipa": "/hæz/",
+          "zh": "已经（助动词）",
           "more": true
         },
         {
           "words": [
             11
+          ],
+          "text": "become",
+          "pos": "v.",
+          "ipa": "/bɪˈkʌm/",
+          "zh": "变得",
+          "more": true
+        },
+        {
+          "words": [
+            12
           ],
           "text": "fashionable",
           "pos": "adj.",
@@ -2567,27 +2570,27 @@
         },
         {
           "words": [
-            12
+            13
           ],
           "text": "and",
           "pos": "conj.",
           "ipa": "/ænd/",
-          "zh": "和",
-          "more": true
-        },
-        {
-          "words": [
-            13
-          ],
-          "text": "is",
-          "pos": "aux.",
-          "ipa": "/ɪz/",
-          "zh": "正在（构成被动）",
+          "zh": "并且",
           "more": true
         },
         {
           "words": [
             14
+          ],
+          "text": "is",
+          "pos": "aux.",
+          "ipa": "/ɪz/",
+          "zh": "正在（助动词）",
+          "more": true
+        },
+        {
+          "words": [
+            15
           ],
           "text": "being",
           "pos": "aux.",
@@ -2597,7 +2600,7 @@
         },
         {
           "words": [
-            15
+            16
           ],
           "text": "used",
           "pos": "v.",
@@ -2607,7 +2610,7 @@
         },
         {
           "words": [
-            16
+            17
           ],
           "text": "a",
           "pos": "art.",
@@ -2617,17 +2620,17 @@
         },
         {
           "words": [
-            17
+            18
           ],
           "text": "lot",
           "pos": "n.",
           "ipa": "/lɒt/",
-          "zh": "大量",
+          "zh": "许多（a lot 很多）",
           "more": true
         },
         {
           "words": [
-            18
+            19
           ],
           "text": "especially",
           "pos": "adv.",
@@ -2637,7 +2640,7 @@
         },
         {
           "words": [
-            19
+            20
           ],
           "text": "on",
           "pos": "prep.",
@@ -2647,7 +2650,7 @@
         },
         {
           "words": [
-            20
+            21
           ],
           "text": "television",
           "pos": "n.",
@@ -2657,7 +2660,7 @@
         },
         {
           "words": [
-            21
+            22
           ],
           "text": "and",
           "pos": "conj.",
@@ -2667,7 +2670,7 @@
         },
         {
           "words": [
-            22
+            23
           ],
           "text": "in",
           "pos": "prep.",
@@ -2677,7 +2680,7 @@
         },
         {
           "words": [
-            23
+            24
           ],
           "text": "newspapers",
           "pos": "n.",
@@ -2809,7 +2812,7 @@
           "key": "security"
         }
       ],
-      "zh": "flourishing 的人对生活的方方面面都感觉良好，包括快乐、健康、人际关系和财务安全。",
+      "zh": "flourishing 的人对生活的各个方面都感觉不错，包括快乐、健康、人际关系和财务安全。",
       "notes": [
         {
           "words": [
@@ -2828,7 +2831,7 @@
           "text": "who",
           "pos": "pron.",
           "ipa": "/huː/",
-          "zh": "……的人",
+          "zh": "……的人（关系代词）",
           "more": true
         },
         {
@@ -2836,9 +2839,9 @@
             2
           ],
           "text": "are",
-          "pos": "v.",
+          "pos": "aux.",
           "ipa": "/ɑː(r)/",
-          "zh": "是（构成进行时）",
+          "zh": "正在（构成进行时）",
           "more": true
         },
         {
@@ -2846,9 +2849,9 @@
             3
           ],
           "text": "flourishing",
-          "pos": "v.",
+          "pos": "adj.",
           "ipa": "/ˈflʌrɪʃɪŋ/",
-          "zh": "茁壮成长；蓬勃发展",
+          "zh": "蓬勃发展的；状态好的",
           "more": true
         },
         {
@@ -2868,7 +2871,7 @@
           "text": "good",
           "pos": "adj.",
           "ipa": "/ɡʊd/",
-          "zh": "好的",
+          "zh": "好的；满意的",
           "more": true
         },
         {
@@ -2878,7 +2881,7 @@
           "text": "about",
           "pos": "prep.",
           "ipa": "/əˈbaʊt/",
-          "zh": "关于",
+          "zh": "关于；对",
           "more": true
         },
         {
@@ -2907,7 +2910,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……的",
           "more": true
         },
@@ -2968,7 +2971,7 @@
           "text": "relationships",
           "pos": "n.",
           "ipa": "/rɪˈleɪʃnʃɪps/",
-          "zh": "关系",
+          "zh": "人际关系",
           "more": true
         },
         {
@@ -2977,7 +2980,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -2998,7 +3001,7 @@
           "text": "security",
           "pos": "n.",
           "ipa": "/sɪˈkjʊərəti/",
-          "zh": "保障",
+          "zh": "保障；安全",
           "more": true
         }
       ]
@@ -3273,7 +3276,7 @@
           "key": "job"
         }
       ],
-      "zh": "我很喜欢我的工作。",
+      "zh": "我真的很喜欢我的工作。",
       "notes": [
         {
           "words": [
@@ -3331,8 +3334,8 @@
       "id": 18,
       "speaker": "Georgie",
       "start": 83.69,
-      "end": 88.02,
-      "text": "I have a good family and friends yeah, everything's going well.",
+      "end": 86.04,
+      "text": "I have a good family and friends.",
       "words": [
         {
           "text": "I",
@@ -3371,37 +3374,13 @@
           "key": "and"
         },
         {
-          "text": "friends",
+          "text": "friends.",
           "start": 85.34,
           "end": 85.94,
           "key": "friends"
-        },
-        {
-          "text": "yeah,",
-          "start": 86.78,
-          "end": 86.98,
-          "key": "yeah"
-        },
-        {
-          "text": "everything's",
-          "start": 87.22,
-          "end": 87.58,
-          "key": "everything's"
-        },
-        {
-          "text": "going",
-          "start": 87.58,
-          "end": 87.82,
-          "key": "going"
-        },
-        {
-          "text": "well.",
-          "start": 87.82,
-          "end": 88.02,
-          "key": "well"
         }
       ],
-      "zh": "我有很好的家人和朋友，嗯，一切都挺顺利的。",
+      "zh": "我有很好的家人和朋友。",
       "notes": [
         {
           "words": [
@@ -3450,7 +3429,7 @@
           "text": "family",
           "pos": "n.",
           "ipa": "/ˈfæməli/",
-          "zh": "家庭",
+          "zh": "家庭；家人",
           "more": true
         },
         {
@@ -3459,7 +3438,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -3470,22 +3449,58 @@
           "text": "friends",
           "pos": "n.",
           "ipa": "/frendz/",
-          "zh": "朋友",
+          "zh": "朋友（复数）",
           "more": true
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "speaker": "Georgie",
+      "start": 86.64,
+      "end": 88.02,
+      "text": "yeah, everything's going well.",
+      "words": [
+        {
+          "text": "yeah,",
+          "start": 86.78,
+          "end": 86.98,
+          "key": "yeah"
         },
         {
+          "text": "everything's",
+          "start": 87.22,
+          "end": 87.58,
+          "key": "everything's"
+        },
+        {
+          "text": "going",
+          "start": 87.58,
+          "end": 87.82,
+          "key": "going"
+        },
+        {
+          "text": "well.",
+          "start": 87.82,
+          "end": 88.02,
+          "key": "well"
+        }
+      ],
+      "zh": "对，一切都挺顺利的。",
+      "notes": [
+        {
           "words": [
-            7
+            0
           ],
           "text": "yeah",
           "pos": "int.",
           "ipa": "/jeə/",
-          "zh": "是的",
+          "zh": "是的，对",
           "more": true
         },
         {
           "words": [
-            8
+            1
           ],
           "text": "everything's",
           "pos": "缩写",
@@ -3495,19 +3510,19 @@
         },
         {
           "words": [
-            9,
-            10
+            2,
+            3
           ],
           "text": "going well",
           "pos": "词组",
-          "ipa": "/ˈɡəʊɪŋ wel/",
+          "ipa": "/ˌɡəʊɪŋ ˈwel/",
           "zh": "进展顺利",
           "more": true
         }
       ]
     },
     {
-      "id": 19,
+      "id": 20,
       "speaker": "Georgie",
       "start": 88.02,
       "end": 88.88,
@@ -3548,7 +3563,7 @@
           "text": "What about",
           "pos": "词组",
           "ipa": "/wɒt əˈbaʊt/",
-          "zh": "……怎么样",
+          "zh": "……呢？",
           "more": true
         },
         {
@@ -3574,7 +3589,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 21,
       "speaker": "Phil",
       "start": 89.2,
       "end": 90.14,
@@ -3641,7 +3656,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 22,
       "speaker": "Phil",
       "start": 90.27,
       "end": 92.55,
@@ -3813,7 +3828,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 23,
       "speaker": "Georgie",
       "start": 92.88,
       "end": 93.59,
@@ -3841,7 +3856,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 24,
       "speaker": "Phil",
       "start": 94.27,
       "end": 104.18,
@@ -3986,7 +4001,7 @@
           "key": "countries"
         }
       ],
-      "zh": "在本期节目中，我们会听到《全球繁荣研究》，这是一项针对 22 个国家超过 20 万人生活的新调查。",
+      "zh": "这一集我们会听到“全球繁荣研究”，这是一个新调查，调查了22个国家20多万人的生活。",
       "notes": [
         {
           "words": [
@@ -3995,7 +4010,7 @@
           "text": "In",
           "pos": "prep.",
           "ipa": "/ɪn/",
-          "zh": "在……里",
+          "zh": "在……中",
           "more": true
         },
         {
@@ -4003,7 +4018,7 @@
             1
           ],
           "text": "this",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/ðɪs/",
           "zh": "这个",
           "more": true
@@ -4055,7 +4070,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这",
+          "zh": "这；那",
           "more": true
         },
         {
@@ -4106,8 +4121,8 @@
           ],
           "text": "into",
           "pos": "prep.",
-          "ipa": "/ˈɪntə/",
-          "zh": "关于",
+          "ipa": "/ˈɪntuː/",
+          "zh": "关于；深入",
           "more": true
         },
         {
@@ -4117,7 +4132,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这",
+          "zh": "这；那",
           "more": true
         },
         {
@@ -4127,7 +4142,7 @@
           "text": "lives",
           "pos": "n.",
           "ipa": "/laɪvz/",
-          "zh": "生活（life 的复数）",
+          "zh": "生活（复数）",
           "more": true
         },
         {
@@ -4167,7 +4182,7 @@
           "text": "people",
           "pos": "n.",
           "ipa": "/ˈpiːpl/",
-          "zh": "人",
+          "zh": "人；人们",
           "more": true
         },
         {
@@ -4186,7 +4201,7 @@
           ],
           "text": "22",
           "pos": "num.",
-          "ipa": "/ˈtwenti ˈtuː/",
+          "ipa": "/ˈtwenti tuː/",
           "zh": "二十二",
           "more": true
         },
@@ -4197,17 +4212,17 @@
           "text": "countries",
           "pos": "n.",
           "ipa": "/ˈkʌntriz/",
-          "zh": "国家（country 的复数）",
+          "zh": "国家（复数）",
           "more": true
         }
       ]
     },
     {
-      "id": 24,
+      "id": 25,
       "speaker": "Phil",
       "start": 104.62,
       "end": 113.96,
-      "text": "We'll learn some useful new words and phrases and remember, you'll find all this episode's vocabulary on our website, bbc learning english dot com.",
+      "text": "We'll learn some useful new words and phrases, and remember, you'll find all this episode's vocabulary on our website, bbc learning english dot com.",
       "words": [
         {
           "text": "We'll",
@@ -4252,7 +4267,7 @@
           "key": "and"
         },
         {
-          "text": "phrases",
+          "text": "phrases,",
           "start": 106.57,
           "end": 107.01,
           "key": "phrases"
@@ -4354,7 +4369,7 @@
           "key": "com"
         }
       ],
-      "zh": "我们会学一些有用的新词和短语，记住，你可以在我们的网站 bbc learning english dot com 上找到本期所有词汇。",
+      "zh": "我们会学一些有用的新词和短语，记住，这一集的所有词汇都在我们的网站 bbc learning english dot com 上。",
       "notes": [
         {
           "words": [
@@ -4363,7 +4378,7 @@
           "text": "We'll",
           "pos": "缩写",
           "ipa": "/wiːl/",
-          "zh": "= We will 我们将",
+          "zh": "= we will 我们将",
           "more": true
         },
         {
@@ -4373,7 +4388,7 @@
           "text": "learn",
           "pos": "v.",
           "ipa": "/lɜːn/",
-          "zh": "学习",
+          "zh": "学到",
           "more": true
         },
         {
@@ -4381,7 +4396,7 @@
             2
           ],
           "text": "some",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/sʌm/",
           "zh": "一些",
           "more": true
@@ -4422,7 +4437,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -4442,8 +4457,8 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "和",
+          "ipa": "/ænd/",
+          "zh": "而且",
           "more": true
         },
         {
@@ -4483,7 +4498,7 @@
           "text": "all",
           "pos": "pron.",
           "ipa": "/ɔːl/",
-          "zh": "全部",
+          "zh": "所有的",
           "more": true
         },
         {
@@ -4491,9 +4506,9 @@
             13
           ],
           "text": "this",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/ðɪs/",
-          "zh": "这个",
+          "zh": "这（个）",
           "more": true
         },
         {
@@ -4503,7 +4518,7 @@
           "text": "episode's",
           "pos": "n.",
           "ipa": "/ˈepɪsəʊdz/",
-          "zh": "（节目的）一集的",
+          "zh": "这一集的",
           "more": true
         },
         {
@@ -4552,7 +4567,7 @@
             20,
             21
           ],
-          "text": "bbc learning english",
+          "text": "BBC Learning English",
           "pos": "名字",
           "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ/",
           "zh": "节目名",
@@ -4575,13 +4590,13 @@
           "text": "com",
           "pos": "n.",
           "ipa": "/kɒm/",
-          "zh": "（网址）com",
+          "zh": "（网址后缀）.com",
           "more": true
         }
       ]
     },
     {
-      "id": 25,
+      "id": 26,
       "speaker": "Georgie",
       "start": 114.03,
       "end": 119.08,
@@ -4678,7 +4693,7 @@
           "key": "study"
         }
       ],
-      "zh": "是的，但首先，Phil，我有个关于Global Flourishing Study的问题要问你。",
+      "zh": "对，不过先等等，Phil，我有个关于“全球繁荣研究”的问题要问你。",
       "notes": [
         {
           "words": [
@@ -4797,7 +4812,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这个（特指）",
           "more": true
         },
         {
@@ -4815,7 +4830,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 27,
       "speaker": "Georgie",
       "start": 119.42,
       "end": 124.62,
@@ -5006,7 +5021,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 28,
       "speaker": "Georgie",
       "start": 124.94,
       "end": 129.54,
@@ -5162,7 +5177,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 29,
       "speaker": "Georgie",
       "start": 129.96,
       "end": 130.55,
@@ -5190,7 +5205,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 30,
       "speaker": "Phil",
       "start": 130.59,
       "end": 133.36,
@@ -5282,7 +5297,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 31,
       "speaker": "Phil",
       "start": 133.36,
       "end": 133.84,
@@ -5326,7 +5341,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 32,
       "speaker": "Phil",
       "start": 134.05,
       "end": 134.45,
@@ -5354,7 +5369,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 33,
       "speaker": "Georgie",
       "start": 134.45,
       "end": 134.71,
@@ -5382,7 +5397,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 34,
       "speaker": "Georgie",
       "start": 134.72,
       "end": 137.73,
@@ -5561,7 +5576,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 35,
       "speaker": "Georgie",
       "start": 138.18,
       "end": 145.43,
@@ -5813,7 +5828,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 36,
       "speaker": "Georgie",
       "start": 145.83,
       "end": 150.26,
@@ -6024,7 +6039,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 37,
       "speaker": "Georgie",
       "start": 150.26,
       "end": 153.92,
@@ -6126,7 +6141,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 38,
       "speaker": "Claudia Hammond",
       "start": 154.31,
       "end": 156.76,
@@ -6250,7 +6265,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 39,
       "speaker": "Claudia Hammond",
       "start": 156.76,
       "end": 158.15,
@@ -6333,7 +6348,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 40,
       "speaker": "Dr Peter Olusoga",
       "start": 158.22,
       "end": 168.41,
@@ -6807,7 +6822,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 41,
       "speaker": "Dr Peter Olusoga",
       "start": 168.63,
       "end": 177.17,
@@ -7130,7 +7145,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 42,
       "speaker": "Phil",
       "start": 177.47,
       "end": 181.1,
@@ -7270,7 +7285,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 43,
       "speaker": "Phil",
       "start": 181.62,
       "end": 187.92,
@@ -7385,7 +7400,7 @@
           "key": "gold"
         }
       ],
-      "zh": "nugget意思是好东西的一小部分，比如智慧或珍贵的东西，像金块。",
+      "zh": "nugget 意思是好东西的一小部分，比如智慧，或者像金块那样珍贵的东西。",
       "notes": [
         {
           "words": [
@@ -7404,7 +7419,7 @@
           "text": "nugget",
           "pos": "n.",
           "ipa": "/ˈnʌɡɪt/",
-          "zh": "小块；有价值的东西",
+          "zh": "小块；金块",
           "more": true
         },
         {
@@ -7444,7 +7459,7 @@
           "text": "piece",
           "pos": "n.",
           "ipa": "/piːs/",
-          "zh": "一块；一片",
+          "zh": "块；片",
           "more": true
         },
         {
@@ -7464,7 +7479,7 @@
           "text": "something",
           "pos": "pron.",
           "ipa": "/ˈsʌmθɪŋ/",
-          "zh": "某事物",
+          "zh": "某物；某事",
           "more": true
         },
         {
@@ -7484,7 +7499,7 @@
           "text": "like",
           "pos": "prep.",
           "ipa": "/laɪk/",
-          "zh": "像；例如",
+          "zh": "像；比如",
           "more": true
         },
         {
@@ -7524,7 +7539,7 @@
           "text": "like",
           "pos": "prep.",
           "ipa": "/laɪk/",
-          "zh": "像；例如",
+          "zh": "像；比如",
           "more": true
         },
         {
@@ -7544,7 +7559,7 @@
           "text": "nugget",
           "pos": "n.",
           "ipa": "/ˈnʌɡɪt/",
-          "zh": "块（金子）",
+          "zh": "小块；金块",
           "more": true
         },
         {
@@ -7564,17 +7579,17 @@
           "text": "gold",
           "pos": "n.",
           "ipa": "/ɡəʊld/",
-          "zh": "金子",
+          "zh": "金子；黄金",
           "more": true
         }
       ]
     },
     {
-      "id": 43,
+      "id": 44,
       "speaker": "Georgie",
       "start": 187.93,
       "end": 195.35,
-      "text": "While richer countries scored higher on material happiness middle income countries did better in terms of kindness and social connection.",
+      "text": "While richer countries scored higher on material happiness, middle-income countries did better in terms of kindness and social connection.",
       "words": [
         {
           "text": "While",
@@ -7619,22 +7634,16 @@
           "key": "material"
         },
         {
-          "text": "happiness",
+          "text": "happiness,",
           "start": 190.51,
           "end": 190.95,
           "key": "happiness"
         },
         {
-          "text": "middle",
+          "text": "middle-income",
           "start": 191.35,
-          "end": 191.71,
-          "key": "middle"
-        },
-        {
-          "text": "income",
-          "start": 191.71,
           "end": 192.07,
-          "key": "income"
+          "key": "middleincome"
         },
         {
           "text": "countries",
@@ -7697,7 +7706,7 @@
           "key": "connection"
         }
       ],
-      "zh": "虽然富裕国家在物质幸福方面得分更高，但中等收入国家在善良和社会联系方面做得更好。",
+      "zh": "富裕国家在物质幸福方面得分更高，而中等收入国家在善良和社交联系方面做得更好。",
       "notes": [
         {
           "words": [
@@ -7746,7 +7755,7 @@
           "text": "higher",
           "pos": "adv.",
           "ipa": "/ˈhaɪə(r)/",
-          "zh": "更高地",
+          "zh": "更高",
           "more": true
         },
         {
@@ -7781,18 +7790,17 @@
         },
         {
           "words": [
-            8,
-            9
+            8
           ],
-          "text": "middle income",
-          "pos": "词组",
+          "text": "middle-income",
+          "pos": "adj.",
           "ipa": "/ˌmɪdl ˈɪnkʌm/",
           "zh": "中等收入的",
           "more": true
         },
         {
           "words": [
-            10
+            9
           ],
           "text": "countries",
           "pos": "n.",
@@ -7802,7 +7810,7 @@
         },
         {
           "words": [
-            11
+            10
           ],
           "text": "did",
           "pos": "v.",
@@ -7812,7 +7820,7 @@
         },
         {
           "words": [
-            12
+            11
           ],
           "text": "better",
           "pos": "adv.",
@@ -7822,9 +7830,9 @@
         },
         {
           "words": [
+            12,
             13,
-            14,
-            15
+            14
           ],
           "text": "in terms of",
           "pos": "词组",
@@ -7834,7 +7842,7 @@
         },
         {
           "words": [
-            16
+            15
           ],
           "text": "kindness",
           "pos": "n.",
@@ -7844,17 +7852,17 @@
         },
         {
           "words": [
-            17
+            16
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
         {
           "words": [
-            18
+            17
           ],
           "text": "social",
           "pos": "adj.",
@@ -7864,7 +7872,7 @@
         },
         {
           "words": [
-            19
+            18
           ],
           "text": "connection",
           "pos": "n.",
@@ -7875,7 +7883,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 45,
       "speaker": "Georgie",
       "start": 195.81,
       "end": 198.2,
@@ -7930,16 +7938,16 @@
           "key": "women"
         }
       ],
-      "zh": "男女之间有有趣的差异。",
+      "zh": "男人和女人之间有一些有意思的差别。",
       "notes": [
         {
           "words": [
             0
           ],
           "text": "There",
-          "pos": "adv.",
+          "pos": "pron.",
           "ipa": "/ðeə(r)/",
-          "zh": "（与be连用）有",
+          "zh": "（there be 句型）有",
           "more": true
         },
         {
@@ -7949,7 +7957,7 @@
           "text": "were",
           "pos": "v.",
           "ipa": "/wɜː(r)/",
-          "zh": "是（be的过去式）",
+          "zh": "是（be 的过去式）",
           "more": true
         },
         {
@@ -7998,7 +8006,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -8015,11 +8023,11 @@
       ]
     },
     {
-      "id": 45,
+      "id": 46,
       "speaker": "Georgie",
       "start": 198.42,
       "end": 208.72,
-      "text": "For example, in Japan, women flourished more than men while in Brazil the opposite was true, And across all countries flourishing increased after the age of 50.",
+      "text": "For example, in Japan, women flourished more than men, while in Brazil the opposite was true, And across all countries flourishing increased after the age of 50.",
       "words": [
         {
           "text": "For",
@@ -8070,7 +8078,7 @@
           "key": "than"
         },
         {
-          "text": "men",
+          "text": "men,",
           "start": 201.43,
           "end": 201.83,
           "key": "men"
@@ -8184,7 +8192,7 @@
           "key": "50"
         }
       ],
-      "zh": "例如，在日本，女性比男性更flourishing，而在巴西则相反。在所有国家，flourishing在50岁后增加。",
+      "zh": "比如在日本，女人比男人更 flourishing；而在巴西正好相反。而且在所有国家，50岁以后 flourishing 都增加了。",
       "notes": [
         {
           "words": [
@@ -8204,7 +8212,7 @@
           "text": "in",
           "pos": "prep.",
           "ipa": "/ɪn/",
-          "zh": "在（某地）",
+          "zh": "在（某国）",
           "more": true
         },
         {
@@ -8214,7 +8222,7 @@
           "text": "Japan",
           "pos": "名字",
           "ipa": "/dʒəˈpæn/",
-          "zh": "地名（日本）",
+          "zh": "日本",
           "more": false
         },
         {
@@ -8224,7 +8232,7 @@
           "text": "women",
           "pos": "n.",
           "ipa": "/ˈwɪmɪn/",
-          "zh": "女性",
+          "zh": "女性（woman 的复数）",
           "more": true
         },
         {
@@ -8244,7 +8252,7 @@
           "text": "more",
           "pos": "adv.",
           "ipa": "/mɔː(r)/",
-          "zh": "更（多）",
+          "zh": "更",
           "more": true
         },
         {
@@ -8264,7 +8272,7 @@
           "text": "men",
           "pos": "n.",
           "ipa": "/men/",
-          "zh": "男性",
+          "zh": "男性（man 的复数）",
           "more": true
         },
         {
@@ -8274,7 +8282,7 @@
           "text": "while",
           "pos": "conj.",
           "ipa": "/waɪl/",
-          "zh": "而（对比）",
+          "zh": "而（表示对比）",
           "more": true
         },
         {
@@ -8284,7 +8292,7 @@
           "text": "in",
           "pos": "prep.",
           "ipa": "/ɪn/",
-          "zh": "在（某地）",
+          "zh": "在（某国）",
           "more": true
         },
         {
@@ -8294,7 +8302,7 @@
           "text": "Brazil",
           "pos": "名字",
           "ipa": "/brəˈzɪl/",
-          "zh": "地名（巴西）",
+          "zh": "巴西",
           "more": false
         },
         {
@@ -8304,7 +8312,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -8324,7 +8332,7 @@
           "text": "was",
           "pos": "v.",
           "ipa": "/wɒz/",
-          "zh": "是（过去式）",
+          "zh": "是（be 的过去式）",
           "more": true
         },
         {
@@ -8334,7 +8342,7 @@
           "text": "true",
           "pos": "adj.",
           "ipa": "/truː/",
-          "zh": "符合事实的",
+          "zh": "真的，属实的",
           "more": true
         },
         {
@@ -8374,7 +8382,7 @@
           "text": "countries",
           "pos": "n.",
           "ipa": "/ˈkʌntriz/",
-          "zh": "国家",
+          "zh": "国家（country 的复数）",
           "more": true
         },
         {
@@ -8414,7 +8422,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -8433,7 +8441,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……的",
           "more": true
         },
@@ -8444,17 +8452,17 @@
           "text": "50",
           "pos": "num.",
           "ipa": "/ˈfɪfti/",
-          "zh": "五十（岁）",
+          "zh": "五十",
           "more": true
         }
       ]
     },
     {
-      "id": 46,
+      "id": 47,
       "speaker": "Phil",
       "start": 208.9,
-      "end": 216.56,
-      "text": "So does flourishing depend on your nationality? or are there things anyone can do to feel happier wherever they live?",
+      "end": 212.15,
+      "text": "So does flourishing depend on your nationality?",
       "words": [
         {
           "text": "So",
@@ -8497,7 +8505,89 @@
           "start": 211.55,
           "end": 212.23,
           "key": "nationality"
+        }
+      ],
+      "zh": "那 flourishing 跟你的国籍有关系吗？",
+      "notes": [
+        {
+          "words": [
+            0
+          ],
+          "text": "So",
+          "pos": "adv.",
+          "ipa": "/səʊ/",
+          "zh": "那么，所以",
+          "more": true
         },
+        {
+          "words": [
+            1
+          ],
+          "text": "does",
+          "pos": "aux.",
+          "ipa": "/dʌz/",
+          "zh": "（构成一般疑问句）",
+          "more": true
+        },
+        {
+          "words": [
+            2
+          ],
+          "text": "flourishing",
+          "pos": "n.",
+          "ipa": "/ˈflʌrɪʃɪŋ/",
+          "zh": "幸福繁荣的状态",
+          "more": true
+        },
+        {
+          "words": [
+            3
+          ],
+          "text": "depend",
+          "pos": "v.",
+          "ipa": "/dɪˈpend/",
+          "zh": "取决于",
+          "more": true
+        },
+        {
+          "words": [
+            4
+          ],
+          "text": "on",
+          "pos": "prep.",
+          "ipa": "/ɒn/",
+          "zh": "（与 depend 连用）取决于",
+          "more": true
+        },
+        {
+          "words": [
+            5
+          ],
+          "text": "your",
+          "pos": "pron.",
+          "ipa": "/jɔː(r)/",
+          "zh": "你的",
+          "more": true
+        },
+        {
+          "words": [
+            6
+          ],
+          "text": "nationality",
+          "pos": "n.",
+          "ipa": "/ˌnæʃəˈnæləti/",
+          "zh": "国籍",
+          "more": true
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "speaker": "Phil",
+      "start": 212.68,
+      "end": 216.56,
+      "text": "or are there things anyone can do to feel happier wherever they live?",
+      "words": [
         {
           "text": "or",
           "start": 212.75,
@@ -8577,72 +8667,11 @@
           "key": "live"
         }
       ],
-      "zh": "那么flourishing取决于你的国籍吗？还是无论住在哪里，任何人都可以做些什么来感到更快乐？",
+      "zh": "还是说不管住在哪儿，谁都能做点什么让自己更开心？",
       "notes": [
         {
           "words": [
             0
-          ],
-          "text": "So",
-          "pos": "adv.",
-          "ipa": "/səʊ/",
-          "zh": "那么",
-          "more": true
-        },
-        {
-          "words": [
-            1
-          ],
-          "text": "does",
-          "pos": "aux.",
-          "ipa": "/dʌz/",
-          "zh": "（构成疑问）",
-          "more": true
-        },
-        {
-          "words": [
-            2
-          ],
-          "text": "flourishing",
-          "pos": "n.",
-          "ipa": "/ˈflʌrɪʃɪŋ/",
-          "zh": "幸福成长",
-          "more": true
-        },
-        {
-          "words": [
-            3,
-            4
-          ],
-          "text": "depend on",
-          "pos": "词组",
-          "ipa": "/dɪˈpend ɒn/",
-          "zh": "取决于",
-          "more": true
-        },
-        {
-          "words": [
-            5
-          ],
-          "text": "your",
-          "pos": "pron.",
-          "ipa": "/jɔː(r)/",
-          "zh": "你的",
-          "more": true
-        },
-        {
-          "words": [
-            6
-          ],
-          "text": "nationality",
-          "pos": "n.",
-          "ipa": "/ˌnæʃəˈnæləti/",
-          "zh": "国籍",
-          "more": true
-        },
-        {
-          "words": [
-            7
           ],
           "text": "or",
           "pos": "conj.",
@@ -8652,27 +8681,18 @@
         },
         {
           "words": [
-            8
+            1,
+            2
           ],
-          "text": "are",
-          "pos": "v.",
-          "ipa": "/ɑː(r)/",
-          "zh": "有（there be）",
+          "text": "are there",
+          "pos": "词组",
+          "ipa": "/ɑː(r) ðeə(r)/",
+          "zh": "有没有",
           "more": true
         },
         {
           "words": [
-            9
-          ],
-          "text": "there",
-          "pos": "adv.",
-          "ipa": "/ðeə(r)/",
-          "zh": "（there be 结构）",
-          "more": true
-        },
-        {
-          "words": [
-            10
+            3
           ],
           "text": "things",
           "pos": "n.",
@@ -8682,7 +8702,7 @@
         },
         {
           "words": [
-            11
+            4
           ],
           "text": "anyone",
           "pos": "pron.",
@@ -8692,7 +8712,7 @@
         },
         {
           "words": [
-            12
+            5
           ],
           "text": "can",
           "pos": "aux.",
@@ -8702,7 +8722,7 @@
         },
         {
           "words": [
-            13
+            6
           ],
           "text": "do",
           "pos": "v.",
@@ -8712,17 +8732,17 @@
         },
         {
           "words": [
-            14
+            7
           ],
           "text": "to",
           "pos": "不定式",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "不用翻译",
           "more": true
         },
         {
           "words": [
-            15
+            8
           ],
           "text": "feel",
           "pos": "v.",
@@ -8732,7 +8752,7 @@
         },
         {
           "words": [
-            16
+            9
           ],
           "text": "happier",
           "pos": "adj.",
@@ -8742,17 +8762,17 @@
         },
         {
           "words": [
-            17
+            10
           ],
           "text": "wherever",
           "pos": "conj.",
           "ipa": "/weərˈevə(r)/",
-          "zh": "无论哪里",
+          "zh": "无论在哪里",
           "more": true
         },
         {
           "words": [
-            18
+            11
           ],
           "text": "they",
           "pos": "pron.",
@@ -8762,7 +8782,7 @@
         },
         {
           "words": [
-            19
+            12
           ],
           "text": "live",
           "pos": "v.",
@@ -8773,7 +8793,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 49,
       "speaker": "Phil",
       "start": 217.0,
       "end": 223.28,
@@ -8894,7 +8914,7 @@
           "key": "mind"
         }
       ],
-      "zh": "让我们听听Claudia Hammond和Peter Olusaga在BBC Radio 4的All in the Mind节目中的更多对话。",
+      "zh": "我们来听听 Claudia Hammond 和 Peter Olosaga 在 BBC Radio 4 的 All in the Mind 节目里接着聊。",
       "notes": [
         {
           "words": [
@@ -8914,7 +8934,7 @@
           "text": "find out",
           "pos": "词组",
           "ipa": "/faɪnd aʊt/",
-          "zh": "查明；弄清楚",
+          "zh": "查明，了解",
           "more": true
         },
         {
@@ -8924,7 +8944,7 @@
           "text": "as",
           "pos": "conj.",
           "ipa": "/æz/",
-          "zh": "当……时",
+          "zh": "当……的时候",
           "more": true
         },
         {
@@ -8934,7 +8954,7 @@
           "text": "Claudia",
           "pos": "名字",
           "ipa": "/ˈklɔːdiə/",
-          "zh": "人名（主持人Claudia Hammond）",
+          "zh": "人名（主持人）",
           "more": false
         },
         {
@@ -8944,7 +8964,7 @@
           "text": "Hammond",
           "pos": "名字",
           "ipa": "/ˈhæmənd/",
-          "zh": "人名（主持人Claudia Hammond）",
+          "zh": "人名（主持人）",
           "more": false
         },
         {
@@ -8954,7 +8974,7 @@
           "text": "talks",
           "pos": "v.",
           "ipa": "/tɔːks/",
-          "zh": "交谈；谈话",
+          "zh": "交谈，谈话",
           "more": true
         },
         {
@@ -8984,7 +9004,7 @@
           "text": "Peter",
           "pos": "名字",
           "ipa": "/ˈpiːtə(r)/",
-          "zh": "人名（受访者Peter Olosaga）",
+          "zh": "人名（嘉宾）",
           "more": false
         },
         {
@@ -8993,8 +9013,8 @@
           ],
           "text": "Olosaga",
           "pos": "名字",
-          "ipa": "/ˌəʊləˈsɑːɡə/",
-          "zh": "人名（受访者Peter Olosaga）",
+          "ipa": "/ˌɒləˈsɑːɡə/",
+          "zh": "人名（嘉宾）",
           "more": false
         },
         {
@@ -9004,7 +9024,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "为；供",
+          "zh": "为，给",
           "more": true
         },
         {
@@ -9016,7 +9036,7 @@
           "text": "BBC Radio 4's",
           "pos": "名字",
           "ipa": "/ˌbiː biː ˈsiː ˈreɪdiəʊ fɔːz/",
-          "zh": "节目名（BBC广播四台）",
+          "zh": "BBC第四广播电台",
           "more": false
         },
         {
@@ -9035,7 +9055,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 50,
       "speaker": "Claudia Hammond",
       "start": 223.76,
       "end": 226.69,
@@ -9239,7 +9259,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 51,
       "speaker": "Claudia Hammond",
       "start": 226.69,
       "end": 227.51,
@@ -9315,7 +9335,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 52,
       "speaker": "Dr Peter Olusoga",
       "start": 227.51,
       "end": 230.77,
@@ -9572,7 +9592,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 53,
       "speaker": "Dr Peter Olusoga",
       "start": 230.77,
       "end": 245.89,
@@ -10336,7 +10356,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 54,
       "speaker": "Dr Peter Olusoga",
       "start": 245.89,
       "end": 248.34,
@@ -10508,7 +10528,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 55,
       "speaker": "Claudia Hammond",
       "start": 248.37,
       "end": 250.37,
@@ -10664,7 +10684,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 56,
       "speaker": "Dr Peter Olusoga",
       "start": 250.37,
       "end": 253.97,
@@ -10884,7 +10904,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 57,
       "speaker": "Georgie",
       "start": 254.43,
       "end": 260.94,
@@ -11182,7 +11202,7 @@
       ]
     },
     {
-      "id": 56,
+      "id": 58,
       "speaker": "Phil",
       "start": 261.34,
       "end": 268.44,
@@ -11473,7 +11493,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 59,
       "speaker": "Phil",
       "start": 268.92,
       "end": 273.59,
@@ -11661,7 +11681,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 60,
       "speaker": "Georgie",
       "start": 274.15,
       "end": 276.75,
@@ -11769,7 +11789,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 61,
       "speaker": "Georgie",
       "start": 277.06,
       "end": 281.93,
@@ -11989,7 +12009,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 62,
       "speaker": "Georgie",
       "start": 282.33,
       "end": 287.47,
@@ -12253,7 +12273,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 63,
       "speaker": "Phil",
       "start": 287.95,
       "end": 296.47,
@@ -12624,7 +12644,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 64,
       "speaker": "Phil",
       "start": 297.08,
       "end": 307.97,
@@ -13068,7 +13088,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 65,
       "speaker": "Phil",
       "start": 308.58,
       "end": 314.6,
@@ -13375,7 +13395,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 66,
       "speaker": "Phil",
       "start": 314.6,
       "end": 315.16,
@@ -13403,11 +13423,11 @@
       ]
     },
     {
-      "id": 65,
+      "id": 67,
       "speaker": "Georgie",
       "start": 315.16,
       "end": 320.92,
-      "text": "Yes, Phil, I asked you \"In the Global Flourishing Study, which country came out on top?\"?",
+      "text": "Yes, Phil, I asked you \"In the Global Flourishing Study, which country came out on top?\"",
       "words": [
         {
           "text": "Yes,",
@@ -13500,13 +13520,13 @@
           "key": "on"
         },
         {
-          "text": "top?\"?",
+          "text": "top?\"",
           "start": 320.64,
           "end": 321.0,
           "key": "top"
         }
       ],
-      "zh": "是的，Phil，我问你“在 Global Flourishing Study 里，哪个国家排第一？”",
+      "zh": "对，Phil，我问你“在‘全球繁荣研究’里，哪个国家排第一？”",
       "notes": [
         {
           "words": [
@@ -13575,7 +13595,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -13620,13 +13640,13 @@
           "text": "came out on top",
           "pos": "词组",
           "ipa": "/keɪm aʊt ɒn tɒp/",
-          "zh": "排名第一",
+          "zh": "名列第一",
           "more": true
         }
       ]
     },
     {
-      "id": 66,
+      "id": 68,
       "speaker": "Georgie",
       "start": 321.08,
       "end": 324.3,
@@ -13689,8 +13709,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而，那么",
+          "ipa": "/ænd/",
+          "zh": "而且；那么",
           "more": true
         },
         {
@@ -13700,7 +13720,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这，那",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -13729,8 +13749,8 @@
           ],
           "text": "Indonesia",
           "pos": "名字",
-          "ipa": "/ˌɪndəˈniːziə/",
-          "zh": "地名（印度尼西亚）",
+          "ipa": "/ˌɪndəˈniːʒə/",
+          "zh": "印度尼西亚",
           "more": false
         },
         {
@@ -13740,7 +13760,7 @@
           "text": "Denmark",
           "pos": "名字",
           "ipa": "/ˈdenmɑːk/",
-          "zh": "地名（丹麦）",
+          "zh": "丹麦",
           "more": false
         },
         {
@@ -13750,7 +13770,7 @@
           "text": "or",
           "pos": "conj.",
           "ipa": "/ɔː(r)/",
-          "zh": "还是，或者",
+          "zh": "或者",
           "more": true
         },
         {
@@ -13760,17 +13780,17 @@
           "text": "Brazil",
           "pos": "名字",
           "ipa": "/brəˈzɪl/",
-          "zh": "地名（巴西）",
+          "zh": "巴西",
           "more": false
         }
       ]
     },
     {
-      "id": 67,
+      "id": 69,
       "speaker": "Phil",
       "start": 324.6,
       "end": 326.09,
-      "text": "And I said \"Denmark.\".",
+      "text": "And I said \"Denmark.\"",
       "words": [
         {
           "text": "And",
@@ -13791,13 +13811,13 @@
           "key": "said"
         },
         {
-          "text": "\"Denmark.\".",
+          "text": "\"Denmark.\"",
           "start": 325.76,
           "end": 326.16,
           "key": "denmark"
         }
       ],
-      "zh": "我说“丹麦”。",
+      "zh": "我说的是“丹麦”。",
       "notes": [
         {
           "words": [
@@ -13805,8 +13825,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "然后",
+          "ipa": "/ænd/",
+          "zh": "然后；接着",
           "more": true
         },
         {
@@ -13836,13 +13856,13 @@
           "text": "Denmark",
           "pos": "名字",
           "ipa": "/ˈdenmɑːk/",
-          "zh": "丹麦（地名）",
+          "zh": "丹麦（国名）",
           "more": false
         }
       ]
     },
     {
-      "id": 68,
+      "id": 70,
       "speaker": "Georgie",
       "start": 326.31,
       "end": 329.22,
@@ -13903,7 +13923,7 @@
           "key": "answer"
         }
       ],
-      "zh": "……Phil，恐怕那是错的。",
+      "zh": "……Phil，恐怕这个答案是错的。",
       "notes": [
         {
           "words": [
@@ -13912,7 +13932,7 @@
           "text": "…which",
           "pos": "pron.",
           "ipa": "/wɪtʃ/",
-          "zh": "这（指代前文）",
+          "zh": "这（指前面说的）",
           "more": true
         },
         {
@@ -13952,7 +13972,7 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "那（指前面的话）",
+          "zh": "那（指答案）",
           "more": true
         },
         {
@@ -13972,7 +13992,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -13998,7 +14018,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 71,
       "speaker": "Georgie",
       "start": 329.26,
       "end": 331.17,
@@ -14090,7 +14110,7 @@
       ]
     },
     {
-      "id": 70,
+      "id": 72,
       "speaker": "Georgie",
       "start": 331.87,
       "end": 340.73,
@@ -14493,7 +14513,7 @@
       ]
     },
     {
-      "id": 71,
+      "id": 73,
       "speaker": "Phil",
       "start": 341.05,
       "end": 348.29,
@@ -14848,7 +14868,7 @@
       ]
     },
     {
-      "id": 72,
+      "id": 74,
       "speaker": "Georgie",
       "start": 348.8,
       "end": 351.64,
@@ -15036,7 +15056,7 @@
       ]
     },
     {
-      "id": 73,
+      "id": 75,
       "speaker": "Phil",
       "start": 352.01,
       "end": 354.8,
@@ -15176,7 +15196,7 @@
       ]
     },
     {
-      "id": 74,
+      "id": 76,
       "speaker": "Georgie",
       "start": 355.04,
       "end": 360.56,
@@ -15401,7 +15421,7 @@
       ]
     },
     {
-      "id": 75,
+      "id": 77,
       "speaker": "Phil",
       "start": 360.97,
       "end": 366.33,
@@ -15492,7 +15512,7 @@
           "key": "goal"
         }
       ],
-      "zh": "最后，small wins 就是小成功，能帮你实现更大的人生目标。",
+      "zh": "最后，small wins 就是小的成功，能帮你更接近更大的生活目标。",
       "notes": [
         {
           "words": [
@@ -15500,8 +15520,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而，并且",
+          "ipa": "/ænd/",
+          "zh": "而且",
           "more": true
         },
         {
@@ -15516,22 +15536,13 @@
         },
         {
           "words": [
-            2
-          ],
-          "text": "small",
-          "pos": "adj.",
-          "ipa": "/smɔːl/",
-          "zh": "小的",
-          "more": true
-        },
-        {
-          "words": [
+            2,
             3
           ],
-          "text": "wins",
-          "pos": "n.",
-          "ipa": "/wɪnz/",
-          "zh": "成功，胜利",
+          "text": "small wins",
+          "pos": "词组",
+          "ipa": "/smɔːl wɪnz/",
+          "zh": "小胜利",
           "more": true
         },
         {
@@ -15551,7 +15562,7 @@
           "text": "minor",
           "pos": "adj.",
           "ipa": "/ˈmaɪnə(r)/",
-          "zh": "较小的，次要的",
+          "zh": "小的",
           "more": true
         },
         {
@@ -15561,7 +15572,7 @@
           "text": "successes",
           "pos": "n.",
           "ipa": "/səkˈsesɪz/",
-          "zh": "成功的事",
+          "zh": "成功",
           "more": true
         },
         {
@@ -15571,7 +15582,7 @@
           "text": "which",
           "pos": "pron.",
           "ipa": "/wɪtʃ/",
-          "zh": "（引导定语从句）",
+          "zh": "（关系代词）这",
           "more": true
         },
         {
@@ -15581,7 +15592,7 @@
           "text": "contribute",
           "pos": "v.",
           "ipa": "/kənˈtrɪbjuːt/",
-          "zh": "促成，有助于",
+          "zh": "促成",
           "more": true
         },
         {
@@ -15590,8 +15601,8 @@
           ],
           "text": "to",
           "pos": "prep.",
-          "ipa": "/tə/",
-          "zh": "对，向",
+          "ipa": "/tuː/",
+          "zh": "到；向",
           "more": true
         },
         {
@@ -15621,7 +15632,7 @@
           "text": "life",
           "pos": "n.",
           "ipa": "/laɪf/",
-          "zh": "人生，生活",
+          "zh": "人生",
           "more": true
         },
         {
@@ -15637,11 +15648,11 @@
       ]
     },
     {
-      "id": 76,
+      "id": 78,
       "speaker": "Phil",
       "start": 367.06,
       "end": 378.07,
-      "text": "Once again, our six minutes are up but if you want ways to help your English flourish, try the quiz and worksheet for this episode available now on our website, BBC Learning English dot com.",
+      "text": "Once again, our six minutes are up, but if you want ways to help your English flourish, try the quiz and worksheet for this episode, available now on our website, BBC Learning English dot com.",
       "words": [
         {
           "text": "Once",
@@ -15680,7 +15691,7 @@
           "key": "are"
         },
         {
-          "text": "up",
+          "text": "up,",
           "start": 368.71,
           "end": 368.91,
           "key": "up"
@@ -15788,7 +15799,7 @@
           "key": "this"
         },
         {
-          "text": "episode",
+          "text": "episode,",
           "start": 373.59,
           "end": 374.03,
           "key": "episode"
@@ -15854,7 +15865,7 @@
           "key": "com"
         }
       ],
-      "zh": "又到了六分钟结束的时候啦，不过如果你想让英语越学越好，可以试试这集的测验和练习，现在就在我们网站 BBC Learning English 点 com 上。",
+      "zh": "我们的六分钟又到了，不过如果你想找方法让你的英语 flourish，试试这一集的测验和练习纸，现在就在我们的网站 BBC Learning English dot com 上。",
       "notes": [
         {
           "words": [
@@ -15905,7 +15916,7 @@
           "text": "are up",
           "pos": "词组",
           "ipa": "/ɑːr ʌp/",
-          "zh": "结束了",
+          "zh": "（时间）到了",
           "more": true
         },
         {
@@ -15964,7 +15975,7 @@
           ],
           "text": "to",
           "pos": "不定式",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "不用翻译",
           "more": true
         },
@@ -16005,7 +16016,7 @@
           "text": "flourish",
           "pos": "v.",
           "ipa": "/ˈflʌrɪʃ/",
-          "zh": "茁壮成长",
+          "zh": "蓬勃发展",
           "more": true
         },
         {
@@ -16015,7 +16026,7 @@
           "text": "try",
           "pos": "v.",
           "ipa": "/traɪ/",
-          "zh": "尝试",
+          "zh": "试试",
           "more": true
         },
         {
@@ -16035,7 +16046,7 @@
           "text": "quiz",
           "pos": "n.",
           "ipa": "/kwɪz/",
-          "zh": "测验",
+          "zh": "小测验",
           "more": true
         },
         {
@@ -16055,7 +16066,7 @@
           "text": "worksheet",
           "pos": "n.",
           "ipa": "/ˈwɜːkʃiːt/",
-          "zh": "练习表",
+          "zh": "练习纸",
           "more": true
         },
         {
@@ -16065,7 +16076,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "对于",
+          "zh": "为了",
           "more": true
         },
         {
@@ -16073,7 +16084,7 @@
             23
           ],
           "text": "this",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/ðɪs/",
           "zh": "这个",
           "more": true
@@ -16085,7 +16096,7 @@
           "text": "episode",
           "pos": "n.",
           "ipa": "/ˈepɪsəʊd/",
-          "zh": "一集",
+          "zh": "（节目）一期",
           "more": true
         },
         {
@@ -16115,7 +16126,7 @@
           "text": "on",
           "pos": "prep.",
           "ipa": "/ɒn/",
-          "zh": "在…上",
+          "zh": "在……上",
           "more": true
         },
         {
@@ -16167,14 +16178,14 @@
           "text": "com",
           "pos": "n.",
           "ipa": "/kɒm/",
-          "zh": "com（域名）",
+          "zh": "（网址）com",
           "more": true
         }
       ]
     },
     {
-      "id": 77,
-      "speaker": "Georgie",
+      "id": 79,
+      "speaker": "Phil",
       "start": 378.42,
       "end": 379.15,
       "text": "Goodbye for now.",
@@ -16198,7 +16209,7 @@
           "key": "now"
         }
       ],
-      "zh": "先拜拜啦。",
+      "zh": "先再见啦。",
       "notes": [
         {
           "words": [
@@ -16217,14 +16228,14 @@
           ],
           "text": "for now",
           "pos": "词组",
-          "ipa": "/fə naʊ/",
-          "zh": "暂时；就到这里",
+          "ipa": "/fə ˈnaʊ/",
+          "zh": "暂时；眼下",
           "more": true
         }
       ]
     },
     {
-      "id": 78,
+      "id": 80,
       "speaker": "Georgie",
       "start": 379.25,
       "end": 379.86,
@@ -16252,11 +16263,11 @@
       ]
     },
     {
-      "id": 79,
-      "speaker": "Georgie",
+      "id": 81,
+      "speaker": "片头片尾",
       "start": 381.7,
-      "end": 383.3,
-      "text": "Six Minute English",
+      "end": 387.35,
+      "text": "Six minute English from BBC Learning English dot com.",
       "words": [
         {
           "text": "Six",
@@ -16265,7 +16276,7 @@
           "key": "six"
         },
         {
-          "text": "Minute",
+          "text": "minute",
           "start": 382.14,
           "end": 382.54,
           "key": "minute"
@@ -16275,31 +16286,7 @@
           "start": 382.54,
           "end": 383.3,
           "key": "english"
-        }
-      ],
-      "zh": "Six Minute English",
-      "notes": [
-        {
-          "words": [
-            0,
-            1,
-            2
-          ],
-          "text": "Six Minute English",
-          "pos": "名字",
-          "ipa": "/sɪks ˈmɪnɪt ˈɪŋɡlɪʃ/",
-          "zh": "节目名",
-          "more": false
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "speaker": "片头片尾",
-      "start": 383.3,
-      "end": 387.35,
-      "text": "from BBC Learning English dot com.",
-      "words": [
+        },
         {
           "text": "from",
           "start": 383.3,
@@ -16337,11 +16324,23 @@
           "key": "com"
         }
       ],
-      "zh": "来自 BBC Learning English 点 com。",
+      "zh": "BBC Learning English 的 Six Minute English，网址是 bbc learning english dot com。",
       "notes": [
         {
           "words": [
-            0
+            0,
+            1,
+            2
+          ],
+          "text": "Six minute English",
+          "pos": "名字",
+          "ipa": "/sɪks ˈmɪnɪt ˈɪŋɡlɪʃ/",
+          "zh": "节目名",
+          "more": false
+        },
+        {
+          "words": [
+            3
           ],
           "text": "from",
           "pos": "prep.",
@@ -16351,9 +16350,9 @@
         },
         {
           "words": [
-            1,
-            2,
-            3
+            4,
+            5,
+            6
           ],
           "text": "BBC Learning English",
           "pos": "名字",
@@ -16363,28 +16362,31 @@
         },
         {
           "words": [
-            4
+            7
           ],
           "text": "dot",
           "pos": "n.",
           "ipa": "/dɒt/",
-          "zh": "点（网址中的）",
+          "zh": "点（网址中的 .）",
           "more": true
         },
         {
           "words": [
-            5
+            8
           ],
           "text": "com",
           "pos": "n.",
           "ipa": "/kɒm/",
-          "zh": "（网址）com",
+          "zh": "（网址后缀）.com",
           "more": true
         }
       ]
     }
   ],
   "glossary": {
+    "'wellbeing'": {
+      "hard": false
+    },
     "200000": {
       "hard": false
     },
@@ -16461,7 +16463,7 @@
       "hard": false
     },
     "appreciate": {
-      "hard": true
+      "hard": false
     },
     "appreciative": {
       "hard": true
@@ -16482,7 +16484,7 @@
       "hard": false
     },
     "aspects": {
-      "hard": true
+      "hard": false
     },
     "at": {
       "hard": false
@@ -16569,7 +16571,7 @@
       "hard": false
     },
     "contribute": {
-      "hard": true
+      "hard": false
     },
     "correct": {
       "hard": false
@@ -16835,9 +16837,6 @@
     "including": {
       "hard": false
     },
-    "income": {
-      "hard": false
-    },
     "increased": {
       "hard": false
     },
@@ -16962,7 +16961,7 @@
       "hard": false
     },
     "meaning": {
-      "hard": true
+      "hard": false
     },
     "means": {
       "hard": false
@@ -16971,9 +16970,6 @@
       "hard": false
     },
     "mexico": {
-      "hard": false
-    },
-    "middle": {
       "hard": false
     },
     "middleincome": {
@@ -17187,7 +17183,7 @@
       "hard": false
     },
     "roses": {
-      "hard": true
+      "hard": false
     },
     "said": {
       "hard": false
@@ -17512,9 +17508,6 @@
     },
     "your": {
       "hard": false
-    },
-    "'wellbeing'": {
-      "hard": false
     }
   },
   "warmup": {
@@ -17731,7 +17724,6 @@
       "if": "tts/google_en-GB/if.mp3",
       "in": "tts/google_en-GB/in.mp3",
       "including": "tts/google_en-GB/including.mp3",
-      "income": "tts/google_en-GB/income.mp3",
       "increased": "tts/google_en-GB/increased.mp3",
       "increasing": "tts/google_en-GB/increasing.mp3",
       "indicators": "tts/google_en-GB/indicators.mp3",
@@ -17777,7 +17769,6 @@
       "means": "tts/google_en-GB/means.mp3",
       "men": "tts/google_en-GB/men.mp3",
       "mexico": "tts/google_en-GB/mexico.mp3",
-      "middle": "tts/google_en-GB/middle.mp3",
       "miles": "tts/google_en-GB/miles.mp3",
       "mind": "tts/google_en-GB/mind.mp3",
       "minor": "tts/google_en-GB/minor.mp3",

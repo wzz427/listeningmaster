@@ -540,8 +540,8 @@
       "id": 11,
       "speaker": "Neil",
       "start": 37.44,
-      "end": 49.8,
-      "text": "It's a sad moment when I've finished my second coffee of the day because that's it i don't have more than two so, georgie, we're talking about coffee.",
+      "end": 44.24,
+      "text": "It's a sad moment when I've finished my second coffee of the day because that's it.",
       "words": [
         {
           "text": "It's",
@@ -619,10 +619,19 @@
           "end": 43.96
         },
         {
-          "text": "it",
+          "text": "it.",
           "start": 43.96,
           "end": 44.24
-        },
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "speaker": "Neil",
+      "start": 44.6,
+      "end": 46.44,
+      "text": "i don't have more than two.",
+      "words": [
         {
           "text": "i",
           "start": 44.6,
@@ -649,10 +658,19 @@
           "end": 46.04
         },
         {
-          "text": "two",
+          "text": "two.",
           "start": 46.04,
           "end": 46.44
-        },
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "speaker": "Neil",
+      "start": 47.2,
+      "end": 49.8,
+      "text": "so, georgie, we're talking about coffee.",
+      "words": [
         {
           "text": "so,",
           "start": 47.2,
@@ -686,7 +704,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": 14,
       "speaker": "Neil",
       "start": 50.28,
       "end": 58.16,
@@ -800,11 +818,11 @@
       ]
     },
     {
-      "id": 13,
+      "id": 15,
       "speaker": "Georgie",
       "start": 59.0,
-      "end": 68.12,
-      "text": "i usually have two, and i know that you do as well, because we drink them both in the office, don't we? we have one cup of coffee in the morning.",
+      "end": 65.32,
+      "text": "i usually have two, and i know that you do as well, because we drink them both in the office, don't we?",
       "words": [
         {
           "text": "i",
@@ -915,7 +933,16 @@
           "text": "we?",
           "start": 65.12,
           "end": 65.32
-        },
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "speaker": "Georgie",
+      "start": 65.6,
+      "end": 68.12,
+      "text": "we have one cup of coffee in the morning.",
+      "words": [
         {
           "text": "we",
           "start": 65.6,
@@ -964,11 +991,11 @@
       ]
     },
     {
-      "id": 14,
+      "id": 17,
       "speaker": "Georgie",
       "start": 68.43,
-      "end": 77.19,
-      "text": "and one usually in the afternoon when we need to regain some energy and alertness yeah.",
+      "end": 76.47,
+      "text": "and one usually in the afternoon when we need to regain some energy and alertness.",
       "words": [
         {
           "text": "and",
@@ -1041,10 +1068,19 @@
           "end": 75.59
         },
         {
-          "text": "alertness",
+          "text": "alertness.",
           "start": 75.59,
           "end": 76.47
-        },
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "speaker": "Neil",
+      "start": 76.83,
+      "end": 77.19,
+      "text": "yeah.",
+      "words": [
         {
           "text": "yeah.",
           "start": 76.83,
@@ -1053,11 +1089,11 @@
       ]
     },
     {
-      "id": 15,
+      "id": 19,
       "speaker": "Neil",
       "start": 77.63,
-      "end": 88.95,
-      "text": "and so we all know, because we make each other at bbc learning english, we make each other coffee so we know how we take our coffee yes.",
+      "end": 84.03,
+      "text": "and so we all know, because we make each other at bbc learning english, we make each other coffee.",
       "words": [
         {
           "text": "and",
@@ -1150,10 +1186,19 @@
           "end": 83.67
         },
         {
-          "text": "coffee",
+          "text": "coffee.",
           "start": 83.67,
           "end": 84.03
-        },
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "speaker": "Neil",
+      "start": 85.23,
+      "end": 88.15,
+      "text": "so we know how we take our coffee.",
+      "words": [
         {
           "text": "so",
           "start": 85.23,
@@ -1190,10 +1235,19 @@
           "end": 87.79
         },
         {
-          "text": "coffee",
+          "text": "coffee.",
           "start": 87.79,
           "end": 88.15
-        },
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "speaker": "Georgie",
+      "start": 88.55,
+      "end": 88.95,
+      "text": "yes.",
+      "words": [
         {
           "text": "yes.",
           "start": 88.55,
@@ -1202,11 +1256,11 @@
       ]
     },
     {
-      "id": 16,
+      "id": 22,
       "speaker": "Georgie",
       "start": 89.15,
-      "end": 103.01,
-      "text": "how we take our coffee is how we like it, what we like to put in it for example, sugar or milk i know that you don't like milk in your coffee you take your coffee black i do.",
+      "end": 93.71,
+      "text": "how we take our coffee is how we like it, what we like to put in it.",
       "words": [
         {
           "text": "how",
@@ -1289,10 +1343,19 @@
           "end": 93.47
         },
         {
-          "text": "it",
+          "text": "it.",
           "start": 93.47,
           "end": 93.71
-        },
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "speaker": "Georgie",
+      "start": 94.09,
+      "end": 96.37,
+      "text": "for example, sugar or milk.",
+      "words": [
         {
           "text": "for",
           "start": 94.09,
@@ -1314,10 +1377,19 @@
           "end": 95.89
         },
         {
-          "text": "milk",
+          "text": "milk.",
           "start": 95.89,
           "end": 96.37
-        },
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "speaker": "Georgie",
+      "start": 96.89,
+      "end": 99.93,
+      "text": "i know that you don't like milk in your coffee.",
+      "words": [
         {
           "text": "i",
           "start": 96.89,
@@ -1364,10 +1436,19 @@
           "end": 99.57
         },
         {
-          "text": "coffee",
+          "text": "coffee.",
           "start": 99.57,
           "end": 99.93
-        },
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "speaker": "Georgie",
+      "start": 100.25,
+      "end": 102.17,
+      "text": "you take your coffee black.",
+      "words": [
         {
           "text": "you",
           "start": 100.25,
@@ -1389,10 +1470,19 @@
           "end": 101.61
         },
         {
-          "text": "black",
+          "text": "black.",
           "start": 101.61,
           "end": 102.17
-        },
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "speaker": "Neil",
+      "start": 102.57,
+      "end": 103.01,
+      "text": "i do.",
+      "words": [
         {
           "text": "i",
           "start": 102.57,
@@ -1406,11 +1496,11 @@
       ]
     },
     {
-      "id": 17,
+      "id": 27,
       "speaker": "Neil",
       "start": 103.25,
-      "end": 117.01,
-      "text": "i like black coffee and you take your coffee white and you used to have sugar, but you don't anymore that's right occasionally, when i'm at home, i put some honey in my coffee to make it a bit sweeter.",
+      "end": 106.73,
+      "text": "i like black coffee and you take your coffee white.",
       "words": [
         {
           "text": "i",
@@ -1458,10 +1548,19 @@
           "end": 106.33
         },
         {
-          "text": "white",
+          "text": "white.",
           "start": 106.33,
           "end": 106.73
-        },
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "speaker": "Neil",
+      "start": 107.13,
+      "end": 109.81,
+      "text": "and you used to have sugar, but you don't anymore.",
+      "words": [
         {
           "text": "and",
           "start": 107.13,
@@ -1508,20 +1607,38 @@
           "end": 109.29
         },
         {
-          "text": "anymore",
+          "text": "anymore.",
           "start": 109.29,
           "end": 109.81
-        },
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "speaker": "Georgie",
+      "start": 110.17,
+      "end": 110.85,
+      "text": "that's right.",
+      "words": [
         {
           "text": "that's",
           "start": 110.17,
           "end": 110.49
         },
         {
-          "text": "right",
+          "text": "right.",
           "start": 110.49,
           "end": 110.85
-        },
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "speaker": "Georgie",
+      "start": 111.05,
+      "end": 117.01,
+      "text": "occasionally, when i'm at home, i put some honey in my coffee to make it a bit sweeter.",
+      "words": [
         {
           "text": "occasionally,",
           "start": 111.05,
@@ -1615,11 +1732,11 @@
       ]
     },
     {
-      "id": 18,
+      "id": 31,
       "speaker": "Neil",
       "start": 118.05,
-      "end": 119.85,
-      "text": "honey in coffee? yes.",
+      "end": 119.13,
+      "text": "honey in coffee?",
       "words": [
         {
           "text": "honey",
@@ -1635,7 +1752,16 @@
           "text": "coffee?",
           "start": 118.85,
           "end": 119.13
-        },
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "speaker": "Neil",
+      "start": 119.29,
+      "end": 119.85,
+      "text": "yes.",
+      "words": [
         {
           "text": "yes.",
           "start": 119.29,
@@ -1644,7 +1770,7 @@
       ]
     },
     {
-      "id": 19,
+      "id": 33,
       "speaker": "Georgie",
       "start": 120.25,
       "end": 121.21,
@@ -1668,7 +1794,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 34,
       "speaker": "Neil",
       "start": 121.69,
       "end": 122.89,
@@ -1702,7 +1828,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 35,
       "speaker": "Neil",
       "start": 123.25,
       "end": 123.69,
@@ -1716,17 +1842,26 @@
       ]
     },
     {
-      "id": 22,
+      "id": 36,
       "speaker": "Neil",
       "start": 124.49,
-      "end": 126.17,
-      "text": "Sugar but not honey.",
+      "end": 124.89,
+      "text": "Sugar.",
       "words": [
         {
-          "text": "Sugar",
+          "text": "Sugar.",
           "start": 124.49,
           "end": 124.89
-        },
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "speaker": "Georgie",
+      "start": 125.25,
+      "end": 126.17,
+      "text": "but not honey.",
+      "words": [
         {
           "text": "but",
           "start": 125.25,
@@ -1745,7 +1880,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 38,
       "speaker": "Georgie",
       "start": 126.65,
       "end": 129.41,
@@ -1789,7 +1924,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 39,
       "speaker": "Neil",
       "start": 129.81,
       "end": 130.93,
@@ -1818,7 +1953,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 40,
       "speaker": "Neil",
       "start": 131.37,
       "end": 132.89,
@@ -1862,7 +1997,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 41,
       "speaker": "Georgie",
       "start": 134.41,
       "end": 135.21,
@@ -1886,7 +2021,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 42,
       "speaker": "Georgie",
       "start": 135.49,
       "end": 136.41,
@@ -1910,17 +2045,26 @@
       ]
     },
     {
-      "id": 28,
+      "id": 43,
       "speaker": "Neil",
       "start": 136.89,
-      "end": 151.65,
-      "text": "Okay so, georgie, what happens if you don't have your coffee? well, in the morning, if i don't have coffee, i feel very grumpy and very tired.",
+      "end": 138.26,
+      "text": "Okay.",
       "words": [
         {
-          "text": "Okay",
+          "text": "Okay.",
           "start": 136.89,
           "end": 138.26
-        },
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "speaker": "Neil",
+      "start": 139.25,
+      "end": 144.01,
+      "text": "so, georgie, what happens if you don't have your coffee?",
+      "words": [
         {
           "text": "so,",
           "start": 139.25,
@@ -1970,7 +2114,16 @@
           "text": "coffee?",
           "start": 143.65,
           "end": 144.01
-        },
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "speaker": "Georgie",
+      "start": 144.73,
+      "end": 151.65,
+      "text": "well, in the morning, if i don't have coffee, i feel very grumpy and very tired.",
+      "words": [
         {
           "text": "well,",
           "start": 144.73,
@@ -2054,11 +2207,11 @@
       ]
     },
     {
-      "id": 29,
+      "id": 46,
       "speaker": "Georgie",
       "start": 152.81,
-      "end": 161.25,
-      "text": "in the afternoon, if i don't have a coffee, it's not terrible, but i would prefer to have my afternoon coffee how about you?",
+      "end": 160.17,
+      "text": "in the afternoon, if i don't have a coffee, it's not terrible, but i would prefer to have my afternoon coffee.",
       "words": [
         {
           "text": "in",
@@ -2161,10 +2314,19 @@
           "end": 159.85
         },
         {
-          "text": "coffee",
+          "text": "coffee.",
           "start": 159.85,
           "end": 160.17
-        },
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "speaker": "Georgie",
+      "start": 160.45,
+      "end": 161.25,
+      "text": "how about you?",
+      "words": [
         {
           "text": "how",
           "start": 160.45,
@@ -2183,7 +2345,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 48,
       "speaker": "Neil",
       "start": 162.07,
       "end": 169.19,
@@ -2292,7 +2454,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 49,
       "speaker": "Neil",
       "start": 169.43,
       "end": 170.19,
@@ -2311,7 +2473,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 50,
       "speaker": "Neil",
       "start": 170.31,
       "end": 174.63,
@@ -2380,7 +2542,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 51,
       "speaker": "Georgie",
       "start": 175.15,
       "end": 175.91,
@@ -2404,7 +2566,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 52,
       "speaker": "Neil",
       "start": 176.27,
       "end": 180.63,
@@ -2488,7 +2650,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 53,
       "speaker": "Georgie",
       "start": 180.79,
       "end": 181.15,
@@ -2502,7 +2664,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 54,
       "speaker": "Georgie",
       "start": 181.35,
       "end": 183.31,
@@ -2551,7 +2713,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 55,
       "speaker": "Neil",
       "start": 183.67,
       "end": 187.51,
@@ -2590,7 +2752,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 56,
       "speaker": "Neil",
       "start": 187.95,
       "end": 188.95,
@@ -2619,7 +2781,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 57,
       "speaker": "Neil",
       "start": 189.27,
       "end": 200.63,
@@ -2738,7 +2900,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 58,
       "speaker": "Georgie",
       "start": 201.55,
       "end": 206.46,
@@ -2802,7 +2964,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 59,
       "speaker": "Georgie",
       "start": 206.8,
       "end": 210.32,
@@ -2876,7 +3038,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 60,
       "speaker": "Georgie",
       "start": 210.88,
       "end": 215.32,
@@ -2940,7 +3102,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 61,
       "speaker": "Neil",
       "start": 215.96,
       "end": 216.28,
@@ -2954,17 +3116,26 @@
       ]
     },
     {
-      "id": 44,
+      "id": 62,
       "speaker": "Neil",
       "start": 216.44,
-      "end": 218.12,
-      "text": "Yeah and I can still sleep.",
+      "end": 216.72,
+      "text": "Yeah.",
       "words": [
         {
-          "text": "Yeah",
+          "text": "Yeah.",
           "start": 216.44,
           "end": 216.72
-        },
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "speaker": "Georgie",
+      "start": 216.92,
+      "end": 218.12,
+      "text": "and I can still sleep.",
+      "words": [
         {
           "text": "and",
           "start": 216.92,
@@ -2993,7 +3164,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 64,
       "speaker": "Neil",
       "start": 218.44,
       "end": 219.16,
@@ -3012,7 +3183,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 65,
       "speaker": "Neil",
       "start": 219.4,
       "end": 220.4,
@@ -3036,7 +3207,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 66,
       "speaker": "Neil",
       "start": 220.6,
       "end": 221.28,
@@ -3055,7 +3226,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 67,
       "speaker": "Georgie",
       "start": 222.88,
       "end": 225.52,
@@ -3114,7 +3285,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 68,
       "speaker": "Neil",
       "start": 226.48,
       "end": 228.72,
@@ -3158,7 +3329,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 69,
       "speaker": "Neil",
       "start": 229.92,
       "end": 236.28,
@@ -3252,7 +3423,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 70,
       "speaker": "Neil",
       "start": 236.84,
       "end": 237.16,
@@ -3266,7 +3437,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 71,
       "speaker": "Neil",
       "start": 237.4,
       "end": 245.12,
@@ -3355,7 +3526,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 72,
       "speaker": "Georgie",
       "start": 245.91,
       "end": 247.11,
@@ -3389,7 +3560,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 73,
       "speaker": "Neil",
       "start": 247.59,
       "end": 252.39,
@@ -3438,7 +3609,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 74,
       "speaker": "Neil",
       "start": 252.47,
       "end": 256.96,
@@ -3502,7 +3673,7 @@
       ]
     },
     {
-      "id": 56,
+      "id": 75,
       "speaker": "Neil",
       "start": 257.46,
       "end": 258.58,
@@ -3531,7 +3702,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 76,
       "speaker": "Neil",
       "start": 258.7,
       "end": 261.32,
@@ -3555,7 +3726,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 77,
       "speaker": "Georgie",
       "start": 266.39,
       "end": 271.07,
@@ -3629,7 +3800,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 78,
       "speaker": "Georgie",
       "start": 271.51,
       "end": 273.27,
@@ -3663,7 +3834,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 79,
       "speaker": "Georgie",
       "start": 273.43,
       "end": 275.55,
@@ -3712,7 +3883,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 80,
       "speaker": "Neil",
       "start": 275.95,
       "end": 280.35,
@@ -3786,7 +3957,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 81,
       "speaker": "Georgie",
       "start": 280.87,
       "end": 287.79,
@@ -3890,7 +4061,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 82,
       "speaker": "Neil",
       "start": 288.03,
       "end": 292.11,
@@ -3949,7 +4120,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 83,
       "speaker": "Neil",
       "start": 292.59,
       "end": 298.47,
@@ -4028,7 +4199,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 84,
       "speaker": "Georgie",
       "start": 299.15,
       "end": 304.47,
@@ -4122,7 +4293,7 @@
       ]
     },
     {
-      "id": 66,
+      "id": 85,
       "speaker": "Neil",
       "start": 304.67,
       "end": 307.07,
@@ -4176,7 +4347,7 @@
       ]
     },
     {
-      "id": 67,
+      "id": 86,
       "speaker": "Neil",
       "start": 307.19,
       "end": 308.23,
@@ -4210,7 +4381,7 @@
       ]
     },
     {
-      "id": 68,
+      "id": 87,
       "speaker": "Georgie",
       "start": 308.91,
       "end": 314.07,
@@ -4294,7 +4465,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 88,
       "speaker": "Neil",
       "start": 314.39,
       "end": 319.63,
@@ -4388,7 +4559,7 @@
       ]
     },
     {
-      "id": 70,
+      "id": 89,
       "speaker": "Georgie",
       "start": 319.87,
       "end": 326.59,
@@ -4497,7 +4668,7 @@
       ]
     },
     {
-      "id": 71,
+      "id": 90,
       "speaker": "Neil",
       "start": 326.99,
       "end": 327.51,
@@ -4521,7 +4692,7 @@
       ]
     },
     {
-      "id": 72,
+      "id": 91,
       "speaker": "Neil",
       "start": 327.79,
       "end": 328.23,
@@ -4535,7 +4706,7 @@
       ]
     },
     {
-      "id": 73,
+      "id": 92,
       "speaker": "片头片尾",
       "start": 331.38,
       "end": 333.46,
@@ -4564,7 +4735,7 @@
       ]
     },
     {
-      "id": 74,
+      "id": 93,
       "speaker": "片头片尾",
       "start": 333.7,
       "end": 336.18,
@@ -4608,7 +4779,7 @@
       ]
     },
     {
-      "id": 75,
+      "id": 94,
       "speaker": "片头片尾",
       "start": 336.62,
       "end": 342.62,
@@ -4677,7 +4848,7 @@
       ]
     },
     {
-      "id": 76,
+      "id": 95,
       "speaker": "片头片尾",
       "start": 343.1,
       "end": 347.78,
@@ -4746,7 +4917,7 @@
       ]
     },
     {
-      "id": 77,
+      "id": 96,
       "speaker": "片头片尾",
       "start": 348.42,
       "end": 355.86,
@@ -4865,7 +5036,7 @@
       ]
     },
     {
-      "id": 78,
+      "id": 97,
       "speaker": "片头片尾",
       "start": 356.26,
       "end": 362.54,

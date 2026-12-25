@@ -24,7 +24,7 @@ import stable_copy  # noqa: E402
 PORT = 8799
 LESSON = sys.argv[sys.argv.index("--lesson") + 1] if "--lesson" in sys.argv else "260821"
 URL = f"http://127.0.0.1:{PORT}/web/?lesson={LESSON}"   # 不带课名页面会落回默认第一课，A7m/A9 就对不上了
-# 下面两处检查写死了第一集的数据（第 66 句的 cut down on），换课跑时跳过：
+# 下面两处检查使用首课中的 cut down on，换课跑时跳过：
 FIXTURE_ONLY = LESSON == "260821"
 
 failures: list[str] = []
@@ -277,10 +277,11 @@ def run(page, shots: Path | None) -> None:
     check("A7m 备课时从发音词典拷来的朗读文件都在；词典里没有的点了再读",
           not broken and len(files) >= 0.9 * len(keys), f"拷来 {len(files)} 个 / 课文 {len(keys)} 个词，坏的 {broken[:5]}")
 
-    # 词组：第 66 句 Cut down on, You mean have less? 点第二个词 down（写死第一集，换课跑不了）
+    # 词组：Cut down on, You mean have less? 点第二个词 down（写死第一集，换课跑不了）
     if FIXTURE_ONLY:
-        n66 = page.evaluate("lesson.sentences.findIndex((s) => s.id === 66)")
-        page.evaluate(f"playOne({n66}); audio.pause()")
+        answer = page.evaluate("lesson.sentences.findIndex(s => s.text === 'Cut down on, You mean have less?')")
+        assert answer >= 0
+        page.evaluate(f"playOne({answer}); audio.pause()")
         page.click("#textBtn")
         page.click("#text w >> nth=1")
         page.wait_for_function(loaded, timeout=20000)

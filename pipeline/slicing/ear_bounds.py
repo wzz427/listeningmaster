@@ -25,6 +25,7 @@
 """
 
 import json
+import re
 import sys
 import tempfile
 import wave
@@ -49,6 +50,17 @@ MAX_MOVE = 0.6    # 最多挪这么远
 PAD = 0.03        # 句末听到之后再往后留一点
 ONSET_DB = 6      # 比附近最安静处高出这么多分贝以内，算还没开口
 WORKERS = 4        # 同时发太多会被限流
+
+
+def heard_end(want: list[str], got: list[str]) -> bool:
+    """年代的两种写法也算听到。要求完整的十年读法，单独一个 s 不能算。"""
+    if got[-1:] == want[-1:]:
+        return True
+    if not want or not re.fullmatch(r"(18|19|20)[2-9]0s", want[-1]):
+        return False
+    century = {"18": "eighteen", "19": "nineteen", "20": "twenty"}[want[-1][:2]]
+    decade = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"][int(want[-1][2])]
+    return got[-3:] == [century, decade, "s"] or got[-2:] == [century, decade[:-1] + "ies"]
 
 
 def onset(db: np.ndarray, at: float, floor: float) -> float:
@@ -166,7 +178,7 @@ def main(lesson: str, root: Path = ROOT) -> dict:
             body = [i for i, s in enumerate(sentences) if s["speaker"] != OUTSIDE and words_of(s["text"])]
             heard = dict(zip(body, pool.map(lambda i: listen(sentences[i]["start"], sentences[i]["end"]), body)))
             first_missing = sum(heard[i][:1] != words_of(sentences[i]['text'])[:1] for i in body)
-            last_missing = sum(heard[i][-1:] != words_of(sentences[i]['text'])[-1:] for i in body)
+            last_missing = sum(not heard_end(words_of(sentences[i]['text']), heard[i]) for i in body)
             print(f"听了 {len(body)} 句；第一个词没听到的 {first_missing} 句，"
                   f"最后一个词没听到的 {last_missing} 句")
 
@@ -190,14 +202,17 @@ def main(lesson: str, root: Path = ROOT) -> dict:
                 if new < s["start"] - 0.02:
                     fixed.append((s["id"], "开头", s["start"], new, s["text"]))
                     s["start"] = new
-                if heard[i][-1:] != want[-1:]:
+                if not heard_end(want, heard[i]):
                     ceil = sentences[i + 1]["start"] if i + 1 < len(sentences) else total
+                    # 下一句首词已缺失时先留出它的开口，不能让前句先把空隙用完。
+                    if i + 1 in heard and heard[i + 1][:1] != words_of(sentences[i + 1]["text"])[:1]:
+                        ceil = min(ceil, max(s["end"], onset(db, ceil, s["end"]) - PREROLL))
                     tries = [round(s["end"] + STEP * k, 2) for k in range(1, int(MAX_MOVE / STEP) + 1)
                              if s["end"] + STEP * k <= ceil]
                     results = list(pool.map(lambda t: listen(s["start"], t), tries))
-                    ok = [t for t, h in zip(tries, results) if h[-1:] == want[-1:]]
+                    ok = [t for t, h in zip(tries, results) if heard_end(want, h)]
                     if ok:
-                        new = round(min(min(ok) + PAD, ceil), 2)
+                        new = round(min(min(ok) + PAD, ceil, s["end"] + MAX_MOVE), 2)
                         fixed.append((s["id"], "结尾", s["end"], new, s["text"]))
                         s["end"] = new
                     else:

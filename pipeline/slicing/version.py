@@ -1,6 +1,7 @@
 """引擎版本：全仓唯一出处，timeline.json 的 engine 字段从这读（SPEC-012 R4）。
 
 改了切割行为才动小版本号；纯搬家、接线不动。动版本号＝金样考卷要跟着重刷（tests/test_slicing.py）。
+1.2.0（2026-12-25）：讲稿正文、跨词片拼词、换人句首、无稿并句和邻句开头保护。
 1.1.1（2026-12-02）：讲稿说话人识别改读 PDF 加粗独立行＋支持 Clip from 标签与 .txt 单次冒号说话人
 （不再卡出现 ≥3 次与 1–2 词纯英文，修 BBC 6 Minute English 9/10 集嘉宾录音被归给主持人的问题）；
 align.py 补换人句首逗号未匹配词保护（修 250918 Grace Brown 句首 Abby, 误裂给 Neil）。
@@ -9,5 +10,5 @@ align.py 补换人句首逗号未匹配词保护（修 250918 Grace Brown 句首
 1.0.1（2026-11-03）：讲稿断行断在缩略词中间时拼回去当一个词（o'＋clock. → o'clock.，260821 第 48 句）。
 """
 
-VERSION = "1.1.1"
+VERSION = "1.2.0"
 ENGINE_VERSION = f"slicing/{VERSION}"

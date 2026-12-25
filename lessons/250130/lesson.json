@@ -3,31 +3,34 @@
   "title": "Becoming a musician",
   "source": "BBC Learning English · 6 Minute English",
   "audio": "audio.m4a",
-  "bodyStart": 1.56,
+  "engine": "slicing/1.2.0",
+  "recording": "47165602091b2899160004a5bb7db4567c0e8e5d11afdd25bebaef256ca4640f",
+  "timelineVersion": "133329dbac8b2d379980aefc130b6cada9f4d994c9c485fcc64f7b65c31821a0",
+  "bodyStart": 5.96,
   "sections": [
     {
       "first": 1,
-      "last": 15,
+      "last": 14,
       "title": "想不想当音乐人"
     },
     {
-      "first": 16,
-      "last": 23,
+      "first": 15,
+      "last": 22,
       "title": "英国排行榜小问答"
     },
     {
-      "first": 24,
-      "last": 66,
+      "first": 23,
+      "last": 65,
       "title": "音乐人从哪儿起步"
     },
     {
-      "first": 67,
-      "last": 77,
+      "first": 66,
+      "last": 75,
       "title": "听首歌，揭晓答案"
     },
     {
-      "first": 78,
-      "last": 96,
+      "first": 76,
+      "last": 88,
       "title": "复习单词和道别"
     }
   ],
@@ -36,37 +39,15 @@
       "id": 0,
       "speaker": "片头片尾",
       "start": 1.08,
-      "end": 1.56,
-      "text": "Six",
+      "end": 5.52,
+      "text": "6 Minute English from BBC Learning English com.",
       "words": [
         {
-          "text": "Six",
+          "text": "6",
           "start": 1.08,
           "end": 1.56,
-          "key": "six"
-        }
-      ],
-      "zh": "Six",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Six",
-          "pos": "num.",
-          "ipa": "/sɪks/",
-          "zh": "六",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 1,
-      "speaker": "Pippa",
-      "start": 1.56,
-      "end": 5.52,
-      "text": "Minute English from BBC Learning English com.",
-      "words": [
+          "key": "6"
+        },
         {
           "text": "Minute",
           "start": 1.56,
@@ -88,12 +69,12 @@
         {
           "text": "BBC",
           "start": 2.96,
-          "end": 3.4,
+          "end": 3.58,
           "key": "bbc"
         },
         {
           "text": "Learning",
-          "start": 3.4,
+          "start": 3.58,
           "end": 4.08,
           "key": "learning"
         },
@@ -110,22 +91,23 @@
           "key": "com"
         }
       ],
-      "zh": "分钟英语，来自BBC Learning English com。",
+      "zh": "来自BBC Learning English的6 Minute English。",
       "notes": [
         {
           "words": [
             0,
-            1
+            1,
+            2
           ],
-          "text": "Minute English",
+          "text": "6 Minute English",
           "pos": "名字",
-          "ipa": "/ˈmɪnɪt ˈɪŋɡlɪʃ/",
+          "ipa": "/sɪks ˈmɪnɪt ˈɪŋɡlɪʃ/",
           "zh": "节目名",
           "more": false
         },
         {
           "words": [
-            2
+            3
           ],
           "text": "from",
           "pos": "prep.",
@@ -135,9 +117,9 @@
         },
         {
           "words": [
-            3,
             4,
-            5
+            5,
+            6
           ],
           "text": "BBC Learning English",
           "pos": "名字",
@@ -147,25 +129,25 @@
         },
         {
           "words": [
-            6
+            7
           ],
           "text": "com",
           "pos": "n.",
           "ipa": "/kɒm/",
-          "zh": "（网址）com",
+          "zh": "网站域名后缀",
           "more": true
         }
       ]
     },
     {
-      "id": 2,
+      "id": 1,
       "speaker": "Pippa",
       "start": 5.96,
       "end": 9.88,
-      "text": "Hello this Minute English from BBC Learning English.",
+      "text": "Hello, this is 6 Minute English from BBC Learning English.",
       "words": [
         {
-          "text": "Hello",
+          "text": "Hello,",
           "start": 6.12,
           "end": 6.48,
           "key": "hello"
@@ -173,8 +155,20 @@
         {
           "text": "this",
           "start": 6.72,
-          "end": 7.64,
+          "end": 7.28,
           "key": "this"
+        },
+        {
+          "text": "is",
+          "start": 7.28,
+          "end": 7.36,
+          "key": "is"
+        },
+        {
+          "text": "6",
+          "start": 7.36,
+          "end": 7.64,
+          "key": "6"
         },
         {
           "text": "Minute",
@@ -197,12 +191,12 @@
         {
           "text": "BBC",
           "start": 8.6,
-          "end": 8.98,
+          "end": 9.1,
           "key": "bbc"
         },
         {
           "text": "Learning",
-          "start": 8.98,
+          "start": 9.1,
           "end": 9.48,
           "key": "learning"
         },
@@ -213,7 +207,7 @@
           "key": "english"
         }
       ],
-      "zh": "大家好，这是BBC Learning English的6分钟英语。",
+      "zh": "大家好，这里是BBC Learning English的6 Minute English。",
       "notes": [
         {
           "words": [
@@ -232,23 +226,34 @@
           "text": "this",
           "pos": "pron.",
           "ipa": "/ðɪs/",
-          "zh": "这（是）",
+          "zh": "这",
           "more": true
         },
         {
           "words": [
-            2,
-            3
+            2
           ],
-          "text": "Minute English",
+          "text": "is",
+          "pos": "v.",
+          "ipa": "/ɪz/",
+          "zh": "是",
+          "more": true
+        },
+        {
+          "words": [
+            3,
+            4,
+            5
+          ],
+          "text": "6 Minute English",
           "pos": "名字",
-          "ipa": "/ˈmɪnɪt ˈɪŋɡlɪʃ/",
+          "ipa": "/sɪks ˈmɪnɪt ˈɪŋɡlɪʃ/",
           "zh": "节目名",
           "more": false
         },
         {
           "words": [
-            4
+            6
           ],
           "text": "from",
           "pos": "prep.",
@@ -258,9 +263,9 @@
         },
         {
           "words": [
-            5,
-            6,
-            7
+            7,
+            8,
+            9
           ],
           "text": "BBC Learning English",
           "pos": "名字",
@@ -271,7 +276,7 @@
       ]
     },
     {
-      "id": 3,
+      "id": 2,
       "speaker": "Pippa",
       "start": 9.88,
       "end": 10.64,
@@ -315,7 +320,7 @@
       ]
     },
     {
-      "id": 4,
+      "id": 3,
       "speaker": "Neil",
       "start": 10.64,
       "end": 11.42,
@@ -348,8 +353,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而，并且",
+          "ipa": "/ænd/",
+          "zh": "而，还有",
           "more": true
         },
         {
@@ -375,11 +380,11 @@
       ]
     },
     {
-      "id": 5,
+      "id": 4,
       "speaker": "Pippa",
       "start": 11.87,
       "end": 14.98,
-      "text": "Now, Neil, have you ever wanted to be musician?",
+      "text": "Now, Neil, have you ever wanted to be a musician?",
       "words": [
         {
           "text": "Now,",
@@ -420,23 +425,29 @@
         {
           "text": "to",
           "start": 13.84,
-          "end": 13.92,
+          "end": 14.01,
           "key": "to"
         },
         {
           "text": "be",
-          "start": 13.92,
-          "end": 14.1,
+          "start": 14.01,
+          "end": 14.24,
           "key": "be"
         },
         {
+          "text": "a",
+          "start": 14.24,
+          "end": 14.38,
+          "key": "a"
+        },
+        {
           "text": "musician?",
-          "start": 14.1,
+          "start": 14.38,
           "end": 15.0,
           "key": "musician"
         }
       ],
-      "zh": "Neil，你以前有没有想过当音乐家？",
+      "zh": "Neil，你有没有想过当音乐家？",
       "notes": [
         {
           "words": [
@@ -445,7 +456,7 @@
           "text": "Now",
           "pos": "adv.",
           "ipa": "/naʊ/",
-          "zh": "那么（用于引出话题）",
+          "zh": "那么（引出话题）",
           "more": true
         },
         {
@@ -460,13 +471,22 @@
         },
         {
           "words": [
-            2,
+            2
+          ],
+          "text": "have",
+          "pos": "aux.",
+          "ipa": "/hæv/",
+          "zh": "（构成现在完成时）",
+          "more": true
+        },
+        {
+          "words": [
             3
           ],
-          "text": "have you",
-          "pos": "词组",
-          "ipa": "/hæv juː/",
-          "zh": "你（用于疑问句开头）",
+          "text": "you",
+          "pos": "pron.",
+          "ipa": "/juː/",
+          "zh": "你",
           "more": true
         },
         {
@@ -513,6 +533,16 @@
           "words": [
             8
           ],
+          "text": "a",
+          "pos": "art.",
+          "ipa": "/ə/",
+          "zh": "一个",
+          "more": true
+        },
+        {
+          "words": [
+            9
+          ],
           "text": "musician",
           "pos": "n.",
           "ipa": "/mjuˈzɪʃn/",
@@ -522,11 +552,11 @@
       ]
     },
     {
-      "id": 6,
+      "id": 5,
       "speaker": "Neil",
       "start": 15.09,
       "end": 18.08,
-      "text": "Oh yes, Pippa, I still want to be musician.",
+      "text": "Oh yes, Pippa, I still want to be a musician.",
       "words": [
         {
           "text": "Oh",
@@ -567,18 +597,24 @@
         {
           "text": "to",
           "start": 16.96,
-          "end": 17.04,
+          "end": 17.12,
           "key": "to"
         },
         {
           "text": "be",
-          "start": 17.04,
-          "end": 17.2,
+          "start": 17.12,
+          "end": 17.33,
           "key": "be"
         },
         {
+          "text": "a",
+          "start": 17.33,
+          "end": 17.47,
+          "key": "a"
+        },
+        {
           "text": "musician.",
-          "start": 17.2,
+          "start": 17.47,
           "end": 18.16,
           "key": "musician"
         }
@@ -592,7 +628,7 @@
           "text": "Oh",
           "pos": "int.",
           "ipa": "/əʊ/",
-          "zh": "哦（表示应答）",
+          "zh": "哦（表示肯定）",
           "more": true
         },
         {
@@ -669,6 +705,16 @@
           "words": [
             8
           ],
+          "text": "a",
+          "pos": "art.",
+          "ipa": "/ə/",
+          "zh": "一个",
+          "more": true
+        },
+        {
+          "words": [
+            9
+          ],
           "text": "musician",
           "pos": "n.",
           "ipa": "/mjuˈzɪʃn/",
@@ -678,7 +724,7 @@
       ]
     },
     {
-      "id": 7,
+      "id": 6,
       "speaker": "Neil",
       "start": 18.11,
       "end": 21.07,
@@ -711,12 +757,12 @@
         {
           "text": "guitar",
           "start": 19.68,
-          "end": 19.84,
+          "end": 20.0,
           "key": "guitar"
         },
         {
           "text": "since",
-          "start": 19.84,
+          "start": 20.0,
           "end": 20.28,
           "key": "since"
         },
@@ -819,13 +865,13 @@
           "text": "14",
           "pos": "num.",
           "ipa": "/ˌfɔːˈtiːn/",
-          "zh": "十四岁",
+          "zh": "十四",
           "more": true
         }
       ]
     },
     {
-      "id": 8,
+      "id": 7,
       "speaker": "Pippa",
       "start": 21.27,
       "end": 21.6,
@@ -847,17 +893,17 @@
           "text": "Wow",
           "pos": "int.",
           "ipa": "/waʊ/",
-          "zh": "哇",
+          "zh": "哇（表示惊叹）",
           "more": true
         }
       ]
     },
     {
-      "id": 9,
+      "id": 8,
       "speaker": "Pippa",
       "start": 21.6,
       "end": 23.73,
-      "text": "Well, maybe day you'll, you'll manage it.",
+      "text": "Well, maybe one day you'll, you'll manage it.",
       "words": [
         {
           "text": "Well,",
@@ -872,8 +918,14 @@
           "key": "maybe"
         },
         {
-          "text": "day",
+          "text": "one",
           "start": 22.08,
+          "end": 22.39,
+          "key": "one"
+        },
+        {
+          "text": "day",
+          "start": 22.39,
           "end": 22.72,
           "key": "day"
         },
@@ -902,7 +954,7 @@
           "key": "it"
         }
       ],
-      "zh": "嗯，说不定哪天你就成功了呢。",
+      "zh": "嗯，说不定哪天你就，你就真做到了。",
       "notes": [
         {
           "words": [
@@ -911,7 +963,7 @@
           "text": "Well",
           "pos": "int.",
           "ipa": "/wel/",
-          "zh": "嗯（用于引出话）",
+          "zh": "嗯（表示停顿）",
           "more": true
         },
         {
@@ -926,22 +978,13 @@
         },
         {
           "words": [
-            2
-          ],
-          "text": "day",
-          "pos": "n.",
-          "ipa": "/deɪ/",
-          "zh": "天",
-          "more": true
-        },
-        {
-          "words": [
+            2,
             3
           ],
-          "text": "you'll",
-          "pos": "缩写",
-          "ipa": "/juːl/",
-          "zh": "= you will 你将会",
+          "text": "one day",
+          "pos": "词组",
+          "ipa": "/wʌn deɪ/",
+          "zh": "总有一天",
           "more": true
         },
         {
@@ -951,12 +994,22 @@
           "text": "you'll",
           "pos": "缩写",
           "ipa": "/juːl/",
-          "zh": "= you will 你将会",
+          "zh": "= you will 你会",
           "more": true
         },
         {
           "words": [
             5
+          ],
+          "text": "you'll",
+          "pos": "缩写",
+          "ipa": "/juːl/",
+          "zh": "= you will 你会",
+          "more": true
+        },
+        {
+          "words": [
+            6
           ],
           "text": "manage",
           "pos": "v.",
@@ -966,7 +1019,7 @@
         },
         {
           "words": [
-            6
+            7
           ],
           "text": "it",
           "pos": "pron.",
@@ -977,8 +1030,8 @@
       ]
     },
     {
-      "id": 10,
-      "speaker": "Pippa",
+      "id": 9,
+      "speaker": "Neil",
       "start": 23.98,
       "end": 24.73,
       "text": "Who knows.",
@@ -1012,7 +1065,7 @@
       ]
     },
     {
-      "id": 11,
+      "id": 10,
       "speaker": "Neil",
       "start": 24.79,
       "end": 25.79,
@@ -1042,19 +1095,28 @@
         {
           "words": [
             0,
-            1,
+            1
+          ],
+          "text": "What about",
+          "pos": "词组",
+          "ipa": "/wɒt əˈbaʊt/",
+          "zh": "……呢？",
+          "more": true
+        },
+        {
+          "words": [
             2
           ],
-          "text": "What about you?",
-          "pos": "词组",
-          "ipa": "/wɒt əˈbaʊt juː/",
-          "zh": "你呢",
+          "text": "you",
+          "pos": "pron.",
+          "ipa": "/juː/",
+          "zh": "你",
           "more": true
         }
       ]
     },
     {
-      "id": 12,
+      "id": 11,
       "speaker": "Pippa",
       "start": 26.06,
       "end": 28.84,
@@ -1210,7 +1272,7 @@
       ]
     },
     {
-      "id": 13,
+      "id": 12,
       "speaker": "Pippa",
       "start": 28.84,
       "end": 32.81,
@@ -1508,7 +1570,7 @@
       ]
     },
     {
-      "id": 14,
+      "id": 13,
       "speaker": "Neil",
       "start": 32.97,
       "end": 36.65,
@@ -1696,7 +1758,7 @@
       ]
     },
     {
-      "id": 15,
+      "id": 14,
       "speaker": "Neil",
       "start": 37.06,
       "end": 47.37,
@@ -2216,7 +2278,7 @@
       ]
     },
     {
-      "id": 16,
+      "id": 15,
       "speaker": "Pippa",
       "start": 48.04,
       "end": 50.77,
@@ -2372,7 +2434,7 @@
       ]
     },
     {
-      "id": 17,
+      "id": 16,
       "speaker": "Pippa",
       "start": 51.23,
       "end": 58.78,
@@ -2775,7 +2837,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 17,
       "speaker": "Pippa",
       "start": 59.02,
       "end": 64.6,
@@ -3009,7 +3071,7 @@
       ]
     },
     {
-      "id": 19,
+      "id": 18,
       "speaker": "Pippa",
       "start": 64.96,
       "end": 70.51,
@@ -3177,7 +3239,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 19,
       "speaker": "Neil",
       "start": 70.86,
       "end": 71.76,
@@ -3212,7 +3274,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 20,
       "speaker": "Neil",
       "start": 72.27,
       "end": 73.92,
@@ -3288,7 +3350,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 21,
       "speaker": "Neil",
       "start": 73.95,
       "end": 76.58,
@@ -3387,7 +3449,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 22,
       "speaker": "Pippa",
       "start": 77.07,
       "end": 80.36,
@@ -3557,7 +3619,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 23,
       "speaker": "Pippa",
       "start": 80.7,
       "end": 88.29,
@@ -3944,7 +4006,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 24,
       "speaker": "Bailey Tomkinson",
       "start": 88.77,
       "end": 90.72,
@@ -4123,7 +4185,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 25,
       "speaker": "Bailey Tomkinson",
       "start": 90.72,
       "end": 91.42,
@@ -4151,7 +4213,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 26,
       "speaker": "Bailey Tomkinson",
       "start": 91.42,
       "end": 95.01,
@@ -4328,7 +4390,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 27,
       "speaker": "Neil",
       "start": 95.62,
       "end": 96.8,
@@ -4388,7 +4450,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 28,
       "speaker": "Neil",
       "start": 96.8,
       "end": 100.7,
@@ -4599,7 +4661,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 29,
       "speaker": "Neil",
       "start": 100.97,
       "end": 104.47,
@@ -4783,7 +4845,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 30,
       "speaker": "Neil",
       "start": 104.88,
       "end": 108.99,
@@ -4969,7 +5031,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 31,
       "speaker": "Pippa",
       "start": 109.2,
       "end": 114.99,
@@ -5078,7 +5140,7 @@
           "key": "home"
         }
       ],
-      "zh": "贝利在 BBC 学英语节目《我的歌，我的家》里聊了她作为音乐人的生活。",
+      "zh": "Bailey在BBC Learning English的节目My Song My Home里聊了她当音乐家的生活。",
       "notes": [
         {
           "words": [
@@ -5087,7 +5149,7 @@
           "text": "Bailey",
           "pos": "名字",
           "ipa": "/ˈbeɪli/",
-          "zh": "人名（歌手）",
+          "zh": "人名（受访者）",
           "more": false
         },
         {
@@ -5157,7 +5219,7 @@
           "text": "musician",
           "pos": "n.",
           "ipa": "/mjuˈzɪʃn/",
-          "zh": "音乐人",
+          "zh": "音乐家",
           "more": true
         },
         {
@@ -5167,7 +5229,7 @@
           "text": "to",
           "pos": "prep.",
           "ipa": "/tuː/",
-          "zh": "向（表示对象）",
+          "zh": "向，对",
           "more": true
         },
         {
@@ -5179,7 +5241,7 @@
           "text": "BBC Learning English",
           "pos": "名字",
           "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ/",
-          "zh": "节目名（英语教学）",
+          "zh": "节目名",
           "more": false
         },
         {
@@ -5208,11 +5270,11 @@
       ]
     },
     {
-      "id": 33,
+      "id": 32,
       "speaker": "Bailey Tomkinson",
       "start": 115.23,
       "end": 136.28,
-      "text": "I would go to these songwriter circles at the Kettle and Wink on like a Friday night after school where I'd be like the youngest person by like 50 years, But I'd sit in a circle of a bunch of old men and they'd play James Taylor and Carole King and The Eagles and lots of 70s music and I guess that's influenced me massively.",
+      "text": "I would go to these songwriter circles at the Kettle and Wink on like a Friday night after school where I'd be like the youngest person by like 50 years, But I'd sit in a circle of a bunch of old men and they'd play James Taylor and Carole King and The Eagles and lots of 70s music, and I guess that's influenced me massively.",
       "words": [
         {
           "text": "I",
@@ -5557,7 +5619,7 @@
           "key": "70s"
         },
         {
-          "text": "music",
+          "text": "music,",
           "start": 133.8,
           "end": 134.0,
           "key": "music"
@@ -5605,7 +5667,7 @@
           "key": "massively"
         }
       ],
-      "zh": "我周五放学后会去 Kettle and Wink 的 songwriter circles，songwriter circles 就是写歌的人聚在一起的活动。我在那儿大概比所有人都小五十岁，但我坐在一圈老男人中间，他们弹詹姆斯·泰勒、卡萝尔·金、老鹰乐队，还有很多七十年代的音乐，我觉得那对我影响特别大。",
+      "zh": "我周五放学后会去Kettle and Wink的songwriter circles，在那儿我比其他人小大概50岁，但我坐在一圈老男人中间，他们弹James Taylor、Carole King、The Eagles，还有好多70年代的音乐，我觉得那对我影响特别大。",
       "notes": [
         {
           "words": [
@@ -5624,7 +5686,7 @@
           "text": "would",
           "pos": "aux.",
           "ipa": "/wʊd/",
-          "zh": "（过去）常常",
+          "zh": "会（表过去习惯）",
           "more": true
         },
         {
@@ -5643,7 +5705,7 @@
           ],
           "text": "to",
           "pos": "prep.",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "到",
           "more": true
         },
@@ -5664,7 +5726,7 @@
           "text": "songwriter",
           "pos": "n.",
           "ipa": "/ˈsɒŋraɪtə(r)/",
-          "zh": "歌曲作者",
+          "zh": "词曲作者",
           "more": true
         },
         {
@@ -5683,7 +5745,7 @@
           ],
           "text": "at",
           "pos": "prep.",
-          "ipa": "/ət/",
+          "ipa": "/æt/",
           "zh": "在",
           "more": true
         },
@@ -5694,7 +5756,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -5705,8 +5767,8 @@
           ],
           "text": "Kettle and Wink",
           "pos": "名字",
-          "ipa": "/ˈketl ənd wɪŋk/",
-          "zh": "店名",
+          "ipa": "/ˈketl ænd wɪŋk/",
+          "zh": "店名（酒吧）",
           "more": false
         },
         {
@@ -5726,7 +5788,7 @@
           "text": "like",
           "pos": "prep.",
           "ipa": "/laɪk/",
-          "zh": "像",
+          "zh": "像，大概",
           "more": true
         },
         {
@@ -5741,13 +5803,22 @@
         },
         {
           "words": [
-            15,
+            15
+          ],
+          "text": "Friday",
+          "pos": "n.",
+          "ipa": "/ˈfraɪdeɪ/",
+          "zh": "星期五",
+          "more": true
+        },
+        {
+          "words": [
             16
           ],
-          "text": "Friday night",
-          "pos": "词组",
-          "ipa": "/ˈfraɪdeɪ naɪt/",
-          "zh": "星期五晚上",
+          "text": "night",
+          "pos": "n.",
+          "ipa": "/naɪt/",
+          "zh": "夜晚",
           "more": true
         },
         {
@@ -5757,7 +5828,7 @@
           "text": "after",
           "pos": "prep.",
           "ipa": "/ˈɑːftə(r)/",
-          "zh": "在…之后",
+          "zh": "在……之后",
           "more": true
         },
         {
@@ -5796,7 +5867,7 @@
           ],
           "text": "be",
           "pos": "v.",
-          "ipa": "/bi/",
+          "ipa": "/biː/",
           "zh": "是",
           "more": true
         },
@@ -5807,7 +5878,7 @@
           "text": "like",
           "pos": "prep.",
           "ipa": "/laɪk/",
-          "zh": "像",
+          "zh": "像，大概",
           "more": true
         },
         {
@@ -5817,7 +5888,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -5855,7 +5926,7 @@
             27
           ],
           "text": "like",
-          "pos": "adv.",
+          "pos": "prep.",
           "ipa": "/laɪk/",
           "zh": "大约",
           "more": true
@@ -5917,7 +5988,7 @@
           "text": "in",
           "pos": "prep.",
           "ipa": "/ɪn/",
-          "zh": "在…里",
+          "zh": "在……里",
           "more": true
         },
         {
@@ -5937,7 +6008,7 @@
           "text": "circle",
           "pos": "n.",
           "ipa": "/ˈsɜːkl/",
-          "zh": "圆圈",
+          "zh": "圈子",
           "more": true
         },
         {
@@ -5946,8 +6017,8 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
-          "zh": "…的",
+          "ipa": "/ɒv/",
+          "zh": "……的",
           "more": true
         },
         {
@@ -5957,7 +6028,7 @@
           "text": "a",
           "pos": "art.",
           "ipa": "/ə/",
-          "zh": "一个",
+          "zh": "一",
           "more": true
         },
         {
@@ -5967,7 +6038,7 @@
           ],
           "text": "a bunch of",
           "pos": "词组",
-          "ipa": "/ə bʌntʃ əv/",
+          "ipa": "/ə bʌntʃ ɒv/",
           "zh": "一群",
           "more": true
         },
@@ -5988,7 +6059,7 @@
           "text": "men",
           "pos": "n.",
           "ipa": "/men/",
-          "zh": "男人",
+          "zh": "男人（复数）",
           "more": true
         },
         {
@@ -5997,7 +6068,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -6038,7 +6109,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -6059,7 +6130,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -6080,7 +6151,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -6091,7 +6162,7 @@
           ],
           "text": "lots of",
           "pos": "词组",
-          "ipa": "/lɒts əv/",
+          "ipa": "/lɒts ɒv/",
           "zh": "许多",
           "more": true
         },
@@ -6101,7 +6172,7 @@
           ],
           "text": "70s",
           "pos": "n.",
-          "ipa": "/ˈsevəntiz/",
+          "ipa": "/ˈsevntiz/",
           "zh": "七十年代",
           "more": true
         },
@@ -6121,8 +6192,8 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "和",
+          "ipa": "/ænd/",
+          "zh": "而且",
           "more": true
         },
         {
@@ -6142,7 +6213,7 @@
           "text": "guess",
           "pos": "v.",
           "ipa": "/ɡes/",
-          "zh": "想，认为",
+          "zh": "想，猜",
           "more": true
         },
         {
@@ -6171,7 +6242,7 @@
           ],
           "text": "me",
           "pos": "pron.",
-          "ipa": "/mi/",
+          "ipa": "/miː/",
           "zh": "我",
           "more": true
         },
@@ -6188,7 +6259,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 33,
       "speaker": "Bailey Tomkinson",
       "start": 136.57,
       "end": 139.96,
@@ -6285,7 +6356,7 @@
           "key": "up"
         }
       ],
-      "zh": "但我觉得，你知道，大家在我成长过程中都挺照顾我的，就是 take me under the wing，意思是保护我、指导我。",
+      "zh": "不过我觉得，大家差不多都把我当自己人一样照顾着长大。",
       "notes": [
         {
           "words": [
@@ -6345,40 +6416,22 @@
           ],
           "text": "kind of",
           "pos": "词组",
-          "ipa": "/kaɪnd əv/",
+          "ipa": "/ˈkaɪnd əv/",
           "zh": "有点儿，某种程度上",
           "more": true
         },
         {
           "words": [
-            8
-          ],
-          "text": "took",
-          "pos": "v.",
-          "ipa": "/tʊk/",
-          "zh": "带，领（take的过去式）",
-          "more": true
-        },
-        {
-          "words": [
-            9
-          ],
-          "text": "me",
-          "pos": "pron.",
-          "ipa": "/miː/",
-          "zh": "我（宾格）",
-          "more": true
-        },
-        {
-          "words": [
+            8,
+            9,
             10,
             11,
             12
           ],
-          "text": "under the wing",
+          "text": "took me under the wing",
           "pos": "词组",
-          "ipa": "/ˈʌndə ðə wɪŋ/",
-          "zh": "在保护下",
+          "ipa": "/tʊk mi ˈʌndə ðə wɪŋ/",
+          "zh": "照顾我，保护我",
           "more": true
         },
         {
@@ -6389,13 +6442,13 @@
           "text": "growing up",
           "pos": "词组",
           "ipa": "/ˈɡrəʊɪŋ ʌp/",
-          "zh": "成长过程中",
+          "zh": "成长，长大",
           "more": true
         }
       ]
     },
     {
-      "id": 35,
+      "id": 34,
       "speaker": "Neil",
       "start": 140.33,
       "end": 144.13,
@@ -6542,7 +6595,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 35,
       "speaker": "Neil",
       "start": 144.5,
       "end": 147.88,
@@ -6721,7 +6774,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 36,
       "speaker": "Pippa",
       "start": 148.54,
       "end": 151.23,
@@ -6859,7 +6912,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 37,
       "speaker": "Pippa",
       "start": 151.51,
       "end": 155.12,
@@ -7079,7 +7132,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 38,
       "speaker": "Neil",
       "start": 155.3,
       "end": 161.6,
@@ -7391,7 +7444,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 39,
       "speaker": "Neil",
       "start": 161.98,
       "end": 166.4,
@@ -7607,7 +7660,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 40,
       "speaker": "Pippa",
       "start": 166.86,
       "end": 169.46,
@@ -7699,7 +7752,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 41,
       "speaker": "Josh Robinson",
       "start": 170.36,
       "end": 175.75,
@@ -7935,7 +7988,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 42,
       "speaker": "Josh Robinson",
       "start": 176.4,
       "end": 179.48,
@@ -8121,7 +8174,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 43,
       "speaker": "Pippa",
       "start": 180.02,
       "end": 182.44,
@@ -8261,7 +8314,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 44,
       "speaker": "Pippa",
       "start": 182.63,
       "end": 186.72,
@@ -8513,7 +8566,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 45,
       "speaker": "Neil",
       "start": 187.0,
       "end": 191.46,
@@ -8610,7 +8663,7 @@
           "key": "people"
         }
       ],
-      "zh": "busking 是音乐人赚钱和给更多人表演的常见方式。",
+      "zh": "Busking是音乐家赚钱、给更多人表演的常见方式。",
       "notes": [
         {
           "words": [
@@ -8699,7 +8752,7 @@
           "text": "make",
           "pos": "v.",
           "ipa": "/meɪk/",
-          "zh": "赚（钱）",
+          "zh": "赚",
           "more": true
         },
         {
@@ -8718,7 +8771,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "并且",
           "more": true
         },
@@ -8765,11 +8818,11 @@
       ]
     },
     {
-      "id": 47,
+      "id": 46,
       "speaker": "Neil",
       "start": 191.69,
       "end": 198.8,
-      "text": "And as Josh told BBC Learning English programme My Song, My Home it can help musicians to get new opportunities.",
+      "text": "And as Josh told BBC Learning English programme My Song, My Home, it can help musicians to get new opportunities.",
       "words": [
         {
           "text": "And",
@@ -8838,7 +8891,7 @@
           "key": "my"
         },
         {
-          "text": "Home",
+          "text": "Home,",
           "start": 195.36,
           "end": 195.68,
           "key": "home"
@@ -8892,7 +8945,7 @@
           "key": "opportunities"
         }
       ],
-      "zh": "就像乔什在 BBC 学英语节目《我的歌，我的家》里说的，这能帮音乐人得到新机会。",
+      "zh": "Josh在BBC Learning English的节目My Song, My Home里说，这能帮音乐家得到新机会。",
       "notes": [
         {
           "words": [
@@ -8901,7 +8954,7 @@
           "text": "And",
           "pos": "conj.",
           "ipa": "/ænd/",
-          "zh": "和；并且",
+          "zh": "而且",
           "more": true
         },
         {
@@ -8921,7 +8974,7 @@
           "text": "Josh",
           "pos": "名字",
           "ipa": "/dʒɒʃ/",
-          "zh": "人名（乔希）",
+          "zh": "人名（主持人）",
           "more": false
         },
         {
@@ -8943,7 +8996,7 @@
           "text": "BBC Learning English",
           "pos": "名字",
           "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ/",
-          "zh": "节目名（BBC学英语）",
+          "zh": "节目名",
           "more": false
         },
         {
@@ -8966,7 +9019,7 @@
           "text": "My Song, My Home",
           "pos": "名字",
           "ipa": "/maɪ sɒŋ maɪ həʊm/",
-          "zh": "节目名（我的歌，我的家）",
+          "zh": "节目名",
           "more": false
         },
         {
@@ -8986,7 +9039,7 @@
           "text": "can",
           "pos": "aux.",
           "ipa": "/kæn/",
-          "zh": "能",
+          "zh": "能够",
           "more": true
         },
         {
@@ -9026,7 +9079,7 @@
           "text": "get",
           "pos": "v.",
           "ipa": "/ɡet/",
-          "zh": "获得",
+          "zh": "得到",
           "more": true
         },
         {
@@ -9052,7 +9105,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 47,
       "speaker": "Josh Robinson",
       "start": 199.53,
       "end": 204.88,
@@ -9173,7 +9226,7 @@
           "key": "years"
         }
       ],
-      "zh": "这差不多是我主要的收入来源，让我这十年左右一直能撑下去。",
+      "zh": "这差不多是我的main earner，主要收入来源，过去十年左右一直靠它撑着。",
       "notes": [
         {
           "words": [
@@ -9192,7 +9245,7 @@
           "text": "been",
           "pos": "v.",
           "ipa": "/biːn/",
-          "zh": "是（be 的过去分词）",
+          "zh": "是（be的过去分词）",
           "more": true
         },
         {
@@ -9203,8 +9256,8 @@
           ],
           "text": "kind of like",
           "pos": "词组",
-          "ipa": "/kaɪnd əv laɪk/",
-          "zh": "有点像；算是",
+          "ipa": "/ˈkaɪnd əv laɪk/",
+          "zh": "有点像",
           "more": true
         },
         {
@@ -9234,7 +9287,7 @@
           "text": "earner",
           "pos": "n.",
           "ipa": "/ˈɜːnə(r)/",
-          "zh": "收入来源；赚钱的东西",
+          "zh": "收入来源",
           "more": true
         },
         {
@@ -9249,13 +9302,12 @@
         },
         {
           "words": [
-            9,
-            11
+            9
           ],
-          "text": "kept going",
-          "pos": "词组",
-          "ipa": "/kept ˈɡəʊɪŋ/",
-          "zh": "让…坚持下去",
+          "text": "kept",
+          "pos": "v.",
+          "ipa": "/kept/",
+          "zh": "使保持（keep的过去分词）",
           "more": true
         },
         {
@@ -9270,12 +9322,22 @@
         },
         {
           "words": [
+            11
+          ],
+          "text": "going",
+          "pos": "v.",
+          "ipa": "/ˈɡəʊɪŋ/",
+          "zh": "继续（go的现在分词）",
+          "more": true
+        },
+        {
+          "words": [
             12
           ],
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "（表示时间）达，计",
+          "zh": "持续（一段时间）",
           "more": true
         },
         {
@@ -9285,7 +9347,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这，那",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -9295,7 +9357,7 @@
           "text": "last",
           "pos": "adj.",
           "ipa": "/lɑːst/",
-          "zh": "最近的；过去的",
+          "zh": "最近的",
           "more": true
         },
         {
@@ -9316,7 +9378,7 @@
           "text": "or so",
           "pos": "词组",
           "ipa": "/ɔː səʊ/",
-          "zh": "大约；左右",
+          "zh": "大约",
           "more": true
         },
         {
@@ -9332,7 +9394,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 48,
       "speaker": "Josh Robinson",
       "start": 205.24,
       "end": 209.0,
@@ -9488,7 +9550,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 49,
       "speaker": "Josh Robinson",
       "start": 209.19,
       "end": 211.49,
@@ -9676,7 +9738,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 50,
       "speaker": "Josh Robinson",
       "start": 211.92,
       "end": 213.44,
@@ -9725,14 +9787,14 @@
           "key": "busking"
         }
       ],
-      "zh": "所以我特别感谢街头卖艺（busking，在街头表演赚钱）。",
+      "zh": "所以我特别感谢busking，owe a lot to就是很感激、多亏了它。",
       "notes": [
         {
           "words": [
             0
           ],
           "text": "So",
-          "pos": "adv.",
+          "pos": "conj.",
           "ipa": "/səʊ/",
           "zh": "所以",
           "more": true
@@ -9775,7 +9837,7 @@
           "text": "to",
           "pos": "prep.",
           "ipa": "/tuː/",
-          "zh": "对……",
+          "zh": "对，向",
           "more": true
         },
         {
@@ -9791,11 +9853,11 @@
       ]
     },
     {
-      "id": 52,
+      "id": 51,
       "speaker": "Pippa",
       "start": 213.68,
       "end": 218.21,
-      "text": "Busking is Josh’s main earner it’s his main source of money.",
+      "text": "Busking is Josh’s main earner, it’s his main source of money.",
       "words": [
         {
           "text": "Busking",
@@ -9822,7 +9884,7 @@
           "key": "main"
         },
         {
-          "text": "earner",
+          "text": "earner,",
           "start": 215.87,
           "end": 216.31,
           "key": "earner"
@@ -9864,7 +9926,7 @@
           "key": "money"
         }
       ],
-      "zh": "街头卖艺（busking）是乔什的主要收入来源，是他赚钱的主要方式。",
+      "zh": "Busking是Josh的main earner，也就是他主要的收入来源。",
       "notes": [
         {
           "words": [
@@ -9893,7 +9955,7 @@
           "text": "Josh’s",
           "pos": "名字",
           "ipa": "/ˈdʒɒʃɪz/",
-          "zh": "乔希的（人名）",
+          "zh": "人名（乔什）的",
           "more": false
         },
         {
@@ -9962,7 +10024,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……的",
           "more": true
         },
@@ -9979,7 +10041,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 52,
       "speaker": "Neil",
       "start": 218.39,
       "end": 222.56,
@@ -10058,7 +10120,7 @@
           "key": "connections"
         }
       ],
-      "zh": "他说街头卖艺（busking）给他带来了所有的演出和人际关系。",
+      "zh": "他说busking给他带来了所有的gigs和人际关系，gigs就是演出。",
       "notes": [
         {
           "words": [
@@ -10087,7 +10149,7 @@
           "text": "that",
           "pos": "conj.",
           "ipa": "/ðæt/",
-          "zh": "（引导从句）",
+          "zh": "（引导宾语从句）",
           "more": true
         },
         {
@@ -10148,7 +10210,7 @@
           "text": "gigs",
           "pos": "n.",
           "ipa": "/ɡɪɡz/",
-          "zh": "现场演出",
+          "zh": "演出",
           "more": true
         },
         {
@@ -10174,7 +10236,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 53,
       "speaker": "Neil",
       "start": 222.72,
       "end": 224.66,
@@ -10250,7 +10312,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 54,
       "speaker": "Neil",
       "start": 224.81,
       "end": 226.75,
@@ -10358,7 +10420,7 @@
       ]
     },
     {
-      "id": 56,
+      "id": 55,
       "speaker": "Pippa",
       "start": 227.07,
       "end": 229.49,
@@ -10489,7 +10551,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 56,
       "speaker": "Pippa",
       "start": 229.79,
       "end": 235.83,
@@ -10796,7 +10858,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 57,
       "speaker": "Pippa",
       "start": 236.44,
       "end": 239.96,
@@ -11000,7 +11062,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 58,
       "speaker": "Neil",
       "start": 239.99,
       "end": 240.8,
@@ -11067,7 +11129,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 59,
       "speaker": "Pippa",
       "start": 241.1,
       "end": 247.09,
@@ -11327,7 +11389,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 60,
       "speaker": "Pippa",
       "start": 247.2,
       "end": 248.57,
@@ -11376,7 +11438,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 61,
       "speaker": "Clip from song",
       "start": 252.96,
       "end": 256.24,
@@ -11500,7 +11562,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 62,
       "speaker": "Clip from song",
       "start": 256.88,
       "end": 261.37,
@@ -11624,7 +11686,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 63,
       "speaker": "Clip from song",
       "start": 261.91,
       "end": 268.39,
@@ -11812,7 +11874,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 64,
       "speaker": "Clip from song",
       "start": 268.86,
       "end": 272.29,
@@ -11920,7 +11982,7 @@
       ]
     },
     {
-      "id": 66,
+      "id": 65,
       "speaker": "Clip from song",
       "start": 272.85,
       "end": 276.82,
@@ -12044,7 +12106,7 @@
       ]
     },
     {
-      "id": 67,
+      "id": 66,
       "speaker": "Neil",
       "start": 280.42,
       "end": 281.91,
@@ -12159,7 +12221,7 @@
       ]
     },
     {
-      "id": 68,
+      "id": 67,
       "speaker": "Neil",
       "start": 281.91,
       "end": 283.08,
@@ -12251,7 +12313,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 68,
       "speaker": "Pippa",
       "start": 283.41,
       "end": 292.96,
@@ -12432,7 +12494,7 @@
           "key": "episode"
         }
       ],
-      "zh": "你可以在我们的网站bbc learningenglish com上找到这个系列里音乐家的表演，我们也会在节目下方的备注里放一个链接。",
+      "zh": "你可以在我们网站bbc learningenglish com上看到这个系列里音乐家的表演，我们也会在本集下面的说明里放个链接。",
       "notes": [
         {
           "words": [
@@ -12441,7 +12503,7 @@
           "text": "Well",
           "pos": "int.",
           "ipa": "/wel/",
-          "zh": "嗯（用于引出话）",
+          "zh": "嗯，那么",
           "more": true
         },
         {
@@ -12460,8 +12522,8 @@
           ],
           "text": "can",
           "pos": "aux.",
-          "ipa": "/kən/",
-          "zh": "可以",
+          "ipa": "/kæn/",
+          "zh": "可以，能够",
           "more": true
         },
         {
@@ -12471,7 +12533,7 @@
           "text": "find",
           "pos": "v.",
           "ipa": "/faɪnd/",
-          "zh": "找到",
+          "zh": "找到，查找",
           "more": true
         },
         {
@@ -12481,7 +12543,7 @@
           "text": "performances",
           "pos": "n.",
           "ipa": "/pəˈfɔːmənsɪz/",
-          "zh": "表演",
+          "zh": "表演，演出",
           "more": true
         },
         {
@@ -12491,7 +12553,7 @@
           "text": "by",
           "pos": "prep.",
           "ipa": "/baɪ/",
-          "zh": "由（某人）",
+          "zh": "由，出自",
           "more": true
         },
         {
@@ -12501,7 +12563,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -12531,7 +12593,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -12541,7 +12603,7 @@
           "text": "series",
           "pos": "n.",
           "ipa": "/ˈsɪəriːz/",
-          "zh": "系列节目",
+          "zh": "系列（节目）",
           "more": true
         },
         {
@@ -12582,7 +12644,7 @@
           ],
           "text": "bbc learningenglish com",
           "pos": "名字",
-          "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ ˈkɒm/",
+          "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ ˌkɒm/",
           "zh": "网站名",
           "more": false
         },
@@ -12592,8 +12654,8 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而且",
+          "ipa": "/ænd/",
+          "zh": "而且，并且",
           "more": true
         },
         {
@@ -12613,7 +12675,7 @@
           "text": "also",
           "pos": "adv.",
           "ipa": "/ˈɔːlsəʊ/",
-          "zh": "也",
+          "zh": "也，还",
           "more": true
         },
         {
@@ -12623,7 +12685,7 @@
           "text": "put",
           "pos": "v.",
           "ipa": "/pʊt/",
-          "zh": "放",
+          "zh": "放，放置",
           "more": true
         },
         {
@@ -12633,7 +12695,7 @@
           "text": "a",
           "pos": "art.",
           "ipa": "/ə/",
-          "zh": "一个",
+          "zh": "一个（不定冠词）",
           "more": true
         },
         {
@@ -12663,7 +12725,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -12673,7 +12735,7 @@
           "text": "notes",
           "pos": "n.",
           "ipa": "/nəʊts/",
-          "zh": "（节目）说明",
+          "zh": "（节目）说明，注释",
           "more": true
         },
         {
@@ -12709,40 +12771,18 @@
       ]
     },
     {
-      "id": 70,
-      "speaker": "Pippa",
+      "id": 69,
+      "speaker": "Neil",
       "start": 293.25,
-      "end": 293.75,
-      "text": "Okay,",
+      "end": 295.44,
+      "text": "Okay, So what about your question.",
       "words": [
         {
           "text": "Okay,",
           "start": 293.55,
           "end": 293.75,
           "key": "okay"
-        }
-      ],
-      "zh": "好的，",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Okay",
-          "pos": "int.",
-          "ipa": "/ˌəʊˈkeɪ/",
-          "zh": "好的",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "speaker": "Neil",
-      "start": 293.78,
-      "end": 295.44,
-      "text": "So what about your question.",
-      "words": [
+        },
         {
           "text": "So",
           "start": 293.91,
@@ -12774,11 +12814,21 @@
           "key": "question"
         }
       ],
-      "zh": "那你的问题呢。",
+      "zh": "好，那你的问题呢？",
       "notes": [
         {
           "words": [
             0
+          ],
+          "text": "Okay",
+          "pos": "int.",
+          "ipa": "/ˌəʊˈkeɪ/",
+          "zh": "好的",
+          "more": true
+        },
+        {
+          "words": [
+            1
           ],
           "text": "So",
           "pos": "adv.",
@@ -12788,27 +12838,18 @@
         },
         {
           "words": [
-            1
-          ],
-          "text": "what",
-          "pos": "pron.",
-          "ipa": "/wɒt/",
-          "zh": "什么",
-          "more": true
-        },
-        {
-          "words": [
-            2
-          ],
-          "text": "about",
-          "pos": "prep.",
-          "ipa": "/əˈbaʊt/",
-          "zh": "关于",
-          "more": true
-        },
-        {
-          "words": [
+            2,
             3
+          ],
+          "text": "what about",
+          "pos": "词组",
+          "ipa": "/wɒt əˈbaʊt/",
+          "zh": "……怎么样",
+          "more": true
+        },
+        {
+          "words": [
+            4
           ],
           "text": "your",
           "pos": "pron.",
@@ -12818,7 +12859,7 @@
         },
         {
           "words": [
-            4
+            5
           ],
           "text": "question",
           "pos": "n.",
@@ -12829,7 +12870,7 @@
       ]
     },
     {
-      "id": 72,
+      "id": 70,
       "speaker": "Neil",
       "start": 295.44,
       "end": 295.84,
@@ -12842,7 +12883,7 @@
           "key": "pippa"
         }
       ],
-      "zh": "皮帕？",
+      "zh": "Pippa？",
       "notes": [
         {
           "words": [
@@ -12857,7 +12898,7 @@
       ]
     },
     {
-      "id": 73,
+      "id": 71,
       "speaker": "Pippa",
       "start": 296.23,
       "end": 301.6,
@@ -13091,7 +13132,7 @@
       ]
     },
     {
-      "id": 74,
+      "id": 72,
       "speaker": "Pippa",
       "start": 301.95,
       "end": 309.62,
@@ -13378,7 +13419,7 @@
       ]
     },
     {
-      "id": 75,
+      "id": 73,
       "speaker": "Pippa",
       "start": 309.62,
       "end": 314.27,
@@ -13564,7 +13605,7 @@
       ]
     },
     {
-      "id": 76,
+      "id": 74,
       "speaker": "Neil",
       "start": 314.44,
       "end": 316.13,
@@ -13640,7 +13681,7 @@
       ]
     },
     {
-      "id": 77,
+      "id": 75,
       "speaker": "Neil",
       "start": 316.13,
       "end": 317.13,
@@ -13739,7 +13780,7 @@
       ]
     },
     {
-      "id": 78,
+      "id": 76,
       "speaker": "Neil",
       "start": 318.12,
       "end": 327.29,
@@ -14117,7 +14158,7 @@
       ]
     },
     {
-      "id": 79,
+      "id": 77,
       "speaker": "Pippa",
       "start": 327.62,
       "end": 332.69,
@@ -14180,12 +14221,12 @@
         {
           "text": "their",
           "start": 331.76,
-          "end": 331.92,
+          "end": 332.04,
           "key": "their"
         },
         {
           "text": "own",
-          "start": 331.92,
+          "start": 332.04,
           "end": 332.4,
           "key": "own"
         },
@@ -14196,7 +14237,7 @@
           "key": "music"
         }
       ],
-      "zh": "Songwriters' circles 是给对写自己音乐感兴趣的人开的聚会。",
+      "zh": "Songwriters' circles就是喜欢自己写音乐的人聚在一起的聚会。",
       "notes": [
         {
           "words": [
@@ -14206,7 +14247,7 @@
           "text": "Songwriters' circles",
           "pos": "词组",
           "ipa": "/ˈsɒŋraɪtəz ˈsɜːklz/",
-          "zh": "词曲创作圈",
+          "zh": "词曲作者圈子",
           "more": true
         },
         {
@@ -14236,7 +14277,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "给",
+          "zh": "给；供",
           "more": true
         },
         {
@@ -14303,21 +14344,27 @@
       ]
     },
     {
-      "id": 80,
+      "id": 78,
       "speaker": "Neil",
       "start": 332.89,
       "end": 335.11,
-      "text": "bunch of people is group of people.",
+      "text": "A bunch of people is a group of people.",
       "words": [
         {
-          "text": "bunch",
+          "text": "A",
           "start": 333.0,
-          "end": 333.4,
+          "end": 333.16,
+          "key": "a"
+        },
+        {
+          "text": "bunch",
+          "start": 333.16,
+          "end": 333.51,
           "key": "bunch"
         },
         {
           "text": "of",
-          "start": 333.4,
+          "start": 333.51,
           "end": 333.64,
           "key": "of"
         },
@@ -14334,8 +14381,14 @@
           "key": "is"
         },
         {
-          "text": "group",
+          "text": "a",
           "start": 334.2,
+          "end": 334.28,
+          "key": "a"
+        },
+        {
+          "text": "group",
+          "start": 334.28,
           "end": 334.6,
           "key": "group"
         },
@@ -14352,22 +14405,23 @@
           "key": "people"
         }
       ],
-      "zh": "a bunch of people 就是一群人。",
+      "zh": "A bunch of people就是一群人。",
       "notes": [
         {
           "words": [
             0,
-            1
+            1,
+            2
           ],
-          "text": "bunch of",
+          "text": "a bunch of",
           "pos": "词组",
-          "ipa": "/bʌntʃ əv/",
+          "ipa": "/ə bʌntʃ əv/",
           "zh": "一群",
           "more": true
         },
         {
           "words": [
-            2
+            3
           ],
           "text": "people",
           "pos": "n.",
@@ -14377,7 +14431,7 @@
         },
         {
           "words": [
-            3
+            4
           ],
           "text": "is",
           "pos": "v.",
@@ -14387,33 +14441,52 @@
         },
         {
           "words": [
-            4
+            5
           ],
-          "text": "group",
-          "pos": "n.",
-          "ipa": "/ɡruːp/",
-          "zh": "组；群",
+          "text": "a",
+          "pos": "art.",
+          "ipa": "/ə/",
+          "zh": "一个",
           "more": true
         },
         {
           "words": [
-            5,
             6
           ],
-          "text": "of people",
-          "pos": "词组",
-          "ipa": "/əv ˈpiːpl/",
-          "zh": "人的",
+          "text": "group",
+          "pos": "n.",
+          "ipa": "/ɡruːp/",
+          "zh": "群；组",
+          "more": true
+        },
+        {
+          "words": [
+            7
+          ],
+          "text": "of",
+          "pos": "prep.",
+          "ipa": "/əv/",
+          "zh": "……的",
+          "more": true
+        },
+        {
+          "words": [
+            8
+          ],
+          "text": "people",
+          "pos": "n.",
+          "ipa": "/ˈpiːpl/",
+          "zh": "人",
           "more": true
         }
       ]
     },
     {
-      "id": 81,
+      "id": 79,
       "speaker": "Pippa",
       "start": 335.4,
       "end": 339.79,
-      "text": "The expression someone under your wing means protect or guide someone.",
+      "text": "The expression take someone under your wing means to protect or guide someone.",
       "words": [
         {
           "text": "The",
@@ -14428,20 +14501,26 @@
           "key": "expression"
         },
         {
-          "text": "someone",
+          "text": "take",
           "start": 336.36,
+          "end": 336.62,
+          "key": "take"
+        },
+        {
+          "text": "someone",
+          "start": 336.62,
           "end": 337.08,
           "key": "someone"
         },
         {
           "text": "under",
           "start": 337.08,
-          "end": 337.2,
+          "end": 337.23,
           "key": "under"
         },
         {
           "text": "your",
-          "start": 337.2,
+          "start": 337.23,
           "end": 337.48,
           "key": "your"
         },
@@ -14454,35 +14533,41 @@
         {
           "text": "means",
           "start": 337.88,
-          "end": 338.12,
+          "end": 338.17,
           "key": "means"
         },
         {
+          "text": "to",
+          "start": 338.17,
+          "end": 338.27,
+          "key": "to"
+        },
+        {
           "text": "protect",
-          "start": 338.12,
-          "end": 338.36,
+          "start": 338.27,
+          "end": 338.77,
           "key": "protect"
         },
         {
           "text": "or",
-          "start": 338.36,
+          "start": 338.77,
           "end": 339.04,
           "key": "or"
         },
         {
           "text": "guide",
           "start": 339.04,
-          "end": 339.24,
+          "end": 339.29,
           "key": "guide"
         },
         {
           "text": "someone.",
-          "start": 339.24,
+          "start": 339.29,
           "end": 339.84,
           "key": "someone"
         }
       ],
-      "zh": "take someone under your wing 这个说法意思是保护或指导某人。",
+      "zh": "take someone under your wing 这个说法，意思就是保护或者指导某个人。",
       "notes": [
         {
           "words": [
@@ -14509,17 +14594,18 @@
             2,
             3,
             4,
-            5
+            5,
+            6
           ],
-          "text": "someone under your wing",
+          "text": "take someone under your wing",
           "pos": "词组",
-          "ipa": "/ˈsʌmwʌn ˈʌndə(r) jɔː(r) wɪŋ/",
-          "zh": "受你照顾的人",
+          "ipa": "/teɪk ˈsʌmwʌn ˈʌndə(r) jɔː(r) wɪŋ/",
+          "zh": "保护、照顾某人",
           "more": true
         },
         {
           "words": [
-            6
+            7
           ],
           "text": "means",
           "pos": "v.",
@@ -14529,7 +14615,17 @@
         },
         {
           "words": [
-            7
+            8
+          ],
+          "text": "to",
+          "pos": "不定式",
+          "ipa": "/tə/",
+          "zh": "不用翻译",
+          "more": true
+        },
+        {
+          "words": [
+            9
           ],
           "text": "protect",
           "pos": "v.",
@@ -14539,7 +14635,7 @@
         },
         {
           "words": [
-            8
+            10
           ],
           "text": "or",
           "pos": "conj.",
@@ -14549,7 +14645,7 @@
         },
         {
           "words": [
-            9
+            11
           ],
           "text": "guide",
           "pos": "v.",
@@ -14559,7 +14655,7 @@
         },
         {
           "words": [
-            10
+            12
           ],
           "text": "someone",
           "pos": "pron.",
@@ -14570,11 +14666,11 @@
       ]
     },
     {
-      "id": 82,
+      "id": 80,
       "speaker": "Neil",
       "start": 340.13,
       "end": 346.73,
-      "text": "Busking performing in public place money, a busker someone who performs on the street money.",
+      "text": "Busking is performing in a public place for money, and a busker is someone who performs on the street for money.",
       "words": [
         {
           "text": "Busking",
@@ -14583,8 +14679,14 @@
           "key": "busking"
         },
         {
-          "text": "performing",
+          "text": "is",
           "start": 340.88,
+          "end": 341.03,
+          "key": "is"
+        },
+        {
+          "text": "performing",
+          "start": 341.03,
           "end": 341.56,
           "key": "performing"
         },
@@ -14595,8 +14697,14 @@
           "key": "in"
         },
         {
-          "text": "public",
+          "text": "a",
           "start": 341.64,
+          "end": 341.74,
+          "key": "a"
+        },
+        {
+          "text": "public",
+          "start": 341.74,
           "end": 342.16,
           "key": "public"
         },
@@ -14607,14 +14715,26 @@
           "key": "place"
         },
         {
-          "text": "money,",
+          "text": "for",
           "start": 342.44,
+          "end": 342.56,
+          "key": "for"
+        },
+        {
+          "text": "money,",
+          "start": 342.56,
           "end": 343.2,
           "key": "money"
         },
         {
-          "text": "a",
+          "text": "and",
           "start": 343.2,
+          "end": 343.53,
+          "key": "and"
+        },
+        {
+          "text": "a",
+          "start": 343.53,
           "end": 343.64,
           "key": "a"
         },
@@ -14625,49 +14745,61 @@
           "key": "busker"
         },
         {
-          "text": "someone",
+          "text": "is",
           "start": 344.08,
-          "end": 344.79,
+          "end": 344.32,
+          "key": "is"
+        },
+        {
+          "text": "someone",
+          "start": 344.32,
+          "end": 344.9,
           "key": "someone"
         },
         {
           "text": "who",
-          "start": 344.79,
-          "end": 345.02,
+          "start": 344.9,
+          "end": 345.43,
           "key": "who"
         },
         {
           "text": "performs",
-          "start": 345.02,
-          "end": 345.64,
+          "start": 345.43,
+          "end": 345.66,
           "key": "performs"
         },
         {
           "text": "on",
-          "start": 345.64,
+          "start": 345.66,
           "end": 345.68,
           "key": "on"
         },
         {
           "text": "the",
           "start": 345.68,
-          "end": 345.8,
+          "end": 345.88,
           "key": "the"
         },
         {
           "text": "street",
-          "start": 345.8,
+          "start": 345.88,
           "end": 346.32,
           "key": "street"
         },
         {
-          "text": "money.",
+          "text": "for",
           "start": 346.32,
+          "end": 346.44,
+          "key": "for"
+        },
+        {
+          "text": "money.",
+          "start": 346.44,
           "end": 346.84,
           "key": "money"
         }
       ],
-      "zh": "Busking 是在公共场所表演赚钱，a busker 就是在街上表演赚钱的人。",
+      "zh": "Busking 就是在公共场所表演赚钱，busker 就是在街上表演赚钱的人。",
       "notes": [
         {
           "words": [
@@ -14683,6 +14815,16 @@
           "words": [
             1
           ],
+          "text": "is",
+          "pos": "v.",
+          "ipa": "/ɪz/",
+          "zh": "是",
+          "more": true
+        },
+        {
+          "words": [
+            2
+          ],
           "text": "performing",
           "pos": "v.",
           "ipa": "/pəˈfɔːmɪŋ/",
@@ -14691,7 +14833,7 @@
         },
         {
           "words": [
-            2
+            3
           ],
           "text": "in",
           "pos": "prep.",
@@ -14701,37 +14843,7 @@
         },
         {
           "words": [
-            3
-          ],
-          "text": "public",
-          "pos": "adj.",
-          "ipa": "/ˈpʌblɪk/",
-          "zh": "公共的",
-          "more": true
-        },
-        {
-          "words": [
             4
-          ],
-          "text": "place",
-          "pos": "n.",
-          "ipa": "/pleɪs/",
-          "zh": "地方",
-          "more": true
-        },
-        {
-          "words": [
-            5
-          ],
-          "text": "money",
-          "pos": "n.",
-          "ipa": "/ˈmʌni/",
-          "zh": "钱",
-          "more": true
-        },
-        {
-          "words": [
-            6
           ],
           "text": "a",
           "pos": "art.",
@@ -14741,7 +14853,67 @@
         },
         {
           "words": [
+            5
+          ],
+          "text": "public",
+          "pos": "adj.",
+          "ipa": "/ˈpʌblɪk/",
+          "zh": "公共的",
+          "more": true
+        },
+        {
+          "words": [
+            6
+          ],
+          "text": "place",
+          "pos": "n.",
+          "ipa": "/pleɪs/",
+          "zh": "地方",
+          "more": true
+        },
+        {
+          "words": [
             7
+          ],
+          "text": "for",
+          "pos": "prep.",
+          "ipa": "/fɔː(r)/",
+          "zh": "为了",
+          "more": true
+        },
+        {
+          "words": [
+            8
+          ],
+          "text": "money",
+          "pos": "n.",
+          "ipa": "/ˈmʌni/",
+          "zh": "钱",
+          "more": true
+        },
+        {
+          "words": [
+            9
+          ],
+          "text": "and",
+          "pos": "conj.",
+          "ipa": "/ænd/",
+          "zh": "和；而且",
+          "more": true
+        },
+        {
+          "words": [
+            10
+          ],
+          "text": "a",
+          "pos": "art.",
+          "ipa": "/ə/",
+          "zh": "一个",
+          "more": true
+        },
+        {
+          "words": [
+            11
           ],
           "text": "busker",
           "pos": "n.",
@@ -14751,7 +14923,17 @@
         },
         {
           "words": [
-            8
+            12
+          ],
+          "text": "is",
+          "pos": "v.",
+          "ipa": "/ɪz/",
+          "zh": "是",
+          "more": true
+        },
+        {
+          "words": [
+            13
           ],
           "text": "someone",
           "pos": "pron.",
@@ -14761,7 +14943,7 @@
         },
         {
           "words": [
-            9
+            14
           ],
           "text": "who",
           "pos": "pron.",
@@ -14771,7 +14953,7 @@
         },
         {
           "words": [
-            10
+            15
           ],
           "text": "performs",
           "pos": "v.",
@@ -14781,7 +14963,7 @@
         },
         {
           "words": [
-            11
+            16
           ],
           "text": "on",
           "pos": "prep.",
@@ -14791,17 +14973,17 @@
         },
         {
           "words": [
-            12
+            17
           ],
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这（那）个",
+          "zh": "这；那",
           "more": true
         },
         {
           "words": [
-            13
+            18
           ],
           "text": "street",
           "pos": "n.",
@@ -14811,7 +14993,17 @@
         },
         {
           "words": [
-            14
+            19
+          ],
+          "text": "for",
+          "pos": "prep.",
+          "ipa": "/fɔː(r)/",
+          "zh": "为了",
+          "more": true
+        },
+        {
+          "words": [
+            20
           ],
           "text": "money",
           "pos": "n.",
@@ -14822,7 +15014,7 @@
       ]
     },
     {
-      "id": 83,
+      "id": 81,
       "speaker": "Pippa",
       "start": 347.26,
       "end": 350.15,
@@ -14861,12 +15053,12 @@
         {
           "text": "main",
           "start": 348.84,
-          "end": 349.0,
+          "end": 349.15,
           "key": "main"
         },
         {
           "text": "source",
-          "start": 349.0,
+          "start": 349.15,
           "end": 349.56,
           "key": "source"
         },
@@ -14883,7 +15075,7 @@
           "key": "income"
         }
       ],
-      "zh": "Your main earner 就是你主要的收入来源。",
+      "zh": "main earner 就是你主要的收入来源。",
       "notes": [
         {
           "words": [
@@ -14961,7 +15153,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……的",
           "more": true
         },
@@ -14978,7 +15170,7 @@
       ]
     },
     {
-      "id": 84,
+      "id": 82,
       "speaker": "Neil",
       "start": 350.43,
       "end": 352.18,
@@ -15054,7 +15246,7 @@
       ]
     },
     {
-      "id": 85,
+      "id": 83,
       "speaker": "Pippa",
       "start": 352.39,
       "end": 359.56,
@@ -15382,7 +15574,7 @@
       ]
     },
     {
-      "id": 86,
+      "id": 84,
       "speaker": "Neil",
       "start": 359.8,
       "end": 367.06,
@@ -15699,7 +15891,7 @@
       ]
     },
     {
-      "id": 87,
+      "id": 85,
       "speaker": "Neil",
       "start": 367.59,
       "end": 371.67,
@@ -15942,7 +16134,7 @@
       ]
     },
     {
-      "id": 88,
+      "id": 86,
       "speaker": "Pippa",
       "start": 372.1,
       "end": 376.5,
@@ -16153,7 +16345,7 @@
       ]
     },
     {
-      "id": 89,
+      "id": 87,
       "speaker": "Pippa",
       "start": 376.58,
       "end": 377.31,
@@ -16195,7 +16387,7 @@
       ]
     },
     {
-      "id": 90,
+      "id": 88,
       "speaker": "Neil",
       "start": 377.44,
       "end": 378.16,
@@ -16223,8 +16415,8 @@
       ]
     },
     {
-      "id": 91,
-      "speaker": "Neil",
+      "id": 89,
+      "speaker": "片头片尾",
       "start": 379.26,
       "end": 383.74,
       "text": "Six Minute English from BBC Learning English dot com.",
@@ -16317,37 +16509,28 @@
           "text": "BBC Learning English",
           "pos": "名字",
           "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ/",
-          "zh": "网站名",
+          "zh": "节目名",
           "more": false
         },
         {
           "words": [
-            7
-          ],
-          "text": "dot",
-          "pos": "n.",
-          "ipa": "/dɒt/",
-          "zh": "点（网址中的.）",
-          "more": true
-        },
-        {
-          "words": [
+            7,
             8
           ],
-          "text": "com",
-          "pos": "n.",
-          "ipa": "/kɒm/",
-          "zh": "（网址）com",
+          "text": "dot com",
+          "pos": "词组",
+          "ipa": "/ˌdɒt ˈkɒm/",
+          "zh": "网站域名后缀",
           "more": true
         }
       ]
     },
     {
-      "id": 92,
-      "speaker": "Neil",
-      "start": 385.91,
-      "end": 390.96,
-      "text": "Thanks for listening (to six minute english have you heard our new music series?",
+      "id": 90,
+      "speaker": "片头片尾",
+      "start": 386.06,
+      "end": 388.35,
+      "text": "Thanks for listening to six minute english.",
       "words": [
         {
           "text": "Thanks",
@@ -16368,7 +16551,7 @@
           "key": "listening"
         },
         {
-          "text": "(to",
+          "text": "to",
           "start": 386.99,
           "end": 387.31,
           "key": "to"
@@ -16386,13 +16569,77 @@
           "key": "minute"
         },
         {
-          "text": "english",
+          "text": "english.",
           "start": 387.95,
           "end": 388.43,
           "key": "english"
+        }
+      ],
+      "zh": "谢谢收听《六分钟英语》。",
+      "notes": [
+        {
+          "words": [
+            0
+          ],
+          "text": "Thanks",
+          "pos": "int.",
+          "ipa": "/θæŋks/",
+          "zh": "谢谢",
+          "more": true
         },
         {
-          "text": "have",
+          "words": [
+            1
+          ],
+          "text": "for",
+          "pos": "prep.",
+          "ipa": "/fɔː(r)/",
+          "zh": "因为；为了",
+          "more": true
+        },
+        {
+          "words": [
+            2
+          ],
+          "text": "listening",
+          "pos": "n.",
+          "ipa": "/ˈlɪsnɪŋ/",
+          "zh": "听",
+          "more": true
+        },
+        {
+          "words": [
+            3
+          ],
+          "text": "to",
+          "pos": "prep.",
+          "ipa": "/tuː/",
+          "zh": "到；向",
+          "more": true
+        },
+        {
+          "words": [
+            4,
+            5,
+            6
+          ],
+          "text": "six minute english",
+          "pos": "名字",
+          "ipa": "/sɪks ˈmɪnɪt ˈɪŋɡlɪʃ/",
+          "zh": "节目名",
+          "more": false
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "speaker": "片头片尾",
+      "start": 388.7,
+      "end": 390.96,
+      "text": "Have you heard our new music series?",
+      "words": [
+        {
+          "text": "Have",
           "start": 388.79,
           "end": 388.99,
           "key": "have"
@@ -16434,64 +16681,21 @@
           "key": "series"
         }
       ],
-      "zh": "感谢收听《六分钟英语》，你听过我们的新音乐系列吗？",
+      "zh": "你听过我们的新音乐系列吗？",
       "notes": [
         {
           "words": [
             0
           ],
-          "text": "Thanks",
-          "pos": "n.",
-          "ipa": "/θæŋks/",
-          "zh": "感谢",
+          "text": "Have",
+          "pos": "aux.",
+          "ipa": "/hæv/",
+          "zh": "（构成现在完成时）",
           "more": true
         },
         {
           "words": [
             1
-          ],
-          "text": "for",
-          "pos": "prep.",
-          "ipa": "/fɔː(r)/",
-          "zh": "因为",
-          "more": true
-        },
-        {
-          "words": [
-            2
-          ],
-          "text": "listening",
-          "pos": "v.",
-          "ipa": "/ˈlɪsnɪŋ/",
-          "zh": "听",
-          "more": true
-        },
-        {
-          "words": [
-            3,
-            4,
-            5,
-            6
-          ],
-          "text": "(to six minute english",
-          "pos": "词组",
-          "ipa": "/tə sɪks ˈmɪnɪt ˈɪŋɡlɪʃ/",
-          "zh": "（到六分钟英语",
-          "more": true
-        },
-        {
-          "words": [
-            7
-          ],
-          "text": "have",
-          "pos": "aux.",
-          "ipa": "/hæv/",
-          "zh": "（构成完成时）",
-          "more": true
-        },
-        {
-          "words": [
-            8
           ],
           "text": "you",
           "pos": "pron.",
@@ -16501,7 +16705,7 @@
         },
         {
           "words": [
-            9
+            2
           ],
           "text": "heard",
           "pos": "v.",
@@ -16511,7 +16715,7 @@
         },
         {
           "words": [
-            10
+            3
           ],
           "text": "our",
           "pos": "pron.",
@@ -16521,7 +16725,7 @@
         },
         {
           "words": [
-            11
+            4
           ],
           "text": "new",
           "pos": "adj.",
@@ -16531,7 +16735,7 @@
         },
         {
           "words": [
-            12
+            5
           ],
           "text": "music",
           "pos": "n.",
@@ -16541,7 +16745,7 @@
         },
         {
           "words": [
-            13
+            6
           ],
           "text": "series",
           "pos": "n.",
@@ -16552,9 +16756,9 @@
       ]
     },
     {
-      "id": 93,
-      "speaker": "Neil",
-      "start": 390.98,
+      "id": 92,
+      "speaker": "片头片尾",
+      "start": 391.11,
       "end": 394.11,
       "text": "My song, my home in each episode.",
       "words": [
@@ -16601,7 +16805,7 @@
           "key": "episode"
         }
       ],
-      "zh": "My Song, My Home，每一集里。",
+      "zh": "《我的歌，我的家》，每一集。",
       "notes": [
         {
           "words": [
@@ -16650,7 +16854,7 @@
           "text": "in",
           "pos": "prep.",
           "ipa": "/ɪn/",
-          "zh": "在……中",
+          "zh": "在……里",
           "more": true
         },
         {
@@ -16670,15 +16874,15 @@
           "text": "episode",
           "pos": "n.",
           "ipa": "/ˈepɪsəʊd/",
-          "zh": "（节目）一集",
+          "zh": "（节目的）一集",
           "more": true
         }
       ]
     },
     {
-      "id": 94,
-      "speaker": "Neil",
-      "start": 394.11,
+      "id": 93,
+      "speaker": "片头片尾",
+      "start": 394.23,
       "end": 398.76,
       "text": "We visit a different place in the uk and meet a musician that lives there.",
       "words": [
@@ -16773,7 +16977,7 @@
           "key": "there"
         }
       ],
-      "zh": "我们会去英国不同的地方，见一位住在那里的音乐人。",
+      "zh": "我们会去英国不同的地方，见一位住在那里音乐人。",
       "notes": [
         {
           "words": [
@@ -16842,7 +17046,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这/那",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -16861,7 +17065,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和；并且",
           "more": true
         },
@@ -16872,7 +17076,7 @@
           "text": "meet",
           "pos": "v.",
           "ipa": "/miːt/",
-          "zh": "遇见；会见",
+          "zh": "遇见；结识",
           "more": true
         },
         {
@@ -16928,9 +17132,9 @@
       ]
     },
     {
-      "id": 95,
-      "speaker": "Neil",
-      "start": 399.38,
+      "id": 94,
+      "speaker": "片头片尾",
+      "start": 399.42,
       "end": 403.04,
       "text": "Learn english from songs and hear natural british speakers.",
       "words": [
@@ -16989,7 +17193,7 @@
           "key": "speakers"
         }
       ],
-      "zh": "从歌曲里学英语，听地道的英国人说英语。",
+      "zh": "从歌里学英语，还能听到地道的英国口音。",
       "notes": [
         {
           "words": [
@@ -17018,7 +17222,7 @@
           "text": "from",
           "pos": "prep.",
           "ipa": "/frɒm/",
-          "zh": "从……中",
+          "zh": "从……",
           "more": true
         },
         {
@@ -17038,7 +17242,7 @@
           "text": "and",
           "pos": "conj.",
           "ipa": "/ænd/",
-          "zh": "和",
+          "zh": "和；并且",
           "more": true
         },
         {
@@ -17048,7 +17252,7 @@
           "text": "hear",
           "pos": "v.",
           "ipa": "/hɪə(r)/",
-          "zh": "听见",
+          "zh": "听到",
           "more": true
         },
         {
@@ -17084,11 +17288,11 @@
       ]
     },
     {
-      "id": 96,
-      "speaker": "Neil",
-      "start": 403.51,
-      "end": 407.96,
-      "text": "Find the series on our website bbc learning english com or",
+      "id": 95,
+      "speaker": "片头片尾",
+      "start": 403.58,
+      "end": 411.71,
+      "text": "Find the series on our website bbc learning english com or follow the learning english conversations podcast in your podcast app.",
       "words": [
         {
           "text": "Find",
@@ -17155,102 +17359,7 @@
           "start": 407.71,
           "end": 408.07,
           "key": "or"
-        }
-      ],
-      "zh": "在我们的网站 bbc learning english com 上找到这个系列，或者",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Find",
-          "pos": "v.",
-          "ipa": "/faɪnd/",
-          "zh": "找到",
-          "more": true
         },
-        {
-          "words": [
-            1
-          ],
-          "text": "the",
-          "pos": "art.",
-          "ipa": "/ðə/",
-          "zh": "这个",
-          "more": true
-        },
-        {
-          "words": [
-            2
-          ],
-          "text": "series",
-          "pos": "n.",
-          "ipa": "/ˈsɪəriːz/",
-          "zh": "系列节目",
-          "more": true
-        },
-        {
-          "words": [
-            3
-          ],
-          "text": "on",
-          "pos": "prep.",
-          "ipa": "/ɒn/",
-          "zh": "在……上",
-          "more": true
-        },
-        {
-          "words": [
-            4
-          ],
-          "text": "our",
-          "pos": "pron.",
-          "ipa": "/ˈaʊə(r)/",
-          "zh": "我们的",
-          "more": true
-        },
-        {
-          "words": [
-            5
-          ],
-          "text": "website",
-          "pos": "n.",
-          "ipa": "/ˈwebsaɪt/",
-          "zh": "网站",
-          "more": true
-        },
-        {
-          "words": [
-            6,
-            7,
-            8,
-            9
-          ],
-          "text": "bbc learning english com",
-          "pos": "名字",
-          "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ kɒm/",
-          "zh": "网站名",
-          "more": false
-        },
-        {
-          "words": [
-            10
-          ],
-          "text": "or",
-          "pos": "conj.",
-          "ipa": "/ɔː(r)/",
-          "zh": "或者",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "speaker": "片头片尾",
-      "start": 408.07,
-      "end": 411.71,
-      "text": "follow the learning english conversations podcast in your podcast app.",
-      "words": [
         {
           "text": "follow",
           "start": 408.07,
@@ -17312,16 +17421,16 @@
           "key": "app"
         }
       ],
-      "zh": "在你的播客应用里关注 learning english conversations 播客。",
+      "zh": "去我们的网站 bbc learning english com 找这个系列，或者在播客 App 里关注 learning english conversations 播客。",
       "notes": [
         {
           "words": [
             0
           ],
-          "text": "follow",
+          "text": "Find",
           "pos": "v.",
-          "ipa": "/ˈfɒləʊ/",
-          "zh": "关注（节目）",
+          "ipa": "/faɪnd/",
+          "zh": "找到",
           "more": true
         },
         {
@@ -17331,25 +17440,108 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个（特指）",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
           "words": [
-            2,
-            3,
-            4,
+            2
+          ],
+          "text": "series",
+          "pos": "n.",
+          "ipa": "/ˈsɪəriːz/",
+          "zh": "系列节目",
+          "more": true
+        },
+        {
+          "words": [
+            3
+          ],
+          "text": "on",
+          "pos": "prep.",
+          "ipa": "/ɒn/",
+          "zh": "在……上",
+          "more": true
+        },
+        {
+          "words": [
+            4
+          ],
+          "text": "our",
+          "pos": "pron.",
+          "ipa": "/ˈaʊə(r)/",
+          "zh": "我们的",
+          "more": true
+        },
+        {
+          "words": [
             5
           ],
-          "text": "Learning English Conversations podcast",
+          "text": "website",
+          "pos": "n.",
+          "ipa": "/ˈwebsaɪt/",
+          "zh": "网站",
+          "more": true
+        },
+        {
+          "words": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "text": "bbc learning english com",
           "pos": "名字",
-          "ipa": "/ˈlɜːnɪŋ ˈɪŋɡlɪʃ ˌkɒnvəˈseɪʃnz ˈpɒdkɑːst/",
-          "zh": "节目名",
+          "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ ˌkɒm/",
+          "zh": "网站名",
           "more": false
         },
         {
           "words": [
-            6
+            10
+          ],
+          "text": "or",
+          "pos": "conj.",
+          "ipa": "/ɔː(r)/",
+          "zh": "或者",
+          "more": true
+        },
+        {
+          "words": [
+            11
+          ],
+          "text": "follow",
+          "pos": "v.",
+          "ipa": "/ˈfɒləʊ/",
+          "zh": "关注（节目）",
+          "more": true
+        },
+        {
+          "words": [
+            12
+          ],
+          "text": "the",
+          "pos": "art.",
+          "ipa": "/ðə/",
+          "zh": "这；那（定冠词）",
+          "more": true
+        },
+        {
+          "words": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "text": "learning english conversations podcast",
+          "pos": "名字",
+          "ipa": "/ˈlɜːnɪŋ ˈɪŋɡlɪʃ ˌkɒnvəˈseɪʃnz ˈpɒdkɑːst/",
+          "zh": "播客节目名",
+          "more": false
+        },
+        {
+          "words": [
+            17
           ],
           "text": "in",
           "pos": "prep.",
@@ -17359,7 +17551,7 @@
         },
         {
           "words": [
-            7
+            18
           ],
           "text": "your",
           "pos": "pron.",
@@ -17369,7 +17561,7 @@
         },
         {
           "words": [
-            8
+            19
           ],
           "text": "podcast",
           "pos": "n.",
@@ -17379,7 +17571,7 @@
         },
         {
           "words": [
-            9
+            20
           ],
           "text": "app",
           "pos": "n.",
@@ -17412,6 +17604,9 @@
     "50": {
       "hard": false
     },
+    "6": {
+      "hard": false
+    },
     "70s": {
       "hard": false
     },
@@ -17437,7 +17632,7 @@
       "hard": false
     },
     "along": {
-      "hard": false
+      "hard": true
     },
     "also": {
       "hard": false
@@ -17554,16 +17749,16 @@
       "hard": false
     },
     "chart": {
-      "hard": false
+      "hard": true
     },
     "charts": {
-      "hard": false
+      "hard": true
     },
     "circle": {
       "hard": false
     },
     "circles": {
-      "hard": false
+      "hard": true
     },
     "coast": {
       "hard": false
@@ -17665,7 +17860,7 @@
       "hard": false
     },
     "eve": {
-      "hard": true
+      "hard": false
     },
     "even": {
       "hard": false
@@ -17815,7 +18010,7 @@
       "hard": false
     },
     "income": {
-      "hard": false
+      "hard": true
     },
     "influenced": {
       "hard": false
@@ -18280,7 +18475,7 @@
       "hard": false
     },
     "surely": {
-      "hard": true
+      "hard": false
     },
     "take": {
       "hard": true
@@ -18364,7 +18559,7 @@
       "hard": false
     },
     "under": {
-      "hard": false
+      "hard": true
     },
     "up": {
       "hard": false
@@ -18442,7 +18637,7 @@
       "hard": true
     },
     "wink": {
-      "hard": true
+      "hard": false
     },
     "with": {
       "hard": false

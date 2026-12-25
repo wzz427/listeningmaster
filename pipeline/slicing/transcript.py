@@ -44,7 +44,12 @@ def _clean_lines(path: Path) -> tuple[list[str], set[str]]:
     lines: list[str] = []
     for raw in raw_lines:
         line = raw.strip()
+        if path.suffix.lower() == ".pdf" and line == "VOCABULARY":
+            break
         if not line or line.startswith(BOILERPLATE) or re.fullmatch(r"Page \d+ of \d+", line):
+            continue
+        if path.suffix.lower() == ".pdf" and re.fullmatch(
+                r"6 Minute English(?:\s+©\s*British Broadcasting Corporation(?:\s+\d{4})?)?", line):
             continue
         lines.append(line)
     return lines, explicit
@@ -115,11 +120,10 @@ def read_turns(path: Path) -> list[Turn]:
                 if ln in bold_lines or re.fullmatch(r"Clip from .+", ln):
                     names.add(ln)
     turns: list[Turn] = []
-    in_vocab = False
     for line in lines:
         if line == "VOCABULARY":
-            in_vocab = True
-        if not in_vocab and line in names:
+            break
+        if line in names:
             turns.append(Turn(speaker=line, text=""))
         elif turns:
             turns[-1].text = (turns[-1].text + " " + line).strip()

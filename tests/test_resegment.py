@@ -23,6 +23,9 @@ from test_slicing_safety import edited_asr, engine, load, teach, write  # noqa: 
 
 COFFEE = ROOT / "lessons" / "260821"
 ORIGINAL = json.loads((COFFEE / "lesson.json").read_text("utf8"))
+# 模拟旧课读取时由网站补算版本，不能给临时重切的句子带上原课的摘要。
+for field in ("recording", "timelineVersion", "engine"):
+    ORIGINAL.pop(field, None)
 
 
 def recut(mode, at):
@@ -47,6 +50,12 @@ def recut(mode, at):
                 section[key] += 1 if mode == "split" else -1
     check_sentences(rows, 400)
     return data
+
+
+# 1.2.0 合并了问句之前的碎片，这段原声在新版是 64。给旧编号回归保留原来的
+# 65→64/66 用例，在前文模拟一次多切。实际重跑引擎另用当前版的段首和人工修订。
+CURRENT = ORIGINAL
+ORIGINAL = recut("split", 14)
 
 
 class RecutSite(unittest.TestCase):
@@ -115,15 +124,16 @@ class RecutSite(unittest.TestCase):
         shutil.copy2(COFFEE / "ear_cache.json", self.ld)
         self.replay()
         for mode, delta in (("merge", -1), ("split", 1)):
-            fixes = load(COFFEE / "bounds_manual.json")["sentences"]
-            write(self.ld / "bounds_manual.json", {"sentences": {
-                str(int(k) + delta if int(k) > 29 else int(k)): v for k, v in fixes.items()}})
+            for name in ("bounds_manual.json", "speaker_manual.json"):
+                fixes = load(COFFEE / name)["sentences"]
+                write(self.ld / name, {"sentences": {
+                    str(int(k) + delta if int(k) > 29 else int(k)): v for k, v in fixes.items()}})
 
             def recognize(lesson, scratch):
                 write(scratch / "lessons" / lesson / "asr_raw.json", edited_asr(mode))
 
             cuts = [{"first": s["first"] + (delta if s["first"] > 29 else 0), "title": s["title"]}
-                    for s in ORIGINAL["sections"]]
+                    for s in CURRENT["sections"]]
             with (contextlib.redirect_stdout(io.StringIO()), patch.object(engine.asr_probe, "build", recognize),
                   patch.object(engine.ear_bounds, "hear", return_value=""), patch.object(teach, "ROOT", root),
                   patch.object(teach, "call", side_effect=AssertionError),
@@ -136,12 +146,12 @@ class RecutSite(unittest.TestCase):
             self.page.reload()
             self.ready()
             self.assertEqual(self.page.locator("#fullList .line.stuck").count(), 1)
-            self.assertEqual(self.page.locator("#fullList .line.stuck").get_attribute("data-i"), str(65 + delta))
-            self.page.evaluate("i => playOne(i)", 65 + delta)
+            self.assertEqual(self.page.locator("#fullList .line.stuck").get_attribute("data-i"), str(64 + delta))
+            self.page.evaluate("i => playOne(i)", 64 + delta)
             self.page.wait_for_function("!audio.paused")
             self.assertAlmostEqual(self.page.evaluate("audio.currentTime"), 222.71, delta=.35)
             self.page.evaluate("audio.pause()")
-            self.assertEqual(self.export()["origins"][0]["sentenceIds"], [65 + delta])
+            self.assertEqual(self.export()["origins"][0]["sentenceIds"], [64 + delta])
 
     def test_A125_original_split_merge(self):
         self.replay()

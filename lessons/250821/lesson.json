@@ -3,6 +3,9 @@
   "title": "What's your favourite snack?",
   "source": "BBC Learning English · 6 Minute English",
   "audio": "audio.m4a",
+  "engine": "slicing/1.2.0",
+  "recording": "3ed2f3e2b10e22c5249b2d4cd16867920ca292cc6f3341f9d9a45d74852a9048",
+  "timelineVersion": "c02b0bf8262ec4120b3bf259af0b0da769ae3f1eae7e28741d135c2c4aad72c7",
   "bodyStart": 34.26,
   "sections": [
     {
@@ -12,21 +15,21 @@
     },
     {
       "first": 21,
-      "last": 26,
+      "last": 27,
       "title": "英国最火零食是啥"
     },
     {
-      "first": 27,
-      "last": 42,
+      "first": 28,
+      "last": 43,
       "title": "为啥大家都爱吃零食"
     },
     {
-      "first": 43,
-      "last": 55,
+      "first": 44,
+      "last": 56,
       "title": "妈妈想让孩子吃健康"
     },
     {
-      "first": 56,
+      "first": 57,
       "last": 66,
       "title": "揭晓答案和复习单词"
     }
@@ -2240,7 +2243,7 @@
           "key": "meals"
         }
       ],
-      "zh": "我们来听听英国食品历史学家安妮·格雷和阿根廷厨师芭芭拉·奥亚瓦里在BBC世界服务节目《食物链》里说说他们两餐之间喜欢吃什么零食。",
+      "zh": "咱们来听听英国食物历史学家安妮·格雷和阿根廷厨师芭芭拉·奥亚瓦里在BBC世界服务节目《食物链》里说，他们两餐之间喜欢吃什么零食。",
       "notes": [
         {
           "words": [
@@ -2249,7 +2252,7 @@
           "text": "Let's",
           "pos": "缩写",
           "ipa": "/lets/",
-          "zh": "= Let us 让我们",
+          "zh": "= let us 让我们",
           "more": true
         },
         {
@@ -2269,7 +2272,7 @@
           "text": "as",
           "pos": "conj.",
           "ipa": "/æz/",
-          "zh": "当…时",
+          "zh": "当……时",
           "more": true
         },
         {
@@ -2309,7 +2312,7 @@
           "text": "Annie",
           "pos": "名字",
           "ipa": "/ˈæni/",
-          "zh": "人名（主持人）",
+          "zh": "人名（历史学家）",
           "more": false
         },
         {
@@ -2319,7 +2322,7 @@
           "text": "Gray",
           "pos": "名字",
           "ipa": "/ɡreɪ/",
-          "zh": "人名（主持人）",
+          "zh": "人名（历史学家）",
           "more": false
         },
         {
@@ -2359,7 +2362,7 @@
           "text": "Barbara",
           "pos": "名字",
           "ipa": "/ˈbɑːbərə/",
-          "zh": "人名（主持人）",
+          "zh": "人名（厨师）",
           "more": false
         },
         {
@@ -2369,7 +2372,7 @@
           "text": "Oyavari",
           "pos": "名字",
           "ipa": "/ˌɔɪəˈvɑːri/",
-          "zh": "人名（主持人）",
+          "zh": "人名（厨师）",
           "more": false
         },
         {
@@ -2390,8 +2393,8 @@
           ],
           "text": "BBC World Service",
           "pos": "名字",
-          "ipa": "/ˌbiː biː ˈsiː wɜːld ˈsɜːvɪs/",
-          "zh": "节目名",
+          "ipa": "/ˌbiː biː ˈsiː ˌwɜːld ˈsɜːvɪs/",
+          "zh": "BBC国际频道",
           "more": false
         },
         {
@@ -2412,7 +2415,7 @@
           ],
           "text": "The Food Chain",
           "pos": "名字",
-          "ipa": "/ðə fuːd tʃeɪn/",
+          "ipa": "/ðə ˈfuːd tʃeɪn/",
           "zh": "节目名",
           "more": false
         },
@@ -2474,7 +2477,7 @@
           "text": "between",
           "pos": "prep.",
           "ipa": "/bɪˈtwiːn/",
-          "zh": "在…之间",
+          "zh": "在……之间",
           "more": true
         },
         {
@@ -2484,7 +2487,7 @@
           "text": "meals",
           "pos": "n.",
           "ipa": "/miːlz/",
-          "zh": "餐",
+          "zh": "正餐",
           "more": true
         }
       ]
@@ -2494,7 +2497,7 @@
       "speaker": "Annie Gray",
       "start": 70.09,
       "end": 75.83,
-      "text": "I like salted peanuts and I love a banana preferably together actually, I find that they hit the spot.",
+      "text": "I like salted peanuts and I love a banana preferably together, actually, I find that they hit the spot.",
       "words": [
         {
           "text": "I",
@@ -2557,7 +2560,7 @@
           "key": "preferably"
         },
         {
-          "text": "together",
+          "text": "together,",
           "start": 73.86,
           "end": 74.14,
           "key": "together"
@@ -2611,7 +2614,7 @@
           "key": "spot"
         }
       ],
-      "zh": "我喜欢咸花生，也爱香蕉，最好一起吃。其实我觉得它们特别 hit the spot（正合心意）。",
+      "zh": "我喜欢咸花生，也爱吃香蕉，最好一起吃，说真的，我觉得特别对胃口。hit the spot 就是正好满足你想要的东西。",
       "notes": [
         {
           "words": [
@@ -2640,7 +2643,7 @@
           "text": "salted",
           "pos": "adj.",
           "ipa": "/ˈsɔːltɪd/",
-          "zh": "盐焗的；加盐的",
+          "zh": "加盐的",
           "more": true
         },
         {
@@ -2650,7 +2653,7 @@
           "text": "peanuts",
           "pos": "n.",
           "ipa": "/ˈpiːnʌts/",
-          "zh": "花生（复数）",
+          "zh": "花生",
           "more": true
         },
         {
@@ -2659,8 +2662,8 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "和；并且",
+          "ipa": "/ænd/",
+          "zh": "和",
           "more": true
         },
         {
@@ -2680,7 +2683,7 @@
           "text": "love",
           "pos": "v.",
           "ipa": "/lʌv/",
-          "zh": "很喜欢",
+          "zh": "非常喜欢",
           "more": true
         },
         {
@@ -2690,7 +2693,7 @@
           "text": "a",
           "pos": "art.",
           "ipa": "/ə/",
-          "zh": "一（个）",
+          "zh": "一根",
           "more": true
         },
         {
@@ -2709,8 +2712,8 @@
           ],
           "text": "preferably",
           "pos": "adv.",
-          "ipa": "/ˈprefrəbli/",
-          "zh": "最好是",
+          "ipa": "/ˈprefərəbli/",
+          "zh": "最好",
           "more": true
         },
         {
@@ -2730,7 +2733,7 @@
           "text": "actually",
           "pos": "adv.",
           "ipa": "/ˈæktʃuəli/",
-          "zh": "其实；实际上",
+          "zh": "其实",
           "more": true
         },
         {
@@ -2750,7 +2753,7 @@
           "text": "find",
           "pos": "v.",
           "ipa": "/faɪnd/",
-          "zh": "觉得；发现",
+          "zh": "发现",
           "more": true
         },
         {
@@ -2782,7 +2785,7 @@
           "text": "hit the spot",
           "pos": "词组",
           "ipa": "/hɪt ðə spɒt/",
-          "zh": "正合心意；很解馋",
+          "zh": "正合口味",
           "more": true
         }
       ]
@@ -2909,7 +2912,7 @@
           "key": "salt"
         }
       ],
-      "zh": "我最爱的零食叫 chippa，是用木薯、奶酪、黄油、牛奶和盐做的小圆面包。",
+      "zh": "我最爱的零食叫 chippa，是一种小圆面包，用木薯、奶酪、黄油、牛奶和盐做的。",
       "notes": [
         {
           "words": [
@@ -2938,7 +2941,7 @@
           "text": "snack",
           "pos": "n.",
           "ipa": "/snæk/",
-          "zh": "零食",
+          "zh": "零食；小吃",
           "more": true
         },
         {
@@ -3038,7 +3041,7 @@
           "text": "with",
           "pos": "prep.",
           "ipa": "/wɪð/",
-          "zh": "用",
+          "zh": "用；加",
           "more": true
         },
         {
@@ -3087,7 +3090,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -4722,7 +4725,7 @@
           "key": "com"
         }
       ],
-      "zh": "记住，所有词汇和小测验都在我们的网站 BBC Learning English dot com 上。",
+      "zh": "记住，所有词汇和一个小测验都在我们的网站 BBC Learning English 点 com 上。",
       "notes": [
         {
           "words": [
@@ -4730,8 +4733,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而且",
+          "ipa": "/ænd/",
+          "zh": "而且；还有",
           "more": true
         },
         {
@@ -4761,7 +4764,7 @@
           "text": "find",
           "pos": "v.",
           "ipa": "/faɪnd/",
-          "zh": "找到",
+          "zh": "找到；看到",
           "more": true
         },
         {
@@ -4769,9 +4772,9 @@
             4
           ],
           "text": "all",
-          "pos": "pron.",
+          "pos": "adj.",
           "ipa": "/ɔːl/",
-          "zh": "全部",
+          "zh": "全部的",
           "more": true
         },
         {
@@ -4781,7 +4784,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -4800,7 +4803,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -4811,7 +4814,7 @@
           "text": "a",
           "pos": "art.",
           "ipa": "/ə/",
-          "zh": "一个",
+          "zh": "一个（不定冠词）",
           "more": true
         },
         {
@@ -4890,39 +4893,17 @@
     },
     {
       "id": 21,
-      "speaker": "Beth",
+      "speaker": "Neil",
       "start": 126.09,
-      "end": 126.5,
-      "text": "Okay,",
+      "end": 128.64,
+      "text": "Okay, But first, I have a question for you, Beth.",
       "words": [
         {
           "text": "Okay,",
           "start": 126.3,
           "end": 126.5,
           "key": "okay"
-        }
-      ],
-      "zh": "好的，",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Okay",
-          "pos": "int.",
-          "ipa": "/ˌəʊˈkeɪ/",
-          "zh": "好；行",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 22,
-      "speaker": "Neil",
-      "start": 126.5,
-      "end": 128.64,
-      "text": "But first, I have a question for you, Beth.",
-      "words": [
+        },
         {
           "text": "But",
           "start": 126.58,
@@ -4978,11 +4959,21 @@
           "key": "beth"
         }
       ],
-      "zh": "但首先，Beth，我有个问题问你。",
+      "zh": "好，不过先问你一个问题，贝丝。",
       "notes": [
         {
           "words": [
             0
+          ],
+          "text": "Okay",
+          "pos": "int.",
+          "ipa": "/ˌəʊˈkeɪ/",
+          "zh": "好，那么",
+          "more": true
+        },
+        {
+          "words": [
+            1
           ],
           "text": "But",
           "pos": "conj.",
@@ -4992,7 +4983,7 @@
         },
         {
           "words": [
-            1
+            2
           ],
           "text": "first",
           "pos": "adv.",
@@ -5002,7 +4993,7 @@
         },
         {
           "words": [
-            2
+            3
           ],
           "text": "I",
           "pos": "pron.",
@@ -5012,7 +5003,7 @@
         },
         {
           "words": [
-            3
+            4
           ],
           "text": "have",
           "pos": "v.",
@@ -5022,7 +5013,7 @@
         },
         {
           "words": [
-            4
+            5
           ],
           "text": "a",
           "pos": "art.",
@@ -5032,7 +5023,7 @@
         },
         {
           "words": [
-            5
+            6
           ],
           "text": "question",
           "pos": "n.",
@@ -5042,17 +5033,17 @@
         },
         {
           "words": [
-            6
+            7
           ],
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "给",
+          "zh": "给，向",
           "more": true
         },
         {
           "words": [
-            7
+            8
           ],
           "text": "you",
           "pos": "pron.",
@@ -5062,7 +5053,7 @@
         },
         {
           "words": [
-            8
+            9
           ],
           "text": "Beth",
           "pos": "名字",
@@ -5073,7 +5064,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 22,
       "speaker": "Neil",
       "start": 129.02,
       "end": 135.76,
@@ -5176,7 +5167,7 @@
           "key": "brits"
         }
       ],
-      "zh": "根据最近 YouGov 的一项调查，下面哪种零食在英国人中最受欢迎？",
+      "zh": "根据最近一项 YouGov 调查，下面哪种零食在英国人里最受欢迎？",
       "notes": [
         {
           "words": [
@@ -5185,7 +5176,7 @@
           ],
           "text": "According to",
           "pos": "词组",
-          "ipa": "/əˈkɔːdɪŋ tə/",
+          "ipa": "/əˈkɔːdɪŋ tuː/",
           "zh": "根据",
           "more": true
         },
@@ -5245,7 +5236,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……中的",
           "more": true
         },
@@ -5256,7 +5247,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -5316,7 +5307,7 @@
           "text": "amongst",
           "pos": "prep.",
           "ipa": "/əˈmʌŋst/",
-          "zh": "在……中",
+          "zh": "在……当中",
           "more": true
         },
         {
@@ -5332,11 +5323,11 @@
       ]
     },
     {
-      "id": 24,
+      "id": 23,
       "speaker": "Neil",
       "start": 135.98,
-      "end": 142.5,
-      "text": "Is it a), crisps? b), confectionery and chocolate? or c), savoury snacks and biscuits?",
+      "end": 137.31,
+      "text": "Is it a), crisps?",
       "words": [
         {
           "text": "Is",
@@ -5361,7 +5352,59 @@
           "start": 136.85,
           "end": 137.37,
           "key": "crisps"
+        }
+      ],
+      "zh": "是 a) 薯片吗？",
+      "notes": [
+        {
+          "words": [
+            0
+          ],
+          "text": "Is",
+          "pos": "v.",
+          "ipa": "/ɪz/",
+          "zh": "是",
+          "more": true
         },
+        {
+          "words": [
+            1
+          ],
+          "text": "it",
+          "pos": "pron.",
+          "ipa": "/ɪt/",
+          "zh": "它",
+          "more": true
+        },
+        {
+          "words": [
+            2
+          ],
+          "text": "a)",
+          "pos": "n.",
+          "ipa": "/eɪ/",
+          "zh": "选项 A",
+          "more": true
+        },
+        {
+          "words": [
+            3
+          ],
+          "text": "crisps",
+          "pos": "n.",
+          "ipa": "/krɪsps/",
+          "zh": "薯片",
+          "more": true
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "speaker": "Neil",
+      "start": 137.75,
+      "end": 139.64,
+      "text": "b), confectionery and chocolate?",
+      "words": [
         {
           "text": "b),",
           "start": 137.85,
@@ -5385,7 +5428,59 @@
           "start": 139.37,
           "end": 139.73,
           "key": "chocolate"
+        }
+      ],
+      "zh": "b) 糖果和巧克力？",
+      "notes": [
+        {
+          "words": [
+            0
+          ],
+          "text": "b)",
+          "pos": "n.",
+          "ipa": "/biː/",
+          "zh": "选项 b",
+          "more": true
         },
+        {
+          "words": [
+            1
+          ],
+          "text": "confectionery",
+          "pos": "n.",
+          "ipa": "/kənˈfekʃənəri/",
+          "zh": "糖果糕点",
+          "more": true
+        },
+        {
+          "words": [
+            2
+          ],
+          "text": "and",
+          "pos": "conj.",
+          "ipa": "/ænd/",
+          "zh": "和",
+          "more": true
+        },
+        {
+          "words": [
+            3
+          ],
+          "text": "chocolate",
+          "pos": "n.",
+          "ipa": "/ˈtʃɒklət/",
+          "zh": "巧克力",
+          "more": true
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "speaker": "Neil",
+      "start": 139.64,
+      "end": 142.5,
+      "text": "or c), savoury snacks and biscuits?",
+      "words": [
         {
           "text": "or",
           "start": 140.01,
@@ -5423,91 +5518,11 @@
           "key": "biscuits"
         }
       ],
-      "zh": "是A)薯片？B)糖果和巧克力？还是C)咸味零食和饼干？",
+      "zh": "还是 c) 咸味零食和饼干？",
       "notes": [
         {
           "words": [
             0
-          ],
-          "text": "Is",
-          "pos": "v.",
-          "ipa": "/ɪz/",
-          "zh": "是",
-          "more": true
-        },
-        {
-          "words": [
-            1
-          ],
-          "text": "it",
-          "pos": "pron.",
-          "ipa": "/ɪt/",
-          "zh": "它",
-          "more": true
-        },
-        {
-          "words": [
-            2
-          ],
-          "text": "a)",
-          "pos": "n.",
-          "ipa": "/eɪ/",
-          "zh": "选项A",
-          "more": true
-        },
-        {
-          "words": [
-            3
-          ],
-          "text": "crisps",
-          "pos": "n.",
-          "ipa": "/krɪsps/",
-          "zh": "薯片",
-          "more": true
-        },
-        {
-          "words": [
-            4
-          ],
-          "text": "b)",
-          "pos": "n.",
-          "ipa": "/biː/",
-          "zh": "选项B",
-          "more": true
-        },
-        {
-          "words": [
-            5
-          ],
-          "text": "confectionery",
-          "pos": "n.",
-          "ipa": "/kənˈfekʃənri/",
-          "zh": "糖果糕点",
-          "more": true
-        },
-        {
-          "words": [
-            6
-          ],
-          "text": "and",
-          "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "和",
-          "more": true
-        },
-        {
-          "words": [
-            7
-          ],
-          "text": "chocolate",
-          "pos": "n.",
-          "ipa": "/ˈtʃɒklət/",
-          "zh": "巧克力",
-          "more": true
-        },
-        {
-          "words": [
-            8
           ],
           "text": "or",
           "pos": "conj.",
@@ -5517,7 +5532,7 @@
         },
         {
           "words": [
-            9
+            1
           ],
           "text": "c)",
           "pos": "n.",
@@ -5527,7 +5542,7 @@
         },
         {
           "words": [
-            10
+            2
           ],
           "text": "savoury",
           "pos": "adj.",
@@ -5537,7 +5552,7 @@
         },
         {
           "words": [
-            11
+            3
           ],
           "text": "snacks",
           "pos": "n.",
@@ -5547,17 +5562,17 @@
         },
         {
           "words": [
-            12
+            4
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
         {
           "words": [
-            13
+            5
           ],
           "text": "biscuits",
           "pos": "n.",
@@ -5568,7 +5583,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 26,
       "speaker": "Beth",
       "start": 142.91,
       "end": 147.37,
@@ -5647,7 +5662,7 @@
           "key": "crisps"
         }
       ],
-      "zh": "嗯，我们俩刚才都说了crisps（薯片），所以我也选crisps。",
+      "zh": "嗯，咱俩刚都说了薯片，那我就选薯片。",
       "notes": [
         {
           "words": [
@@ -5656,7 +5671,7 @@
           "text": "Well",
           "pos": "int.",
           "ipa": "/wel/",
-          "zh": "嗯（用于引出话）",
+          "zh": "嗯，那么",
           "more": true
         },
         {
@@ -5696,7 +5711,7 @@
           "text": "said",
           "pos": "v.",
           "ipa": "/sed/",
-          "zh": "说（say的过去式）",
+          "zh": "说（say 的过去式）",
           "more": true
         },
         {
@@ -5731,32 +5746,14 @@
         },
         {
           "words": [
-            8
-          ],
-          "text": "going",
-          "pos": "v.",
-          "ipa": "/ˈɡəʊɪŋ/",
-          "zh": "打算（be going to）",
-          "more": true
-        },
-        {
-          "words": [
-            9
-          ],
-          "text": "to",
-          "pos": "不定式",
-          "ipa": "/tə/",
-          "zh": "不用翻译",
-          "more": true
-        },
-        {
-          "words": [
+            8,
+            9,
             10
           ],
-          "text": "say",
-          "pos": "v.",
-          "ipa": "/seɪ/",
-          "zh": "说",
+          "text": "going to say",
+          "pos": "词组",
+          "ipa": "/ˈɡəʊɪŋ tə seɪ/",
+          "zh": "要说",
           "more": true
         },
         {
@@ -5772,11 +5769,11 @@
       ]
     },
     {
-      "id": 26,
+      "id": 27,
       "speaker": "Neil",
       "start": 147.39,
-      "end": 150.18,
-      "text": "Well, we'll find out the answer later in the program me.",
+      "end": 150.25,
+      "text": "Well, we'll find out the answer later in the programme.",
       "words": [
         {
           "text": "Well,",
@@ -5833,19 +5830,13 @@
           "key": "the"
         },
         {
-          "text": "program",
+          "text": "programme.",
           "start": 149.89,
-          "end": 150.2,
-          "key": "program"
-        },
-        {
-          "text": "me.",
-          "start": 150.2,
           "end": 150.29,
-          "key": "me"
+          "key": "programme"
         }
       ],
-      "zh": "好吧，我们稍后在节目里揭晓答案。",
+      "zh": "好，答案咱们节目后面再揭晓。",
       "notes": [
         {
           "words": [
@@ -5854,7 +5845,7 @@
           "text": "Well",
           "pos": "int.",
           "ipa": "/wel/",
-          "zh": "嗯，好吧",
+          "zh": "嗯，那么",
           "more": true
         },
         {
@@ -5875,7 +5866,7 @@
           "text": "find out",
           "pos": "词组",
           "ipa": "/faɪnd aʊt/",
-          "zh": "查明，弄清",
+          "zh": "查明，找出",
           "more": true
         },
         {
@@ -5885,7 +5876,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这，那",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -5905,7 +5896,7 @@
           "text": "later",
           "pos": "adv.",
           "ipa": "/ˈleɪtə(r)/",
-          "zh": "后来，稍后",
+          "zh": "稍后，后来",
           "more": true
         },
         {
@@ -5915,7 +5906,7 @@
           "text": "in",
           "pos": "prep.",
           "ipa": "/ɪn/",
-          "zh": "在……里",
+          "zh": "在……中",
           "more": true
         },
         {
@@ -5925,33 +5916,23 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这，那",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
           "words": [
             9
           ],
-          "text": "program",
+          "text": "programme",
           "pos": "n.",
           "ipa": "/ˈprəʊɡræm/",
           "zh": "节目",
-          "more": true
-        },
-        {
-          "words": [
-            10
-          ],
-          "text": "me",
-          "pos": "pron.",
-          "ipa": "/miː/",
-          "zh": "我（宾格）",
           "more": true
         }
       ]
     },
     {
-      "id": 27,
+      "id": 28,
       "speaker": "Neil",
       "start": 150.74,
       "end": 159.59,
@@ -6078,7 +6059,7 @@
           "key": "industry"
         }
       ],
-      "zh": "对零食有专业兴趣的人是Christine Cochran，她是零食国际的主席，这是该行业的贸易协会。",
+      "zh": "对零食有专业兴趣的人是克里斯汀·科克伦，她是零食国际的主席，这是这个行业的贸易协会。",
       "notes": [
         {
           "words": [
@@ -6097,7 +6078,7 @@
           "text": "with",
           "pos": "prep.",
           "ipa": "/wɪð/",
-          "zh": "有",
+          "zh": "具有，有",
           "more": true
         },
         {
@@ -6117,7 +6098,7 @@
           "text": "professional",
           "pos": "adj.",
           "ipa": "/prəˈfeʃənl/",
-          "zh": "专业的",
+          "zh": "职业的，专业的",
           "more": true
         },
         {
@@ -6127,7 +6108,7 @@
           "text": "interest",
           "pos": "n.",
           "ipa": "/ˈɪntrəst/",
-          "zh": "兴趣",
+          "zh": "兴趣，关注",
           "more": true
         },
         {
@@ -6166,7 +6147,7 @@
           ],
           "text": "Christine",
           "pos": "名字",
-          "ipa": "/ˈkrɪstiːn/",
+          "ipa": "/krɪˈstiːn/",
           "zh": "人名（克里斯汀）",
           "more": false
         },
@@ -6187,7 +6168,7 @@
           "text": "president",
           "pos": "n.",
           "ipa": "/ˈprezɪdənt/",
-          "zh": "会长",
+          "zh": "会长，主席",
           "more": true
         },
         {
@@ -6207,8 +6188,8 @@
           ],
           "text": "snack International",
           "pos": "名字",
-          "ipa": "/snæk ˌɪntəˈnæʃnəl/",
-          "zh": "机构名",
+          "ipa": "/snæk ˌɪntəˈnæʃənl/",
+          "zh": "机构名（零食国际）",
           "more": false
         },
         {
@@ -6218,7 +6199,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个",
+          "zh": "这个，该",
           "more": true
         },
         {
@@ -6228,7 +6209,7 @@
           "text": "trade",
           "pos": "n.",
           "ipa": "/treɪd/",
-          "zh": "行业",
+          "zh": "行业，贸易",
           "more": true
         },
         {
@@ -6248,7 +6229,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "为",
+          "zh": "为了，代表",
           "more": true
         },
         {
@@ -6258,7 +6239,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个",
+          "zh": "这个，该",
           "more": true
         },
         {
@@ -6268,13 +6249,13 @@
           "text": "industry",
           "pos": "n.",
           "ipa": "/ˈɪndəstri/",
-          "zh": "行业",
+          "zh": "行业，产业",
           "more": true
         }
       ]
     },
     {
-      "id": 28,
+      "id": 29,
       "speaker": "Neil",
       "start": 160.02,
       "end": 166.55,
@@ -6395,7 +6376,7 @@
           "key": "chain"
         }
       ],
-      "zh": "在这里，Christine与BBC世界服务节目《食物链》分享了她关于我们为什么爱吃零食的想法。",
+      "zh": "这里，克里斯汀在BBC世界服务节目《食物链》里分享了她对我们为什么爱吃零食的看法。",
       "notes": [
         {
           "words": [
@@ -6413,7 +6394,7 @@
           ],
           "text": "Christine",
           "pos": "名字",
-          "ipa": "/ˈkrɪstiːn/",
+          "ipa": "/krɪˈstiːn/",
           "zh": "人名（受访者）",
           "more": false
         },
@@ -6444,7 +6425,7 @@
           "text": "ideas",
           "pos": "n.",
           "ipa": "/aɪˈdɪəz/",
-          "zh": "看法；想法",
+          "zh": "想法",
           "more": true
         },
         {
@@ -6493,7 +6474,7 @@
           ],
           "text": "to",
           "pos": "不定式",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "不用翻译",
           "more": true
         },
@@ -6525,8 +6506,8 @@
           ],
           "text": "BBC World Service",
           "pos": "名字",
-          "ipa": "/ˌbiː biː ˈsiː wɜːld ˈsɜːvɪs/",
-          "zh": "节目名（英国广播公司国际频道）",
+          "ipa": "/ˌbiː biː ˈsiː ˌwɜːld ˈsɜːvɪs/",
+          "zh": "节目名（BBC国际频道）",
           "more": false
         },
         {
@@ -6547,18 +6528,18 @@
           ],
           "text": "The Food Chain",
           "pos": "名字",
-          "ipa": "/ðə fuːd tʃeɪn/",
-          "zh": "节目名（食物链）",
+          "ipa": "/ðə ˈfuːd tʃeɪn/",
+          "zh": "节目名",
           "more": false
         }
       ]
     },
     {
-      "id": 29,
+      "id": 30,
       "speaker": "Christine Cochran",
       "start": 167.19,
       "end": 180.19,
-      "text": "A snack is an affordable luxury so if you've had a bad day or money is tight, this is something that you can turn to and I think that is why you see it as so popular.",
+      "text": "A snack is an affordable luxury, so if you've had a bad day or money is tight, this is something that you can turn to, and I think that is why you see it as so popular.",
       "words": [
         {
           "text": "A",
@@ -6591,7 +6572,7 @@
           "key": "affordable"
         },
         {
-          "text": "luxury",
+          "text": "luxury,",
           "start": 168.94,
           "end": 169.5,
           "key": "luxury"
@@ -6705,7 +6686,7 @@
           "key": "turn"
         },
         {
-          "text": "to",
+          "text": "to,",
           "start": 176.1,
           "end": 176.34,
           "key": "to"
@@ -6783,7 +6764,7 @@
           "key": "popular"
         }
       ],
-      "zh": "零食是一种负担得起的奢侈品，所以如果你今天过得很糟或钱很紧（money is tight，意思是手头紧），这是你可以求助的东西，我认为这就是为什么它如此受欢迎。",
+      "zh": "零食是一种买得起的享受，所以如果你今天过得很糟，或者手头紧，这就是你能靠的东西，我觉得这就是它这么受欢迎的原因。affordable 就是买得起、不贵；money is tight 就是手头紧。",
       "notes": [
         {
           "words": [
@@ -6832,7 +6813,7 @@
           "text": "affordable",
           "pos": "adj.",
           "ipa": "/əˈfɔːdəbl/",
-          "zh": "负担得起的",
+          "zh": "买得起的",
           "more": true
         },
         {
@@ -6842,7 +6823,7 @@
           "text": "luxury",
           "pos": "n.",
           "ipa": "/ˈlʌkʃəri/",
-          "zh": "奢侈享受",
+          "zh": "奢侈品",
           "more": true
         },
         {
@@ -6982,7 +6963,7 @@
           "text": "something",
           "pos": "pron.",
           "ipa": "/ˈsʌmθɪŋ/",
-          "zh": "某物",
+          "zh": "某样东西",
           "more": true
         },
         {
@@ -6992,7 +6973,7 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "（引导从句）",
+          "zh": "（引导定语从句）",
           "more": true
         },
         {
@@ -7012,7 +6993,7 @@
           "text": "can",
           "pos": "aux.",
           "ipa": "/kæn/",
-          "zh": "能够",
+          "zh": "可以",
           "more": true
         },
         {
@@ -7063,7 +7044,7 @@
           "text": "that",
           "pos": "conj.",
           "ipa": "/ðæt/",
-          "zh": "（引导从句）",
+          "zh": "（引导宾语从句）",
           "more": true
         },
         {
@@ -7149,7 +7130,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 31,
       "speaker": "Christine Cochran",
       "start": 180.36,
       "end": 186.99,
@@ -7234,7 +7215,7 @@
           "key": "portions"
         }
       ],
-      "zh": "消费者，尤其是美国的消费者，正在寻找更小、更方便的份量。",
+      "zh": "消费者，尤其是美国的，想要更小份、更方便的量。",
       "notes": [
         {
           "words": [
@@ -7263,7 +7244,7 @@
           "text": "in",
           "pos": "prep.",
           "ipa": "/ɪn/",
-          "zh": "在……（地方）",
+          "zh": "在……里",
           "more": true
         },
         {
@@ -7273,7 +7254,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这、那",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -7292,9 +7273,9 @@
             6
           ],
           "text": "are",
-          "pos": "v.",
+          "pos": "aux.",
           "ipa": "/ɑː(r)/",
-          "zh": "是（be 的复数形式）",
+          "zh": "正在（构成进行时）",
           "more": true
         },
         {
@@ -7325,7 +7306,7 @@
           "text": "more",
           "pos": "adv.",
           "ipa": "/mɔː(r)/",
-          "zh": "更（构成比较级）",
+          "zh": "更",
           "more": true
         },
         {
@@ -7345,13 +7326,13 @@
           "text": "portions",
           "pos": "n.",
           "ipa": "/ˈpɔːʃnz/",
-          "zh": "份（食物）",
+          "zh": "份，一份的量",
           "more": true
         }
       ]
     },
     {
-      "id": 31,
+      "id": 32,
       "speaker": "Christine Cochran",
       "start": 187.2,
       "end": 191.64,
@@ -7599,7 +7580,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 33,
       "speaker": "Christine Cochran",
       "start": 191.64,
       "end": 192.88,
@@ -7689,7 +7670,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 34,
       "speaker": "Christine Cochran",
       "start": 192.88,
       "end": 198.52,
@@ -7957,7 +7938,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 35,
       "speaker": "Christine Cochran",
       "start": 198.6,
       "end": 204.27,
@@ -8118,7 +8099,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 36,
       "speaker": "Christine Cochran",
       "start": 204.27,
       "end": 207.9,
@@ -8242,7 +8223,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 37,
       "speaker": "Beth",
       "start": 208.15,
       "end": 217.99,
@@ -8613,7 +8594,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 38,
       "speaker": "Neil",
       "start": 218.58,
       "end": 228.23,
@@ -9153,7 +9134,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 39,
       "speaker": "Beth",
       "start": 228.53,
       "end": 233.23,
@@ -9355,7 +9336,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 40,
       "speaker": "Beth",
       "start": 233.53,
       "end": 235.48,
@@ -9445,7 +9426,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 41,
       "speaker": "Beth",
       "start": 235.82,
       "end": 241.8,
@@ -9775,7 +9756,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 42,
       "speaker": "Neil",
       "start": 242.37,
       "end": 245.12,
@@ -9899,7 +9880,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 43,
       "speaker": "Neil",
       "start": 245.37,
       "end": 255.89,
@@ -10414,7 +10395,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 44,
       "speaker": "Beth",
       "start": 256.33,
       "end": 259.95,
@@ -10586,7 +10567,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 45,
       "speaker": "Beth",
       "start": 260.2,
       "end": 263.73,
@@ -10813,7 +10794,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 46,
       "speaker": "Beth",
       "start": 264.27,
       "end": 269.93,
@@ -10985,7 +10966,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 47,
       "speaker": "Beth",
       "start": 270.37,
       "end": 278.24,
@@ -11124,7 +11105,7 @@
           "key": "snacks"
         }
       ],
-      "zh": "在这里，Barbara告诉BBC世界服务《食物链》她如何鼓励她九岁的儿子选择更天然的零食。",
+      "zh": "这里，芭芭拉告诉BBC世界服务节目《食物链》，她怎么鼓励九岁的儿子选更天然的零食。",
       "notes": [
         {
           "words": [
@@ -11143,7 +11124,7 @@
           "text": "Barbara",
           "pos": "名字",
           "ipa": "/ˈbɑːbərə/",
-          "zh": "人名（主持人）",
+          "zh": "人名（受访者）",
           "more": false
         },
         {
@@ -11165,7 +11146,7 @@
           "text": "BBC World Services",
           "pos": "名字",
           "ipa": "/ˌbiː biː ˈsiː wɜːld ˈsɜːvɪsɪz/",
-          "zh": "节目名",
+          "zh": "节目名（BBC国际频道）",
           "more": false
         },
         {
@@ -11176,7 +11157,7 @@
           ],
           "text": "The Food Chain",
           "pos": "名字",
-          "ipa": "/ðə fuːd tʃeɪn/",
+          "ipa": "/ðə ˈfuːd tʃeɪn/",
           "zh": "节目名",
           "more": false
         },
@@ -11248,7 +11229,7 @@
           ],
           "text": "to",
           "pos": "不定式",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "不用翻译",
           "more": true
         },
@@ -11295,11 +11276,11 @@
       ]
     },
     {
-      "id": 47,
+      "id": 48,
       "speaker": "Barbara Oievari",
       "start": 278.5,
       "end": 297.72,
-      "text": "Personally, I enjoy cooking and eating more natural, simpler snacks, but of course I can't swim against the current and if my nine year old wants to eat the little baked snacks that have cheddar… ironically, it is something baked with cheese in it, which is similar to what I enjoy it's just the modern twist to it.",
+      "text": "Personally, I enjoy cooking and eating more natural, simpler snacks, but of course I can't swim against the current, and if my nine year old wants to eat the little baked snacks that have cheddar… ironically, it is something baked with cheese in it, which is similar to what I enjoy it's just the modern twist to it.",
       "words": [
         {
           "text": "Personally,",
@@ -11410,7 +11391,7 @@
           "key": "the"
         },
         {
-          "text": "current",
+          "text": "current,",
           "start": 285.9,
           "end": 286.14,
           "key": "current"
@@ -11650,7 +11631,7 @@
           "key": "it"
         }
       ],
-      "zh": "就我个人而言，我喜欢烹饪和吃更天然、更简单的零食，但当然我不能逆流而行（swim against the current，意思是与大多数人做法不同），如果我九岁的孩子想吃那种带有切达奶酪的小烤零食……讽刺的是，它是一种用奶酪烤的东西，类似于我喜欢的，只是现代版而已。",
+      "zh": "就我个人来说，我喜欢做也喜欢吃更天然、更简单的零食，但当然我不能逆着潮流来，如果我九岁的儿子想吃那种带切达奶酪的小烤零食……讽刺的是，那其实就是奶酪烤的东西，跟我喜欢的差不多，只是现代版而已。swim against the current 就是逆潮流，跟大多数人不一样。",
       "notes": [
         {
           "words": [
@@ -11679,7 +11660,7 @@
           "text": "enjoy",
           "pos": "v.",
           "ipa": "/ɪnˈdʒɔɪ/",
-          "zh": "喜欢",
+          "zh": "喜欢，享受",
           "more": true
         },
         {
@@ -11689,7 +11670,7 @@
           "text": "cooking",
           "pos": "n.",
           "ipa": "/ˈkʊkɪŋ/",
-          "zh": "烹饪",
+          "zh": "烹饪，做饭",
           "more": true
         },
         {
@@ -11698,7 +11679,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -11719,7 +11700,7 @@
           "text": "more",
           "pos": "adv.",
           "ipa": "/mɔː(r)/",
-          "zh": "更",
+          "zh": "更，更加",
           "more": true
         },
         {
@@ -11810,7 +11791,7 @@
           "text": "against",
           "pos": "prep.",
           "ipa": "/əˈɡenst/",
-          "zh": "逆着",
+          "zh": "逆着，反对",
           "more": true
         },
         {
@@ -11820,7 +11801,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（定冠词）",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -11830,7 +11811,7 @@
           "text": "current",
           "pos": "n.",
           "ipa": "/ˈkʌrənt/",
-          "zh": "水流",
+          "zh": "水流，潮流",
           "more": true
         },
         {
@@ -11839,8 +11820,8 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "和",
+          "ipa": "/ænd/",
+          "zh": "而且",
           "more": true
         },
         {
@@ -11912,7 +11893,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（定冠词）",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -11932,7 +11913,7 @@
           "text": "baked",
           "pos": "adj.",
           "ipa": "/beɪkt/",
-          "zh": "烤制的",
+          "zh": "烤的，烘烤的",
           "more": true
         },
         {
@@ -11952,7 +11933,7 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "（关系代词）",
+          "zh": "（关系代词）……的",
           "more": true
         },
         {
@@ -11962,7 +11943,7 @@
           "text": "have",
           "pos": "v.",
           "ipa": "/hæv/",
-          "zh": "含有",
+          "zh": "含有，带有",
           "more": true
         },
         {
@@ -12012,7 +11993,7 @@
           "text": "something",
           "pos": "pron.",
           "ipa": "/ˈsʌmθɪŋ/",
-          "zh": "某物",
+          "zh": "某物，某种东西",
           "more": true
         },
         {
@@ -12022,7 +12003,7 @@
           "text": "baked",
           "pos": "v.",
           "ipa": "/beɪkt/",
-          "zh": "烤制",
+          "zh": "烘烤（过去分词）",
           "more": true
         },
         {
@@ -12032,7 +12013,7 @@
           "text": "with",
           "pos": "prep.",
           "ipa": "/wɪð/",
-          "zh": "带有",
+          "zh": "带有，用",
           "more": true
         },
         {
@@ -12052,7 +12033,7 @@
           "text": "in",
           "pos": "prep.",
           "ipa": "/ɪn/",
-          "zh": "在…里",
+          "zh": "在……里",
           "more": true
         },
         {
@@ -12072,7 +12053,7 @@
           "text": "which",
           "pos": "pron.",
           "ipa": "/wɪtʃ/",
-          "zh": "（关系代词）",
+          "zh": "（关系代词）这",
           "more": true
         },
         {
@@ -12087,22 +12068,13 @@
         },
         {
           "words": [
-            46
-          ],
-          "text": "similar",
-          "pos": "adj.",
-          "ipa": "/ˈsɪmələ(r)/",
-          "zh": "相似的",
-          "more": true
-        },
-        {
-          "words": [
+            46,
             47
           ],
-          "text": "to",
-          "pos": "prep.",
-          "ipa": "/tə/",
-          "zh": "与…相似",
+          "text": "similar to",
+          "pos": "词组",
+          "ipa": "/ˈsɪmələ(r) tə/",
+          "zh": "与……相似",
           "more": true
         },
         {
@@ -12112,7 +12084,7 @@
           "text": "what",
           "pos": "pron.",
           "ipa": "/wɒt/",
-          "zh": "…的东西",
+          "zh": "……的东西",
           "more": true
         },
         {
@@ -12132,7 +12104,7 @@
           "text": "enjoy",
           "pos": "v.",
           "ipa": "/ɪnˈdʒɔɪ/",
-          "zh": "喜欢",
+          "zh": "喜欢，享受",
           "more": true
         },
         {
@@ -12152,7 +12124,7 @@
           "text": "just",
           "pos": "adv.",
           "ipa": "/dʒʌst/",
-          "zh": "只是",
+          "zh": "只是，仅仅",
           "more": true
         },
         {
@@ -12162,7 +12134,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（定冠词）",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -12182,7 +12154,7 @@
           "text": "twist",
           "pos": "n.",
           "ipa": "/twɪst/",
-          "zh": "变化",
+          "zh": "新花样，变化",
           "more": true
         },
         {
@@ -12192,7 +12164,7 @@
           "text": "to",
           "pos": "prep.",
           "ipa": "/tə/",
-          "zh": "对…",
+          "zh": "对，向",
           "more": true
         },
         {
@@ -12208,7 +12180,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 49,
       "speaker": "Neil",
       "start": 297.76,
       "end": 304.06,
@@ -12305,7 +12277,7 @@
           "key": "snacks"
         }
       ],
-      "zh": "Barbara希望她儿子吃健康的自制食物，尽管他更喜欢现代包装零食。",
+      "zh": "芭芭拉想让儿子吃健康的家常食物，虽然他更喜欢现代的包装零食。",
       "notes": [
         {
           "words": [
@@ -12314,7 +12286,7 @@
           "text": "Barbara",
           "pos": "名字",
           "ipa": "/ˈbɑːbərə/",
-          "zh": "人名（芭芭拉）",
+          "zh": "人名（主持人）",
           "more": false
         },
         {
@@ -12444,7 +12416,7 @@
           "text": "packaged",
           "pos": "adj.",
           "ipa": "/ˈpækɪdʒd/",
-          "zh": "包装的",
+          "zh": "包装好的",
           "more": true
         },
         {
@@ -12460,7 +12432,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 50,
       "speaker": "Neil",
       "start": 304.5,
       "end": 307.85,
@@ -12573,7 +12545,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 51,
       "speaker": "Neil",
       "start": 308.26,
       "end": 314.53,
@@ -12885,7 +12857,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 52,
       "speaker": "Beth",
       "start": 314.89,
       "end": 317.8,
@@ -13032,7 +13004,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 53,
       "speaker": "Beth",
       "start": 318.15,
       "end": 320.9,
@@ -13220,7 +13192,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 54,
       "speaker": "Neil",
       "start": 321.29,
       "end": 322.02,
@@ -13280,7 +13252,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 55,
       "speaker": "Neil",
       "start": 322.02,
       "end": 328.61,
@@ -13587,7 +13559,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 56,
       "speaker": "Neil",
       "start": 328.7,
       "end": 332.65,
@@ -13648,7 +13620,7 @@
           "key": "biscuits"
         }
       ],
-      "zh": "薯片、糖果巧克力，还是咸味零食和饼干？”",
+      "zh": "薯片、糖果和巧克力，还是咸味零食和饼干？",
       "notes": [
         {
           "words": [
@@ -13666,8 +13638,8 @@
           ],
           "text": "confectionery",
           "pos": "n.",
-          "ipa": "/kənˈfekʃənri/",
-          "zh": "糖果糕点",
+          "ipa": "/kənˈfekʃənəri/",
+          "zh": "糖果点心",
           "more": true
         },
         {
@@ -13676,7 +13648,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -13726,7 +13698,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -13743,11 +13715,11 @@
       ]
     },
     {
-      "id": 56,
+      "id": 57,
       "speaker": "Neil",
       "start": 332.73,
       "end": 342.15,
-      "text": "And the answer was…... 。 b) confectionery and chocolate, which 45%% of Britons indulge in weekly according to that survey.",
+      "text": "And the answer was…... 。 b) confectionery and chocolate, which 45% of Britons indulge in weekly according to that survey.",
       "words": [
         {
           "text": "And",
@@ -13810,7 +13782,7 @@
           "key": "which"
         },
         {
-          "text": "45%%",
+          "text": "45%",
           "start": 338.42,
           "end": 339.02,
           "key": "45"
@@ -13870,7 +13842,7 @@
           "key": "survey"
         }
       ],
-      "zh": "答案是……b) 糖果和巧克力，根据那个调查，45%的英国人每周都会吃。",
+      "zh": "答案是……b) 糖果和巧克力，根据那项调查，45%的英国人每周都会吃。",
       "notes": [
         {
           "words": [
@@ -13879,7 +13851,7 @@
           "text": "And",
           "pos": "conj.",
           "ipa": "/ænd/",
-          "zh": "而",
+          "zh": "而且；而",
           "more": true
         },
         {
@@ -13889,7 +13861,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "定冠词",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -13918,8 +13890,8 @@
           ],
           "text": "。",
           "pos": "int.",
-          "ipa": "/ˈfʊlstɒp/",
-          "zh": "句号",
+          "ipa": "",
+          "zh": "（标点，不读）",
           "more": false
         },
         {
@@ -13927,9 +13899,9 @@
             5
           ],
           "text": "b)",
-          "pos": "名字",
+          "pos": "num.",
           "ipa": "/biː/",
-          "zh": "选项B",
+          "zh": "选项 b",
           "more": false
         },
         {
@@ -13938,8 +13910,8 @@
           ],
           "text": "confectionery",
           "pos": "n.",
-          "ipa": "/kənˈfekʃənəri/",
-          "zh": "糖果糕点",
+          "ipa": "/kənˈfekʃənri/",
+          "zh": "糖果甜点",
           "more": true
         },
         {
@@ -13969,18 +13941,18 @@
           "text": "which",
           "pos": "pron.",
           "ipa": "/wɪtʃ/",
-          "zh": "（关系代词）",
+          "zh": "（指前面提到的）这",
           "more": true
         },
         {
           "words": [
             10
           ],
-          "text": "45%%",
+          "text": "45%",
           "pos": "num.",
-          "ipa": "/ˌfɔːtiˈfaɪv pəˈsent/",
+          "ipa": "/ˌfɔːti faɪv pəˈsent/",
           "zh": "百分之四十五",
-          "more": false
+          "more": true
         },
         {
           "words": [
@@ -13988,7 +13960,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……的",
           "more": true
         },
@@ -13998,8 +13970,8 @@
           ],
           "text": "Britons",
           "pos": "n.",
-          "ipa": "/ˈbrɪtənz/",
-          "zh": "英国人",
+          "ipa": "/ˈbrɪtnz/",
+          "zh": "英国人（复数）",
           "more": true
         },
         {
@@ -14010,7 +13982,7 @@
           "text": "indulge in",
           "pos": "词组",
           "ipa": "/ɪnˈdʌldʒ ɪn/",
-          "zh": "沉溺于",
+          "zh": "沉溺于；尽情享用",
           "more": true
         },
         {
@@ -14020,7 +13992,7 @@
           "text": "weekly",
           "pos": "adv.",
           "ipa": "/ˈwiːkli/",
-          "zh": "每周地",
+          "zh": "每周",
           "more": true
         },
         {
@@ -14030,7 +14002,7 @@
           ],
           "text": "according to",
           "pos": "词组",
-          "ipa": "/əˈkɔːdɪŋ tə/",
+          "ipa": "/əˈkɔːdɪŋ tuː/",
           "zh": "根据",
           "more": true
         },
@@ -14039,7 +14011,7 @@
             18
           ],
           "text": "that",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/ðæt/",
           "zh": "那个",
           "more": true
@@ -14057,7 +14029,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 58,
       "speaker": "Neil",
       "start": 342.58,
       "end": 351.51,
@@ -14214,7 +14186,7 @@
           "key": "need"
         }
       ],
-      "zh": "好，我们来复习一下学过的词汇，先从hits the spot这个短语开始，它形容某样东西正是你想要的或需要的。",
+      "zh": "好，咱们复习一下学过的词，先从 hits the spot 开始，意思是某样东西正好是你想要或需要的。",
       "notes": [
         {
           "words": [
@@ -14233,7 +14205,7 @@
           "text": "Let's",
           "pos": "缩写",
           "ipa": "/lets/",
-          "zh": "= Let us 让我们",
+          "zh": "= let us 让我们",
           "more": true
         },
         {
@@ -14253,7 +14225,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这，那",
+          "zh": "这（些），那（些）",
           "more": true
         },
         {
@@ -14283,26 +14255,17 @@
           "text": "learned",
           "pos": "v.",
           "ipa": "/lɜːnd/",
-          "zh": "学会，学到",
+          "zh": "学过，学会",
           "more": true
         },
         {
           "words": [
-            7
-          ],
-          "text": "starting",
-          "pos": "v.",
-          "ipa": "/ˈstɑːtɪŋ/",
-          "zh": "开始",
-          "more": true
-        },
-        {
-          "words": [
+            7,
             8
           ],
-          "text": "with",
-          "pos": "prep.",
-          "ipa": "/wɪð/",
+          "text": "starting with",
+          "pos": "词组",
+          "ipa": "/ˈstɑːtɪŋ wɪð/",
           "zh": "从……开始",
           "more": true
         },
@@ -14313,7 +14276,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这，那",
+          "zh": "这（些），那（些）",
           "more": true
         },
         {
@@ -14323,7 +14286,7 @@
           "text": "phrase",
           "pos": "n.",
           "ipa": "/freɪz/",
-          "zh": "短语",
+          "zh": "短语，词组",
           "more": true
         },
         {
@@ -14335,7 +14298,7 @@
           "text": "hits the spot",
           "pos": "词组",
           "ipa": "/hɪts ðə spɒt/",
-          "zh": "正合需要，很对胃口",
+          "zh": "正合需要，恰到好处",
           "more": true
         },
         {
@@ -14345,7 +14308,7 @@
           "text": "which",
           "pos": "pron.",
           "ipa": "/wɪtʃ/",
-          "zh": "（引导定语从句）它",
+          "zh": "（引导定语从句）",
           "more": true
         },
         {
@@ -14355,7 +14318,7 @@
           "text": "describes",
           "pos": "v.",
           "ipa": "/dɪˈskraɪbz/",
-          "zh": "描述",
+          "zh": "描述，形容",
           "more": true
         },
         {
@@ -14365,7 +14328,7 @@
           "text": "something",
           "pos": "pron.",
           "ipa": "/ˈsʌmθɪŋ/",
-          "zh": "某事物",
+          "zh": "某物，某事",
           "more": true
         },
         {
@@ -14375,7 +14338,7 @@
           "text": "which",
           "pos": "pron.",
           "ipa": "/wɪtʃ/",
-          "zh": "（引导定语从句）它",
+          "zh": "（引导定语从句）",
           "more": true
         },
         {
@@ -14395,7 +14358,7 @@
           "text": "exactly",
           "pos": "adv.",
           "ipa": "/ɪɡˈzæktli/",
-          "zh": "正好，恰好",
+          "zh": "恰好，正是",
           "more": true
         },
         {
@@ -14451,7 +14414,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 59,
       "speaker": "Beth",
       "start": 351.9,
       "end": 356.95,
@@ -14719,7 +14682,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 60,
       "speaker": "Neil",
       "start": 357.15,
       "end": 361.75,
@@ -14937,7 +14900,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 61,
       "speaker": "Beth",
       "start": 361.87,
       "end": 366.73,
@@ -15034,7 +14997,7 @@
           "key": "around"
         }
       ],
-      "zh": "习语on the go的意思是你在忙着赶路或走动的时候做事。",
+      "zh": "on the go 这个习语意思是你在忙着赶路或走动的时候做事。",
       "notes": [
         {
           "words": [
@@ -15043,7 +15006,7 @@
           "text": "The",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个",
+          "zh": "这个（特指）",
           "more": true
         },
         {
@@ -15064,8 +15027,8 @@
           ],
           "text": "on the go",
           "pos": "词组",
-          "ipa": "/ɒn ðə ɡəʊ/",
-          "zh": "忙碌奔波",
+          "ipa": "/ɒn ðə ˈɡəʊ/",
+          "zh": "忙个不停；四处奔波",
           "more": true
         },
         {
@@ -15114,8 +15077,8 @@
           ],
           "text": "you're",
           "pos": "缩写",
-          "ipa": "/jɔː(r)/",
-          "zh": "= you are 你是",
+          "ipa": "/jʊə(r)/",
+          "zh": "= you are 你正在",
           "more": true
         },
         {
@@ -15155,7 +15118,7 @@
           "text": "moving",
           "pos": "v.",
           "ipa": "/ˈmuːvɪŋ/",
-          "zh": "移动",
+          "zh": "移动；走动",
           "more": true
         },
         {
@@ -15165,17 +15128,17 @@
           "text": "around",
           "pos": "adv.",
           "ipa": "/əˈraʊnd/",
-          "zh": "到处",
+          "zh": "四处；到处",
           "more": true
         }
       ]
     },
     {
-      "id": 61,
+      "id": 62,
       "speaker": "Neil",
       "start": 366.98,
       "end": 372.87,
-      "text": "Mental clarity is a state in which your mind is fully focused and active not dull or foggy.",
+      "text": "Mental clarity is a state in which your mind is fully focused and active, not dull or foggy.",
       "words": [
         {
           "text": "Mental",
@@ -15256,7 +15219,7 @@
           "key": "and"
         },
         {
-          "text": "active",
+          "text": "active,",
           "start": 371.13,
           "end": 371.45,
           "key": "active"
@@ -15286,7 +15249,7 @@
           "key": "foggy"
         }
       ],
-      "zh": "Mental clarity是指你的头脑完全专注和活跃的状态，不迟钝也不迷糊。",
+      "zh": "mental clarity 就是脑子完全专注、清醒的状态，不迟钝也不迷糊。",
       "notes": [
         {
           "words": [
@@ -15455,7 +15418,7 @@
           "text": "or",
           "pos": "conj.",
           "ipa": "/ɔː(r)/",
-          "zh": "或",
+          "zh": "或者",
           "more": true
         },
         {
@@ -15471,7 +15434,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 63,
       "speaker": "Beth",
       "start": 373.1,
       "end": 380.65,
@@ -15598,7 +15561,7 @@
           "key": "people"
         }
       ],
-      "zh": "最后，swim against the current或者the tide的人，就是做事或说话跟大多数人不一样的人。",
+      "zh": "最后，swim against the current 或 the tide 的人，就是做事或说话跟大多数人不一样。",
       "notes": [
         {
           "words": [
@@ -15606,8 +15569,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而，并且",
+          "ipa": "/ænd/",
+          "zh": "而且；并且",
           "more": true
         },
         {
@@ -15617,7 +15580,7 @@
           "text": "finally",
           "pos": "adv.",
           "ipa": "/ˈfaɪnəli/",
-          "zh": "最后",
+          "zh": "最后；终于",
           "more": true
         },
         {
@@ -15627,7 +15590,7 @@
           "text": "people",
           "pos": "n.",
           "ipa": "/ˈpiːpl/",
-          "zh": "人",
+          "zh": "人们",
           "more": true
         },
         {
@@ -15637,7 +15600,50 @@
           "text": "who",
           "pos": "pron.",
           "ipa": "/huː/",
-          "zh": "……的人",
+          "zh": "……的人（关系代词）",
+          "more": true
+        },
+        {
+          "words": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "text": "swim against the current",
+          "pos": "词组",
+          "ipa": "/swɪm əˈɡenst ðə ˈkʌrənt/",
+          "zh": "逆流而上；逆潮流",
+          "more": true
+        },
+        {
+          "words": [
+            8
+          ],
+          "text": "or",
+          "pos": "conj.",
+          "ipa": "/ɔː(r)/",
+          "zh": "或者",
+          "more": true
+        },
+        {
+          "words": [
+            9
+          ],
+          "text": "the",
+          "pos": "art.",
+          "ipa": "/ðə/",
+          "zh": "这；那（定冠词）",
+          "more": true
+        },
+        {
+          "words": [
+            10
+          ],
+          "text": "tide",
+          "pos": "n.",
+          "ipa": "/taɪd/",
+          "zh": "潮汐；潮水",
           "more": true
         },
         {
@@ -15647,7 +15653,7 @@
           "text": "do",
           "pos": "v.",
           "ipa": "/duː/",
-          "zh": "做",
+          "zh": "做；干",
           "more": true
         },
         {
@@ -15667,7 +15673,7 @@
           "text": "say",
           "pos": "v.",
           "ipa": "/seɪ/",
-          "zh": "说",
+          "zh": "说；讲",
           "more": true
         },
         {
@@ -15677,7 +15683,7 @@
           "text": "things",
           "pos": "n.",
           "ipa": "/θɪŋz/",
-          "zh": "事情",
+          "zh": "事情；事物",
           "more": true
         },
         {
@@ -15696,8 +15702,8 @@
           ],
           "text": "from",
           "pos": "prep.",
-          "ipa": "/frəm/",
-          "zh": "与……不同",
+          "ipa": "/frɒm/",
+          "zh": "与……不同（differ from）",
           "more": true
         },
         {
@@ -15707,7 +15713,7 @@
           "text": "most",
           "pos": "adj.",
           "ipa": "/məʊst/",
-          "zh": "大多数的",
+          "zh": "大多数",
           "more": true
         },
         {
@@ -15717,7 +15723,7 @@
           "text": "other",
           "pos": "adj.",
           "ipa": "/ˈʌðə(r)/",
-          "zh": "其他的",
+          "zh": "其他的；别的",
           "more": true
         },
         {
@@ -15727,13 +15733,13 @@
           "text": "people",
           "pos": "n.",
           "ipa": "/ˈpiːpl/",
-          "zh": "人",
+          "zh": "人们",
           "more": true
         }
       ]
     },
     {
-      "id": 63,
+      "id": 64,
       "speaker": "Beth",
       "start": 381.15,
       "end": 390.7,
@@ -16155,7 +16161,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 65,
       "speaker": "Beth",
       "start": 390.88,
       "end": 391.88,
@@ -16213,7 +16219,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 66,
       "speaker": "Neil",
       "start": 392.0,
       "end": 392.74,
@@ -16241,11 +16247,11 @@
       ]
     },
     {
-      "id": 66,
-      "speaker": "Neil",
-      "start": 394.4,
-      "end": 396.42,
-      "text": "Six minutes English from",
+      "id": 67,
+      "speaker": "片头片尾",
+      "start": 394.42,
+      "end": 398.9,
+      "text": "Six minutes English from BBC Learning English dot com.",
       "words": [
         {
           "text": "Six",
@@ -16270,41 +16276,7 @@
           "start": 396.02,
           "end": 396.42,
           "key": "from"
-        }
-      ],
-      "zh": "Six Minute English，来自",
-      "notes": [
-        {
-          "words": [
-            0,
-            1,
-            2
-          ],
-          "text": "Six minutes English",
-          "pos": "名字",
-          "ipa": "/sɪks ˈmɪnɪts ˈɪŋɡlɪʃ/",
-          "zh": "节目名",
-          "more": false
         },
-        {
-          "words": [
-            3
-          ],
-          "text": "from",
-          "pos": "prep.",
-          "ipa": "/frɒm/",
-          "zh": "来自",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "speaker": "片头片尾",
-      "start": 396.42,
-      "end": 398.9,
-      "text": "BBC Learning English dot com.",
-      "words": [
         {
           "text": "BBC",
           "start": 396.42,
@@ -16336,13 +16308,35 @@
           "key": "com"
         }
       ],
-      "zh": "BBC Learning English点com。",
+      "zh": "来自BBC Learning English网站的《六分钟英语》。",
       "notes": [
         {
           "words": [
             0,
             1,
             2
+          ],
+          "text": "Six minutes English",
+          "pos": "名字",
+          "ipa": "/sɪks ˈmɪnɪts ˈɪŋɡlɪʃ/",
+          "zh": "节目名",
+          "more": false
+        },
+        {
+          "words": [
+            3
+          ],
+          "text": "from",
+          "pos": "prep.",
+          "ipa": "/frɒm/",
+          "zh": "来自",
+          "more": true
+        },
+        {
+          "words": [
+            4,
+            5,
+            6
           ],
           "text": "BBC Learning English",
           "pos": "名字",
@@ -16352,17 +16346,17 @@
         },
         {
           "words": [
-            3
+            7
           ],
           "text": "dot",
           "pos": "n.",
           "ipa": "/dɒt/",
-          "zh": "点（网址中的.）",
+          "zh": "点（网址中的点）",
           "more": true
         },
         {
           "words": [
-            4
+            8
           ],
           "text": "com",
           "pos": "n.",
@@ -16405,7 +16399,7 @@
       "hard": false
     },
     "adjective": {
-      "hard": false
+      "hard": true
     },
     "affordable": {
       "hard": true
@@ -16465,13 +16459,13 @@
       "hard": false
     },
     "association": {
-      "hard": false
+      "hard": true
     },
     "at": {
       "hard": false
     },
     "authentic": {
-      "hard": false
+      "hard": true
     },
     "b": {
       "hard": false
@@ -16642,7 +16636,7 @@
       "hard": true
     },
     "current": {
-      "hard": false
+      "hard": true
     },
     "day": {
       "hard": false
@@ -16726,7 +16720,7 @@
       "hard": false
     },
     "estimated": {
-      "hard": true
+      "hard": false
     },
     "even": {
       "hard": false
@@ -16801,7 +16795,7 @@
       "hard": true
     },
     "globally": {
-      "hard": true
+      "hard": false
     },
     "go": {
       "hard": false
@@ -16917,7 +16911,7 @@
     "is": {
       "hard": false
     },
-    "isn": {
+    "isn't": {
       "hard": false
     },
     "it": {
@@ -16944,9 +16938,6 @@
     "learning": {
       "hard": false
     },
-    "let": {
-      "hard": false
-    },
     "let's": {
       "hard": false
     },
@@ -16965,9 +16956,6 @@
     "lives": {
       "hard": false
     },
-    "ll": {
-      "hard": false
-    },
     "looking": {
       "hard": false
     },
@@ -16976,9 +16964,6 @@
     },
     "luxury": {
       "hard": true
-    },
-    "m": {
-      "hard": false
     },
     "made": {
       "hard": false
@@ -17154,9 +17139,6 @@
     "professional": {
       "hard": false
     },
-    "program": {
-      "hard": false
-    },
     "programme": {
       "hard": false
     },
@@ -17191,9 +17173,6 @@
       "hard": false
     },
     "round": {
-      "hard": false
-    },
-    "s": {
       "hard": false
     },
     "said": {
@@ -17338,13 +17317,10 @@
       "hard": false
     },
     "swim": {
-      "hard": true
-    },
-    "t": {
       "hard": false
     },
     "target": {
-      "hard": true
+      "hard": false
     },
     "tell": {
       "hard": false
@@ -17428,7 +17404,7 @@
       "hard": false
     },
     "turn": {
-      "hard": false
+      "hard": true
     },
     "twist": {
       "hard": true
@@ -17437,7 +17413,7 @@
       "hard": false
     },
     "up": {
-      "hard": false
+      "hard": true
     },
     "usa": {
       "hard": false
@@ -17554,9 +17530,6 @@
       "hard": false
     },
     "your": {
-      "hard": false
-    },
-    "isn't": {
       "hard": false
     }
   },
@@ -17807,7 +17780,6 @@
       "inventions": "tts/google_en-GB/inventions.mp3",
       "ironically": "tts/google_en-GB/ironically.mp3",
       "is": "tts/google_en-GB/is.mp3",
-      "isn": "tts/google_en-GB/isn.mp3",
       "isn't": "tts/google_en-GB/isn_t.mp3",
       "it": "tts/google_en-GB/it.mp3",
       "it's": "tts/google_en-GB/it_s.mp3",
@@ -17817,18 +17789,15 @@
       "learn": "tts/google_en-GB/learn.mp3",
       "learned": "tts/google_en-GB/learned.mp3",
       "learning": "tts/google_en-GB/learning.mp3",
-      "let": "tts/google_en-GB/let.mp3",
       "let's": "tts/google_en-GB/let_s.mp3",
       "like": "tts/google_en-GB/like.mp3",
       "listen": "tts/google_en-GB/listen.mp3",
       "little": "tts/google_en-GB/little.mp3",
       "live": "tts/google_en-GB/live.mp3",
       "lives": "tts/google_en-GB/lives.mp3",
-      "ll": "tts/google_en-GB/ll.mp3",
       "looking": "tts/google_en-GB/looking.mp3",
       "love": "tts/google_en-GB/love.mp3",
       "luxury": "tts/google_en-GB/luxury.mp3",
-      "m": "tts/google_en-GB/m.mp3",
       "made": "tts/google_en-GB/made.mp3",
       "many": "tts/google_en-GB/many.mp3",
       "me": "tts/google_en-GB/me.mp3",
@@ -17886,7 +17855,6 @@
       "prefers": "tts/google_en-GB/prefers.mp3",
       "president": "tts/google_en-GB/president.mp3",
       "professional": "tts/google_en-GB/professional.mp3",
-      "program": "tts/google_en-GB/program.mp3",
       "programme": "tts/google_en-GB/programme.mp3",
       "proper": "tts/google_en-GB/proper.mp3",
       "question": "tts/google_en-GB/question.mp3",
@@ -17899,7 +17867,6 @@
       "reveal": "tts/google_en-GB/reveal.mp3",
       "right": "tts/google_en-GB/right.mp3",
       "round": "tts/google_en-GB/round.mp3",
-      "s": "tts/google_en-GB/s.mp3",
       "said": "tts/google_en-GB/said.mp3",
       "salt": "tts/google_en-GB/salt.mp3",
       "salted": "tts/google_en-GB/salted.mp3",
@@ -17948,7 +17915,6 @@
       "such": "tts/google_en-GB/such.mp3",
       "survey": "tts/google_en-GB/survey.mp3",
       "swim": "tts/google_en-GB/swim.mp3",
-      "t": "tts/google_en-GB/t.mp3",
       "target": "tts/google_en-GB/target.mp3",
       "tell": "tts/google_en-GB/tell.mp3",
       "tells": "tts/google_en-GB/tells.mp3",

@@ -57,7 +57,7 @@ def normalize(token: str) -> str:
 def _regroup_by_script(toks: list[dict], script: list[tuple[int, str]], b: str, starts: list[int]) -> list[Word] | None:
     """识别偶尔整段不给词间空格（2026-10-28，250123 快餐那集：词片全不带前导空格、
     时间间隙也是零），按前导空格拼词只能拼成一个几十字符的巨词，整句对不上讲稿。
-    这里拿讲稿做字符级对齐，把词片按讲稿的词界重新分组：拼写用讲稿的，时间取所在词片的首尾。
+    这里拿讲稿做字符级对齐，把词片按讲稿的词界重新分组。一个词片跨词时按字符分配时间。
     字符对不上八成的（讲稿里没有的片头片尾、预告）返回 None，不硬切。"""
     a_parts = [normalize(tok["text"]) for tok in toks]
     a = "".join(a_parts)
@@ -68,19 +68,33 @@ def _regroup_by_script(toks: list[dict], script: list[tuple[int, str]], b: str, 
     for m in blocks:
         for k in range(m.size):
             owner[m.a + k] = bisect_right(starts, m.b + k) - 1
-    # 每个词片跟着它最后一个字符所属的讲稿词；归属不明的词片（纯标点）跟着前一组
+    # 一个词片可能横跨多个完整词。按字符归属分摊这一个词片的时间，
+    # 不能把 isex 整个丢给 exactly，否则中间的 is 会消失。
     groups: list[tuple[int, list[dict]]] = []
     pos = 0
     for tok, part in zip(toks, a_parts):
-        if not part:
-            no = groups[-1][0] if groups else -1
-        else:
-            no = owner[min(pos + len(part) - 1, len(a) - 1)]
+        start = 0
+        # 开头只部分匹配时不要把一个词扩成几个讲稿词（Six 不能变成 this is）。
+        if -1 in owner[pos:pos + len(part)]:
+            no = owner[pos + len(part) - 1]
+            owner[pos:pos + len(part)] = [no] * len(part)
+        for j in range(1, len(part) + 1):
+            no = owner[pos + j - 1]
+            if j < len(part) and (no < 0 or owner[pos + j] in (no, -1)):
+                continue
+            piece = tok
+            if start or j < len(part):
+                dt = (tok["end_time"] - tok["begin_time"]) / len(part)
+                piece = dict(tok, text=part[start:j], begin_time=tok["begin_time"] + start * dt,
+                             end_time=tok["begin_time"] + j * dt)
+            if groups and (no == groups[-1][0] or no < 0):
+                groups[-1][1].append(piece)
+            else:
+                groups.append((no, [piece]))
+            start = j
         pos += len(part)
-        if groups and (no == groups[-1][0] or no < 0):
+        if not part and groups:
             groups[-1][1].append(tok)
-        else:
-            groups.append((no, [tok]))
     out: list[Word] = []
     for no, members in groups:
         spelling = script[no][1] if no >= 0 else "".join(m["text"] + m.get("punctuation", "") for m in members)
@@ -98,9 +112,16 @@ def merge_tokens(asr: dict, turns: list[Turn]) -> tuple[list[list[Word]], int]:
     script = [(i, w) for i, t in enumerate(turns) for w in t.text.split()]
     starts: list[int] = []
     parts: list[str] = []
+    pos = 0
+    digits = "zero one two three four five six seven eight nine".split()
     for _, w in script:
-        starts.append(len("".join(parts)))
-        parts.append(normalize(w))
+        starts.append(pos)
+        part = normalize(w)
+        # 连写的 Thisissix... 对照讲稿 this is 6... 时，数字也要占够读出的字符。
+        if len(part) == 1 and part.isdigit():
+            part = digits[int(part)]
+        parts.append(part)
+        pos += len(part)
     b = "".join(parts)
     out: list[list[Word]] = []
     respaced = 0
@@ -149,6 +170,7 @@ def split_glued_pairs(sentences_tokens: list[list[Word]], turns: list[Turn]) -> 
     点词还会点出「o'」这种半截词。判定：断点贴着撇号（前段以撇号收尾，或后段以撇号开头）。
     返回（拆了几个词，多对上了几个词；拼回去的按一处计、按词数计入对上）。"""
     script = [(i, w) for i, t in enumerate(turns) for w in t.text.split()]
+    whole_words = {normalize(w) for _, w in script}
     nxt = 0   # 讲稿游标：只会往前走
     fixed = gained = 0
     for words in sentences_tokens:
@@ -172,7 +194,7 @@ def split_glued_pairs(sentences_tokens: list[list[Word]], turns: list[Turn]) -> 
                 i += 1
                 continue
             spellings = [sp for _, sp in script[nxt:nxt + span]]
-            if any(sp.endswith(("'", "\u2019")) for sp in spellings[:-1]) \
+            if nw in whole_words or any(sp.endswith(("'", "\u2019")) for sp in spellings[:-1]) \
                     or any(sp.startswith(("'", "\u2019")) for sp in spellings[1:]):
                 # 讲稿断行断在了缩略词中间：拼回去当一个词，不拆
                 glued = "".join(spellings)
@@ -223,7 +245,8 @@ def merge_split_pairs(sentences_tokens: list[list[Word]], turns: list[Turn]) -> 
             if (i + 1 < len(words) and words[i + 1].script_idx is None
                     and nxt < len(script)):
                 joined = normalize(w.text) + normalize(words[i + 1].text)
-                if joined and joined == normalize(script[nxt][1]).replace("'", ""):
+                expected = normalize(script[nxt][1]).replace("'", "")
+                if joined and (joined == expected or (joined == "init" and expected == "innit")):
                     spell = script[nxt][1]
                     w.text = (" " if w.text.startswith(" ") else "") + spell
                     w.end = words[i + 1].end
@@ -260,19 +283,57 @@ def smooth_turns(words: list[Word]) -> int:
     return fixed
 
 
-# 句首口头语（例如 Okay,）有时在换人处被识别和下句连成一句；排除它们，避免动到已有金样（如 260821）的句号
+# 只有讲稿也能提供对应位置时，才让未匹配的句首口头语跟随后一个人。
 _LEAD_FILLERS = {"ok", "okay", "yeah", "yes", "well", "so", "oh", "um", "uh", "right", "now"}
+_EQUIVALENT = {"okay": "ok", "erm": "um", "ooh": "oh"}
+
+
+def _spoken(text: str) -> str:
+    word = normalize(text).strip("'")
+    return _EQUIVALENT.get(word, word)
 
 
 def _attach_leading_unmatched(sentences_tokens: list[list[Word]], turns: list[Turn]) -> None:
-    """换人后新一句的开头词没对上讲稿（例：250918 第 25 句 Grace Brown 的 Abi 被识别拼成 Abby），
-    如果前有明显停顿（≥0.4 秒）、该词以逗号收尾且后接小写词属于本句新说话人，归给本句说话人，
-    不让 fill_gaps 把它顺给上一位主持人拆成孤零零的一词句。"""
+    """先看相邻词在讲稿里能不能连成一轮，证据不足时再用停顿和逗号线索。"""
+    script = [(i, w) for i, t in enumerate(turns) for w in t.text.split()]
     prev_last: Word | None = None
-    for s in sentences_tokens:
+    for n, s in enumerate(sentences_tokens):
         if not s:
             continue
+        # 连续原话优先于孤立的同词匹配。例如 So, Georgie 的 So 可能误配在更早的一轮。
+        if len(s) >= 3 and s[1].script_idx and s[2].script_idx == s[1].script_idx + 1:
+            idx = s[1].script_idx - 1
+            turn, token = script[idx]
+            if (turn == s[1].turn == s[2].turn and s[0].turn != turn
+                    and _spoken(token) == _spoken(s[0].text)):
+                s[0].turn = turn
+        # 一句独立应答没有对上，只在下一轮起始处确有这个应答时改归属。
+        if len(s) == 1 and s[0].turn is None and n + 1 < len(sentences_tokens):
+            following = sentences_tokens[n + 1][0]
+            if following.script_idx:
+                idx = following.script_idx - 1
+                turn, token = script[idx]
+                if (turn == following.turn and (idx == 0 or script[idx-1][0] != turn)
+                        and _spoken(token) == _spoken(s[0].text)):
+                    s[0].turn = turn
         first_idx = next((i for i, w in enumerate(s) if w.turn is not None), None)
+        if first_idx in (1, 2) and prev_last and prev_last.turn is not None:
+            head = s[first_idx]
+            idx = head.script_idx
+            if (idx and script[idx-1][0] == head.turn and (idx == 1 or script[idx-2][0] != head.turn)
+                    and head.turn > prev_last.turn and len(s) > first_idx + 1
+                    and s[first_idx + 1].turn == head.turn):
+                expected = script[idx-1][1]
+                prefix = "".join(w.text for w in s[:first_idx])
+                # 讲稿首词与识别可能拼法不同，也可能识别为两个词（Innit / in it）。
+                name = (first_idx == 1 and prefix.lstrip()[:1].isupper() and expected[:1].isupper()
+                        and _spoken(prefix) not in _LEAD_FILLERS and _spoken(expected) not in _LEAD_FILLERS
+                        and len(_spoken(prefix)) >= 3 and _spoken(prefix)[:2] == _spoken(expected)[:2]
+                        and head.text.lstrip()[:1].islower())
+                if ((_spoken(prefix) == _spoken(expected) or name)
+                        and not re.search(r"[.!?]", prefix)):
+                    for w in s[:first_idx]:
+                        w.turn = head.turn
         if (
             prev_last is not None
             and prev_last.turn is not None
@@ -286,6 +347,15 @@ def _attach_leading_unmatched(sentences_tokens: list[list[Word]], turns: list[Tu
         ):
             for w in s[:first_idx]:
                 w.turn = s[first_idx].turn
+        # 两人接连告别，讲稿只写最后一人的单词回答。优先匹配独立整句，
+        # 避免把上一人的 Goodbye for now. 切成 Goodbye 和 for now.
+        if (len(s) > 1 and s[0].turn == len(turns) - 1 and n > 0
+                and all(w.turn is None for w in s[1:])
+                and n + 1 < len(sentences_tokens) and len(sentences_tokens[n + 1]) == 1
+                and normalize(s[0].text) == normalize(turns[-1].text) == normalize(sentences_tokens[n + 1][0].text)):
+            reply = sentences_tokens[n + 1][0]
+            reply.turn, reply.script_idx, reply.script_word = s[0].turn, s[0].script_idx, s[0].script_word
+            s[0].turn = s[0].script_idx = s[0].script_word = None
         prev_last = s[-1]
 
 
@@ -310,7 +380,10 @@ def correct_spelling(word: Word) -> str:
         return word.text
     lead = " " if word.text.startswith(" ") else ""
     tail = re.search(r"[^\w']*$", word.text).group()
-    return lead + word.script_word.strip(".,!?;:\u2014- ") + tail
+    core = word.script_word.strip(".,!?;:\u2014- ")
+    if tail and (core.endswith(tail) or core.rstrip('"”').endswith(tail)):
+        tail = ""
+    return lead + core + tail
 
 
 def split_by_speaker(sentences: list[list[Word]], turns: list[Turn]) -> list[Sentence]:
@@ -319,10 +392,17 @@ def split_by_speaker(sentences: list[list[Word]], turns: list[Turn]) -> list[Sen
         return turns[word.turn].speaker if word.turn is not None else OUTSIDE
 
     out: list[Sentence] = []
+    names = {normalize(t.speaker.split()[0]) for t in turns}
     for words in sentences:
         current: list[Word] = []
         for w in words:
-            if current and name(w) != name(current[0]):
+            # 讲稿单列的短答后面是点名开场时，主句仍从人名开始。
+            address = (len(current) == 1 and _spoken(current[0].text) == "ok"
+                       and normalize(w.text) in names and w.text.rstrip().endswith(",")
+                       and w.turn is not None and turns[w.turn].text.lower().startswith("ok. "))
+            if address:
+                current[0].text = current[0].text.rstrip().rstrip(",") + "."
+            if current and (name(w) != name(current[0]) or address):
                 out.append(Sentence(current[0].start, current[-1].end, name(current[0]), current))
                 current = []
             current.append(w)
@@ -357,6 +437,31 @@ def _cut_inside_number(prev: Sentence, s: Sentence, script: list[tuple[int, str]
     return idx is not None and idx < len(script) and normalize(script[idx][1]) == joined
 
 
+def _continues(prev: Sentence, s: Sentence, script: list[tuple[int, str]] | None) -> bool:
+    last, first = prev.words[-1], s.words[0]
+    punctuation = (last.script_word or "").rstrip()
+    adjacent = (last.script_idx is not None and first.script_idx == last.script_idx + 1)
+    if adjacent and s.start - prev.end <= 0.6:
+        if punctuation.endswith(":") or (len(prev.words) == 1 and punctuation.endswith(",")):
+            return True
+        if normalize(last.text) in {"but", "and", "because", "or"} and not punctuation.endswith((".", "!", "?")):
+            return True
+        if punctuation.endswith((".", "!", "?")):
+            return False
+    if prev.text.endswith(","):
+        return True
+    if not s.text[:1].islower():
+        return False
+    if adjacent and not punctuation.endswith((".", "!", "?", ",")) and not prev.text.endswith(("?", "!")):
+        return True
+    if prev.text.endswith(("?", "!")):
+        return False
+    if script and first.script_idx and last.script_idx is not None and first.script_idx == last.script_idx + 2:
+        if script[first.script_idx - 1][1] in ("–", "—", "-") and normalize(first.text) in {"she", "he", "it", "they", "we"}:
+            return False
+    return s.start - prev.end < 0.75
+
+
 def merge_fragments(sentences: list[Sentence], script: list[tuple[int, str]] | None = None) -> int:
     """识别有时在逗号处把一句切成两半（例如单独一个 So,）。同一个说话人的碎片并回下一句。
 
@@ -372,12 +477,13 @@ def merge_fragments(sentences: list[Sentence], script: list[tuple[int, str]] | N
         joins = (
             prev is not None
             and prev.speaker == s.speaker
-            and (prev.text.endswith(",") or s.text[:1].islower() or cut_no)
+            and (cut_no or _continues(prev, s, script))
         )
         if joins:
             # 识别在半句处点了句号（例如 in the morning. and one usually...），并句时去掉
-            if s.text[:1].islower() and prev.words[-1].text.rstrip().endswith("."):
-                prev.words[-1].text = prev.words[-1].text.rstrip().rstrip(".")
+            if not cut_no and prev.words[-1].text.rstrip().endswith("."):
+                tail = (prev.words[-1].script_word or "")[-1:]
+                prev.words[-1].text = prev.words[-1].text.rstrip().rstrip(".") + (tail if tail in (",", ":") else "")
             if cut_no:
                 # 数的两半并成一个词（点词不该点出半截的『1』）；
                 # 上句末的句号挪到词尾（…had 1. | 8 → …had 18.）

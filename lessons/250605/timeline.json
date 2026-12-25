@@ -429,10 +429,10 @@
       "speaker": "Beth",
       "start": 30.19,
       "end": 31.23,
-      "text": "Well what should I have said?",
+      "text": "Well, what should I have said?",
       "words": [
         {
-          "text": "Well",
+          "text": "Well,",
           "start": 30.23,
           "end": 30.35
         },
@@ -467,8 +467,8 @@
       "id": 9,
       "speaker": "Neil",
       "start": 31.43,
-      "end": 32.85,
-      "text": "How about.",
+      "end": 34.79,
+      "text": "How about: \"Neil, please could you pass me the pen?\"",
       "words": [
         {
           "text": "How",
@@ -476,19 +476,10 @@
           "end": 31.91
         },
         {
-          "text": "about.",
+          "text": "about:",
           "start": 31.91,
           "end": 32.96
-        }
-      ]
-    },
-    {
-      "id": 10,
-      "speaker": "Neil",
-      "start": 32.86,
-      "end": 34.79,
-      "text": "\"Neil, please could you pass me the pen?\"?",
-      "words": [
+        },
         {
           "text": "\"Neil,",
           "start": 33.08,
@@ -525,14 +516,14 @@
           "end": 34.48
         },
         {
-          "text": "pen?\"?",
+          "text": "pen?\"",
           "start": 34.48,
           "end": 34.8
         }
       ]
     },
     {
-      "id": 11,
+      "id": 10,
       "speaker": "Beth",
       "start": 34.95,
       "end": 35.43,
@@ -546,7 +537,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": 11,
       "speaker": "Beth",
       "start": 35.46,
       "end": 37.81,
@@ -595,7 +586,7 @@
       ]
     },
     {
-      "id": 13,
+      "id": 12,
       "speaker": "Neil",
       "start": 37.88,
       "end": 38.4,
@@ -619,7 +610,7 @@
       ]
     },
     {
-      "id": 14,
+      "id": 13,
       "speaker": "Neil",
       "start": 38.4,
       "end": 39.16,
@@ -643,7 +634,7 @@
       ]
     },
     {
-      "id": 15,
+      "id": 14,
       "speaker": "Beth",
       "start": 39.38,
       "end": 49.14,
@@ -782,11 +773,11 @@
       ]
     },
     {
-      "id": 16,
+      "id": 15,
       "speaker": "Michael Rosen",
       "start": 49.4,
       "end": 56.85,
-      "text": "Recently, this is how it went a boy was walking past me in the street, stopped and said, \"Hey, your thingy in it.",
+      "text": "Recently, this is how it went: a boy was walking past me in the street, stopped and said, \"Hey, your thingy innit!\"",
       "words": [
         {
           "text": "Recently,",
@@ -814,7 +805,7 @@
           "end": 51.24
         },
         {
-          "text": "went",
+          "text": "went:",
           "start": 51.24,
           "end": 51.4
         },
@@ -894,19 +885,14 @@
           "end": 56.52
         },
         {
-          "text": "in",
+          "text": "innit!\"",
           "start": 56.52,
-          "end": 56.68
-        },
-        {
-          "text": "it.",
-          "start": 56.68,
           "end": 56.96
         }
       ]
     },
     {
-      "id": 17,
+      "id": 16,
       "speaker": "Michael Rosen",
       "start": 57.24,
       "end": 62.56,
@@ -1015,7 +1001,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 17,
       "speaker": "Michael Rosen",
       "start": 62.9,
       "end": 64.16,
@@ -1049,11 +1035,11 @@
       ]
     },
     {
-      "id": 19,
+      "id": 18,
       "speaker": "Beth",
       "start": 64.48,
-      "end": 69.0,
-      "text": "A boy saw Michael Rosen and said, \"Hey, your thingy in it.",
+      "end": 69.23,
+      "text": "A boy saw Michael Rosen and said, \"Hey, your thingy innit!\"",
       "words": [
         {
           "text": "A",
@@ -1106,19 +1092,14 @@
           "end": 68.59
         },
         {
-          "text": "in",
+          "text": "innit!\"",
           "start": 68.59,
-          "end": 68.79
-        },
-        {
-          "text": "it.",
-          "start": 68.79,
           "end": 69.11
         }
       ]
     },
     {
-      "id": 20,
+      "id": 19,
       "speaker": "Beth",
       "start": 69.39,
       "end": 74.98,
@@ -1207,11 +1188,11 @@
       ]
     },
     {
-      "id": 21,
+      "id": 20,
       "speaker": "Beth",
       "start": 75.33,
       "end": 80.43,
-      "text": "He also said \"in it,\" which is short for \"isn't it,\" to emphasize what he'd said.",
+      "text": "He also said innit, which is short for \"isn't it,\" to emphasize what he'd said.",
       "words": [
         {
           "text": "He",
@@ -1229,13 +1210,8 @@
           "end": 76.35
         },
         {
-          "text": "\"in",
+          "text": "innit,",
           "start": 76.35,
-          "end": 76.59
-        },
-        {
-          "text": "it,\"",
-          "start": 76.59,
           "end": 76.99
         },
         {
@@ -1296,7 +1272,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 21,
       "speaker": "Neil",
       "start": 80.68,
       "end": 86.29,
@@ -1395,7 +1371,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 22,
       "speaker": "Neil",
       "start": 86.45,
       "end": 89.36,
@@ -1469,7 +1445,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 23,
       "speaker": "Neil",
       "start": 89.61,
       "end": 93.93,
@@ -1543,7 +1519,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 24,
       "speaker": "Beth",
       "start": 94.17,
       "end": 96.51,
@@ -1597,7 +1573,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 25,
       "speaker": "Beth",
       "start": 96.83,
       "end": 107.02,
@@ -1746,7 +1722,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 26,
       "speaker": "Beth",
       "start": 107.09,
       "end": 108.42,
@@ -1775,7 +1751,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 27,
       "speaker": "Beth",
       "start": 108.81,
       "end": 111.46,
@@ -1824,7 +1800,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 28,
       "speaker": "Beth",
       "start": 111.9,
       "end": 116.67,
@@ -1903,7 +1879,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 29,
       "speaker": "Neil",
       "start": 116.77,
       "end": 123.71,
@@ -2027,7 +2003,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 30,
       "speaker": "Neil",
       "start": 124.52,
       "end": 125.28,
@@ -2041,7 +2017,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 31,
       "speaker": "Beth",
       "start": 125.3,
       "end": 126.09,
@@ -2055,7 +2031,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 32,
       "speaker": "Beth",
       "start": 126.09,
       "end": 129.86,
@@ -2119,11 +2095,11 @@
       ]
     },
     {
-      "id": 34,
+      "id": 33,
       "speaker": "Beth",
       "start": 130.06,
       "end": 136.55,
-      "text": "So let's return to the boy who said, \"Hey, You're thingy in it, to famous poet Michael Rosen.",
+      "text": "So let's return to the boy who said, \"Hey, You're thingy innit!\" to famous poet Michael Rosen.",
       "words": [
         {
           "text": "So",
@@ -2181,13 +2157,8 @@
           "end": 133.64
         },
         {
-          "text": "in",
+          "text": "innit!\"",
           "start": 133.64,
-          "end": 133.84
-        },
-        {
-          "text": "it,",
-          "start": 133.84,
           "end": 134.08
         },
         {
@@ -2218,7 +2189,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 34,
       "speaker": "Beth",
       "start": 136.71,
       "end": 138.77,
@@ -2252,7 +2223,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 35,
       "speaker": "Beth",
       "start": 138.87,
       "end": 143.82,
@@ -2321,7 +2292,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 36,
       "speaker": "Beth",
       "start": 143.97,
       "end": 154.19,
@@ -2480,7 +2451,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 37,
       "speaker": "Louise Mullany",
       "start": 154.36,
       "end": 157.59,
@@ -2549,7 +2520,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 38,
       "speaker": "Louise Mullany",
       "start": 157.62,
       "end": 162.02,
@@ -2618,14 +2589,14 @@
       ]
     },
     {
-      "id": 40,
+      "id": 39,
       "speaker": "Louise Mullany",
       "start": 162.03,
       "end": 163.53,
-      "text": "Rosen,\", or a more formal approach.",
+      "text": "Rosen,\" or a more formal approach.",
       "words": [
         {
-          "text": "Rosen,\",",
+          "text": "Rosen,\"",
           "start": 162.14,
           "end": 162.38
         },
@@ -2657,11 +2628,11 @@
       ]
     },
     {
-      "id": 41,
+      "id": 40,
       "speaker": "Louise Mullany",
       "start": 163.63,
       "end": 167.99,
-      "text": "It's very, very informal… and he can't remember your name, and he's saying in it.",
+      "text": "It's very, very informal… and he can't remember your name, and he's saying 'innit'.",
       "words": [
         {
           "text": "It's",
@@ -2729,19 +2700,14 @@
           "end": 167.76
         },
         {
-          "text": "in",
+          "text": "'innit'.",
           "start": 167.76,
-          "end": 167.88
-        },
-        {
-          "text": "it.",
-          "start": 167.88,
           "end": 168.08
         }
       ]
     },
     {
-      "id": 42,
+      "id": 41,
       "speaker": "Louise Mullany",
       "start": 168.06,
       "end": 172.0,
@@ -2805,7 +2771,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 42,
       "speaker": "Louise Mullany",
       "start": 172.25,
       "end": 177.32,
@@ -2894,7 +2860,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 43,
       "speaker": "Louise Mullany",
       "start": 177.35,
       "end": 180.2,
@@ -2948,7 +2914,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 44,
       "speaker": "Louise Mullany",
       "start": 180.38,
       "end": 182.93,
@@ -3017,7 +2983,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 45,
       "speaker": "Neil",
       "start": 183.2,
       "end": 186.11,
@@ -3076,7 +3042,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 46,
       "speaker": "Neil",
       "start": 186.47,
       "end": 189.41,
@@ -3140,7 +3106,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 47,
       "speaker": "Beth",
       "start": 189.71,
       "end": 196.4,
@@ -3249,11 +3215,11 @@
       ]
     },
     {
-      "id": 49,
+      "id": 48,
       "speaker": "Beth",
       "start": 196.72,
-      "end": 201.02,
-      "text": "Michael was well disposed to the boy he liked and approved of him.",
+      "end": 199.05,
+      "text": "Michael was well disposed to the boy.",
       "words": [
         {
           "text": "Michael",
@@ -3286,10 +3252,19 @@
           "end": 198.78
         },
         {
-          "text": "boy",
+          "text": "boy.",
           "start": 198.78,
           "end": 199.14
-        },
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "speaker": "Beth",
+      "start": 199.27,
+      "end": 201.02,
+      "text": "he liked and approved of him.",
+      "words": [
         {
           "text": "he",
           "start": 199.34,
@@ -3909,7 +3884,7 @@
       "speaker": "Louise Mullany",
       "start": 241.21,
       "end": 250.74,
-      "text": "And as I mentioned in the book, it felt to me like there were lots of other children skipping and jumping past, going, \"Hello!\", being really friendly children and my daughter was just there.",
+      "text": "And as I mentioned in the book, it felt to me like there were lots of other children skipping and jumping past, going, \"Hello!\", being really friendly children, and my daughter was just there.",
       "words": [
         {
           "text": "And",
@@ -4047,7 +4022,7 @@
           "end": 248.78
         },
         {
-          "text": "children",
+          "text": "children,",
           "start": 248.78,
           "end": 249.26
         },
@@ -4319,7 +4294,7 @@
       "speaker": "Louise Mullany",
       "start": 261.5,
       "end": 265.47,
-      "text": "I was almost trying to hide my face, going, \"I'm the one with the really rude child.\".",
+      "text": "I was almost trying to hide my face, going, \"I'm the one with the really rude child.\"",
       "words": [
         {
           "text": "I",
@@ -4402,7 +4377,7 @@
           "end": 265.06
         },
         {
-          "text": "child.\".",
+          "text": "child.\"",
           "start": 265.06,
           "end": 265.5
         }
@@ -4838,7 +4813,7 @@
       "speaker": "Neil",
       "start": 290.34,
       "end": 292.8,
-      "text": "I stayed at home, I watched TV, I did this and that.\".",
+      "text": "I stayed at home, I watched TV, I did this and that.\"",
       "words": [
         {
           "text": "I",
@@ -4896,7 +4871,7 @@
           "end": 292.63
         },
         {
-          "text": "that.\".",
+          "text": "that.\"",
           "start": 292.63,
           "end": 292.91
         }
@@ -4907,7 +4882,7 @@
       "speaker": "Beth",
       "start": 293.09,
       "end": 304.18,
-      "text": "Politeness means different things to different people, but we still like it when people are polite to us and I think the polite thing to do now is reveal the answer to my question, Neil.",
+      "text": "Politeness means different things to different people, but we still like it when people are polite to us, and I think the polite thing to do now is reveal the answer to my question, Neil.",
       "words": [
         {
           "text": "Politeness",
@@ -4995,7 +4970,7 @@
           "end": 298.71
         },
         {
-          "text": "us",
+          "text": "us,",
           "start": 298.71,
           "end": 299.03
         },
@@ -5257,8 +5232,8 @@
       "id": 74,
       "speaker": "Neil",
       "start": 314.83,
-      "end": 318.39,
-      "text": "That's a shame x's and y's is much better okay,",
+      "end": 317.2,
+      "text": "That's a shame x's and y's is much better.",
       "words": [
         {
           "text": "That's",
@@ -5301,24 +5276,24 @@
           "end": 316.75
         },
         {
-          "text": "better",
+          "text": "better.",
           "start": 316.75,
           "end": 317.11
-        },
-        {
-          "text": "okay,",
-          "start": 318.11,
-          "end": 318.39
         }
       ]
     },
     {
       "id": 75,
       "speaker": "Beth",
-      "start": 318.42,
+      "start": 317.9,
       "end": 328.22,
-      "text": "Now let's recap the vocabulary we've learned, starting with thingy, an informal word that's used if you can't remember someone's or something's name.",
+      "text": "okay, Now let's recap the vocabulary we've learned, starting with thingy, an informal word that's used if you can't remember someone's or something's name.",
       "words": [
+        {
+          "text": "okay,",
+          "start": 318.11,
+          "end": 318.39
+        },
         {
           "text": "Now",
           "start": 318.47,
@@ -5440,8 +5415,8 @@
       "id": 76,
       "speaker": "Beth",
       "start": 328.74,
-      "end": 334.93,
-      "text": "People also use the slang words what's his name or what's her name for the same reason in it",
+      "end": 334.03,
+      "text": "People also use the slang words what's his name or what's her name for the same reason.",
       "words": [
         {
           "text": "People",
@@ -5524,29 +5499,24 @@
           "end": 333.73
         },
         {
-          "text": "reason",
+          "text": "reason.",
           "start": 333.73,
           "end": 334.13
-        },
-        {
-          "text": "in",
-          "start": 334.45,
-          "end": 334.65
-        },
-        {
-          "text": "it",
-          "start": 334.65,
-          "end": 334.93
         }
       ]
     },
     {
       "id": 77,
       "speaker": "Neil",
-      "start": 334.93,
+      "start": 334.39,
       "end": 337.42,
-      "text": "is a short form of the tag question isn't it?",
+      "text": "Innit is a short form of the tag question isn't it?",
       "words": [
+        {
+          "text": "Innit",
+          "start": 334.45,
+          "end": 334.93
+        },
         {
           "text": "is",
           "start": 334.93,
@@ -6083,5 +6053,7 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.1"
+  "engine": "slicing/1.2.0",
+  "recording": "4fa228f71d6938d65d242ef82d7cef8a8f7c052e1316b26deef14d75bece29ac",
+  "timelineVersion": "47508aee994d6cff49fc1baf9d0bb3c1b13a7e7d39ed680568c92203856387ac"
 }

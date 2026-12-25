@@ -33,11 +33,15 @@ def write(path, data):
 
 
 def edited_asr(mode):
-    """复查报告中的两个反例。只改分句提示，不动录音和词时间。"""
+    """只改分句提示，不动录音和词时间。1.2.0 已能挡住只把句号误写成逗号的误并。"""
     raw = load(ORIGINAL / "asr_raw.json")
     parts = raw["transcripts"][0]["sentences"]
     if mode == "merge":
         parts[8]["words"][-1]["punctuation"] = ","
+        following = parts.pop(9)
+        parts[8]["words"].extend(following["words"])
+        parts[8]["end_time"] = following["end_time"]
+        parts[8]["text"] = parts[8]["text"].rstrip(".") + "," + following["text"]
     else:
         i = next(i for i, s in enumerate(parts) if "occasionally" in s["text"].lower())
         words = parts[i]["words"]
@@ -58,7 +62,7 @@ class SlicingSafety(unittest.TestCase):
         self.md = self.root / "materials" / LESSON
         self.ld.mkdir(parents=True)
         self.md.mkdir(parents=True)
-        for name in (*OUTPUTS, "asr_raw.json", "ear_cache.json", "bounds_manual.json", "audio_16k.wav"):
+        for name in (*OUTPUTS, "asr_raw.json", "ear_cache.json", "bounds_manual.json", "speaker_manual.json", "audio_16k.wav"):
             if (ORIGINAL / name).exists():
                 shutil.copy2(ORIGINAL / name, self.ld / name)
         self.pdf = self.md / "transcript.pdf"
@@ -107,6 +111,7 @@ class SlicingSafety(unittest.TestCase):
     def short_input(self):
         self.pdf.unlink()
         self.manual.unlink()
+        (self.ld / "speaker_manual.json").unlink(missing_ok=True)
         raw = load(self.raw)
         raw["transcripts"][0]["sentences"] = [raw["transcripts"][0]["sentences"][4]]
         write(self.raw, raw)
@@ -237,6 +242,7 @@ class SlicingSafety(unittest.TestCase):
         path = self.ld / "timeline.json"
         timeline = load(path)
         timeline["engine"] = "previous"
+        timeline.pop("timelineVersion", None)  # 模拟没有时间轴摘要的旧版
         timeline["sentences"][47]["end"] = 170.18
         write(path, timeline)
         engine.ear_bounds.manual_only(LESSON, self.root)

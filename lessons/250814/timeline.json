@@ -714,25 +714,16 @@
     },
     {
       "id": 10,
-      "speaker": "Beth",
+      "speaker": "Phil",
       "start": 49.11,
-      "end": 49.71,
-      "text": "Um,",
+      "end": 51.65,
+      "text": "Um, a couple, but I gave them to my kids.",
       "words": [
         {
           "text": "Um,",
           "start": 49.4,
           "end": 49.68
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "speaker": "Phil",
-      "start": 49.85,
-      "end": 51.65,
-      "text": "a couple, but I gave them to my kids.",
-      "words": [
+        },
         {
           "text": "a",
           "start": 49.92,
@@ -781,7 +772,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": 11,
       "speaker": "Beth",
       "start": 51.92,
       "end": 56.85,
@@ -855,11 +846,11 @@
       ]
     },
     {
-      "id": 13,
+      "id": 12,
       "speaker": "Beth",
       "start": 57.25,
       "end": 75.93,
-      "text": "Recent estimates suggest that adults buying kids' toys for themselves account for between 30 and 40%% of the entire toy market so many that advertisers have come up with a term for them, kidults, adults who are interested in toys and games intended for children.",
+      "text": "Recent estimates suggest that adults buying kids' toys for themselves account for between 30 and 40% of the entire toy market, so many that advertisers have come up with a term for them, kidults, adults who are interested in toys and games intended for children.",
       "words": [
         {
           "text": "Recent",
@@ -937,7 +928,7 @@
           "end": 64.1
         },
         {
-          "text": "40%%",
+          "text": "40%",
           "start": 64.1,
           "end": 64.94
         },
@@ -962,7 +953,7 @@
           "end": 66.34
         },
         {
-          "text": "market",
+          "text": "market,",
           "start": 66.34,
           "end": 66.74
         },
@@ -1089,7 +1080,7 @@
       ]
     },
     {
-      "id": 14,
+      "id": 13,
       "speaker": "Phil",
       "start": 76.48,
       "end": 84.79,
@@ -1178,7 +1169,7 @@
       ]
     },
     {
-      "id": 15,
+      "id": 14,
       "speaker": "Phil",
       "start": 85.45,
       "end": 93.07,
@@ -1302,7 +1293,7 @@
       ]
     },
     {
-      "id": 16,
+      "id": 15,
       "speaker": "Phil",
       "start": 93.35,
       "end": 98.86,
@@ -1396,7 +1387,7 @@
       ]
     },
     {
-      "id": 17,
+      "id": 16,
       "speaker": "Beth",
       "start": 99.24,
       "end": 109.23,
@@ -1540,7 +1531,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 17,
       "speaker": "Beth",
       "start": 109.45,
       "end": 112.13,
@@ -1584,11 +1575,11 @@
       ]
     },
     {
-      "id": 19,
+      "id": 18,
       "speaker": "Beth",
       "start": 112.13,
       "end": 120.97,
-      "text": "And remember, you'll find a transcript for this episode, along with all the new words and phrases on our website, bbc learning English dot com.",
+      "text": "And remember, you'll find a transcript for this episode, along with all the new words and phrases on our website, bbc learning english dot com.",
       "words": [
         {
           "text": "And",
@@ -1701,7 +1692,7 @@
           "end": 120.12
         },
         {
-          "text": "English",
+          "text": "english",
           "start": 120.12,
           "end": 120.48
         },
@@ -1718,7 +1709,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 19,
       "speaker": "Phil",
       "start": 121.22,
       "end": 123.49,
@@ -1772,7 +1763,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 20,
       "speaker": "Phil",
       "start": 123.9,
       "end": 128.8,
@@ -1836,7 +1827,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 21,
       "speaker": "Phil",
       "start": 128.88,
       "end": 134.93,
@@ -1915,7 +1906,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 22,
       "speaker": "Phil",
       "start": 135.3,
       "end": 144.46,
@@ -2034,7 +2025,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 23,
       "speaker": "Beth",
       "start": 145.05,
       "end": 148.62,
@@ -2093,26 +2084,17 @@
       ]
     },
     {
-      "id": 25,
-      "speaker": "Beth",
+      "id": 24,
+      "speaker": "Phil",
       "start": 149.02,
-      "end": 149.45,
-      "text": "Okay,",
+      "end": 152.7,
+      "text": "Okay, Well, we'll find out the answer later in the program.",
       "words": [
         {
           "text": "Okay,",
           "start": 149.25,
           "end": 149.45
-        }
-      ]
-    },
-    {
-      "id": 26,
-      "speaker": "Phil",
-      "start": 149.45,
-      "end": 152.97,
-      "text": "Well, we'll find out the answer later in the program.",
-      "words": [
+        },
         {
           "text": "Well,",
           "start": 149.53,
@@ -2166,7 +2148,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 25,
       "speaker": "Phil",
       "start": 153.34,
       "end": 161.49,
@@ -2295,7 +2277,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 26,
       "speaker": "Phil",
       "start": 161.87,
       "end": 169.42,
@@ -2404,7 +2386,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 27,
       "speaker": "Lise Lee",
       "start": 169.83,
       "end": 184.65,
@@ -2628,11 +2610,11 @@
       ]
     },
     {
-      "id": 30,
+      "id": 28,
       "speaker": "Lise Lee",
       "start": 184.65,
       "end": 196.02,
-      "text": "And I think also a big pillar of my channel and my content is reconnecting with my childhood and healing that inner child and I think the toys also play a part in that.",
+      "text": "And I think also a big pillar of my channel and my content is reconnecting with my childhood and healing that inner child, and I think the toys also play a part in that.",
       "words": [
         {
           "text": "And",
@@ -2745,7 +2727,7 @@
           "end": 192.57
         },
         {
-          "text": "child",
+          "text": "child,",
           "start": 192.57,
           "end": 192.85
         },
@@ -2807,7 +2789,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 29,
       "speaker": "Beth",
       "start": 196.02,
       "end": 201.4,
@@ -2881,7 +2863,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 30,
       "speaker": "Beth",
       "start": 201.86,
       "end": 206.75,
@@ -2960,7 +2942,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 31,
       "speaker": "Beth",
       "start": 207.05,
       "end": 209.23,
@@ -3014,7 +2996,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 32,
       "speaker": "Phil",
       "start": 209.82,
       "end": 221.83,
@@ -3193,7 +3175,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 33,
       "speaker": "Beth",
       "start": 222.23,
       "end": 226.91,
@@ -3267,7 +3249,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 34,
       "speaker": "Beth",
       "start": 227.45,
       "end": 235.73,
@@ -3371,7 +3353,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 35,
       "speaker": "Beth",
       "start": 236.14,
       "end": 244.53,
@@ -3490,7 +3472,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 36,
       "speaker": "Jay Glatfelter",
       "start": 244.72,
       "end": 250.66,
@@ -3584,11 +3566,11 @@
       ]
     },
     {
-      "id": 39,
+      "id": 37,
       "speaker": "Jay Glatfelter",
       "start": 250.66,
       "end": 266.67,
-      "text": "And for those of us that were into it before, we saw the prices, the secondary market prices, like explode once the pandemic happened because you had people that had time on their hands maybe they had extra money because they're not spending it by going out and now they're putting it into collecting toys.",
+      "text": "And for those of us that were into it before, we saw the prices, the secondary market prices, like explode once the pandemic happened because you had people that had time on their hands, maybe they had extra money because they're not spending it by going out, and now they're putting it into collecting toys.",
       "words": [
         {
           "text": "And",
@@ -3756,7 +3738,7 @@
           "end": 261.05
         },
         {
-          "text": "hands",
+          "text": "hands,",
           "start": 261.05,
           "end": 261.41
         },
@@ -3821,7 +3803,7 @@
           "end": 263.77
         },
         {
-          "text": "out",
+          "text": "out,",
           "start": 263.77,
           "end": 263.97
         },
@@ -3868,7 +3850,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 38,
       "speaker": "Phil",
       "start": 266.95,
       "end": 275.13,
@@ -4002,7 +3984,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 39,
       "speaker": "Phil",
       "start": 275.59,
       "end": 279.89,
@@ -4076,7 +4058,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 40,
       "speaker": "Beth",
       "start": 280.28,
       "end": 290.33,
@@ -4210,7 +4192,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 41,
       "speaker": "Phil",
       "start": 291.0,
       "end": 305.73,
@@ -4409,7 +4391,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 42,
       "speaker": "Beth",
       "start": 306.06,
       "end": 311.43,
@@ -4498,7 +4480,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 43,
       "speaker": "Phil",
       "start": 311.7,
       "end": 312.53,
@@ -4517,7 +4499,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 44,
       "speaker": "Phil",
       "start": 312.7,
       "end": 316.01,
@@ -4586,7 +4568,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 45,
       "speaker": "Phil",
       "start": 316.52,
       "end": 319.11,
@@ -4635,7 +4617,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 46,
       "speaker": "Phil",
       "start": 319.66,
       "end": 332.5,
@@ -4769,11 +4751,11 @@
       ]
     },
     {
-      "id": 49,
+      "id": 47,
       "speaker": "Beth",
       "start": 332.67,
-      "end": 334.74,
-      "text": "That's crazy okay,",
+      "end": 333.94,
+      "text": "That's crazy.",
       "words": [
         {
           "text": "That's",
@@ -4781,24 +4763,24 @@
           "end": 333.28
         },
         {
-          "text": "crazy",
+          "text": "crazy.",
           "start": 333.28,
           "end": 334.0
-        },
-        {
-          "text": "okay,",
-          "start": 334.44,
-          "end": 334.76
         }
       ]
     },
     {
-      "id": 50,
+      "id": 48,
       "speaker": "Phil",
-      "start": 334.85,
+      "start": 334.19,
       "end": 342.0,
-      "text": "It's time to recap the vocabulary we've learned, starting with kidult, an adult who likes playing with toys and games intended for children.",
+      "text": "okay, It's time to recap the vocabulary we've learned, starting with kidult, an adult who likes playing with toys and games intended for children.",
       "words": [
+        {
+          "text": "okay,",
+          "start": 334.44,
+          "end": 334.76
+        },
         {
           "text": "It's",
           "start": 334.92,
@@ -4917,7 +4899,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 49,
       "speaker": "Beth",
       "start": 342.34,
       "end": 348.6,
@@ -5011,7 +4993,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 50,
       "speaker": "Phil",
       "start": 349.13,
       "end": 355.36,
@@ -5120,7 +5102,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 51,
       "speaker": "Beth",
       "start": 355.61,
       "end": 362.52,
@@ -5224,7 +5206,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 52,
       "speaker": "Phil",
       "start": 362.82,
       "end": 367.06,
@@ -5298,7 +5280,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 53,
       "speaker": "Beth",
       "start": 367.65,
       "end": 374.76,
@@ -5412,11 +5394,11 @@
       ]
     },
     {
-      "id": 56,
+      "id": 54,
       "speaker": "Beth",
       "start": 375.14,
       "end": 388.0,
-      "text": "Once again, our six minutes are up but remember, you'll find episodes about plenty more trending topics, along with a quiz and worksheet for this episode on our website, bbc learning english dot com.",
+      "text": "Once again, our six minutes are up, but remember, you'll find episodes about plenty more trending topics, along with a quiz and worksheet for this episode on our website, bbc learning english dot com.",
       "words": [
         {
           "text": "Once",
@@ -5449,7 +5431,7 @@
           "end": 377.13
         },
         {
-          "text": "up",
+          "text": "up,",
           "start": 377.13,
           "end": 377.37
         },
@@ -5591,11 +5573,11 @@
       ]
     },
     {
-      "id": 57,
+      "id": 55,
       "speaker": "Beth",
       "start": 388.17,
       "end": 390.4,
-      "text": "See you there soon but for now, it's goodbye.",
+      "text": "See you there soon, but for now, it's goodbye.",
       "words": [
         {
           "text": "See",
@@ -5613,7 +5595,7 @@
           "end": 388.81
         },
         {
-          "text": "soon",
+          "text": "soon,",
           "start": 388.81,
           "end": 389.05
         },
@@ -5645,7 +5627,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 56,
       "speaker": "Phil",
       "start": 390.46,
       "end": 391.06,
@@ -5659,11 +5641,11 @@
       ]
     },
     {
-      "id": 59,
-      "speaker": "Phil",
+      "id": 57,
+      "speaker": "片头片尾",
       "start": 392.21,
-      "end": 394.21,
-      "text": "Six Minute English from",
+      "end": 396.69,
+      "text": "Six Minute English from BBC Learning English dot com.",
       "words": [
         {
           "text": "Six",
@@ -5684,16 +5666,7 @@
           "text": "from",
           "start": 393.81,
           "end": 394.21
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "speaker": "片头片尾",
-      "start": 394.21,
-      "end": 396.69,
-      "text": "BBC Learning English dot com.",
-      "words": [
+        },
         {
           "text": "BBC",
           "start": 394.21,
@@ -5722,5 +5695,7 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.1"
+  "engine": "slicing/1.2.0",
+  "recording": "38e2a62a450579f4a3f34b1f63bf50ebd67860bed4cb310b7c1923ebf727d179",
+  "timelineVersion": "6ef724b66cf684c34af934dccbfbf165b8f124bd2c77d2bc0fce81471ab15231"
 }

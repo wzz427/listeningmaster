@@ -768,8 +768,8 @@
       "id": 13,
       "speaker": "Georgie",
       "start": 49.47,
-      "end": 63.91,
-      "text": "so, phil, do you go to the cinema often? no, no, i don't go very often at all what about you? i don't go often, but i did go a couple of weeks ago.",
+      "end": 52.47,
+      "text": "so, phil, do you go to the cinema often?",
       "words": [
         {
           "text": "so,",
@@ -815,7 +815,16 @@
           "text": "often?",
           "start": 52.07,
           "end": 52.47
-        },
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "speaker": "Phil",
+      "start": 54.07,
+      "end": 57.55,
+      "text": "no, no, i don't go very often at all.",
+      "words": [
         {
           "text": "no,",
           "start": 54.07,
@@ -857,10 +866,19 @@
           "end": 57.27
         },
         {
-          "text": "all",
+          "text": "all.",
           "start": 57.27,
           "end": 57.55
-        },
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "speaker": "Phil",
+      "start": 59.19,
+      "end": 59.87,
+      "text": "what about you?",
+      "words": [
         {
           "text": "what",
           "start": 59.19,
@@ -875,7 +893,16 @@
           "text": "you?",
           "start": 59.55,
           "end": 59.87
-        },
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "speaker": "Georgie",
+      "start": 60.47,
+      "end": 69.99,
+      "text": "i don't go often, but i did go a couple of weeks ago i went to see an action film, a recent action film, and it was really spectacular.",
+      "words": [
         {
           "text": "i",
           "start": 60.47,
@@ -937,19 +964,10 @@
           "end": 63.59
         },
         {
-          "text": "ago.",
+          "text": "ago",
           "start": 63.59,
           "end": 63.91
-        }
-      ]
-    },
-    {
-      "id": 14,
-      "speaker": "Georgie",
-      "start": 64.03,
-      "end": 74.47,
-      "text": "i went to see an action film, a recent action film, and it was really spectacular and i'm not a big fan of action movies, action films.",
-      "words": [
+        },
         {
           "text": "i",
           "start": 64.03,
@@ -1026,10 +1044,19 @@
           "end": 69.19
         },
         {
-          "text": "spectacular",
+          "text": "spectacular.",
           "start": 69.19,
           "end": 69.99
-        },
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "speaker": "Georgie",
+      "start": 70.63,
+      "end": 74.47,
+      "text": "and i'm not a big fan of action movies, action films.",
+      "words": [
         {
           "text": "and",
           "start": 70.63,
@@ -1088,7 +1115,7 @@
       ]
     },
     {
-      "id": 15,
+      "id": 18,
       "speaker": "Georgie",
       "start": 74.92,
       "end": 94.72,
@@ -1322,7 +1349,7 @@
       ]
     },
     {
-      "id": 16,
+      "id": 19,
       "speaker": "Phil",
       "start": 95.0,
       "end": 97.76,
@@ -1371,7 +1398,7 @@
       ]
     },
     {
-      "id": 17,
+      "id": 20,
       "speaker": "Phil",
       "start": 98.26,
       "end": 100.5,
@@ -1405,7 +1432,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 21,
       "speaker": "Georgie",
       "start": 100.78,
       "end": 102.82,
@@ -1459,7 +1486,7 @@
       ]
     },
     {
-      "id": 19,
+      "id": 22,
       "speaker": "Georgie",
       "start": 102.9,
       "end": 103.86,
@@ -1493,7 +1520,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 23,
       "speaker": "Phil",
       "start": 104.3,
       "end": 107.3,
@@ -1547,7 +1574,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 24,
       "speaker": "Phil",
       "start": 107.5,
       "end": 110.06,
@@ -1611,7 +1638,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 25,
       "speaker": "Phil",
       "start": 110.62,
       "end": 116.61,
@@ -1730,7 +1757,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 26,
       "speaker": "Phil",
       "start": 117.03,
       "end": 117.55,
@@ -1754,7 +1781,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 27,
       "speaker": "Phil",
       "start": 117.67,
       "end": 119.99,
@@ -1793,7 +1820,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 28,
       "speaker": "Phil",
       "start": 120.47,
       "end": 121.67,
@@ -1822,7 +1849,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 29,
       "speaker": "Phil",
       "start": 121.95,
       "end": 123.15,
@@ -1851,7 +1878,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 30,
       "speaker": "Phil",
       "start": 123.83,
       "end": 130.87,
@@ -1955,7 +1982,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 31,
       "speaker": "Phil",
       "start": 131.35,
       "end": 132.43,
@@ -1989,7 +2016,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 32,
       "speaker": "Phil",
       "start": 132.63,
       "end": 133.91,
@@ -2013,11 +2040,11 @@
       ]
     },
     {
-      "id": 30,
+      "id": 33,
       "speaker": "Phil",
       "start": 134.51,
-      "end": 144.55,
-      "text": "Um, and it's not the best when you want to talk to people when you want to get to know people so I tend to watch films more at home to be honest.",
+      "end": 136.71,
+      "text": "Um, and it's not the best.",
       "words": [
         {
           "text": "Um,",
@@ -2045,10 +2072,19 @@
           "end": 136.35
         },
         {
-          "text": "best",
+          "text": "best.",
           "start": 136.35,
           "end": 136.71
-        },
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "speaker": "Phil",
+      "start": 137.35,
+      "end": 144.55,
+      "text": "when you want to talk to people when you want to get to know people so I tend to watch films more at home to be honest.",
+      "words": [
         {
           "text": "when",
           "start": 137.35,
@@ -2187,7 +2223,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 35,
       "speaker": "Georgie",
       "start": 144.55,
       "end": 155.79,
@@ -2396,11 +2432,11 @@
       ]
     },
     {
-      "id": 32,
+      "id": 36,
       "speaker": "Phil",
       "start": 155.79,
-      "end": 167.02,
-      "text": "yeah I mean yeah that makes sense because it is it is it is nice to get out it is nice to get out of the house and see it on a big screen there are also other downsides to going to the cinema.",
+      "end": 163.58,
+      "text": "yeah I mean yeah that makes sense because it is it is it is nice to get out it is nice to get out of the house and see it on a big screen.",
       "words": [
         {
           "text": "yeah",
@@ -2568,10 +2604,19 @@
           "end": 163.22
         },
         {
-          "text": "screen",
+          "text": "screen.",
           "start": 163.22,
           "end": 163.58
-        },
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "speaker": "Georgie",
+      "start": 163.98,
+      "end": 167.02,
+      "text": "there are also other downsides to going to the cinema.",
+      "words": [
         {
           "text": "there",
           "start": 163.98,
@@ -2625,7 +2670,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 38,
       "speaker": "Georgie",
       "start": 167.3,
       "end": 172.18,
@@ -2704,7 +2749,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 39,
       "speaker": "Georgie",
       "start": 172.66,
       "end": 186.18,
@@ -2883,11 +2928,11 @@
       ]
     },
     {
-      "id": 35,
+      "id": 40,
       "speaker": "Georgie",
       "start": 186.83,
-      "end": 201.83,
-      "text": "yeah, it's really nice at home you have your snacks you don't have to pay for them as well i also think tvs that people have at home now are much better than they used to be when i was a kid, you had a tiny little tv and it was so different to watching something at the cinema.",
+      "end": 191.51,
+      "text": "yeah, it's really nice at home you have your snacks you don't have to pay for them as well.",
       "words": [
         {
           "text": "yeah,",
@@ -2980,10 +3025,19 @@
           "end": 191.07
         },
         {
-          "text": "well",
+          "text": "well.",
           "start": 191.07,
           "end": 191.51
-        },
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "speaker": "Phil",
+      "start": 191.83,
+      "end": 196.15,
+      "text": "i also think tvs that people have at home now are much better than they used to be.",
+      "words": [
         {
           "text": "i",
           "start": 191.83,
@@ -3070,10 +3124,19 @@
           "end": 195.95
         },
         {
-          "text": "be",
+          "text": "be.",
           "start": 195.95,
           "end": 196.15
-        },
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "speaker": "Phil",
+      "start": 196.43,
+      "end": 201.83,
+      "text": "when i was a kid, you had a tiny little tv and it was so different to watching something at the cinema.",
+      "words": [
         {
           "text": "when",
           "start": 196.43,
@@ -3187,11 +3250,11 @@
       ]
     },
     {
-      "id": 36,
+      "id": 43,
       "speaker": "Phil",
       "start": 202.11,
-      "end": 210.19,
-      "text": "but now i've got quite a nice telly so phil, you talked about going to the cinema as like an event so something we do for special occasions.",
+      "end": 203.79,
+      "text": "but now i've got quite a nice telly.",
       "words": [
         {
           "text": "but",
@@ -3229,10 +3292,19 @@
           "end": 203.39
         },
         {
-          "text": "telly",
+          "text": "telly.",
           "start": 203.39,
           "end": 203.79
-        },
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "speaker": "Georgie",
+      "start": 204.03,
+      "end": 207.79,
+      "text": "so phil, you talked about going to the cinema as like an event.",
+      "words": [
         {
           "text": "so",
           "start": 204.03,
@@ -3294,10 +3366,19 @@
           "end": 207.31
         },
         {
-          "text": "event",
+          "text": "event.",
           "start": 207.31,
           "end": 207.79
-        },
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "speaker": "Georgie",
+      "start": 207.99,
+      "end": 210.19,
+      "text": "so something we do for special occasions.",
+      "words": [
         {
           "text": "so",
           "start": 207.99,
@@ -3336,7 +3417,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 46,
       "speaker": "Georgie",
       "start": 210.64,
       "end": 220.56,
@@ -3520,7 +3601,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 47,
       "speaker": "Georgie",
       "start": 221.48,
       "end": 232.88,
@@ -3724,7 +3805,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 48,
       "speaker": "Phil",
       "start": 233.79,
       "end": 255.28,
@@ -4028,11 +4109,11 @@
       ]
     },
     {
-      "id": 40,
+      "id": 49,
       "speaker": "Phil",
       "start": 256.48,
-      "end": 270.48,
-      "text": "involved in the film it's really nice it is really annoying when people in front of you or next to you are talking really loudly throughout the film it's okay to whisper so that's when you whisper like that.",
+      "end": 257.76,
+      "text": "involved in the film.",
       "words": [
         {
           "text": "involved",
@@ -4050,10 +4131,19 @@
           "end": 257.52
         },
         {
-          "text": "film",
+          "text": "film.",
           "start": 257.52,
           "end": 257.76
-        },
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "speaker": "Georgie",
+      "start": 258.6,
+      "end": 270.48,
+      "text": "it's really nice it is really annoying when people in front of you or next to you are talking really loudly throughout the film it's okay to whisper so that's when you whisper like that.",
+      "words": [
         {
           "text": "it's",
           "start": 258.6,
@@ -4232,7 +4322,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 51,
       "speaker": "Georgie",
       "start": 270.92,
       "end": 277.2,
@@ -4356,7 +4446,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 52,
       "speaker": "Phil",
       "start": 278.02,
       "end": 278.18,
@@ -4370,7 +4460,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 53,
       "speaker": "Georgie",
       "start": 278.22,
       "end": 279.1,
@@ -4399,7 +4489,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 54,
       "speaker": "Georgie",
       "start": 279.58,
       "end": 282.86,
@@ -4473,7 +4563,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 55,
       "speaker": "Phil",
       "start": 283.26,
       "end": 288.46,
@@ -4537,7 +4627,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 56,
       "speaker": "Phil",
       "start": 289.34,
       "end": 291.98,
@@ -4571,7 +4661,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 57,
       "speaker": "Phil",
       "start": 292.54,
       "end": 293.98,
@@ -4605,7 +4695,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 58,
       "speaker": "Phil",
       "start": 294.18,
       "end": 295.46,
@@ -4639,7 +4729,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 59,
       "speaker": "Phil",
       "start": 296.02,
       "end": 302.02,
@@ -4748,11 +4838,11 @@
       ]
     },
     {
-      "id": 50,
+      "id": 60,
       "speaker": "Phil",
       "start": 302.14,
-      "end": 313.5,
-      "text": "I kind of like films like that films that take you somewhere, that show you something you wouldn't normally see that's definitely good to watch on a big screen yeah, i agree.",
+      "end": 303.98,
+      "text": "I kind of like films like that.",
       "words": [
         {
           "text": "I",
@@ -4785,10 +4875,19 @@
           "end": 303.7
         },
         {
-          "text": "that",
+          "text": "that.",
           "start": 303.7,
           "end": 303.98
-        },
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "speaker": "Phil",
+      "start": 304.38,
+      "end": 309.54,
+      "text": "films that take you somewhere, that show you something you wouldn't normally see.",
+      "words": [
         {
           "text": "films",
           "start": 304.38,
@@ -4850,10 +4949,19 @@
           "end": 309.22
         },
         {
-          "text": "see",
+          "text": "see.",
           "start": 309.22,
           "end": 309.54
-        },
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "speaker": "Phil",
+      "start": 310.06,
+      "end": 312.46,
+      "text": "that's definitely good to watch on a big screen.",
+      "words": [
         {
           "text": "that's",
           "start": 310.06,
@@ -4895,10 +5003,19 @@
           "end": 312.1
         },
         {
-          "text": "screen",
+          "text": "screen.",
           "start": 312.1,
           "end": 312.46
-        },
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "speaker": "Georgie",
+      "start": 312.66,
+      "end": 317.42,
+      "text": "yeah, i agree i wouldn't go to the cinema to watch a romantic comedy, a rom-com.",
+      "words": [
         {
           "text": "yeah,",
           "start": 312.66,
@@ -4910,19 +5027,10 @@
           "end": 313.14
         },
         {
-          "text": "agree.",
+          "text": "agree",
           "start": 313.14,
           "end": 313.5
-        }
-      ]
-    },
-    {
-      "id": 51,
-      "speaker": "Georgie",
-      "start": 313.58,
-      "end": 321.14,
-      "text": "i wouldn't go to the cinema to watch a romantic comedy, a rom-com i agree with you i'd like to watch something, yeah, spectacular.",
-      "words": [
+        },
         {
           "text": "i",
           "start": 313.58,
@@ -4984,10 +5092,19 @@
           "end": 316.82
         },
         {
-          "text": "rom-com",
+          "text": "rom-com.",
           "start": 316.82,
           "end": 317.42
-        },
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "speaker": "Georgie",
+      "start": 317.66,
+      "end": 321.14,
+      "text": "i agree with you i'd like to watch something, yeah, spectacular.",
+      "words": [
         {
           "text": "i",
           "start": 317.66,
@@ -5046,7 +5163,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 65,
       "speaker": "Georgie",
       "start": 328.69,
       "end": 338.49,
@@ -5205,7 +5322,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 66,
       "speaker": "Phil",
       "start": 338.93,
       "end": 341.41,
@@ -5244,7 +5361,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 67,
       "speaker": "Phil",
       "start": 341.73,
       "end": 344.17,
@@ -5278,7 +5395,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 68,
       "speaker": "Phil",
       "start": 344.69,
       "end": 350.09,
@@ -5342,11 +5459,11 @@
       ]
     },
     {
-      "id": 56,
+      "id": 69,
       "speaker": "Phil",
       "start": 350.57,
-      "end": 360.35,
-      "text": "Um, and it's very nice, and you get it at the cinema we also heard spectacular, which is a very strong adjective to describe something that is very exciting to look at.",
+      "end": 353.13,
+      "text": "Um, and it's very nice, and you get it at the cinema.",
       "words": [
         {
           "text": "Um,",
@@ -5404,10 +5521,19 @@
           "end": 352.73
         },
         {
-          "text": "cinema",
+          "text": "cinema.",
           "start": 352.73,
           "end": 353.13
-        },
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "speaker": "Georgie",
+      "start": 353.47,
+      "end": 360.35,
+      "text": "we also heard spectacular, which is a very strong adjective to describe something that is very exciting to look at.",
+      "words": [
         {
           "text": "we",
           "start": 353.47,
@@ -5511,7 +5637,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 71,
       "speaker": "Phil",
       "start": 361.11,
       "end": 373.19,
@@ -5680,11 +5806,11 @@
       ]
     },
     {
-      "id": 58,
+      "id": 72,
       "speaker": "Georgie",
       "start": 373.77,
-      "end": 383.29,
-      "text": "and the things that you watch in the cinema are called films or sometimes called movies as well okay, and that's it for this week's episode of real easy english.",
+      "end": 378.65,
+      "text": "and the things that you watch in the cinema are called films or sometimes called movies as well.",
       "words": [
         {
           "text": "and",
@@ -5772,10 +5898,19 @@
           "end": 378.29
         },
         {
-          "text": "well",
+          "text": "well.",
           "start": 378.29,
           "end": 378.65
-        },
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "speaker": "Phil",
+      "start": 379.05,
+      "end": 383.29,
+      "text": "okay, and that's it for this week's episode of real easy english.",
+      "words": [
         {
           "text": "okay,",
           "start": 379.05,
@@ -5839,11 +5974,11 @@
       ]
     },
     {
-      "id": 59,
+      "id": 74,
       "speaker": "Phil",
       "start": 383.85,
-      "end": 396.93,
-      "text": "but don't worry, we'll be back next week with another episode in easy english and don't forget to download a free worksheet to test what you've learned at bbc learning english dot com goodbye for now bye.",
+      "end": 388.89,
+      "text": "but don't worry, we'll be back next week with another episode in easy english.",
       "words": [
         {
           "text": "but",
@@ -5911,10 +6046,19 @@
           "end": 388.45
         },
         {
-          "text": "english",
+          "text": "english.",
           "start": 388.45,
           "end": 388.89
-        },
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "speaker": "Georgie",
+      "start": 389.09,
+      "end": 394.77,
+      "text": "and don't forget to download a free worksheet to test what you've learned at bbc learning english dot com.",
+      "words": [
         {
           "text": "and",
           "start": 389.09,
@@ -6006,10 +6150,19 @@
           "end": 394.37
         },
         {
-          "text": "com",
+          "text": "com.",
           "start": 394.37,
           "end": 394.77
-        },
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "speaker": "Phil",
+      "start": 395.57,
+      "end": 396.13,
+      "text": "goodbye for now.",
+      "words": [
         {
           "text": "goodbye",
           "start": 395.57,
@@ -6021,10 +6174,19 @@
           "end": 395.89
         },
         {
-          "text": "now",
+          "text": "now.",
           "start": 395.89,
           "end": 396.13
-        },
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "speaker": "Phil",
+      "start": 396.37,
+      "end": 396.93,
+      "text": "bye.",
+      "words": [
         {
           "text": "bye.",
           "start": 396.37,

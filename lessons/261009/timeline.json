@@ -1515,7 +1515,7 @@
       "speaker": "Phil",
       "start": 104.18,
       "end": 110.0,
-      "text": "I like, I like the cinema as an event so the last time I went, I went with my kids.",
+      "text": "I like, I like the cinema as an event, so the last time I went, I went with my kids.",
       "words": [
         {
           "text": "I",
@@ -1558,7 +1558,7 @@
           "end": 106.7
         },
         {
-          "text": "event",
+          "text": "event,",
           "start": 106.7,
           "end": 107.3
         },
@@ -1623,8 +1623,8 @@
       "id": 23,
       "speaker": "Phil",
       "start": 110.46,
-      "end": 116.5,
-      "text": "Um, I can't remember what film, but it was a big thing for them to go, and they're excited about it, but.",
+      "end": 117.55,
+      "text": "Um, I can't remember what film, but it was a big thing for them to go, and they're excited about it, but I don't know.",
       "words": [
         {
           "text": "Um,",
@@ -1732,19 +1732,10 @@
           "end": 115.66
         },
         {
-          "text": "but.",
+          "text": "but",
           "start": 116.14,
           "end": 116.61
-        }
-      ]
-    },
-    {
-      "id": 24,
-      "speaker": "Phil",
-      "start": 116.9,
-      "end": 117.55,
-      "text": "I don't know.",
-      "words": [
+        },
         {
           "text": "I",
           "start": 117.03,
@@ -1763,7 +1754,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 24,
       "speaker": "Phil",
       "start": 117.57,
       "end": 119.93,
@@ -1802,7 +1793,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 25,
       "speaker": "Phil",
       "start": 120.39,
       "end": 121.6,
@@ -1831,7 +1822,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 26,
       "speaker": "Phil",
       "start": 121.86,
       "end": 123.04,
@@ -1860,7 +1851,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 27,
       "speaker": "Phil",
       "start": 123.71,
       "end": 130.76,
@@ -1964,7 +1955,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 28,
       "speaker": "Phil",
       "start": 131.23,
       "end": 132.35,
@@ -1998,7 +1989,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 29,
       "speaker": "Phil",
       "start": 132.56,
       "end": 133.84,
@@ -2022,7 +2013,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 30,
       "speaker": "Phil",
       "start": 134.34,
       "end": 144.44,
@@ -2196,7 +2187,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 31,
       "speaker": "Georgie",
       "start": 144.44,
       "end": 155.68,
@@ -2405,7 +2396,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 32,
       "speaker": "Phil",
       "start": 155.68,
       "end": 163.5,
@@ -2584,7 +2575,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 33,
       "speaker": "Georgie",
       "start": 163.89,
       "end": 166.96,
@@ -2643,7 +2634,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 34,
       "speaker": "Georgie",
       "start": 167.03,
       "end": 172.15,
@@ -2722,7 +2713,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 35,
       "speaker": "Georgie",
       "start": 172.6,
       "end": 186.14,
@@ -2901,7 +2892,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 36,
       "speaker": "Georgie",
       "start": 186.6,
       "end": 188.49,
@@ -2940,7 +2931,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 37,
       "speaker": "Georgie",
       "start": 188.55,
       "end": 189.78,
@@ -2969,7 +2960,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 38,
       "speaker": "Georgie",
       "start": 189.78,
       "end": 191.47,
@@ -3023,7 +3014,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 39,
       "speaker": "Phil",
       "start": 191.77,
       "end": 196.07,
@@ -3122,7 +3113,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 40,
       "speaker": "Phil",
       "start": 196.38,
       "end": 201.76,
@@ -3241,7 +3232,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 41,
       "speaker": "Phil",
       "start": 202.06,
       "end": 203.68,
@@ -3290,7 +3281,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 42,
       "speaker": "Georgie",
       "start": 203.89,
       "end": 207.83,
@@ -3364,7 +3355,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 43,
       "speaker": "Georgie",
       "start": 207.85,
       "end": 210.13,
@@ -3408,7 +3399,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 44,
       "speaker": "Georgie",
       "start": 210.53,
       "end": 220.54,
@@ -3592,7 +3583,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 45,
       "speaker": "Georgie",
       "start": 220.85,
       "end": 230.82,
@@ -3751,7 +3742,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 46,
       "speaker": "Georgie",
       "start": 230.87,
       "end": 232.82,
@@ -3805,7 +3796,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 47,
       "speaker": "Phil",
       "start": 233.57,
       "end": 257.69,
@@ -4129,7 +4120,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 48,
       "speaker": "Georgie",
       "start": 257.88,
       "end": 259.4,
@@ -4153,7 +4144,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 49,
       "speaker": "Georgie",
       "start": 259.49,
       "end": 266.82,
@@ -4267,7 +4258,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 50,
       "speaker": "Georgie",
       "start": 266.88,
       "end": 270.37,
@@ -4331,7 +4322,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 51,
       "speaker": "Georgie",
       "start": 270.9,
       "end": 277.13,
@@ -4455,26 +4446,17 @@
       ]
     },
     {
-      "id": 53,
+      "id": 52,
       "speaker": "Phil",
       "start": 277.9,
-      "end": 278.18,
-      "text": "Yeah.",
+      "end": 278.99,
+      "text": "Yeah, I can't stand that.",
       "words": [
         {
-          "text": "Yeah.",
+          "text": "Yeah,",
           "start": 278.02,
           "end": 278.18
-        }
-      ]
-    },
-    {
-      "id": 54,
-      "speaker": "Phil",
-      "start": 278.18,
-      "end": 278.99,
-      "text": "I can't stand that.",
-      "words": [
+        },
         {
           "text": "I",
           "start": 278.22,
@@ -4498,7 +4480,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 53,
       "speaker": "Georgie",
       "start": 279.46,
       "end": 282.75,
@@ -4572,7 +4554,7 @@
       ]
     },
     {
-      "id": 56,
+      "id": 54,
       "speaker": "Phil",
       "start": 283.21,
       "end": 288.54,
@@ -4636,11 +4618,11 @@
       ]
     },
     {
-      "id": 57,
+      "id": 55,
       "speaker": "Phil",
       "start": 289.3,
-      "end": 293.99,
-      "text": "So something that's quite spectacular there's a lot happening.",
+      "end": 291.89,
+      "text": "So something that's quite spectacular.",
       "words": [
         {
           "text": "So",
@@ -4663,10 +4645,19 @@
           "end": 291.02
         },
         {
-          "text": "spectacular",
+          "text": "spectacular.",
           "start": 291.02,
           "end": 291.98
-        },
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "speaker": "Phil",
+      "start": 292.37,
+      "end": 293.99,
+      "text": "there's a lot happening.",
+      "words": [
         {
           "text": "there's",
           "start": 292.78,
@@ -4690,7 +4681,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 57,
       "speaker": "Phil",
       "start": 294.09,
       "end": 295.39,
@@ -4724,7 +4715,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 58,
       "speaker": "Phil",
       "start": 295.93,
       "end": 301.99,
@@ -4833,7 +4824,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 59,
       "speaker": "Phil",
       "start": 302.05,
       "end": 309.47,
@@ -4942,7 +4933,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 60,
       "speaker": "Phil",
       "start": 309.93,
       "end": 312.43,
@@ -4996,7 +4987,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 61,
       "speaker": "Georgie",
       "start": 312.5,
       "end": 313.5,
@@ -5020,7 +5011,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 62,
       "speaker": "Georgie",
       "start": 313.52,
       "end": 317.36,
@@ -5094,7 +5085,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 63,
       "speaker": "Georgie",
       "start": 317.58,
       "end": 318.5,
@@ -5123,7 +5114,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 64,
       "speaker": "Georgie",
       "start": 318.5,
       "end": 321.03,
@@ -5167,7 +5158,7 @@
       ]
     },
     {
-      "id": 66,
+      "id": 65,
       "speaker": "Georgie",
       "start": 328.46,
       "end": 338.39,
@@ -5326,7 +5317,7 @@
       ]
     },
     {
-      "id": 67,
+      "id": 66,
       "speaker": "Phil",
       "start": 338.64,
       "end": 341.37,
@@ -5365,7 +5356,7 @@
       ]
     },
     {
-      "id": 68,
+      "id": 67,
       "speaker": "Phil",
       "start": 341.65,
       "end": 344.08,
@@ -5399,7 +5390,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 68,
       "speaker": "Phil",
       "start": 344.56,
       "end": 350.0,
@@ -5463,7 +5454,7 @@
       ]
     },
     {
-      "id": 70,
+      "id": 69,
       "speaker": "Phil",
       "start": 350.41,
       "end": 353.02,
@@ -5532,7 +5523,7 @@
       ]
     },
     {
-      "id": 71,
+      "id": 70,
       "speaker": "Georgie",
       "start": 353.33,
       "end": 360.24,
@@ -5641,7 +5632,7 @@
       ]
     },
     {
-      "id": 72,
+      "id": 71,
       "speaker": "Phil",
       "start": 360.96,
       "end": 373.21,
@@ -5810,11 +5801,11 @@
       ]
     },
     {
-      "id": 73,
+      "id": 72,
       "speaker": "Georgie",
       "start": 373.65,
-      "end": 379.29,
-      "text": "And the things that you watch in the cinema are called films or sometimes called movies as well okay,",
+      "end": 378.6,
+      "text": "And the things that you watch in the cinema are called films or sometimes called movies as well.",
       "words": [
         {
           "text": "And",
@@ -5902,24 +5893,24 @@
           "end": 378.29
         },
         {
-          "text": "well",
+          "text": "well.",
           "start": 378.29,
           "end": 378.65
-        },
-        {
-          "text": "okay,",
-          "start": 379.05,
-          "end": 379.29
         }
       ]
     },
     {
-      "id": 74,
+      "id": 73,
       "speaker": "Phil",
-      "start": 379.29,
+      "start": 378.71,
       "end": 388.82,
-      "text": "And that's it for this week's episode of Real Easy English but don't worry, we'll be back next week with another episode in easy English.",
+      "text": "okay, And that's it for this week's episode of Real Easy English, but don't worry, we'll be back next week with another episode in easy English.",
       "words": [
+        {
+          "text": "okay,",
+          "start": 379.05,
+          "end": 379.29
+        },
         {
           "text": "And",
           "start": 379.37,
@@ -5971,7 +5962,7 @@
           "end": 382.97
         },
         {
-          "text": "English",
+          "text": "English,",
           "start": 382.97,
           "end": 383.29
         },
@@ -6048,11 +6039,11 @@
       ]
     },
     {
-      "id": 75,
+      "id": 74,
       "speaker": "Georgie",
       "start": 389.0,
-      "end": 396.13,
-      "text": "And don't forget to download a free worksheet to test what you've learned at bbc learning english dot com goodbye for now.",
+      "end": 394.69,
+      "text": "And don't forget to download a free worksheet to test what you've learned at bbc learning english dot com.",
       "words": [
         {
           "text": "And",
@@ -6145,10 +6136,19 @@
           "end": 394.37
         },
         {
-          "text": "com",
+          "text": "com.",
           "start": 394.37,
           "end": 394.77
-        },
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "speaker": "Georgie",
+      "start": 395.43,
+      "end": 396.13,
+      "text": "goodbye for now.",
+      "words": [
         {
           "text": "goodbye",
           "start": 395.57,
@@ -6181,5 +6181,7 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.1"
+  "engine": "slicing/1.2.0",
+  "recording": "5ed075fd52df1a2f331d89411507f0521e3811f5505720a5128675bae50e3f2e",
+  "timelineVersion": "547bece47056d017f5972f8460649920ac7dbe9eddd167b2a2d8605f0dbc9d40"
 }

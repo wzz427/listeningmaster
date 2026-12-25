@@ -3,15 +3,18 @@
   "title": "How the world learned to love fast food",
   "source": "BBC Learning English · 6 Minute English",
   "audio": "audio.m4a",
+  "engine": "slicing/1.2.0",
+  "recording": "0325b324c3bd56bc3ea89576efd8faa3a11f530da5d9953b94ed59ab2eadc614",
+  "timelineVersion": "c024cb6afca18f6f6d6fbf6b7383bc41bc8f1a7b437c5062c34afe7e0adc5754",
   "bodyStart": 8.26,
   "sections": [
     {
       "first": 1,
-      "last": 15,
+      "last": 14,
       "title": "节目开场和快餐话题"
     },
     {
-      "first": 16,
+      "first": 15,
       "last": 27,
       "title": "快餐在美国怎么火起来"
     },
@@ -22,7 +25,7 @@
     },
     {
       "first": 44,
-      "last": 54,
+      "last": 52,
       "title": "复习词汇和说再见"
     }
   ],
@@ -641,7 +644,7 @@
           "key": "beth"
         }
       ],
-      "zh": "Beth，你是快餐粉丝吗？",
+      "zh": "Beth，你是快餐迷吗？",
       "notes": [
         {
           "words": [
@@ -670,7 +673,7 @@
             4
           ],
           "text": "fast food",
-          "pos": "n.",
+          "pos": "词组",
           "ipa": "/ˌfɑːst ˈfuːd/",
           "zh": "快餐",
           "more": true
@@ -682,7 +685,7 @@
           "text": "fan",
           "pos": "n.",
           "ipa": "/fæn/",
-          "zh": "爱好者",
+          "zh": "迷，爱好者",
           "more": true
         },
         {
@@ -699,39 +702,17 @@
     },
     {
       "id": 6,
-      "speaker": "Phil",
+      "speaker": "Beth",
       "start": 21.15,
-      "end": 22.03,
-      "text": "Um,",
+      "end": 23.36,
+      "text": "Um, not really, no.",
       "words": [
         {
           "text": "Um,",
           "start": 21.32,
           "end": 21.92,
           "key": "um"
-        }
-      ],
-      "zh": "嗯，",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Um",
-          "pos": "int.",
-          "ipa": "/ʌm/",
-          "zh": "嗯（表示犹豫）",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 7,
-      "speaker": "Beth",
-      "start": 22.05,
-      "end": 23.36,
-      "text": "not really, no.",
-      "words": [
+        },
         {
           "text": "not",
           "start": 22.2,
@@ -751,22 +732,32 @@
           "key": "no"
         }
       ],
-      "zh": "不太算，不是。",
+      "zh": "嗯，不太算，不是。",
       "notes": [
         {
           "words": [
-            0,
-            1
+            0
           ],
-          "text": "not really",
-          "pos": "词组",
-          "ipa": "/nɒt ˈrɪəli/",
-          "zh": "不太，不完全是",
+          "text": "Um",
+          "pos": "int.",
+          "ipa": "/ʌm/",
+          "zh": "嗯（犹豫时用）",
           "more": true
         },
         {
           "words": [
+            1,
             2
+          ],
+          "text": "not really",
+          "pos": "词组",
+          "ipa": "/nɒt ˈrɪəli/",
+          "zh": "不太，算不上",
+          "more": true
+        },
+        {
+          "words": [
+            3
           ],
           "text": "no",
           "pos": "adv.",
@@ -777,7 +768,7 @@
       ]
     },
     {
-      "id": 8,
+      "id": 7,
       "speaker": "Beth",
       "start": 23.36,
       "end": 29.33,
@@ -874,7 +865,7 @@
           "key": "really"
         }
       ],
-      "zh": "我觉得有时候挺方便的，因为快嘛，但也不是特别喜欢。",
+      "zh": "我觉得有时候挺方便的，因为快嘛，不过也说不上喜欢。",
       "notes": [
         {
           "words": [
@@ -963,7 +954,7 @@
           "text": "obviously",
           "pos": "adv.",
           "ipa": "/ˈɒbviəsli/",
-          "zh": "显然，明显地",
+          "zh": "显然",
           "more": true
         },
         {
@@ -1014,17 +1005,17 @@
           "text": "not really",
           "pos": "词组",
           "ipa": "/nɒt ˈrɪəli/",
-          "zh": "不完全是，不太",
+          "zh": "不太，并不",
           "more": true
         }
       ]
     },
     {
-      "id": 9,
+      "id": 8,
       "speaker": "Phil",
       "start": 29.41,
       "end": 38.87,
-      "text": "Well, whatever you think about them fast food brands like KFC, Domino's and, of course the big one, McDonald's, are incredibly successful.",
+      "text": "Well, whatever you think about them, fast food brands like KFC, Domino's and, of course the big one, McDonald's, are incredibly successful.",
       "words": [
         {
           "text": "Well,",
@@ -1057,7 +1048,7 @@
           "key": "about"
         },
         {
-          "text": "them",
+          "text": "them,",
           "start": 31.08,
           "end": 31.5,
           "key": "them"
@@ -1089,12 +1080,12 @@
         {
           "text": "KFC,",
           "start": 33.22,
-          "end": 33.54,
+          "end": 33.84,
           "key": "kfc"
         },
         {
           "text": "Domino's",
-          "start": 33.54,
+          "start": 33.84,
           "end": 34.62,
           "key": "domino's"
         },
@@ -1113,12 +1104,12 @@
         {
           "text": "course",
           "start": 34.82,
-          "end": 35.02,
+          "end": 35.1,
           "key": "course"
         },
         {
           "text": "the",
-          "start": 35.02,
+          "start": 35.1,
           "end": 35.3,
           "key": "the"
         },
@@ -1159,7 +1150,7 @@
           "key": "successful"
         }
       ],
-      "zh": "嗯，不管你怎么想，像KFC、达美乐，当然还有大佬麦当劳，这些快餐品牌都超级成功。",
+      "zh": "不管你怎么看，像肯德基、达美乐，当然还有那个大牌麦当劳，这些快餐品牌都超级成功。",
       "notes": [
         {
           "words": [
@@ -1168,7 +1159,7 @@
           "text": "Well",
           "pos": "int.",
           "ipa": "/wel/",
-          "zh": "嗯（用于引出话题）",
+          "zh": "嗯（表示停顿）",
           "more": true
         },
         {
@@ -1176,9 +1167,9 @@
             1
           ],
           "text": "whatever",
-          "pos": "conj.",
+          "pos": "pron.",
           "ipa": "/wɒtˈevə(r)/",
-          "zh": "无论",
+          "zh": "无论什么",
           "more": true
         },
         {
@@ -1218,7 +1209,7 @@
           "text": "them",
           "pos": "pron.",
           "ipa": "/ðem/",
-          "zh": "它们（指品牌）",
+          "zh": "它们",
           "more": true
         },
         {
@@ -1249,7 +1240,7 @@
           "text": "like",
           "pos": "prep.",
           "ipa": "/laɪk/",
-          "zh": "像……这样的",
+          "zh": "像",
           "more": true
         },
         {
@@ -1259,7 +1250,7 @@
           "text": "KFC",
           "pos": "名字",
           "ipa": "/ˌkeɪ ef ˈsiː/",
-          "zh": "肯德基（品牌名）",
+          "zh": "肯德基（快餐品牌）",
           "more": false
         },
         {
@@ -1269,7 +1260,7 @@
           "text": "Domino's",
           "pos": "名字",
           "ipa": "/ˈdɒmɪnəʊz/",
-          "zh": "达美乐（品牌名）",
+          "zh": "达美乐（披萨品牌）",
           "more": false
         },
         {
@@ -1278,7 +1269,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -1300,7 +1291,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个（特指）",
+          "zh": "这个（定冠词）",
           "more": true
         },
         {
@@ -1320,7 +1311,7 @@
           "text": "one",
           "pos": "pron.",
           "ipa": "/wʌn/",
-          "zh": "那一个（指品牌）",
+          "zh": "那一个",
           "more": true
         },
         {
@@ -1330,7 +1321,7 @@
           "text": "McDonald's",
           "pos": "名字",
           "ipa": "/məkˈdɒnəldz/",
-          "zh": "麦当劳（品牌名）",
+          "zh": "麦当劳（快餐品牌）",
           "more": false
         },
         {
@@ -1366,11 +1357,11 @@
       ]
     },
     {
-      "id": 10,
+      "id": 9,
       "speaker": "Beth",
       "start": 39.11,
       "end": 46.51,
-      "text": "In this programme, we'll discussing the global spread fast food from its beginnings in 1950s America.",
+      "text": "In this programme, we'll be discussing the global spread of fast food from its beginnings in 1950s America.",
       "words": [
         {
           "text": "In",
@@ -1397,32 +1388,44 @@
           "key": "we'll"
         },
         {
-          "text": "discussing",
+          "text": "be",
           "start": 40.54,
+          "end": 40.73,
+          "key": "be"
+        },
+        {
+          "text": "discussing",
+          "start": 40.73,
           "end": 41.34,
           "key": "discussing"
         },
         {
           "text": "the",
           "start": 41.34,
-          "end": 41.58,
+          "end": 41.62,
           "key": "the"
         },
         {
           "text": "global",
-          "start": 41.58,
-          "end": 41.66,
+          "start": 41.62,
+          "end": 42.13,
           "key": "global"
         },
         {
           "text": "spread",
-          "start": 41.66,
+          "start": 42.13,
           "end": 42.79,
           "key": "spread"
         },
         {
-          "text": "fast",
+          "text": "of",
           "start": 42.79,
+          "end": 42.94,
+          "key": "of"
+        },
+        {
+          "text": "fast",
+          "start": 42.94,
           "end": 43.26,
           "key": "fast"
         },
@@ -1469,7 +1472,7 @@
           "key": "america"
         }
       ],
-      "zh": "在这期节目里，我们要聊聊快餐从20世纪50年代美国起源到全球传播的事儿。",
+      "zh": "这期节目里，我们要聊聊快餐是怎么从1950年代的美国开始，传遍全世界的。",
       "notes": [
         {
           "words": [
@@ -1478,7 +1481,7 @@
           "text": "In",
           "pos": "prep.",
           "ipa": "/ɪn/",
-          "zh": "在……里",
+          "zh": "在……中",
           "more": true
         },
         {
@@ -1486,7 +1489,7 @@
             1
           ],
           "text": "this",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/ðɪs/",
           "zh": "这个",
           "more": true
@@ -1515,6 +1518,16 @@
           "words": [
             4
           ],
+          "text": "be",
+          "pos": "aux.",
+          "ipa": "/biː/",
+          "zh": "（构成将来进行时）",
+          "more": true
+        },
+        {
+          "words": [
+            5
+          ],
           "text": "discussing",
           "pos": "v.",
           "ipa": "/dɪˈskʌsɪŋ/",
@@ -1523,17 +1536,17 @@
         },
         {
           "words": [
-            5
+            6
           ],
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
           "words": [
-            6
+            7
           ],
           "text": "global",
           "pos": "adj.",
@@ -1543,18 +1556,28 @@
         },
         {
           "words": [
-            7
+            8
           ],
           "text": "spread",
           "pos": "n.",
           "ipa": "/spred/",
-          "zh": "传播",
+          "zh": "传播；扩散",
           "more": true
         },
         {
           "words": [
-            8,
             9
+          ],
+          "text": "of",
+          "pos": "prep.",
+          "ipa": "/əv/",
+          "zh": "……的",
+          "more": true
+        },
+        {
+          "words": [
+            10,
+            11
           ],
           "text": "fast food",
           "pos": "词组",
@@ -1564,7 +1587,7 @@
         },
         {
           "words": [
-            10
+            12
           ],
           "text": "from",
           "pos": "prep.",
@@ -1574,7 +1597,7 @@
         },
         {
           "words": [
-            11
+            13
           ],
           "text": "its",
           "pos": "pron.",
@@ -1584,48 +1607,48 @@
         },
         {
           "words": [
-            12
+            14
           ],
           "text": "beginnings",
           "pos": "n.",
           "ipa": "/bɪˈɡɪnɪŋz/",
-          "zh": "起源",
-          "more": true
-        },
-        {
-          "words": [
-            13
-          ],
-          "text": "in",
-          "pos": "prep.",
-          "ipa": "/ɪn/",
-          "zh": "在……",
-          "more": true
-        },
-        {
-          "words": [
-            14
-          ],
-          "text": "1950s",
-          "pos": "num.",
-          "ipa": "/ˌnaɪnˈtiːn fɪftiz/",
-          "zh": "20世纪50年代",
+          "zh": "起源；开端",
           "more": true
         },
         {
           "words": [
             15
           ],
+          "text": "in",
+          "pos": "prep.",
+          "ipa": "/ɪn/",
+          "zh": "在……（年代）",
+          "more": true
+        },
+        {
+          "words": [
+            16
+          ],
+          "text": "1950s",
+          "pos": "n.",
+          "ipa": "/ˌnaɪnˈtiːn ˈfɪftiz/",
+          "zh": "20世纪50年代",
+          "more": true
+        },
+        {
+          "words": [
+            17
+          ],
           "text": "America",
           "pos": "名字",
           "ipa": "/əˈmerɪkə/",
-          "zh": "地名（美国）",
+          "zh": "美国",
           "more": false
         }
       ]
     },
     {
-      "id": 11,
+      "id": 10,
       "speaker": "Beth",
       "start": 46.89,
       "end": 50.38,
@@ -1658,12 +1681,12 @@
         {
           "text": "learning",
           "start": 48.1,
-          "end": 48.3,
+          "end": 48.44,
           "key": "learning"
         },
         {
           "text": "some",
-          "start": 48.3,
+          "start": 48.44,
           "end": 48.7,
           "key": "some"
         },
@@ -1698,7 +1721,7 @@
           "key": "phrases"
         }
       ],
-      "zh": "像往常一样，我们会学一些有用的新词和短语。",
+      "zh": "跟往常一样，我们还会学一些有用的新词和短语。",
       "notes": [
         {
           "words": [
@@ -1707,7 +1730,7 @@
           ],
           "text": "As usual",
           "pos": "词组",
-          "ipa": "/əz ˈjuːʒuəl/",
+          "ipa": "/æz ˈjuːʒuəl/",
           "zh": "像往常一样",
           "more": true
         },
@@ -1727,7 +1750,7 @@
           ],
           "text": "be",
           "pos": "aux.",
-          "ipa": "/bi/",
+          "ipa": "/biː/",
           "zh": "（构成将来进行时）",
           "more": true
         },
@@ -1746,7 +1769,7 @@
             5
           ],
           "text": "some",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/sʌm/",
           "zh": "一些",
           "more": true
@@ -1787,7 +1810,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -1804,7 +1827,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": 11,
       "speaker": "Phil",
       "start": 50.75,
       "end": 58.51,
@@ -1849,12 +1872,12 @@
         {
           "text": "for",
           "start": 52.74,
-          "end": 52.78,
+          "end": 52.86,
           "key": "for"
         },
         {
           "text": "you,",
-          "start": 52.78,
+          "start": 52.86,
           "end": 53.1,
           "key": "you"
         },
@@ -1931,7 +1954,7 @@
           "key": "uk"
         }
       ],
-      "zh": "但首先，Beth，我有个问题问你。英国大概有多少家快餐店？",
+      "zh": "不过先问你个问题，Beth。英国大概有多少家快餐店？",
       "notes": [
         {
           "words": [
@@ -2035,22 +2058,13 @@
         },
         {
           "words": [
-            10
-          ],
-          "text": "how",
-          "pos": "adv.",
-          "ipa": "/haʊ/",
-          "zh": "多少（与many连用）",
-          "more": true
-        },
-        {
-          "words": [
+            10,
             11
           ],
-          "text": "many",
-          "pos": "adj.",
-          "ipa": "/ˈmeni/",
-          "zh": "许多",
+          "text": "how many",
+          "pos": "词组",
+          "ipa": "/haʊ ˈmeni/",
+          "zh": "多少",
           "more": true
         },
         {
@@ -2091,7 +2105,7 @@
           "text": "there",
           "pos": "adv.",
           "ipa": "/ðeə(r)/",
-          "zh": "（与are连用）有",
+          "zh": "（there are）有",
           "more": true
         },
         {
@@ -2111,7 +2125,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -2127,7 +2141,7 @@
       ]
     },
     {
-      "id": 13,
+      "id": 12,
       "speaker": "Phil",
       "start": 58.99,
       "end": 67.13,
@@ -2221,10 +2235,10 @@
             2
           ],
           "text": "a)",
-          "pos": "名字",
+          "pos": "n.",
           "ipa": "/eɪ/",
-          "zh": "选项A",
-          "more": false
+          "zh": "选项 A",
+          "more": true
         },
         {
           "words": [
@@ -2241,10 +2255,10 @@
             4
           ],
           "text": "b)",
-          "pos": "名字",
+          "pos": "n.",
           "ipa": "/biː/",
-          "zh": "选项B",
-          "more": false
+          "zh": "选项 B",
+          "more": true
         },
         {
           "words": [
@@ -2252,7 +2266,7 @@
           ],
           "text": "42,000",
           "pos": "num.",
-          "ipa": "/ˌfɔːti ˈtuː ˈθaʊznd/",
+          "ipa": "/ˈfɔːti tuː ˈθaʊznd/",
           "zh": "四万二千",
           "more": true
         },
@@ -2271,10 +2285,10 @@
             7
           ],
           "text": "c)",
-          "pos": "名字",
+          "pos": "n.",
           "ipa": "/siː/",
-          "zh": "选项C",
-          "more": false
+          "zh": "选项 C",
+          "more": true
         },
         {
           "words": [
@@ -2299,11 +2313,11 @@
       ]
     },
     {
-      "id": 14,
+      "id": 13,
       "speaker": "Beth",
       "start": 67.21,
-      "end": 71.18,
-      "text": "I'm going to go for b), 42,000 okay,",
+      "end": 70.66,
+      "text": "I'm going to go for b), 42,000.",
       "words": [
         {
           "text": "I'm",
@@ -2342,19 +2356,13 @@
           "key": "b"
         },
         {
-          "text": "42,000",
+          "text": "42,000.",
           "start": 69.34,
           "end": 70.18,
           "key": "42000"
-        },
-        {
-          "text": "okay,",
-          "start": 71.02,
-          "end": 71.18,
-          "key": "okay"
         }
       ],
-      "zh": "我选b) 42000家，好吧，",
+      "zh": "我选b)，42000家。",
       "notes": [
         {
           "words": [
@@ -2375,7 +2383,7 @@
           "text": "going to go",
           "pos": "词组",
           "ipa": "/ˈɡəʊɪŋ tə ɡəʊ/",
-          "zh": "打算选",
+          "zh": "打算去选",
           "more": true
         },
         {
@@ -2385,7 +2393,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "选择（答案）",
+          "zh": "选择（某选项）",
           "more": true
         },
         {
@@ -2395,7 +2403,7 @@
           "text": "b)",
           "pos": "n.",
           "ipa": "/biː/",
-          "zh": "选项B",
+          "zh": "选项 b",
           "more": true
         },
         {
@@ -2404,29 +2412,25 @@
           ],
           "text": "42,000",
           "pos": "num.",
-          "ipa": "/ˌfɔːti ˈtuː ˈθaʊznd/",
+          "ipa": "/ˈfɔːti ˈθaʊzənd/",
           "zh": "四万二千",
-          "more": true
-        },
-        {
-          "words": [
-            7
-          ],
-          "text": "okay",
-          "pos": "int.",
-          "ipa": "/ˌəʊˈkeɪ/",
-          "zh": "好吧",
           "more": true
         }
       ]
     },
     {
-      "id": 15,
+      "id": 14,
       "speaker": "Phil",
-      "start": 71.18,
+      "start": 70.84,
       "end": 73.34,
-      "text": "well, later on we'll find out the answer.",
+      "text": "okay, well, later on we'll find out the answer.",
       "words": [
+        {
+          "text": "okay,",
+          "start": 71.02,
+          "end": 71.18,
+          "key": "okay"
+        },
         {
           "text": "well,",
           "start": 71.26,
@@ -2476,32 +2480,42 @@
           "key": "answer"
         }
       ],
-      "zh": "嗯，待会儿我们揭晓答案。",
+      "zh": "好，答案我们待会儿揭晓。",
       "notes": [
         {
           "words": [
             0
           ],
+          "text": "okay",
+          "pos": "int.",
+          "ipa": "/ˌəʊˈkeɪ/",
+          "zh": "好，行",
+          "more": true
+        },
+        {
+          "words": [
+            1
+          ],
           "text": "well",
           "pos": "int.",
           "ipa": "/wel/",
-          "zh": "嗯（用于引出话）",
+          "zh": "嗯，那么",
           "more": true
         },
         {
           "words": [
-            1,
-            2
+            2,
+            3
           ],
           "text": "later on",
           "pos": "词组",
-          "ipa": "/ˈleɪtər ɒn/",
-          "zh": "稍后",
+          "ipa": "/ˌleɪtər ˈɒn/",
+          "zh": "后来，稍后",
           "more": true
         },
         {
           "words": [
-            3
+            4
           ],
           "text": "we'll",
           "pos": "缩写",
@@ -2511,28 +2525,28 @@
         },
         {
           "words": [
-            4,
-            5
+            5,
+            6
           ],
           "text": "find out",
           "pos": "词组",
-          "ipa": "/faɪnd aʊt/",
-          "zh": "查明，弄清",
-          "more": true
-        },
-        {
-          "words": [
-            6
-          ],
-          "text": "the",
-          "pos": "art.",
-          "ipa": "/ðə/",
-          "zh": "这（个），那（个）",
+          "ipa": "/ˌfaɪnd ˈaʊt/",
+          "zh": "查明，找出",
           "more": true
         },
         {
           "words": [
             7
+          ],
+          "text": "the",
+          "pos": "art.",
+          "ipa": "/ðə/",
+          "zh": "这，那（定冠词）",
+          "more": true
+        },
+        {
+          "words": [
+            8
           ],
           "text": "answer",
           "pos": "n.",
@@ -2543,10 +2557,10 @@
       ]
     },
     {
-      "id": 16,
+      "id": 15,
       "speaker": "Phil",
       "start": 73.9,
-      "end": 82.34,
+      "end": 81.71,
       "text": "In the United States, cheap and easy food like hamburgers, French fries, and milkshakes have been popular since the 1950s.",
       "words": [
         {
@@ -2670,7 +2684,7 @@
           "key": "1950s"
         }
       ],
-      "zh": "在美国，像汉堡、薯条和奶昔这种便宜又方便的食物从20世纪50年代起就很受欢迎。",
+      "zh": "在美国，像汉堡、薯条、奶昔这种又便宜又方便的食物，从1950年代起就一直很受欢迎。",
       "notes": [
         {
           "words": [
@@ -2689,7 +2703,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -2719,7 +2733,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -2730,7 +2744,7 @@
           "text": "easy",
           "pos": "adj.",
           "ipa": "/ˈiːzi/",
-          "zh": "容易的；省事的",
+          "zh": "容易得到的",
           "more": true
         },
         {
@@ -2750,7 +2764,7 @@
           "text": "like",
           "pos": "prep.",
           "ipa": "/laɪk/",
-          "zh": "像；例如",
+          "zh": "像，比如",
           "more": true
         },
         {
@@ -2780,7 +2794,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -2802,7 +2816,7 @@
           "text": "have been",
           "pos": "词组",
           "ipa": "/həv biːn/",
-          "zh": "一直是",
+          "zh": "一直是（现在完成时）",
           "more": true
         },
         {
@@ -2832,7 +2846,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -2841,16 +2855,16 @@
           ],
           "text": "1950s",
           "pos": "n.",
-          "ipa": "/ˌnaɪnˈtiːn fɪftiz/",
+          "ipa": "/ˌnaɪnˈtiːn ˈfɪftiz/",
           "zh": "20世纪50年代",
           "more": true
         }
       ]
     },
     {
-      "id": 17,
+      "id": 16,
       "speaker": "Phil",
-      "start": 82.38,
+      "start": 82.11,
       "end": 94.47,
       "text": "Listen as Adam Chandler, author of the book drive-through dreams, which traces the history of American fast food, tells BBC World Service program The Food Chain how it all got started.",
       "words": [
@@ -3304,7 +3318,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 17,
       "speaker": "Adam Chandler",
       "start": 94.91,
       "end": 100.77,
@@ -3570,7 +3584,7 @@
       ]
     },
     {
-      "id": 19,
+      "id": 18,
       "speaker": "Adam Chandler",
       "start": 101.16,
       "end": 115.44,
@@ -4212,7 +4226,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 19,
       "speaker": "Adam Chandler",
       "start": 115.81,
       "end": 116.9,
@@ -4272,7 +4286,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 20,
       "speaker": "Adam Chandler",
       "start": 117.16,
       "end": 126.15,
@@ -4588,7 +4602,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 21,
       "speaker": "Adam Chandler",
       "start": 126.15,
       "end": 132.17,
@@ -4918,7 +4932,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 22,
       "speaker": "Beth",
       "start": 132.56,
       "end": 139.05,
@@ -5175,7 +5189,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 23,
       "speaker": "Beth",
       "start": 139.53,
       "end": 147.09,
@@ -5314,7 +5328,7 @@
           "key": "story"
         }
       ],
-      "zh": "当Adam说这是故事的核心时，他的意思是这是故事最重要的部分。",
+      "zh": "Adam说这是故事的核心，意思是这是故事里最重要的部分。",
       "notes": [
         {
           "words": [
@@ -5353,7 +5367,7 @@
           "text": "that",
           "pos": "conj.",
           "ipa": "/ðæt/",
-          "zh": "（引导从句）",
+          "zh": "（引导宾语从句）",
           "more": true
         },
         {
@@ -5363,7 +5377,41 @@
           "text": "this",
           "pos": "pron.",
           "ipa": "/ðɪs/",
-          "zh": "这",
+          "zh": "这（件事）",
+          "more": true
+        },
+        {
+          "words": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "text": "lies at the heart of",
+          "pos": "词组",
+          "ipa": "/laɪz æt ðə hɑːt əv/",
+          "zh": "是……的核心",
+          "more": true
+        },
+        {
+          "words": [
+            10
+          ],
+          "text": "the",
+          "pos": "art.",
+          "ipa": "/ðə/",
+          "zh": "这个",
+          "more": true
+        },
+        {
+          "words": [
+            11
+          ],
+          "text": "story",
+          "pos": "n.",
+          "ipa": "/ˈstɔːri/",
+          "zh": "故事",
           "more": true
         },
         {
@@ -5403,7 +5451,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（定冠词）",
+          "zh": "（最高级前）",
           "more": true
         },
         {
@@ -5453,7 +5501,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（定冠词）",
+          "zh": "这个",
           "more": true
         },
         {
@@ -5469,11 +5517,11 @@
       ]
     },
     {
-      "id": 25,
+      "id": 24,
       "speaker": "Phil",
       "start": 147.09,
       "end": 156.26,
-      "text": "In the 1950s, when the famous brands we know today were just beginning anyone with can-do attitude could sell fast food.",
+      "text": "In the 1950s, when the famous brands we know today were just beginning, anyone with a can-do attitude could sell fast food.",
       "words": [
         {
           "text": "In",
@@ -5548,7 +5596,7 @@
           "key": "just"
         },
         {
-          "text": "beginning",
+          "text": "beginning,",
           "start": 151.32,
           "end": 151.8,
           "key": "beginning"
@@ -5556,18 +5604,24 @@
         {
           "text": "anyone",
           "start": 152.48,
-          "end": 152.88,
+          "end": 153.0,
           "key": "anyone"
         },
         {
           "text": "with",
-          "start": 152.88,
+          "start": 153.0,
           "end": 153.48,
           "key": "with"
         },
         {
-          "text": "can-do",
+          "text": "a",
           "start": 153.48,
+          "end": 153.56,
+          "key": "a"
+        },
+        {
+          "text": "can-do",
+          "start": 153.56,
           "end": 154.4,
           "key": "cando"
         },
@@ -5602,7 +5656,7 @@
           "key": "food"
         }
       ],
-      "zh": "20世纪50年代，那些我们今天熟知的品牌才刚起步，只要有 can-do attitude（积极进取的态度），谁都能卖快餐。",
+      "zh": "1950年代，我们今天知道的那些名牌才刚起步，只要有can-do attitude（敢干的态度），谁都能卖快餐。",
       "notes": [
         {
           "words": [
@@ -5611,7 +5665,7 @@
           "text": "In",
           "pos": "prep.",
           "ipa": "/ɪn/",
-          "zh": "在……（时间）",
+          "zh": "在……期间",
           "more": true
         },
         {
@@ -5621,7 +5675,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "（定冠词）",
           "more": true
         },
         {
@@ -5630,7 +5684,7 @@
           ],
           "text": "1950s",
           "pos": "n.",
-          "ipa": "/ˌnaɪnˈtiːn fɪftiz/",
+          "ipa": "/ˌnaɪnˈtiːn ˈfɪftiz/",
           "zh": "20世纪50年代",
           "more": true
         },
@@ -5651,7 +5705,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "（定冠词）",
           "more": true
         },
         {
@@ -5711,7 +5765,7 @@
           "text": "were",
           "pos": "v.",
           "ipa": "/wɜː(r)/",
-          "zh": "是（be 的过去式）",
+          "zh": "是（be的过去式）",
           "more": true
         },
         {
@@ -5731,7 +5785,7 @@
           "text": "beginning",
           "pos": "v.",
           "ipa": "/bɪˈɡɪnɪŋ/",
-          "zh": "开始",
+          "zh": "开始（begin的现在分词）",
           "more": true
         },
         {
@@ -5756,8 +5810,18 @@
         },
         {
           "words": [
-            15,
-            16
+            15
+          ],
+          "text": "a",
+          "pos": "art.",
+          "ipa": "/ə/",
+          "zh": "一个",
+          "more": true
+        },
+        {
+          "words": [
+            16,
+            17
           ],
           "text": "can-do attitude",
           "pos": "词组",
@@ -5767,17 +5831,17 @@
         },
         {
           "words": [
-            17
+            18
           ],
           "text": "could",
           "pos": "aux.",
           "ipa": "/kʊd/",
-          "zh": "能，可以",
+          "zh": "能够（can的过去式）",
           "more": true
         },
         {
           "words": [
-            18
+            19
           ],
           "text": "sell",
           "pos": "v.",
@@ -5787,19 +5851,28 @@
         },
         {
           "words": [
-            19,
             20
           ],
-          "text": "fast food",
-          "pos": "词组",
-          "ipa": "/ˌfɑːst ˈfuːd/",
-          "zh": "快餐",
+          "text": "fast",
+          "pos": "adj.",
+          "ipa": "/fɑːst/",
+          "zh": "快餐的；快的",
+          "more": true
+        },
+        {
+          "words": [
+            21
+          ],
+          "text": "food",
+          "pos": "n.",
+          "ipa": "/fuːd/",
+          "zh": "食物",
           "more": true
         }
       ]
     },
     {
-      "id": 26,
+      "id": 25,
       "speaker": "Phil",
       "start": 156.88,
       "end": 163.27,
@@ -5820,24 +5893,24 @@
         {
           "text": "attitude",
           "start": 157.76,
-          "end": 158.24,
+          "end": 158.27,
           "key": "attitude"
         },
         {
           "text": "describes",
-          "start": 158.24,
-          "end": 158.64,
+          "start": 158.27,
+          "end": 158.69,
           "key": "describes"
         },
         {
           "text": "someone",
-          "start": 158.64,
-          "end": 158.97,
+          "start": 158.69,
+          "end": 159.04,
           "key": "someone"
         },
         {
           "text": "who",
-          "start": 158.97,
+          "start": 159.04,
           "end": 159.16,
           "key": "who"
         },
@@ -5892,17 +5965,17 @@
         {
           "text": "achieve",
           "start": 162.36,
-          "end": 162.64,
+          "end": 162.78,
           "key": "achieve"
         },
         {
           "text": "results.",
-          "start": 162.64,
+          "start": 162.78,
           "end": 163.24,
           "key": "results"
         }
       ],
-      "zh": "can-do attitude 就是说一个人有信心、有决心去解决问题、做出成绩。",
+      "zh": "can-do attitude就是说一个人有信心、有决心去解决问题、做出成绩。",
       "notes": [
         {
           "words": [
@@ -5911,18 +5984,27 @@
           "text": "A",
           "pos": "art.",
           "ipa": "/ə/",
-          "zh": "一种",
+          "zh": "一个",
           "more": true
         },
         {
           "words": [
-            1,
+            1
+          ],
+          "text": "can-do",
+          "pos": "adj.",
+          "ipa": "/ˈkæn duː/",
+          "zh": "积极能干的",
+          "more": true
+        },
+        {
+          "words": [
             2
           ],
-          "text": "can-do attitude",
-          "pos": "词组",
-          "ipa": "/ˌkæn ˈduː ˈætɪtjuːd/",
-          "zh": "积极进取的态度",
+          "text": "attitude",
+          "pos": "n.",
+          "ipa": "/ˈætɪtjuːd/",
+          "zh": "态度",
           "more": true
         },
         {
@@ -5981,7 +6063,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -5992,7 +6074,7 @@
           "text": "determined",
           "pos": "adj.",
           "ipa": "/dɪˈtɜːmɪnd/",
-          "zh": "坚定的",
+          "zh": "有决心的",
           "more": true
         },
         {
@@ -6031,8 +6113,8 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "和",
+          "ipa": "/ænd/",
+          "zh": "并且",
           "more": true
         },
         {
@@ -6058,11 +6140,11 @@
       ]
     },
     {
-      "id": 27,
+      "id": 26,
       "speaker": "Beth",
       "start": 163.29,
-      "end": 181.53,
-      "text": "Which exactly what happened successful restaurants like Kentucky Fried Chicken and McDonald's many, these fast food brands symbolised The American dream the idea that anyone in the United States can achieve success through hard work and determination.",
+      "end": 169.11,
+      "text": "Which is exactly what happened at successful restaurants like Kentucky Fried Chicken and McDonald's.",
       "words": [
         {
           "text": "Which",
@@ -6071,26 +6153,38 @@
           "key": "which"
         },
         {
-          "text": "exactly",
+          "text": "is",
           "start": 163.72,
+          "end": 163.9,
+          "key": "is"
+        },
+        {
+          "text": "exactly",
+          "start": 163.9,
           "end": 164.52,
           "key": "exactly"
         },
         {
           "text": "what",
           "start": 164.52,
-          "end": 164.64,
+          "end": 164.75,
           "key": "what"
         },
         {
           "text": "happened",
-          "start": 164.64,
+          "start": 164.75,
           "end": 165.16,
           "key": "happened"
         },
         {
-          "text": "successful",
+          "text": "at",
           "start": 165.16,
+          "end": 165.43,
+          "key": "at"
+        },
+        {
+          "text": "successful",
+          "start": 165.43,
           "end": 166.16,
           "key": "successful"
         },
@@ -6131,26 +6225,166 @@
           "key": "and"
         },
         {
-          "text": "McDonald's",
+          "text": "McDonald's.",
           "start": 168.36,
           "end": 169.2,
           "key": "mcdonald's"
+        }
+      ],
+      "zh": "肯德基和麦当劳这些成功的店，就是这么干的。",
+      "notes": [
+        {
+          "words": [
+            0
+          ],
+          "text": "Which",
+          "pos": "pron.",
+          "ipa": "/wɪtʃ/",
+          "zh": "这（指前面的事）",
+          "more": true
+        },
+        {
+          "words": [
+            1
+          ],
+          "text": "is",
+          "pos": "v.",
+          "ipa": "/ɪz/",
+          "zh": "是",
+          "more": true
+        },
+        {
+          "words": [
+            2
+          ],
+          "text": "exactly",
+          "pos": "adv.",
+          "ipa": "/ɪɡˈzæktli/",
+          "zh": "正是；恰好",
+          "more": true
+        },
+        {
+          "words": [
+            3
+          ],
+          "text": "what",
+          "pos": "pron.",
+          "ipa": "/wɒt/",
+          "zh": "……的事",
+          "more": true
+        },
+        {
+          "words": [
+            4
+          ],
+          "text": "happened",
+          "pos": "v.",
+          "ipa": "/ˈhæpənd/",
+          "zh": "发生",
+          "more": true
+        },
+        {
+          "words": [
+            5
+          ],
+          "text": "at",
+          "pos": "prep.",
+          "ipa": "/æt/",
+          "zh": "在",
+          "more": true
+        },
+        {
+          "words": [
+            6
+          ],
+          "text": "successful",
+          "pos": "adj.",
+          "ipa": "/səkˈsesfl/",
+          "zh": "成功的",
+          "more": true
+        },
+        {
+          "words": [
+            7
+          ],
+          "text": "restaurants",
+          "pos": "n.",
+          "ipa": "/ˈrestrɒnts/",
+          "zh": "餐馆",
+          "more": true
+        },
+        {
+          "words": [
+            8
+          ],
+          "text": "like",
+          "pos": "prep.",
+          "ipa": "/laɪk/",
+          "zh": "像；比如",
+          "more": true
+        },
+        {
+          "words": [
+            9,
+            10,
+            11
+          ],
+          "text": "Kentucky Fried Chicken",
+          "pos": "名字",
+          "ipa": "/kənˌtʌki fraɪd ˈtʃɪkɪn/",
+          "zh": "肯德基（品牌名）",
+          "more": false
+        },
+        {
+          "words": [
+            12
+          ],
+          "text": "and",
+          "pos": "conj.",
+          "ipa": "/ænd/",
+          "zh": "和",
+          "more": true
+        },
+        {
+          "words": [
+            13
+          ],
+          "text": "McDonald's",
+          "pos": "名字",
+          "ipa": "/məkˈdɒnldz/",
+          "zh": "麦当劳（品牌名）",
+          "more": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "speaker": "Beth",
+      "start": 170.01,
+      "end": 181.53,
+      "text": "For many, these fast food brands symbolised The American dream the idea that anyone in the United States can achieve success through hard work and determination.",
+      "words": [
+        {
+          "text": "For",
+          "start": 170.04,
+          "end": 170.19,
+          "key": "for"
         },
         {
           "text": "many,",
-          "start": 170.04,
+          "start": 170.19,
           "end": 170.72,
           "key": "many"
         },
         {
           "text": "these",
           "start": 170.72,
-          "end": 171.01,
+          "end": 171.09,
           "key": "these"
         },
         {
           "text": "fast",
-          "start": 171.01,
+          "start": 171.09,
           "end": 171.48,
           "key": "fast"
         },
@@ -6163,12 +6397,12 @@
         {
           "text": "brands",
           "start": 171.8,
-          "end": 172.0,
+          "end": 172.24,
           "key": "brands"
         },
         {
           "text": "symbolised",
-          "start": 172.0,
+          "start": 172.24,
           "end": 173.24,
           "key": "symbolised"
         },
@@ -6181,12 +6415,12 @@
         {
           "text": "American",
           "start": 173.48,
-          "end": 173.88,
+          "end": 174.04,
           "key": "american"
         },
         {
           "text": "dream",
-          "start": 173.88,
+          "start": 174.04,
           "end": 174.52,
           "key": "dream"
         },
@@ -6199,12 +6433,12 @@
         {
           "text": "idea",
           "start": 175.08,
-          "end": 175.4,
+          "end": 175.41,
           "key": "idea"
         },
         {
           "text": "that",
-          "start": 175.4,
+          "start": 175.41,
           "end": 175.84,
           "key": "that"
         },
@@ -6247,18 +6481,18 @@
         {
           "text": "achieve",
           "start": 177.88,
-          "end": 178.04,
+          "end": 178.3,
           "key": "achieve"
         },
         {
           "text": "success",
-          "start": 178.04,
-          "end": 178.44,
+          "start": 178.3,
+          "end": 178.58,
           "key": "success"
         },
         {
           "text": "through",
-          "start": 178.44,
+          "start": 178.58,
           "end": 179.56,
           "key": "through"
         },
@@ -6287,123 +6521,31 @@
           "key": "determination"
         }
       ],
-      "zh": "肯德基、麦当劳这些成功的餐厅就是这么干的，这些快餐品牌代表了美国梦，就是在美国，只要努力、有决心，谁都能成功。",
+      "zh": "对很多人来说，这些快餐品牌代表了The American dream（美国梦），就是在美国，谁都能靠努力和决心成功。",
       "notes": [
         {
           "words": [
             0
           ],
-          "text": "Which",
-          "pos": "pron.",
-          "ipa": "/wɪtʃ/",
-          "zh": "这（指代前文）",
+          "text": "For",
+          "pos": "prep.",
+          "ipa": "/fɔː(r)/",
+          "zh": "对……来说",
           "more": true
         },
         {
           "words": [
             1
           ],
-          "text": "exactly",
-          "pos": "adv.",
-          "ipa": "/ɪɡˈzæktli/",
-          "zh": "正是",
+          "text": "many",
+          "pos": "pron.",
+          "ipa": "/ˈmeni/",
+          "zh": "许多人",
           "more": true
         },
         {
           "words": [
             2
-          ],
-          "text": "what",
-          "pos": "pron.",
-          "ipa": "/wɒt/",
-          "zh": "……的事",
-          "more": true
-        },
-        {
-          "words": [
-            3
-          ],
-          "text": "happened",
-          "pos": "v.",
-          "ipa": "/ˈhæpənd/",
-          "zh": "发生",
-          "more": true
-        },
-        {
-          "words": [
-            4
-          ],
-          "text": "successful",
-          "pos": "adj.",
-          "ipa": "/səkˈsesfl/",
-          "zh": "成功的",
-          "more": true
-        },
-        {
-          "words": [
-            5
-          ],
-          "text": "restaurants",
-          "pos": "n.",
-          "ipa": "/ˈrestrɒnts/",
-          "zh": "餐馆",
-          "more": true
-        },
-        {
-          "words": [
-            6
-          ],
-          "text": "like",
-          "pos": "prep.",
-          "ipa": "/laɪk/",
-          "zh": "像",
-          "more": true
-        },
-        {
-          "words": [
-            7,
-            8,
-            9
-          ],
-          "text": "Kentucky Fried Chicken",
-          "pos": "名字",
-          "ipa": "/kənˈtʌki fraɪd ˈtʃɪkɪn/",
-          "zh": "肯德基",
-          "more": false
-        },
-        {
-          "words": [
-            10
-          ],
-          "text": "and",
-          "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "和",
-          "more": true
-        },
-        {
-          "words": [
-            11
-          ],
-          "text": "McDonald's",
-          "pos": "名字",
-          "ipa": "/məkˈdɒnəldz/",
-          "zh": "麦当劳",
-          "more": false
-        },
-        {
-          "words": [
-            12
-          ],
-          "text": "many",
-          "pos": "pron.",
-          "ipa": "/ˈmeni/",
-          "zh": "许多（人）",
-          "more": true
-        },
-        {
-          "words": [
-            13
           ],
           "text": "these",
           "pos": "pron.",
@@ -6413,18 +6555,18 @@
         },
         {
           "words": [
-            14,
-            15
+            3,
+            4
           ],
           "text": "fast food",
-          "pos": "n.",
+          "pos": "词组",
           "ipa": "/ˌfɑːst ˈfuːd/",
           "zh": "快餐",
           "more": true
         },
         {
           "words": [
-            16
+            5
           ],
           "text": "brands",
           "pos": "n.",
@@ -6434,7 +6576,7 @@
         },
         {
           "words": [
-            17
+            6
           ],
           "text": "symbolised",
           "pos": "v.",
@@ -6444,49 +6586,49 @@
         },
         {
           "words": [
-            18,
-            19,
-            20
+            7,
+            8,
+            9
           ],
           "text": "The American dream",
-          "pos": "n.",
+          "pos": "词组",
           "ipa": "/ði əˈmerɪkən driːm/",
           "zh": "美国梦",
           "more": true
         },
         {
           "words": [
-            21
+            10
           ],
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个",
+          "zh": "这（用于解释）",
           "more": true
         },
         {
           "words": [
-            22
+            11
           ],
           "text": "idea",
           "pos": "n.",
           "ipa": "/aɪˈdɪə/",
-          "zh": "观念",
+          "zh": "想法；概念",
           "more": true
         },
         {
           "words": [
-            23
+            12
           ],
           "text": "that",
           "pos": "conj.",
-          "ipa": "/ðət/",
+          "ipa": "/ðæt/",
           "zh": "（引导同位语从句）",
           "more": true
         },
         {
           "words": [
-            24
+            13
           ],
           "text": "anyone",
           "pos": "pron.",
@@ -6496,7 +6638,7 @@
         },
         {
           "words": [
-            25
+            14
           ],
           "text": "in",
           "pos": "prep.",
@@ -6506,18 +6648,18 @@
         },
         {
           "words": [
-            26
+            15
           ],
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
           "words": [
-            27,
-            28
+            16,
+            17
           ],
           "text": "United States",
           "pos": "名字",
@@ -6527,27 +6669,27 @@
         },
         {
           "words": [
-            29
+            18
           ],
           "text": "can",
           "pos": "aux.",
-          "ipa": "/kən/",
+          "ipa": "/kæn/",
           "zh": "能够",
           "more": true
         },
         {
           "words": [
-            30
+            19
           ],
           "text": "achieve",
           "pos": "v.",
           "ipa": "/əˈtʃiːv/",
-          "zh": "取得",
+          "zh": "取得；实现",
           "more": true
         },
         {
           "words": [
-            31
+            20
           ],
           "text": "success",
           "pos": "n.",
@@ -6557,7 +6699,7 @@
         },
         {
           "words": [
-            32
+            21
           ],
           "text": "through",
           "pos": "prep.",
@@ -6567,28 +6709,37 @@
         },
         {
           "words": [
-            33,
-            34
+            22
           ],
-          "text": "hard work",
-          "pos": "n.",
-          "ipa": "/ˌhɑːd ˈwɜːk/",
-          "zh": "辛勤努力",
+          "text": "hard",
+          "pos": "adj.",
+          "ipa": "/hɑːd/",
+          "zh": "努力的；辛勤的",
           "more": true
         },
         {
           "words": [
-            35
+            23
+          ],
+          "text": "work",
+          "pos": "n.",
+          "ipa": "/wɜːk/",
+          "zh": "工作；努力",
+          "more": true
+        },
+        {
+          "words": [
+            24
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
         {
           "words": [
-            36
+            25
           ],
           "text": "determination",
           "pos": "n.",
@@ -6678,7 +6829,7 @@
           "key": "america"
         }
       ],
-      "zh": "肯德基、麦当劳这些品牌的成功不只在美国。",
+      "zh": "肯德基、麦当劳这些品牌的成功，可不只在美国。",
       "notes": [
         {
           "words": [
@@ -6687,7 +6838,7 @@
           "text": "The",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -6736,28 +6887,19 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
         {
           "words": [
-            6
-          ],
-          "text": "the",
-          "pos": "art.",
-          "ipa": "/ðə/",
-          "zh": "（特指）这",
-          "more": true
-        },
-        {
-          "words": [
+            6,
             7
           ],
-          "text": "rest",
-          "pos": "n.",
-          "ipa": "/rest/",
-          "zh": "其余（的人或物）",
+          "text": "the rest",
+          "pos": "词组",
+          "ipa": "/ðə rest/",
+          "zh": "其余的人（或物）",
           "more": true
         },
         {
@@ -6777,7 +6919,7 @@
           "text": "limited",
           "pos": "adj.",
           "ipa": "/ˈlɪmɪtɪd/",
-          "zh": "受限制的",
+          "zh": "有限的；受限制的",
           "more": true
         },
         {
@@ -6786,7 +6928,7 @@
           ],
           "text": "to",
           "pos": "prep.",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "到；限于",
           "more": true
         },
@@ -6797,7 +6939,7 @@
           "text": "America",
           "pos": "名字",
           "ipa": "/əˈmerɪkə/",
-          "zh": "美国（地名）",
+          "zh": "美国",
           "more": false
         }
       ]
@@ -7930,7 +8072,7 @@
           "key": "iceland"
         }
       ],
-      "zh": "冰岛一直有吃汉堡的传统，long-standing 就是存在很久了。",
+      "zh": "冰岛一直有long-standing（由来已久的）汉堡文化。",
       "notes": [
         {
           "words": [
@@ -7949,7 +8091,7 @@
           "text": "been",
           "pos": "v.",
           "ipa": "/biːn/",
-          "zh": "（have been）一直存在",
+          "zh": "（be 的过去分词）是",
           "more": true
         },
         {
@@ -7968,8 +8110,8 @@
           ],
           "text": "long-standing",
           "pos": "adj.",
-          "ipa": "/ˌlɒŋˈstændɪŋ/",
-          "zh": "由来已久的",
+          "ipa": "/ˌlɒŋ ˈstændɪŋ/",
+          "zh": "长期存在的",
           "more": true
         },
         {
@@ -8009,7 +8151,7 @@
           "text": "Iceland",
           "pos": "名字",
           "ipa": "/ˈaɪslənd/",
-          "zh": "冰岛（地名）",
+          "zh": "冰岛（国家名）",
           "more": false
         }
       ]
@@ -8019,7 +8161,7 @@
       "speaker": "Andie Sophia Fontaine",
       "start": 223.85,
       "end": 238.2,
-      "text": "They have their own take on a hamburger, wherein they'll use lettuce and raw cucumbers and a type of fry sauce that's called a shop burger and that's been around for ages.",
+      "text": "They have their own take on a hamburger, wherein they'll use lettuce and raw cucumbers and a type of fry sauce that's called a shop burger, and that's been around for ages.",
       "words": [
         {
           "text": "They",
@@ -8172,7 +8314,7 @@
           "key": "shop"
         },
         {
-          "text": "burger",
+          "text": "burger,",
           "start": 234.81,
           "end": 235.33,
           "key": "burger"
@@ -8214,7 +8356,7 @@
           "key": "ages"
         }
       ],
-      "zh": "他们对汉堡有自己的 take on（做法），用生菜、生黄瓜，还有一种炸薯条酱，叫“小店汉堡”，已经流行好久了。",
+      "zh": "他们对汉堡有自己的take on（做法），会放生菜、生黄瓜，还有一种叫shop burger的炸酱，已经流行好多年了。",
       "notes": [
         {
           "words": [
@@ -8264,7 +8406,7 @@
           "text": "take on",
           "pos": "词组",
           "ipa": "/teɪk ɒn/",
-          "zh": "看法；理解",
+          "zh": "对…的看法",
           "more": true
         },
         {
@@ -8293,7 +8435,7 @@
           ],
           "text": "wherein",
           "pos": "adv.",
-          "ipa": "/ˌweərˈɪn/",
+          "ipa": "/weərˈɪn/",
           "zh": "在其中",
           "more": true
         },
@@ -8304,7 +8446,7 @@
           "text": "they'll",
           "pos": "缩写",
           "ipa": "/ðeɪl/",
-          "zh": "= they will 他们将",
+          "zh": "= they will 他们会",
           "more": true
         },
         {
@@ -8333,7 +8475,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -8363,7 +8505,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -8394,7 +8536,7 @@
           "text": "of",
           "pos": "prep.",
           "ipa": "/əv/",
-          "zh": "……的",
+          "zh": "…的",
           "more": true
         },
         {
@@ -8404,7 +8546,7 @@
           "text": "fry",
           "pos": "n.",
           "ipa": "/fraɪ/",
-          "zh": "油炸（用于fry sauce）",
+          "zh": "炸（薯条）",
           "more": true
         },
         {
@@ -8424,7 +8566,7 @@
           "text": "that's",
           "pos": "缩写",
           "ipa": "/ðæts/",
-          "zh": "= that is 那被",
+          "zh": "= that is 那是",
           "more": true
         },
         {
@@ -8449,13 +8591,22 @@
         },
         {
           "words": [
-            24,
+            24
+          ],
+          "text": "shop",
+          "pos": "n.",
+          "ipa": "/ʃɒp/",
+          "zh": "店",
+          "more": true
+        },
+        {
+          "words": [
             25
           ],
-          "text": "shop burger",
-          "pos": "词组",
-          "ipa": "/ʃɒp ˈbɜːɡə(r)/",
-          "zh": "商店汉堡（一种汉堡名）",
+          "text": "burger",
+          "pos": "n.",
+          "ipa": "/ˈbɜːɡə(r)/",
+          "zh": "汉堡",
           "more": true
         },
         {
@@ -8464,7 +8615,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "而且",
           "more": true
         },
@@ -8485,7 +8636,7 @@
           "text": "been",
           "pos": "v.",
           "ipa": "/biːn/",
-          "zh": "存在（been around）",
+          "zh": "是（be 的过去分词）",
           "more": true
         },
         {
@@ -8495,7 +8646,7 @@
           "text": "around",
           "pos": "adv.",
           "ipa": "/əˈraʊnd/",
-          "zh": "存在（been around）",
+          "zh": "存在",
           "more": true
         },
         {
@@ -8505,7 +8656,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "达（一段时间）",
+          "zh": "达（时间）",
           "more": true
         },
         {
@@ -8515,7 +8666,7 @@
           "text": "ages",
           "pos": "n.",
           "ipa": "/ˈeɪdʒɪz/",
-          "zh": "很久",
+          "zh": "很长时间",
           "more": true
         }
       ]
@@ -8594,7 +8745,7 @@
           "key": "market"
         }
       ],
-      "zh": "所以麦当劳想保住市场，挺难的。",
+      "zh": "所以麦当劳想保住市场，挺费劲的。",
       "notes": [
         {
           "words": [
@@ -8603,7 +8754,7 @@
           "text": "Yeah",
           "pos": "int.",
           "ipa": "/jeə/",
-          "zh": "是的",
+          "zh": "是的；嗯",
           "more": true
         },
         {
@@ -8611,9 +8762,9 @@
             1
           ],
           "text": "so",
-          "pos": "adv.",
+          "pos": "conj.",
           "ipa": "/səʊ/",
-          "zh": "那么",
+          "zh": "所以",
           "more": true
         },
         {
@@ -8683,7 +8834,7 @@
           "text": "maintain",
           "pos": "v.",
           "ipa": "/meɪnˈteɪn/",
-          "zh": "保持",
+          "zh": "维持",
           "more": true
         },
         {
@@ -10539,7 +10690,7 @@
             7
           ],
           "text": "fast food",
-          "pos": "词组",
+          "pos": "n.",
           "ipa": "/ˌfɑːst ˈfuːd/",
           "zh": "快餐",
           "more": true
@@ -10582,7 +10733,7 @@
           "text": "Britain",
           "pos": "名字",
           "ipa": "/ˈbrɪtn/",
-          "zh": "地名（英国）",
+          "zh": "英国",
           "more": false
         }
       ]
@@ -10592,7 +10743,7 @@
       "speaker": "Phil",
       "start": 294.61,
       "end": 303.91,
-      "text": "I asked you if there were four thousand, forty two thousand or four million, And of course the answer is forty two thousand, so you were right well done.",
+      "text": "I asked you if there were four thousand, forty two thousand or four million, And of course the answer is forty two thousand, so you were right, well done.",
       "words": [
         {
           "text": "I",
@@ -10751,7 +10902,7 @@
           "key": "were"
         },
         {
-          "text": "right",
+          "text": "right,",
           "start": 303.0,
           "end": 303.2,
           "key": "right"
@@ -10769,7 +10920,7 @@
           "key": "done"
         }
       ],
-      "zh": "我问你是四千、四万二还是四百万，答案当然是四万二，你答对了，干得好。",
+      "zh": "我问你是4000家、42000家还是400万家，答案当然是42000家，你答对了，真棒。",
       "notes": [
         {
           "words": [
@@ -10818,7 +10969,7 @@
           "text": "there",
           "pos": "adv.",
           "ipa": "/ðeə(r)/",
-          "zh": "（那里）有",
+          "zh": "（存在）有",
           "more": true
         },
         {
@@ -10828,30 +10979,57 @@
           "text": "were",
           "pos": "v.",
           "ipa": "/wɜː(r)/",
-          "zh": "是（复数过去式）",
+          "zh": "是（过去式）",
           "more": true
         },
         {
           "words": [
-            6,
+            6
+          ],
+          "text": "four",
+          "pos": "num.",
+          "ipa": "/fɔː(r)/",
+          "zh": "四",
+          "more": true
+        },
+        {
+          "words": [
             7
           ],
-          "text": "four thousand",
-          "pos": "词组",
-          "ipa": "/fɔː ˈθaʊznd/",
-          "zh": "四千",
+          "text": "thousand",
+          "pos": "num.",
+          "ipa": "/ˈθaʊznd/",
+          "zh": "千",
           "more": true
         },
         {
           "words": [
-            8,
-            9,
+            8
+          ],
+          "text": "forty",
+          "pos": "num.",
+          "ipa": "/ˈfɔːti/",
+          "zh": "四十",
+          "more": true
+        },
+        {
+          "words": [
+            9
+          ],
+          "text": "two",
+          "pos": "num.",
+          "ipa": "/tuː/",
+          "zh": "二",
+          "more": true
+        },
+        {
+          "words": [
             10
           ],
-          "text": "forty two thousand",
-          "pos": "词组",
-          "ipa": "/ˈfɔːti tuː ˈθaʊznd/",
-          "zh": "四万二千",
+          "text": "thousand",
+          "pos": "num.",
+          "ipa": "/ˈθaʊznd/",
+          "zh": "千",
           "more": true
         },
         {
@@ -10861,29 +11039,47 @@
           "text": "or",
           "pos": "conj.",
           "ipa": "/ɔː(r)/",
-          "zh": "或者",
+          "zh": "还是",
           "more": true
         },
         {
           "words": [
-            12,
+            12
+          ],
+          "text": "four",
+          "pos": "num.",
+          "ipa": "/fɔː(r)/",
+          "zh": "四",
+          "more": true
+        },
+        {
+          "words": [
             13
           ],
-          "text": "four million",
-          "pos": "词组",
-          "ipa": "/fɔː ˈmɪljən/",
-          "zh": "四百万",
+          "text": "million",
+          "pos": "num.",
+          "ipa": "/ˈmɪljən/",
+          "zh": "百万",
           "more": true
         },
         {
           "words": [
-            14,
+            14
+          ],
+          "text": "And",
+          "pos": "conj.",
+          "ipa": "/ænd/",
+          "zh": "而且",
+          "more": true
+        },
+        {
+          "words": [
             15,
             16
           ],
-          "text": "And of course",
+          "text": "of course",
           "pos": "词组",
-          "ipa": "/ənd əv kɔːs/",
+          "ipa": "/əv ˈkɔːs/",
           "zh": "当然",
           "more": true
         },
@@ -10919,14 +11115,32 @@
         },
         {
           "words": [
-            20,
-            21,
+            20
+          ],
+          "text": "forty",
+          "pos": "num.",
+          "ipa": "/ˈfɔːti/",
+          "zh": "四十",
+          "more": true
+        },
+        {
+          "words": [
+            21
+          ],
+          "text": "two",
+          "pos": "num.",
+          "ipa": "/tuː/",
+          "zh": "二",
+          "more": true
+        },
+        {
+          "words": [
             22
           ],
-          "text": "forty two thousand",
-          "pos": "词组",
-          "ipa": "/ˈfɔːti tuː ˈθaʊznd/",
-          "zh": "四万二千",
+          "text": "thousand",
+          "pos": "num.",
+          "ipa": "/ˈθaʊznd/",
+          "zh": "千",
           "more": true
         },
         {
@@ -10977,7 +11191,7 @@
           "text": "well done",
           "pos": "词组",
           "ipa": "/ˌwel ˈdʌn/",
-          "zh": "做得好",
+          "zh": "干得好",
           "more": true
         }
       ]
@@ -11128,7 +11342,7 @@
           "key": "something"
         }
       ],
-      "zh": "好，咱们复习一下学过的词，先看 at the heart of，意思是某件事最重要的部分或原因。",
+      "zh": "好，我们来复习一下学过的词，先说at the heart of，意思是某件事最重要的部分，或者原因。",
       "notes": [
         {
           "words": [
@@ -11167,7 +11381,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这，那",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -11197,7 +11411,7 @@
           "text": "learned",
           "pos": "v.",
           "ipa": "/lɜːnd/",
-          "zh": "学到，学会",
+          "zh": "学会，学到",
           "more": true
         },
         {
@@ -11207,7 +11421,7 @@
           "text": "starting",
           "pos": "v.",
           "ipa": "/ˈstɑːtɪŋ/",
-          "zh": "开始（讲）",
+          "zh": "开始",
           "more": true
         },
         {
@@ -11229,7 +11443,7 @@
           ],
           "text": "at the heart of",
           "pos": "词组",
-          "ipa": "/ət ðə hɑːt əv/",
+          "ipa": "/æt ðə hɑːt əv/",
           "zh": "……的核心",
           "more": true
         },
@@ -11250,7 +11464,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这，那",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -11300,7 +11514,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这，那",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -12628,7 +12842,7 @@
           "key": "fail"
         }
       ],
-      "zh": "最后，习语 the final nail in the coffin 指的是让已经开始失败的事彻底结束的事件。",
+      "zh": "最后，the final nail in the coffin这个习语，说的是某件事让本来已经开始不行的事情彻底完蛋了。",
       "notes": [
         {
           "words": [
@@ -12636,8 +12850,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而，并且",
+          "ipa": "/ænd/",
+          "zh": "而且；并且",
           "more": true
         },
         {
@@ -12647,7 +12861,7 @@
           "text": "finally",
           "pos": "adv.",
           "ipa": "/ˈfaɪnəli/",
-          "zh": "最后",
+          "zh": "最后；终于",
           "more": true
         },
         {
@@ -12657,7 +12871,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个（特指）",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -12667,7 +12881,7 @@
           "text": "idiom",
           "pos": "n.",
           "ipa": "/ˈɪdiəm/",
-          "zh": "习语，成语",
+          "zh": "习语；成语",
           "more": true
         },
         {
@@ -12682,7 +12896,7 @@
           "text": "the final nail in the coffin",
           "pos": "词组",
           "ipa": "/ðə ˈfaɪnl neɪl ɪn ðə ˈkɒfɪn/",
-          "zh": "致命一击",
+          "zh": "致命一击；最后致命因素",
           "more": true
         },
         {
@@ -12701,8 +12915,8 @@
           ],
           "text": "to",
           "pos": "prep.",
-          "ipa": "/tə/",
-          "zh": "指向，关于",
+          "ipa": "/tuː/",
+          "zh": "到；向（指代对象）",
           "more": true
         },
         {
@@ -12712,7 +12926,7 @@
           "text": "an",
           "pos": "art.",
           "ipa": "/ən/",
-          "zh": "一个",
+          "zh": "一个（不定冠词）",
           "more": true
         },
         {
@@ -12731,8 +12945,8 @@
           ],
           "text": "that",
           "pos": "pron.",
-          "ipa": "/ðət/",
-          "zh": "那个（引导从句）",
+          "ipa": "/ðæt/",
+          "zh": "那；那个（关系代词）",
           "more": true
         },
         {
@@ -12742,19 +12956,37 @@
           "text": "causes",
           "pos": "v.",
           "ipa": "/ˈkɔːzɪz/",
-          "zh": "导致",
+          "zh": "导致；引起",
           "more": true
         },
         {
           "words": [
-            16,
-            17,
+            16
+          ],
+          "text": "the",
+          "pos": "art.",
+          "ipa": "/ðə/",
+          "zh": "这；那（定冠词）",
+          "more": true
+        },
+        {
+          "words": [
+            17
+          ],
+          "text": "final",
+          "pos": "adj.",
+          "ipa": "/ˈfaɪnl/",
+          "zh": "最后的；最终的",
+          "more": true
+        },
+        {
+          "words": [
             18
           ],
-          "text": "the final end",
-          "pos": "词组",
-          "ipa": "/ðə ˈfaɪnl end/",
-          "zh": "最终结束",
+          "text": "end",
+          "pos": "n.",
+          "ipa": "/end/",
+          "zh": "结束；终结",
           "more": true
         },
         {
@@ -12763,7 +12995,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……的",
           "more": true
         },
@@ -12774,7 +13006,7 @@
           "text": "something",
           "pos": "pron.",
           "ipa": "/ˈsʌmθɪŋ/",
-          "zh": "某事",
+          "zh": "某事；某物",
           "more": true
         },
         {
@@ -12783,8 +13015,8 @@
           ],
           "text": "that",
           "pos": "pron.",
-          "ipa": "/ðət/",
-          "zh": "那个（引导从句）",
+          "ipa": "/ðæt/",
+          "zh": "那；那个（关系代词）",
           "more": true
         },
         {
@@ -12793,8 +13025,8 @@
           ],
           "text": "had",
           "pos": "aux.",
-          "ipa": "/həd/",
-          "zh": "已经（构成过去完成时）",
+          "ipa": "/hæd/",
+          "zh": "已经（过去完成时助动词）",
           "more": true
         },
         {
@@ -12823,7 +13055,7 @@
           ],
           "text": "to",
           "pos": "不定式",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "不用翻译",
           "more": true
         },
@@ -12834,7 +13066,7 @@
           "text": "fail",
           "pos": "v.",
           "ipa": "/feɪl/",
-          "zh": "失败",
+          "zh": "失败；衰退",
           "more": true
         }
       ]
@@ -12844,7 +13076,7 @@
       "speaker": "Beth",
       "start": 354.19,
       "end": 364.11,
-      "text": "Once again, our six minutes are up but why not head over to the BBC Learning English website where you'll find a worksheet and quiz especially for this program.",
+      "text": "Once again, our six minutes are up, but why not head over to the BBC Learning English website where you'll find a worksheet and quiz especially for this program.",
       "words": [
         {
           "text": "Once",
@@ -12883,7 +13115,7 @@
           "key": "are"
         },
         {
-          "text": "up",
+          "text": "up,",
           "start": 356.0,
           "end": 356.28,
           "key": "up"
@@ -13021,7 +13253,7 @@
           "key": "program"
         }
       ],
-      "zh": "又到了，我们的六分钟时间到了。不过，为什么不去BBC Learning English网站看看呢？那里有专门为这个节目准备的工作表和测验。",
+      "zh": "六分钟又到了，不过你可以去BBC Learning English网站看看，那儿有专门为这期节目准备的练习和测验。",
       "notes": [
         {
           "words": [
@@ -13031,7 +13263,7 @@
           "text": "Once again",
           "pos": "词组",
           "ipa": "/wʌns əˈɡen/",
-          "zh": "又一次",
+          "zh": "再一次",
           "more": true
         },
         {
@@ -13071,8 +13303,8 @@
           ],
           "text": "are up",
           "pos": "词组",
-          "ipa": "/ɑːr ʌp/",
-          "zh": "结束了",
+          "ipa": "/ɑː(r) ʌp/",
+          "zh": "（时间）到了",
           "more": true
         },
         {
@@ -13124,7 +13356,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -13166,7 +13398,7 @@
           "text": "you'll",
           "pos": "缩写",
           "ipa": "/juːl/",
-          "zh": "= you will 你将",
+          "zh": "= you will 你会",
           "more": true
         },
         {
@@ -13196,7 +13428,7 @@
           "text": "worksheet",
           "pos": "n.",
           "ipa": "/ˈwɜːkʃiːt/",
-          "zh": "练习页",
+          "zh": "练习纸",
           "more": true
         },
         {
@@ -13216,7 +13448,7 @@
           "text": "quiz",
           "pos": "n.",
           "ipa": "/kwɪz/",
-          "zh": "测验",
+          "zh": "小测验",
           "more": true
         },
         {
@@ -13226,7 +13458,7 @@
           "text": "especially",
           "pos": "adv.",
           "ipa": "/ɪˈspeʃəli/",
-          "zh": "专门",
+          "zh": "专门地",
           "more": true
         },
         {
@@ -13236,7 +13468,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "为",
+          "zh": "为了",
           "more": true
         },
         {
@@ -13244,7 +13476,7 @@
             27
           ],
           "text": "this",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/ðɪs/",
           "zh": "这个",
           "more": true
@@ -13293,7 +13525,7 @@
           "key": "soon"
         }
       ],
-      "zh": "我们那里见。",
+      "zh": "回头见。",
       "notes": [
         {
           "words": [
@@ -13313,7 +13545,7 @@
           "text": "there",
           "pos": "adv.",
           "ipa": "/ðeə(r)/",
-          "zh": "那里",
+          "zh": "在那里",
           "more": true
         },
         {
@@ -13358,7 +13590,7 @@
     },
     {
       "id": 53,
-      "speaker": "Phil",
+      "speaker": "片头片尾",
       "start": 367.79,
       "end": 373.44,
       "text": "Six minutes English from BBC Learning English dot com.",
@@ -13418,7 +13650,7 @@
           "key": "com"
         }
       ],
-      "zh": "来自BBC Learning English的六分钟英语。",
+      "zh": "BBC学英语的《六分钟英语》。",
       "notes": [
         {
           "words": [
@@ -13451,7 +13683,7 @@
           "text": "BBC Learning English",
           "pos": "名字",
           "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ/",
-          "zh": "网站名",
+          "zh": "节目名",
           "more": false
         },
         {
@@ -13471,17 +13703,17 @@
           "text": "com",
           "pos": "n.",
           "ipa": "/kɒm/",
-          "zh": "（网址）com",
+          "zh": "（网址后缀）.com",
           "more": true
         }
       ]
     },
     {
       "id": 54,
-      "speaker": "Phil",
-      "start": 374.51,
+      "speaker": "片头片尾",
+      "start": 374.67,
       "end": 376.96,
-      "text": "Thanks for listening to six Minute English.",
+      "text": "Thanks for listening to six minute english.",
       "words": [
         {
           "text": "Thanks",
@@ -13514,38 +13746,29 @@
           "key": "six"
         },
         {
-          "text": "Minute",
+          "text": "minute",
           "start": 376.23,
           "end": 376.55,
           "key": "minute"
         },
         {
-          "text": "English.",
+          "text": "english.",
           "start": 376.55,
           "end": 377.03,
           "key": "english"
         }
       ],
-      "zh": "感谢收听六分钟英语。",
+      "zh": "谢谢收听《六分钟英语》。",
       "notes": [
         {
           "words": [
-            0
-          ],
-          "text": "Thanks",
-          "pos": "int.",
-          "ipa": "/θæŋks/",
-          "zh": "谢谢",
-          "more": true
-        },
-        {
-          "words": [
+            0,
             1
           ],
-          "text": "for",
-          "pos": "prep.",
-          "ipa": "/fɔː(r)/",
-          "zh": "因为，由于",
+          "text": "Thanks for",
+          "pos": "词组",
+          "ipa": "/θæŋks fɔː(r)/",
+          "zh": "感谢……",
           "more": true
         },
         {
@@ -13570,22 +13793,40 @@
         },
         {
           "words": [
-            4,
-            5,
+            4
+          ],
+          "text": "six",
+          "pos": "num.",
+          "ipa": "/sɪks/",
+          "zh": "六",
+          "more": true
+        },
+        {
+          "words": [
+            5
+          ],
+          "text": "minute",
+          "pos": "n.",
+          "ipa": "/ˈmɪnɪt/",
+          "zh": "分钟",
+          "more": true
+        },
+        {
+          "words": [
             6
           ],
-          "text": "six Minute English",
-          "pos": "名字",
-          "ipa": "/sɪks ˈmɪnɪt ˈɪŋɡlɪʃ/",
-          "zh": "节目名",
-          "more": false
+          "text": "english",
+          "pos": "n.",
+          "ipa": "/ˈɪŋɡlɪʃ/",
+          "zh": "英语",
+          "more": true
         }
       ]
     },
     {
       "id": 55,
       "speaker": "片头片尾",
-      "start": 377.27,
+      "start": 377.31,
       "end": 379.57,
       "text": "Have you heard our new music series?",
       "words": [
@@ -13636,13 +13877,22 @@
       "notes": [
         {
           "words": [
-            0,
+            0
+          ],
+          "text": "Have",
+          "pos": "aux.",
+          "ipa": "/hæv/",
+          "zh": "（构成现在完成时）",
+          "more": true
+        },
+        {
+          "words": [
             1
           ],
-          "text": "Have you",
-          "pos": "词组",
-          "ipa": "/hæv juː/",
-          "zh": "你……吗（疑问开头）",
+          "text": "you",
+          "pos": "pron.",
+          "ipa": "/juː/",
+          "zh": "你",
           "more": true
         },
         {
@@ -13700,7 +13950,7 @@
     {
       "id": 56,
       "speaker": "片头片尾",
-      "start": 379.59,
+      "start": 379.71,
       "end": 382.71,
       "text": "My song, my home in each episode.",
       "words": [
@@ -13824,7 +14074,7 @@
     {
       "id": 57,
       "speaker": "片头片尾",
-      "start": 382.71,
+      "start": 382.83,
       "end": 387.36,
       "text": "We visit a different place in the uk and meet a musician that lives there.",
       "words": [
@@ -14076,7 +14326,7 @@
     {
       "id": 58,
       "speaker": "片头片尾",
-      "start": 387.98,
+      "start": 388.02,
       "end": 391.68,
       "text": "Learn english from songs and hear natural british speakers.",
       "words": [
@@ -14135,7 +14385,7 @@
           "key": "speakers"
         }
       ],
-      "zh": "从歌曲中学习英语，听自然的英国英语。",
+      "zh": "跟着歌学英语，还能听到地道的英国口音。",
       "notes": [
         {
           "words": [
@@ -14184,7 +14434,7 @@
           "text": "and",
           "pos": "conj.",
           "ipa": "/ænd/",
-          "zh": "和",
+          "zh": "和；并且",
           "more": true
         },
         {
@@ -14194,7 +14444,7 @@
           "text": "hear",
           "pos": "v.",
           "ipa": "/hɪə(r)/",
-          "zh": "听",
+          "zh": "听到",
           "more": true
         },
         {
@@ -14232,9 +14482,9 @@
     {
       "id": 59,
       "speaker": "片头片尾",
-      "start": 392.12,
-      "end": 392.71,
-      "text": "Find the",
+      "start": 392.18,
+      "end": 400.31,
+      "text": "Find the series on our website bbc learning english com or follow the learning english conversations podcast in your podcast app.",
       "words": [
         {
           "text": "Find",
@@ -14247,39 +14497,7 @@
           "start": 392.47,
           "end": 392.71,
           "key": "the"
-        }
-      ],
-      "zh": "找到",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Find",
-          "pos": "v.",
-          "ipa": "/faɪnd/",
-          "zh": "找到",
-          "more": true
         },
-        {
-          "words": [
-            1
-          ],
-          "text": "the",
-          "pos": "art.",
-          "ipa": "/ðə/",
-          "zh": "（特指）这，那",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "speaker": "片头片尾",
-      "start": 392.71,
-      "end": 400.31,
-      "text": "series on our website bbc learning english com or follow the learning english conversations podcast in your podcast app.",
-      "words": [
         {
           "text": "series",
           "start": 392.71,
@@ -14395,11 +14613,31 @@
           "key": "app"
         }
       ],
-      "zh": "系列在我们的网站bbc learning english com，或者在播客应用里关注learning english conversations播客。",
+      "zh": "去我们网站 bbc learning english com 找这个系列，或者在播客App里关注 learning english conversations 播客。",
       "notes": [
         {
           "words": [
             0
+          ],
+          "text": "Find",
+          "pos": "v.",
+          "ipa": "/faɪnd/",
+          "zh": "找到；查找",
+          "more": true
+        },
+        {
+          "words": [
+            1
+          ],
+          "text": "the",
+          "pos": "art.",
+          "ipa": "/ðə/",
+          "zh": "这；那（定冠词）",
+          "more": true
+        },
+        {
+          "words": [
+            2
           ],
           "text": "series",
           "pos": "n.",
@@ -14409,7 +14647,7 @@
         },
         {
           "words": [
-            1
+            3
           ],
           "text": "on",
           "pos": "prep.",
@@ -14419,7 +14657,7 @@
         },
         {
           "words": [
-            2
+            4
           ],
           "text": "our",
           "pos": "pron.",
@@ -14429,7 +14667,7 @@
         },
         {
           "words": [
-            3
+            5
           ],
           "text": "website",
           "pos": "n.",
@@ -14439,20 +14677,20 @@
         },
         {
           "words": [
-            4,
-            5,
             6,
-            7
+            7,
+            8,
+            9
           ],
           "text": "bbc learning english com",
           "pos": "名字",
-          "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ kɒm/",
+          "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ ˌkɒm/",
           "zh": "网站名",
           "more": false
         },
         {
           "words": [
-            8
+            10
           ],
           "text": "or",
           "pos": "conj.",
@@ -14462,7 +14700,7 @@
         },
         {
           "words": [
-            9
+            11
           ],
           "text": "follow",
           "pos": "v.",
@@ -14472,30 +14710,30 @@
         },
         {
           "words": [
-            10
+            12
           ],
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个（特指）",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
           "words": [
-            11,
-            12,
             13,
-            14
+            14,
+            15,
+            16
           ],
           "text": "learning english conversations podcast",
           "pos": "名字",
           "ipa": "/ˈlɜːnɪŋ ˈɪŋɡlɪʃ ˌkɒnvəˈseɪʃnz ˈpɒdkɑːst/",
-          "zh": "播客名",
+          "zh": "播客节目名",
           "more": false
         },
         {
           "words": [
-            15
+            17
           ],
           "text": "in",
           "pos": "prep.",
@@ -14505,7 +14743,7 @@
         },
         {
           "words": [
-            16
+            18
           ],
           "text": "your",
           "pos": "pron.",
@@ -14515,7 +14753,7 @@
         },
         {
           "words": [
-            17
+            19
           ],
           "text": "podcast",
           "pos": "n.",
@@ -14525,7 +14763,7 @@
         },
         {
           "words": [
-            18
+            20
           ],
           "text": "app",
           "pos": "n.",
@@ -14808,7 +15046,7 @@
       "hard": false
     },
     "domino's": {
-      "hard": true
+      "hard": false
     },
     "done": {
       "hard": false
@@ -14823,7 +15061,7 @@
       "hard": false
     },
     "dreamswhich": {
-      "hard": true
+      "hard": false
     },
     "drivethrough": {
       "hard": true
@@ -14907,7 +15145,7 @@
       "hard": false
     },
     "financial": {
-      "hard": true
+      "hard": false
     },
     "find": {
       "hard": false
@@ -14922,7 +15160,7 @@
       "hard": false
     },
     "fontaine": {
-      "hard": true
+      "hard": false
     },
     "food": {
       "hard": false
@@ -15327,7 +15565,7 @@
       "hard": false
     },
     "quiz": {
-      "hard": true
+      "hard": false
     },
     "raw": {
       "hard": true
@@ -15467,9 +15705,6 @@
     "spread": {
       "hard": false
     },
-    "standing": {
-      "hard": false
-    },
     "started": {
       "hard": false
     },
@@ -15558,7 +15793,7 @@
       "hard": false
     },
     "tiny": {
-      "hard": true
+      "hard": false
     },
     "to": {
       "hard": false
@@ -16099,7 +16334,6 @@
       "sophia": "tts/google_en-GB/sophia.mp3",
       "speakers": "tts/google_en-GB/speakers.mp3",
       "spread": "tts/google_en-GB/spread.mp3",
-      "standing": "tts/google_en-GB/standing.mp3",
       "started": "tts/google_en-GB/started.mp3",
       "starting": "tts/google_en-GB/starting.mp3",
       "states": "tts/google_en-GB/states.mp3",

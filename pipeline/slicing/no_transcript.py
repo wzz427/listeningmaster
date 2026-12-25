@@ -194,20 +194,21 @@ MAX_SECONDS = 15   # 并出来的整句不超过这么长——再长就不是�
 
 
 def merge_halves(sentences: list[Sentence]) -> int:
-    """R5 并半句：前句以逗号结尾、或（前句以句末标点收尾且）后句以小写字母开头就并
-    （并时去掉识别点在半句处的句号）。不看说话人：编号还没归并成真人，同一个人的两个编号
-    看不出「同人」（四课实测拆碎句 7/8/8/10 → 2/6/3/4，出处同上）。
-    两条护栏（overpop 科普课踩出来的，2026-11-04）：①小写判据只在前句以 . ! ? 收尾时作数——
-    要修的病是「识别把半句点成了整句」；整段没标句读的转写句句小写，见小写就并会把
-    6 分半并成 12 句、最长一句 4 分半；②并完不超过 MAX_SECONDS 秒。"""
+    """R5。只接同一人紧接着说的半句。转写全篇小写时，小写本身不能证明前句没说完。"""
     merged: list[Sentence] = []
     count = 0
     for s in sentences:
         prev = merged[-1] if merged else None
+        # 句末挂着连词或句首比较短语时，识别的句号可能落在半句话中。
+        unfinished = prev and (normalize(prev.words[-1].text) in {"and", "but", "because", "or"}
+                               or (normalize(prev.words[0].text) == "unlike" and "," not in prev.text))
         joins = (
             prev is not None
+            and prev.speaker == s.speaker
             and s.end - prev.start <= MAX_SECONDS
-            and (prev.text.endswith(",") or (s.text[:1].islower() and prev.text[-1:] in (".", "!", "?")))
+            and s.start - prev.end < 0.6
+            and (prev.text.endswith(",") or (s.text[:1].islower() and prev.text.endswith(".")
+                                              and (unfinished or s.start - prev.end < 0.2)))
         )
         if joins:
             if s.text[:1].islower() and prev.words[-1].text.rstrip().endswith("."):
@@ -275,9 +276,10 @@ def build(lesson: str, root: Path = ROOT) -> dict:
     # 起名在并句之前：吃识别的原句（选型探针同口径），并句的就地改动进不了提示词——
     # 两条规则解耦，调并句不用重问起名（考卷的缓存键也稳）
     labels, note = name_speakers(sentences, cache)
-    merged = merge_halves(sentences)
     for s in sentences:
         s.speaker = labels.get(s.speaker, s.speaker)
+    sentences = [s for s in sentences if has_words(s.text)]
+    merged = merge_halves(sentences)
     if len(cache) > had:   # 这一课新问过大模型才写盘，重放不动它
         cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf8")
 

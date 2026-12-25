@@ -36,6 +36,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "pipeline" / "slicing"))
 import ear_bounds  # noqa: E402
 import no_transcript  # noqa: E402
+from align import Sentence, Word  # noqa: E402
 from revision import identify  # noqa: E402
 import run as engine  # noqa: E402  —— 名字太通用，用 engine 称呼
 import transcript  # noqa: E402
@@ -120,6 +121,67 @@ def free_gold(lesson: str) -> dict:
     return json.loads((ROOT / "tests" / "fixtures" / "free" / f"{lesson}_gold.json").read_text(encoding="utf8"))
 
 
+def check_semantics(replays):
+    """独立于整课快照的修复判据。用原声秒数或原话认句，重切后编号会变。"""
+    def rows(lesson):
+        return replays[lesson][0]["sentences"]
+
+    def has(lesson, speaker, prefix):
+        return any(s["speaker"] == speaker and s["text"].startswith(prefix) for s in rows(lesson))
+
+    check("A126 机器人两处主语跟随本句，保留嘉宾原来的开场",
+          has("250918", "Neil", "Abby looks like") and has("250918", "Beth", "Abby also has")
+          and has("250918", "Grace Brown", "Abby, who's the humanoid")
+          and not any(s["text"] == "Abby" for s in rows("250918")))
+    check("A126 口头语、称呼和回答随正确的人，独立短答不粘回去",
+          has("250123", "Beth", "Um, not really, no.") and has("260821", "Neil", "So, Georgie, we're")
+          and has("260821", "Neil", "Oh, then") and has("260821", "Georgie", "Okay, And how")
+          and has("260821", "Georgie", "Mmm.") and has("260821", "Georgie", "Really?"))
+    check("A127 补回跨词片的 is、at、For，麦当劳之后另起一句",
+          has("250123", "Beth", "Which is exactly what happened at successful restaurants")
+          and has("250123", "Beth", "For many, these fast food brands"))
+    check("A127 片尾词表不能进正文，音乐节目预告都不归主持人",
+          all(t.text.find("VOCABULARY") < 0 for t in engine.align.load_script("250123", ROOT))
+          and all(s["speaker"] == "片头片尾" for s in rows("250123") if s["start"] > 367))
+    check("A128 小写的独立例子单独播，未说完的连词和短答接回后半句",
+          has("250918", "Beth", "she can blow bubbles") and has("261009", "Phil", "Yeah, I can't stand that.")
+          and any("but I don't know." in s["text"] for s in rows("261009")))
+    fast = rows("250123")
+    i = next(i for i, s in enumerate(fast) if s["text"].startswith("Listen as Adam"))
+    check("A129 1950s 完整，Listen 开口前留有余地",
+          fast[i-1]["text"].endswith("1950s.") and 81.67 <= fast[i-1]["end"] <= 81.9
+          and 82.03 <= fast[i]["start"] <= 82.16)
+    check("A129 识别年代须听完整，不能只凭末尾的 s",
+          ear_bounds.heard_end(["1950s"], ["nineteen", "fifty", "s"])
+          and ear_bounds.heard_end(["1980s"], ["nineteen", "eighties"])
+          and not ear_bounds.heard_end(["1950s"], ["nineteen", "sixty", "s"])
+          and not ear_bounds.heard_end(["1950s"], ["s"]))
+
+    def joins(a, b, pause, speaker="Sam"):
+        def sentence(start, end, role, text):
+            words = text.split()
+            dt = (end - start) / len(words)
+            return Sentence(start, end, role, [
+                Word((" " if i else "") + w, start + i*dt, start + (i+1)*dt) for i, w in enumerate(words)])
+
+        pair = [sentence(0, 1, "Sam", a), sentence(1 + pause, 3, speaker, b)]
+        return no_transcript.merge_halves(pair)
+
+    check("A130 无稿同人半句能并，换人、问答和长停顿不并",
+          joins("Wait,", "please.", .1) == 1 and joins("Wait,", "please.", .1, "Lee") == 0
+          and joins("Ready?", "yes.", .02) == 0 and joins("An example.", "website.", 1.16) == 0
+          and joins("We need to go and.", "see it.", .4) == 1)
+    check("A127 讲稿偶尔把同一个词断开不能反过来拆坏识别",
+          single_word_in_context())
+
+
+def single_word_in_context():
+    script = [transcript.Turn("Sam", "A programme. See the program me.")]
+    words = [[Word("the", 0, .2, 0, "the", 3), Word(" programme.", .2, 1)]]
+    engine.align.split_glued_pairs(words, script)
+    return len(words[0]) == 2 and words[0][1].text.strip() == "programme."
+
+
 def main() -> None:
     print("\n【A1/A2/A3/A4 四课重放对金样】（离线，吃 asr_raw 和耳朵缓存）")
     replays: dict[str, tuple[dict, dict]] = {}
@@ -135,6 +197,7 @@ def main() -> None:
         check(f"A3 {lesson} engine 版本＝version.py", timeline.get("engine") == version.ENGINE_VERSION
               and gold.get("engine") == version.ENGINE_VERSION, timeline.get("engine", ""))
 
+    check_semantics(replays)
     manual = json.loads((ROOT / "lessons" / MANUAL_LESSON / "bounds_manual.json").read_text(encoding="utf-8"))
     by_id = {s["id"]: s for s in replays[MANUAL_LESSON][0]["sentences"]}
     bad = [f"第{sid}句{side}" for sid, fix in manual["sentences"].items()
@@ -154,8 +217,23 @@ def main() -> None:
 
     print("\n【A94/A95 无讲稿路离线重放对 free 金样】（SPEC-013 R10；识别和大模型回答都吃 tests/fixtures/free/）")
     for lesson in LESSONS:
+        replayed = free_replay(lesson)
         check("A94 无讲稿重放＝free 金样（拼词/巨词/并句/起名逐句一致）",
-              free_replay(lesson) == free_gold(lesson), lesson)
+              replayed == free_gold(lesson), lesson)
+        fx = ROOT / "tests" / "fixtures" / "free"
+        raw = no_transcript.merge_words(json.loads((fx / f"{lesson}_asr.json").read_text("utf8")))
+        cache = json.loads((fx / f"{lesson}_llm_cache.json").read_text("utf8"))
+        original = no_transcript.call
+        try:
+            no_transcript.call = _no_network_llm
+            no_transcript.split_megas(raw, cache)
+            labels, _ = no_transcript.name_speakers(raw, cache)
+        finally:
+            no_transcript.call = original
+        check("A130 无稿每个原识别句仍归其本人的标签",
+              all(any(s["start"] <= r.start + .009 and r.end <= s["end"] + .009
+                      and s["speaker"] == labels[r.speaker] for s in replayed["sentences"])
+                  for r in raw if engine.align.has_words(r.text)), lesson)
 
     print("【A95 无讲稿考卷真咬人】把标点并半句关掉重放快餐课，必须和 free 金样不一样")
     saved_fn = no_transcript.merge_halves

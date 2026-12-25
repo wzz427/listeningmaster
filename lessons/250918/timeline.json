@@ -6,8 +6,8 @@
       "id": 0,
       "speaker": "片头片尾",
       "start": 0.32,
-      "end": 19.4,
-      "text": "do you know someone who is starting to learn english? we have a new easy video series just for them, the london letter challenge three teams race around london to find eight letters which will take them to the winning crowns.",
+      "end": 3.41,
+      "text": "do you know someone who is starting to learn english?",
       "words": [
         {
           "text": "do",
@@ -58,7 +58,16 @@
           "text": "english?",
           "start": 3.0,
           "end": 3.48
-        },
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "speaker": "片头片尾",
+      "start": 5.24,
+      "end": 19.4,
+      "text": "we have a new easy video series just for them, the london letter challenge three teams race around london to find eight letters which will take them to the winning crowns.",
+      "words": [
         {
           "text": "we",
           "start": 5.24,
@@ -217,7 +226,7 @@
       ]
     },
     {
-      "id": 1,
+      "id": 2,
       "speaker": "片头片尾",
       "start": 20.71,
       "end": 26.28,
@@ -286,7 +295,7 @@
       ]
     },
     {
-      "id": 2,
+      "id": 3,
       "speaker": "片头片尾",
       "start": 28.85,
       "end": 33.37,
@@ -340,7 +349,7 @@
       ]
     },
     {
-      "id": 3,
+      "id": 4,
       "speaker": "Neil",
       "start": 35.5,
       "end": 39.24,
@@ -399,7 +408,7 @@
       ]
     },
     {
-      "id": 4,
+      "id": 5,
       "speaker": "Neil",
       "start": 39.25,
       "end": 39.86,
@@ -418,7 +427,7 @@
       ]
     },
     {
-      "id": 5,
+      "id": 6,
       "speaker": "Beth",
       "start": 39.91,
       "end": 40.98,
@@ -442,7 +451,7 @@
       ]
     },
     {
-      "id": 6,
+      "id": 7,
       "speaker": "Neil",
       "start": 41.36,
       "end": 50.0,
@@ -556,7 +565,7 @@
       ]
     },
     {
-      "id": 7,
+      "id": 8,
       "speaker": "Neil",
       "start": 50.49,
       "end": 60.41,
@@ -695,7 +704,7 @@
       ]
     },
     {
-      "id": 8,
+      "id": 9,
       "speaker": "Beth",
       "start": 60.74,
       "end": 67.85,
@@ -784,7 +793,7 @@
       ]
     },
     {
-      "id": 9,
+      "id": 10,
       "speaker": "Beth",
       "start": 68.42,
       "end": 71.5,
@@ -843,7 +852,7 @@
       ]
     },
     {
-      "id": 10,
+      "id": 11,
       "speaker": "Neil",
       "start": 71.78,
       "end": 74.13,
@@ -897,7 +906,7 @@
       ]
     },
     {
-      "id": 11,
+      "id": 12,
       "speaker": "Neil",
       "start": 74.15,
       "end": 75.99,
@@ -941,7 +950,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": 13,
       "speaker": "Beth",
       "start": 76.61,
       "end": 84.29,
@@ -1025,7 +1034,7 @@
       ]
     },
     {
-      "id": 13,
+      "id": 14,
       "speaker": "Beth",
       "start": 84.72,
       "end": 92.17,
@@ -1134,7 +1143,7 @@
       ]
     },
     {
-      "id": 14,
+      "id": 15,
       "speaker": "Beth",
       "start": 92.61,
       "end": 100.96,
@@ -1253,7 +1262,7 @@
       ]
     },
     {
-      "id": 15,
+      "id": 16,
       "speaker": "Beth",
       "start": 101.38,
       "end": 109.41,
@@ -1372,7 +1381,7 @@
       ]
     },
     {
-      "id": 16,
+      "id": 17,
       "speaker": "Neil",
       "start": 109.69,
       "end": 112.02,
@@ -1421,7 +1430,7 @@
       ]
     },
     {
-      "id": 17,
+      "id": 18,
       "speaker": "Neil",
       "start": 112.38,
       "end": 122.95,
@@ -1565,7 +1574,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 19,
       "speaker": "Neil",
       "start": 123.57,
       "end": 133.18,
@@ -1684,11 +1693,11 @@
       ]
     },
     {
-      "id": 19,
+      "id": 20,
       "speaker": "Neil",
       "start": 133.59,
-      "end": 139.39,
-      "text": "Is it a), Roz?  b), wally, or c), R2D2?",
+      "end": 135.31,
+      "text": "Is it a), Roz?",
       "words": [
         {
           "text": "Is",
@@ -1709,7 +1718,16 @@
           "text": "Roz?",
           "start": 134.9,
           "end": 135.42
-        },
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "speaker": "Neil",
+      "start": 135.74,
+      "end": 139.71,
+      "text": "b), wally, or c), R2D2?",
+      "words": [
         {
           "text": "b),",
           "start": 135.83,
@@ -1738,7 +1756,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 22,
       "speaker": "Beth",
       "start": 139.92,
       "end": 143.49,
@@ -1797,7 +1815,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 23,
       "speaker": "Neil",
       "start": 143.78,
       "end": 146.6,
@@ -1856,7 +1874,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 24,
       "speaker": "Neil",
       "start": 146.96,
       "end": 153.4,
@@ -1940,7 +1958,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 25,
       "speaker": "Neil",
       "start": 153.88,
       "end": 162.79,
@@ -2064,11 +2082,11 @@
       ]
     },
     {
-      "id": 24,
+      "id": 26,
       "speaker": "Neil",
       "start": 163.09,
       "end": 178.72,
-      "text": "Now Grace runs her own company Andromeda building robots specially designed as company for elderly residents in care homes who don't get many visitors Here she explains more about abby to BBC World Service program, The Conversation.",
+      "text": "Now Grace runs her own company Andromeda building robots specially designed as company for elderly residents in care homes who don't get many visitors Here, she explains more about abby to BBC World Service program, The Conversation.",
       "words": [
         {
           "text": "Now",
@@ -2191,7 +2209,7 @@
           "end": 173.78
         },
         {
-          "text": "Here",
+          "text": "Here,",
           "start": 173.78,
           "end": 173.98
         },
@@ -2258,7 +2276,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 27,
       "speaker": "Grace Brown",
       "start": 179.39,
       "end": 186.85,
@@ -2372,7 +2390,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 28,
       "speaker": "Grace Brown",
       "start": 187.26,
       "end": 188.65,
@@ -2401,7 +2419,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 29,
       "speaker": "Grace Brown",
       "start": 188.65,
       "end": 190.65,
@@ -2435,11 +2453,11 @@
       ]
     },
     {
-      "id": 28,
+      "id": 30,
       "speaker": "Grace Brown",
       "start": 190.65,
       "end": 196.11,
-      "text": "And I think when people meet her, they're always kind of taken back by…, \"Oh, she's like got a mind of her own.\".",
+      "text": "And I think when people meet her, they're always kind of taken back by…, \"Oh, she's like got a mind of her own.\"",
       "words": [
         {
           "text": "And",
@@ -2552,14 +2570,14 @@
           "end": 195.77
         },
         {
-          "text": "own.\".",
+          "text": "own.\"",
           "start": 195.77,
           "end": 196.09
         }
       ]
     },
     {
-      "id": 29,
+      "id": 31,
       "speaker": "Beth",
       "start": 196.11,
       "end": 201.12,
@@ -2623,7 +2641,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 32,
       "speaker": "Beth",
       "start": 201.54,
       "end": 205.86,
@@ -2672,7 +2690,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 33,
       "speaker": "Neil",
       "start": 206.06,
       "end": 211.88,
@@ -2761,7 +2779,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 34,
       "speaker": "Neil",
       "start": 212.01,
       "end": 216.23,
@@ -2845,7 +2863,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 35,
       "speaker": "Neil",
       "start": 216.68,
       "end": 230.24,
@@ -3029,11 +3047,11 @@
       ]
     },
     {
-      "id": 34,
+      "id": 36,
       "speaker": "Beth",
       "start": 230.54,
-      "end": 243.97,
-      "text": "Unlike the unpredictable and violent robots which are sometimes portrayed in sci fi movies abby is much more approachable and friendly, even funny she can blow bubbles from her hand.",
+      "end": 241.44,
+      "text": "Unlike the unpredictable and violent robots which are sometimes portrayed in sci fi movies, abby is much more approachable and friendly, even funny.",
       "words": [
         {
           "text": "Unlike",
@@ -3101,7 +3119,7 @@
           "end": 236.53
         },
         {
-          "text": "movies",
+          "text": "movies,",
           "start": 236.53,
           "end": 236.97
         },
@@ -3146,10 +3164,19 @@
           "end": 241.03
         },
         {
-          "text": "funny",
+          "text": "funny.",
           "start": 241.03,
           "end": 241.51
-        },
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "speaker": "Beth",
+      "start": 241.65,
+      "end": 243.97,
+      "text": "she can blow bubbles from her hand.",
+      "words": [
         {
           "text": "she",
           "start": 241.75,
@@ -3188,7 +3215,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 38,
       "speaker": "Beth",
       "start": 244.43,
       "end": 257.67,
@@ -3357,7 +3384,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 39,
       "speaker": "Grace Brown",
       "start": 257.76,
       "end": 264.19,
@@ -3491,7 +3518,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 40,
       "speaker": "Grace Brown",
       "start": 264.37,
       "end": 266.74,
@@ -3540,7 +3567,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 41,
       "speaker": "Grace Brown",
       "start": 266.88,
       "end": 269.92,
@@ -3584,7 +3611,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 42,
       "speaker": "Grace Brown",
       "start": 269.95,
       "end": 278.9,
@@ -3753,26 +3780,17 @@
       ]
     },
     {
-      "id": 40,
-      "speaker": "Grace Brown",
+      "id": 43,
+      "speaker": "Neil",
       "start": 279.04,
-      "end": 279.56,
-      "text": "Abby",
+      "end": 282.08,
+      "text": "Abby looks like a friendly character from a Pixar film.",
       "words": [
         {
           "text": "Abby",
           "start": 279.32,
           "end": 279.56
-        }
-      ]
-    },
-    {
-      "id": 41,
-      "speaker": "Neil",
-      "start": 279.56,
-      "end": 282.08,
-      "text": "looks like a friendly character from a Pixar film.",
-      "words": [
+        },
         {
           "text": "looks",
           "start": 279.56,
@@ -3821,7 +3839,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 44,
       "speaker": "Neil",
       "start": 282.18,
       "end": 292.74,
@@ -4010,26 +4028,17 @@
       ]
     },
     {
-      "id": 43,
-      "speaker": "Neil",
+      "id": 45,
+      "speaker": "Beth",
       "start": 293.52,
-      "end": 294.02,
-      "text": "Abby",
+      "end": 296.57,
+      "text": "Abby also has large expressive eyes.",
       "words": [
         {
           "text": "Abby",
           "start": 293.58,
           "end": 294.02
-        }
-      ]
-    },
-    {
-      "id": 44,
-      "speaker": "Beth",
-      "start": 294.02,
-      "end": 296.57,
-      "text": "also has large expressive eyes.",
-      "words": [
+        },
         {
           "text": "also",
           "start": 294.02,
@@ -4058,7 +4067,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 46,
       "speaker": "Beth",
       "start": 296.96,
       "end": 302.59,
@@ -4142,7 +4151,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 47,
       "speaker": "Neil",
       "start": 303.43,
       "end": 310.33,
@@ -4246,7 +4255,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 48,
       "speaker": "Beth",
       "start": 310.37,
       "end": 317.41,
@@ -4360,7 +4369,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 49,
       "speaker": "Beth",
       "start": 317.73,
       "end": 321.0,
@@ -4429,7 +4438,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 50,
       "speaker": "Beth",
       "start": 321.51,
       "end": 324.79,
@@ -4498,7 +4507,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 51,
       "speaker": "Neil",
       "start": 325.15,
       "end": 333.52,
@@ -4622,7 +4631,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 52,
       "speaker": "Beth",
       "start": 333.77,
       "end": 335.66,
@@ -4661,7 +4670,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 53,
       "speaker": "Neil",
       "start": 335.8,
       "end": 337.7,
@@ -4690,7 +4699,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 54,
       "speaker": "Beth",
       "start": 337.7,
       "end": 338.1,
@@ -4704,7 +4713,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 55,
       "speaker": "Neil",
       "start": 338.52,
       "end": 348.47,
@@ -4848,7 +4857,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 56,
       "speaker": "Beth",
       "start": 348.81,
       "end": 353.0,
@@ -4902,7 +4911,7 @@
       ]
     },
     {
-      "id": 56,
+      "id": 57,
       "speaker": "Neil",
       "start": 353.15,
       "end": 357.32,
@@ -4981,7 +4990,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 58,
       "speaker": "Beth",
       "start": 357.69,
       "end": 365.45,
@@ -5105,7 +5114,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 59,
       "speaker": "Neil",
       "start": 365.52,
       "end": 372.58,
@@ -5229,7 +5238,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 60,
       "speaker": "Beth",
       "start": 372.8,
       "end": 378.35,
@@ -5298,7 +5307,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 61,
       "speaker": "Beth",
       "start": 378.79,
       "end": 380.7,
@@ -5342,7 +5351,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 62,
       "speaker": "Beth",
       "start": 381.09,
       "end": 391.44,
@@ -5496,7 +5505,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 63,
       "speaker": "Beth",
       "start": 391.8,
       "end": 394.3,
@@ -5550,7 +5559,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 64,
       "speaker": "Neil",
       "start": 394.49,
       "end": 395.18,
@@ -5564,11 +5573,11 @@
       ]
     },
     {
-      "id": 64,
-      "speaker": "Neil",
-      "start": 396.46,
-      "end": 398.09,
-      "text": "Six Minute English",
+      "id": 65,
+      "speaker": "片头片尾",
+      "start": 396.49,
+      "end": 400.97,
+      "text": "Six minute English from BBC Learning English dot com.",
       "words": [
         {
           "text": "Six",
@@ -5576,7 +5585,7 @@
           "end": 396.93
         },
         {
-          "text": "Minute",
+          "text": "minute",
           "start": 396.93,
           "end": 397.29
         },
@@ -5584,16 +5593,7 @@
           "text": "English",
           "start": 397.29,
           "end": 398.09
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "speaker": "片头片尾",
-      "start": 398.09,
-      "end": 400.97,
-      "text": "from BBC Learning English dot com.",
-      "words": [
+        },
         {
           "text": "from",
           "start": 398.09,
@@ -5627,5 +5627,7 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.1"
+  "engine": "slicing/1.2.0",
+  "recording": "b484934ea50318377f0380c68b37073cf52b3a6fbdb8dcf70c15a9a2373248c0",
+  "timelineVersion": "35f5a017422868d24dd5567e1ae82014148134bfc67e5ab273a2c074b39ba235"
 }

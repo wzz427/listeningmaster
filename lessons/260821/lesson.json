@@ -3,6 +3,9 @@
   "title": "Coffee",
   "source": "BBC Learning English · Real Easy English",
   "audio": "audio.m4a",
+  "engine": "slicing/1.2.0",
+  "recording": "5e860a2485b74b40dfe0d7b0ec699c52ce4fa74f8678844d98c04877a7b10a16",
+  "timelineVersion": "d3bbd9f75ea80ed2ec7a960c817364f32bd16857942e892bad90ecdca2f24981",
   "bodyStart": 20.92,
   "sections": [
     {
@@ -12,17 +15,17 @@
     },
     {
       "first": 42,
-      "last": 64,
+      "last": 63,
       "title": "不喝或喝多咖啡的影响"
     },
     {
-      "first": 65,
-      "last": 75,
+      "first": 64,
+      "last": 73,
       "title": "少喝咖啡和低因咖啡"
     },
     {
-      "first": 76,
-      "last": 91,
+      "first": 74,
+      "last": 88,
       "title": "复习词汇和道别"
     }
   ],
@@ -1785,7 +1788,7 @@
           "key": "two"
         }
       ],
-      "zh": "我一天不会喝超过两杯。",
+      "zh": "我一天不超过两杯。",
       "notes": [
         {
           "words": [
@@ -1814,7 +1817,7 @@
           "text": "have",
           "pos": "v.",
           "ipa": "/hæv/",
-          "zh": "喝",
+          "zh": "喝；有",
           "more": true
         },
         {
@@ -1822,9 +1825,9 @@
             3
           ],
           "text": "more",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/mɔː(r)/",
-          "zh": "更多的",
+          "zh": "更多（的）",
           "more": true
         },
         {
@@ -1844,46 +1847,24 @@
           "text": "two",
           "pos": "num.",
           "ipa": "/tuː/",
-          "zh": "两（杯）",
+          "zh": "二；两",
           "more": true
         }
       ]
     },
     {
       "id": 14,
-      "speaker": "Georgie",
+      "speaker": "Neil",
       "start": 47.07,
-      "end": 47.6,
-      "text": "So,",
+      "end": 49.76,
+      "text": "So, Georgie, we're talking about coffee.",
       "words": [
         {
           "text": "So,",
           "start": 47.2,
           "end": 47.6,
           "key": "so"
-        }
-      ],
-      "zh": "那么，",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "So",
-          "pos": "conj.",
-          "ipa": "/səʊ/",
-          "zh": "那么",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 15,
-      "speaker": "Neil",
-      "start": 47.79,
-      "end": 49.76,
-      "text": "Georgie, we're talking about coffee.",
-      "words": [
+        },
         {
           "text": "Georgie,",
           "start": 47.96,
@@ -1915,11 +1896,21 @@
           "key": "coffee"
         }
       ],
-      "zh": "Georgie，我们在聊咖啡。",
+      "zh": "好，Georgie，咱们今天聊咖啡。",
       "notes": [
         {
           "words": [
             0
+          ],
+          "text": "So",
+          "pos": "adv.",
+          "ipa": "/səʊ/",
+          "zh": "那么，所以",
+          "more": true
+        },
+        {
+          "words": [
+            1
           ],
           "text": "Georgie",
           "pos": "名字",
@@ -1929,17 +1920,17 @@
         },
         {
           "words": [
-            1
+            2
           ],
           "text": "we're",
           "pos": "缩写",
           "ipa": "/wɪə(r)/",
-          "zh": "= we are 我们正在",
+          "zh": "= we are 我们是",
           "more": true
         },
         {
           "words": [
-            2
+            3
           ],
           "text": "talking",
           "pos": "v.",
@@ -1949,7 +1940,7 @@
         },
         {
           "words": [
-            3
+            4
           ],
           "text": "about",
           "pos": "prep.",
@@ -1959,7 +1950,7 @@
         },
         {
           "words": [
-            4
+            5
           ],
           "text": "coffee",
           "pos": "n.",
@@ -1970,7 +1961,7 @@
       ]
     },
     {
-      "id": 16,
+      "id": 15,
       "speaker": "Neil",
       "start": 50.03,
       "end": 58.09,
@@ -2103,7 +2094,7 @@
           "key": "day"
         }
       ],
-      "zh": "咖啡你喝多少，或者说喝几杯——要是按一杯一杯算，你一天喝几杯？",
+      "zh": "你一天喝多少咖啡？要是说杯数的话，你一天喝几杯？",
       "notes": [
         {
           "words": [
@@ -2113,7 +2104,7 @@
           "text": "How much",
           "pos": "词组",
           "ipa": "/haʊ mʌtʃ/",
-          "zh": "多少（后接不可数名词）",
+          "zh": "多少（不可数）",
           "more": true
         },
         {
@@ -2144,7 +2135,7 @@
           "text": "how many",
           "pos": "词组",
           "ipa": "/haʊ ˈmeni/",
-          "zh": "多少（后接可数名词复数）",
+          "zh": "多少（可数）",
           "more": true
         },
         {
@@ -2154,7 +2145,7 @@
           "text": "coffees",
           "pos": "n.",
           "ipa": "/ˈkɒfiz/",
-          "zh": "杯咖啡",
+          "zh": "咖啡（杯）",
           "more": true
         },
         {
@@ -2169,13 +2160,22 @@
         },
         {
           "words": [
-            8,
+            8
+          ],
+          "text": "we're",
+          "pos": "缩写",
+          "ipa": "/wɪə(r)/",
+          "zh": "= we are 我们是",
+          "more": true
+        },
+        {
+          "words": [
             9
           ],
-          "text": "we're talking",
-          "pos": "词组",
-          "ipa": "/wɪə ˈtɔːkɪŋ/",
-          "zh": "我们在谈论",
+          "text": "talking",
+          "pos": "v.",
+          "ipa": "/ˈtɔːkɪŋ/",
+          "zh": "谈论",
           "more": true
         },
         {
@@ -2204,7 +2204,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……的",
           "more": true
         },
@@ -2226,7 +2226,7 @@
           "text": "how many",
           "pos": "词组",
           "ipa": "/haʊ ˈmeni/",
-          "zh": "多少（后接可数名词复数）",
+          "zh": "多少（可数）",
           "more": true
         },
         {
@@ -2282,7 +2282,7 @@
       ]
     },
     {
-      "id": 17,
+      "id": 16,
       "speaker": "Georgie",
       "start": 58.84,
       "end": 65.28,
@@ -2637,7 +2637,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 17,
       "speaker": "Georgie",
       "start": 65.55,
       "end": 76.41,
@@ -3033,7 +3033,7 @@
       ]
     },
     {
-      "id": 19,
+      "id": 18,
       "speaker": "Neil",
       "start": 76.64,
       "end": 77.08,
@@ -3046,7 +3046,7 @@
           "key": "yeah"
         }
       ],
-      "zh": "是啊。",
+      "zh": "对。",
       "notes": [
         {
           "words": [
@@ -3055,17 +3055,17 @@
           "text": "Yeah",
           "pos": "int.",
           "ipa": "/jeə/",
-          "zh": "是的",
+          "zh": "是的；对",
           "more": true
         }
       ]
     },
     {
-      "id": 20,
+      "id": 19,
       "speaker": "Neil",
       "start": 77.14,
-      "end": 88.04,
-      "text": "And so we all know, because we make each other At BBC Learning English, we make each other coffee so we know how we take our coffee.",
+      "end": 83.94,
+      "text": "And so we all know, because we make each other At BBC Learning English, we make each other coffee.",
       "words": [
         {
           "text": "And",
@@ -3176,11 +3176,168 @@
           "key": "other"
         },
         {
-          "text": "coffee",
+          "text": "coffee.",
           "start": 83.67,
           "end": 84.03,
           "key": "coffee"
+        }
+      ],
+      "zh": "我们都清楚，因为在BBC学英语这儿，我们互相给对方冲咖啡。",
+      "notes": [
+        {
+          "words": [
+            0
+          ],
+          "text": "And",
+          "pos": "conj.",
+          "ipa": "/ænd/",
+          "zh": "而且",
+          "more": true
         },
+        {
+          "words": [
+            1
+          ],
+          "text": "so",
+          "pos": "adv.",
+          "ipa": "/səʊ/",
+          "zh": "所以",
+          "more": true
+        },
+        {
+          "words": [
+            2
+          ],
+          "text": "we",
+          "pos": "pron.",
+          "ipa": "/wiː/",
+          "zh": "我们",
+          "more": true
+        },
+        {
+          "words": [
+            3
+          ],
+          "text": "all",
+          "pos": "pron.",
+          "ipa": "/ɔːl/",
+          "zh": "都",
+          "more": true
+        },
+        {
+          "words": [
+            4
+          ],
+          "text": "know",
+          "pos": "v.",
+          "ipa": "/nəʊ/",
+          "zh": "知道",
+          "more": true
+        },
+        {
+          "words": [
+            5
+          ],
+          "text": "because",
+          "pos": "conj.",
+          "ipa": "/bɪˈkɒz/",
+          "zh": "因为",
+          "more": true
+        },
+        {
+          "words": [
+            6
+          ],
+          "text": "we",
+          "pos": "pron.",
+          "ipa": "/wiː/",
+          "zh": "我们",
+          "more": true
+        },
+        {
+          "words": [
+            7
+          ],
+          "text": "make",
+          "pos": "v.",
+          "ipa": "/meɪk/",
+          "zh": "做（咖啡）",
+          "more": true
+        },
+        {
+          "words": [
+            8,
+            9
+          ],
+          "text": "each other",
+          "pos": "词组",
+          "ipa": "/ˌiːtʃ ˈʌðə(r)/",
+          "zh": "互相",
+          "more": true
+        },
+        {
+          "words": [
+            10,
+            11,
+            12,
+            13
+          ],
+          "text": "At BBC Learning English",
+          "pos": "名字",
+          "ipa": "/æt ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ/",
+          "zh": "节目名",
+          "more": false
+        },
+        {
+          "words": [
+            14
+          ],
+          "text": "we",
+          "pos": "pron.",
+          "ipa": "/wiː/",
+          "zh": "我们",
+          "more": true
+        },
+        {
+          "words": [
+            15
+          ],
+          "text": "make",
+          "pos": "v.",
+          "ipa": "/meɪk/",
+          "zh": "做（咖啡）",
+          "more": true
+        },
+        {
+          "words": [
+            16,
+            17
+          ],
+          "text": "each other",
+          "pos": "词组",
+          "ipa": "/ˌiːtʃ ˈʌðə(r)/",
+          "zh": "互相",
+          "more": true
+        },
+        {
+          "words": [
+            18
+          ],
+          "text": "coffee",
+          "pos": "n.",
+          "ipa": "/ˈkɒfi/",
+          "zh": "咖啡",
+          "more": true
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "speaker": "Neil",
+      "start": 84.76,
+      "end": 88.04,
+      "text": "so we know how we take our coffee.",
+      "words": [
         {
           "text": "so",
           "start": 85.23,
@@ -3230,206 +3387,61 @@
           "key": "coffee"
         }
       ],
-      "zh": "所以大家都知道，因为我们在 BBC Learning English 会互相给对方做咖啡，所以我们知道彼此咖啡要怎么 take，也就是怎么喝、加什么。",
+      "zh": "所以我们知道对方怎么喝咖啡。",
       "notes": [
         {
           "words": [
             0
           ],
-          "text": "And",
+          "text": "so",
           "pos": "conj.",
-          "ipa": "/ænd/",
-          "zh": "而且",
+          "ipa": "/səʊ/",
+          "zh": "所以",
           "more": true
         },
         {
           "words": [
             1
           ],
-          "text": "so",
-          "pos": "adv.",
-          "ipa": "/səʊ/",
-          "zh": "所以",
+          "text": "we",
+          "pos": "pron.",
+          "ipa": "/wiː/",
+          "zh": "我们",
           "more": true
         },
         {
           "words": [
             2
           ],
-          "text": "we",
-          "pos": "pron.",
-          "ipa": "/wiː/",
-          "zh": "我们",
+          "text": "know",
+          "pos": "v.",
+          "ipa": "/nəʊ/",
+          "zh": "知道",
           "more": true
         },
         {
           "words": [
             3
           ],
-          "text": "all",
+          "text": "how",
           "pos": "adv.",
-          "ipa": "/ɔːl/",
-          "zh": "都",
+          "ipa": "/haʊ/",
+          "zh": "怎样",
           "more": true
         },
         {
           "words": [
             4
           ],
-          "text": "know",
-          "pos": "v.",
-          "ipa": "/nəʊ/",
-          "zh": "知道",
+          "text": "we",
+          "pos": "pron.",
+          "ipa": "/wiː/",
+          "zh": "我们",
           "more": true
         },
         {
           "words": [
             5
-          ],
-          "text": "because",
-          "pos": "conj.",
-          "ipa": "/bɪˈkɒz/",
-          "zh": "因为",
-          "more": true
-        },
-        {
-          "words": [
-            6
-          ],
-          "text": "we",
-          "pos": "pron.",
-          "ipa": "/wiː/",
-          "zh": "我们",
-          "more": true
-        },
-        {
-          "words": [
-            7
-          ],
-          "text": "make",
-          "pos": "v.",
-          "ipa": "/meɪk/",
-          "zh": "做",
-          "more": true
-        },
-        {
-          "words": [
-            8,
-            9
-          ],
-          "text": "each other",
-          "pos": "词组",
-          "ipa": "/ˌiːtʃ ˈʌðə(r)/",
-          "zh": "互相",
-          "more": true
-        },
-        {
-          "words": [
-            10,
-            11,
-            12,
-            13
-          ],
-          "text": "At BBC Learning English",
-          "pos": "名字",
-          "ipa": "/ət ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ/",
-          "zh": "节目名",
-          "more": false
-        },
-        {
-          "words": [
-            14
-          ],
-          "text": "we",
-          "pos": "pron.",
-          "ipa": "/wiː/",
-          "zh": "我们",
-          "more": true
-        },
-        {
-          "words": [
-            15
-          ],
-          "text": "make",
-          "pos": "v.",
-          "ipa": "/meɪk/",
-          "zh": "做",
-          "more": true
-        },
-        {
-          "words": [
-            16,
-            17
-          ],
-          "text": "each other",
-          "pos": "词组",
-          "ipa": "/ˌiːtʃ ˈʌðə(r)/",
-          "zh": "互相",
-          "more": true
-        },
-        {
-          "words": [
-            18
-          ],
-          "text": "coffee",
-          "pos": "n.",
-          "ipa": "/ˈkɒfi/",
-          "zh": "咖啡",
-          "more": true
-        },
-        {
-          "words": [
-            19
-          ],
-          "text": "so",
-          "pos": "conj.",
-          "ipa": "/səʊ/",
-          "zh": "所以",
-          "more": true
-        },
-        {
-          "words": [
-            20
-          ],
-          "text": "we",
-          "pos": "pron.",
-          "ipa": "/wiː/",
-          "zh": "我们",
-          "more": true
-        },
-        {
-          "words": [
-            21
-          ],
-          "text": "know",
-          "pos": "v.",
-          "ipa": "/nəʊ/",
-          "zh": "知道",
-          "more": true
-        },
-        {
-          "words": [
-            22
-          ],
-          "text": "how",
-          "pos": "adv.",
-          "ipa": "/haʊ/",
-          "zh": "如何",
-          "more": true
-        },
-        {
-          "words": [
-            23
-          ],
-          "text": "we",
-          "pos": "pron.",
-          "ipa": "/wiː/",
-          "zh": "我们",
-          "more": true
-        },
-        {
-          "words": [
-            24
           ],
           "text": "take",
           "pos": "v.",
@@ -3439,17 +3451,17 @@
         },
         {
           "words": [
-            25
+            6
           ],
           "text": "our",
           "pos": "pron.",
-          "ipa": "/ɔː(r)/",
+          "ipa": "/ˈaʊə(r)/",
           "zh": "我们的",
           "more": true
         },
         {
           "words": [
-            26
+            7
           ],
           "text": "coffee",
           "pos": "n.",
@@ -3473,7 +3485,7 @@
           "key": "yes"
         }
       ],
-      "zh": "对呀。",
+      "zh": "是的。",
       "notes": [
         {
           "words": [
@@ -5538,7 +5550,7 @@
           "key": "recommend"
         }
       ],
-      "zh": "我推荐你试试。",
+      "zh": "我推荐试试。",
       "notes": [
         {
           "words": [
@@ -5557,7 +5569,7 @@
           "text": "would",
           "pos": "aux.",
           "ipa": "/wʊd/",
-          "zh": "会（表示意愿）",
+          "zh": "会（表示委婉）",
           "more": true
         },
         {
@@ -5574,7 +5586,7 @@
     },
     {
       "id": 41,
-      "speaker": "Georgie",
+      "speaker": "Neil",
       "start": 136.67,
       "end": 138.15,
       "text": "Okay.",
@@ -5595,7 +5607,7 @@
           "text": "Okay",
           "pos": "int.",
           "ipa": "/ˌəʊˈkeɪ/",
-          "zh": "好的",
+          "zh": "好的；行",
           "more": true
         }
       ]
@@ -5668,7 +5680,7 @@
           "key": "coffee"
         }
       ],
-      "zh": "那 Georgie，你要是不喝咖啡会怎么样？",
+      "zh": "那Georgie，你要是不喝咖啡会怎么样？",
       "notes": [
         {
           "words": [
@@ -5677,7 +5689,7 @@
           "text": "So",
           "pos": "adv.",
           "ipa": "/səʊ/",
-          "zh": "那么",
+          "zh": "那么，所以",
           "more": true
         },
         {
@@ -5747,7 +5759,7 @@
           "text": "have",
           "pos": "v.",
           "ipa": "/hæv/",
-          "zh": "喝",
+          "zh": "喝，吃",
           "more": true
         },
         {
@@ -7087,7 +7099,7 @@
           "key": "it"
         }
       ],
-      "zh": "我觉得它太浓了，劲儿太大，也可能只是我喝的方式不对。",
+      "zh": "我觉得是太浓了，劲儿太大，也可能就是喝的方式不对。",
       "notes": [
         {
           "words": [
@@ -7136,7 +7148,7 @@
           "text": "strong",
           "pos": "adj.",
           "ipa": "/strɒŋ/",
-          "zh": "浓的",
+          "zh": "（味道）浓的",
           "more": true
         },
         {
@@ -7156,7 +7168,7 @@
           "text": "powerful",
           "pos": "adj.",
           "ipa": "/ˈpaʊəfl/",
-          "zh": "强烈的",
+          "zh": "（味道）强烈的",
           "more": true
         },
         {
@@ -7196,7 +7208,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -7243,7 +7255,7 @@
     },
     {
       "id": 51,
-      "speaker": "Neil",
+      "speaker": "Georgie",
       "start": 180.62,
       "end": 181.15,
       "text": "Mmm.",
@@ -7264,7 +7276,7 @@
           "text": "Mmm",
           "pos": "int.",
           "ipa": "/m/",
-          "zh": "嗯（表示味道好）",
+          "zh": "嗯（表示品尝、思考）",
           "more": true
         }
       ]
@@ -7325,7 +7337,7 @@
           "key": "coffee"
         }
       ],
-      "zh": "喝太多咖啡会怎么样？",
+      "zh": "咖啡喝太多会怎么样？",
       "notes": [
         {
           "words": [
@@ -7379,22 +7391,13 @@
         },
         {
           "words": [
-            5
-          ],
-          "text": "too",
-          "pos": "adv.",
-          "ipa": "/tuː/",
-          "zh": "太",
-          "more": true
-        },
-        {
-          "words": [
+            5,
             6
           ],
-          "text": "much",
-          "pos": "adj.",
-          "ipa": "/mʌtʃ/",
-          "zh": "多",
+          "text": "too much",
+          "pos": "词组",
+          "ipa": "/ˌtuː ˈmʌtʃ/",
+          "zh": "太多",
           "more": true
         },
         {
@@ -7411,39 +7414,17 @@
     },
     {
       "id": 53,
-      "speaker": "Georgie",
+      "speaker": "Neil",
       "start": 183.46,
-      "end": 184.13,
-      "text": "Oh,",
+      "end": 188.99,
+      "text": "Oh, then it's difficult to sleep because of the caffeine.",
       "words": [
         {
           "text": "Oh,",
           "start": 183.67,
           "end": 184.11,
           "key": "oh"
-        }
-      ],
-      "zh": "哦，",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Oh",
-          "pos": "int.",
-          "ipa": "/əʊ/",
-          "zh": "哦（表示明白）",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 54,
-      "speaker": "Neil",
-      "start": 184.34,
-      "end": 188.99,
-      "text": "then it's difficult to sleep because of the caffeine.",
-      "words": [
+        },
         {
           "text": "then",
           "start": 184.63,
@@ -7499,11 +7480,21 @@
           "key": "caffeine"
         }
       ],
-      "zh": "那就很难睡着，因为里面有 caffeine，就是咖啡因。",
+      "zh": "哦，那就因为caffeine（咖啡因）睡不着了。",
       "notes": [
         {
           "words": [
             0
+          ],
+          "text": "Oh",
+          "pos": "int.",
+          "ipa": "/əʊ/",
+          "zh": "哦（表示明白）",
+          "more": true
+        },
+        {
+          "words": [
+            1
           ],
           "text": "then",
           "pos": "adv.",
@@ -7513,7 +7504,7 @@
         },
         {
           "words": [
-            1
+            2
           ],
           "text": "it's",
           "pos": "缩写",
@@ -7523,7 +7514,7 @@
         },
         {
           "words": [
-            2
+            3
           ],
           "text": "difficult",
           "pos": "adj.",
@@ -7533,17 +7524,17 @@
         },
         {
           "words": [
-            3
+            4
           ],
           "text": "to",
           "pos": "不定式",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "不用翻译",
           "more": true
         },
         {
           "words": [
-            4
+            5
           ],
           "text": "sleep",
           "pos": "v.",
@@ -7553,8 +7544,8 @@
         },
         {
           "words": [
-            5,
-            6
+            6,
+            7
           ],
           "text": "because of",
           "pos": "词组",
@@ -7564,7 +7555,7 @@
         },
         {
           "words": [
-            7
+            8
           ],
           "text": "the",
           "pos": "art.",
@@ -7574,7 +7565,7 @@
         },
         {
           "words": [
-            8
+            9
           ],
           "text": "caffeine",
           "pos": "n.",
@@ -7585,7 +7576,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 54,
       "speaker": "Neil",
       "start": 188.99,
       "end": 200.53,
@@ -7724,7 +7715,7 @@
           "key": "alert"
         }
       ],
-      "zh": "Caffeine 就是咖啡和茶里那种让你清醒、有精神的化学物质，但太多了就说明你太精神了。",
+      "zh": "caffeine（咖啡因）就是咖啡和茶里的一种化学物质，让你觉得清醒、精神。但太多了就会太精神。",
       "notes": [
         {
           "words": [
@@ -7751,7 +7742,7 @@
             2
           ],
           "text": "that",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/ðæt/",
           "zh": "那个",
           "more": true
@@ -7813,7 +7804,7 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "那个",
+          "zh": "（引导定语从句）",
           "more": true
         },
         {
@@ -7823,7 +7814,7 @@
           "text": "makes",
           "pos": "v.",
           "ipa": "/meɪks/",
-          "zh": "使",
+          "zh": "使，让",
           "more": true
         },
         {
@@ -7863,7 +7854,7 @@
           "text": "and",
           "pos": "conj.",
           "ipa": "/ænd/",
-          "zh": "和",
+          "zh": "并且",
           "more": true
         },
         {
@@ -7873,7 +7864,7 @@
           "text": "alert",
           "pos": "adj.",
           "ipa": "/əˈlɜːt/",
-          "zh": "警觉的",
+          "zh": "警觉的，清醒的",
           "more": true
         },
         {
@@ -7888,21 +7879,12 @@
         },
         {
           "words": [
-            16
-          ],
-          "text": "too",
-          "pos": "adv.",
-          "ipa": "/tuː/",
-          "zh": "太",
-          "more": true
-        },
-        {
-          "words": [
+            16,
             17
           ],
-          "text": "much",
-          "pos": "pron.",
-          "ipa": "/mʌtʃ/",
+          "text": "too much",
+          "pos": "词组",
+          "ipa": "/tuː mʌtʃ/",
           "zh": "太多",
           "more": true
         },
@@ -7943,13 +7925,13 @@
           "text": "alert",
           "pos": "adj.",
           "ipa": "/əˈlɜːt/",
-          "zh": "警觉的",
+          "zh": "警觉的，清醒的",
           "more": true
         }
       ]
     },
     {
-      "id": 56,
+      "id": 55,
       "speaker": "Georgie",
       "start": 201.44,
       "end": 206.35,
@@ -8137,7 +8119,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 56,
       "speaker": "Georgie",
       "start": 206.66,
       "end": 210.22,
@@ -8330,7 +8312,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 57,
       "speaker": "Georgie",
       "start": 210.79,
       "end": 212.0,
@@ -8374,7 +8356,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 58,
       "speaker": "Georgie",
       "start": 212.01,
       "end": 215.24,
@@ -8530,7 +8512,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 59,
       "speaker": "Neil",
       "start": 215.79,
       "end": 216.26,
@@ -8558,7 +8540,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 60,
       "speaker": "Georgie",
       "start": 216.31,
       "end": 218.01,
@@ -8666,7 +8648,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 61,
       "speaker": "Neil",
       "start": 218.37,
       "end": 219.1,
@@ -8710,7 +8692,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 62,
       "speaker": "Georgie",
       "start": 219.23,
       "end": 220.37,
@@ -8770,7 +8752,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 63,
       "speaker": "Neil",
       "start": 220.48,
       "end": 221.24,
@@ -8805,7 +8787,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 64,
       "speaker": "Georgie",
       "start": 222.71,
       "end": 225.41,
@@ -8959,7 +8941,7 @@
       ]
     },
     {
-      "id": 66,
+      "id": 65,
       "speaker": "Neil",
       "start": 226.39,
       "end": 228.64,
@@ -9065,7 +9047,7 @@
       ]
     },
     {
-      "id": 67,
+      "id": 66,
       "speaker": "Neil",
       "start": 229.61,
       "end": 236.18,
@@ -9313,7 +9295,7 @@
       ]
     },
     {
-      "id": 68,
+      "id": 67,
       "speaker": "Neil",
       "start": 236.52,
       "end": 237.16,
@@ -9341,7 +9323,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 68,
       "speaker": "Neil",
       "start": 237.17,
       "end": 245.01,
@@ -9444,7 +9426,7 @@
           "key": "it"
         }
       ],
-      "zh": "所以我有段时间只喝无咖啡因咖啡，也就是我们说的 decaf，不含咖啡因的那种。",
+      "zh": "所以我有段时间只喝decaffeinated coffee（无咖啡因咖啡），或者我们简称decaf（低因咖啡）。",
       "notes": [
         {
           "words": [
@@ -9453,7 +9435,7 @@
           "text": "So",
           "pos": "conj.",
           "ipa": "/səʊ/",
-          "zh": "那么",
+          "zh": "所以",
           "more": true
         },
         {
@@ -9474,8 +9456,8 @@
           ],
           "text": "for a while",
           "pos": "词组",
-          "ipa": "/fɔːr ə waɪl/",
-          "zh": "一段时间",
+          "ipa": "/fə(r) ə waɪl/",
+          "zh": "有一段时间",
           "more": true
         },
         {
@@ -9495,7 +9477,7 @@
           "text": "only",
           "pos": "adv.",
           "ipa": "/ˈəʊnli/",
-          "zh": "只",
+          "zh": "只，仅仅",
           "more": true
         },
         {
@@ -9505,7 +9487,7 @@
           "text": "drank",
           "pos": "v.",
           "ipa": "/dræŋk/",
-          "zh": "喝",
+          "zh": "喝（drink 的过去式）",
           "more": true
         },
         {
@@ -9514,8 +9496,8 @@
           ],
           "text": "decaffeinated",
           "pos": "adj.",
-          "ipa": "/diːˈkæfɪneɪtɪd/",
-          "zh": "无咖啡因的",
+          "ipa": "/ˌdiːˈkæfɪneɪtɪd/",
+          "zh": "脱咖啡因的",
           "more": true
         },
         {
@@ -9545,7 +9527,7 @@
           "text": "decaf",
           "pos": "n.",
           "ipa": "/ˈdiːkæf/",
-          "zh": "无咖啡因咖啡",
+          "zh": "脱咖啡因咖啡",
           "more": true
         },
         {
@@ -9575,7 +9557,7 @@
           "text": "call",
           "pos": "v.",
           "ipa": "/kɔːl/",
-          "zh": "称呼",
+          "zh": "称呼，叫",
           "more": true
         },
         {
@@ -9591,40 +9573,18 @@
       ]
     },
     {
-      "id": 70,
-      "speaker": "Neil",
+      "id": 69,
+      "speaker": "Georgie",
       "start": 245.61,
-      "end": 246.11,
-      "text": "Okay,",
+      "end": 247.0,
+      "text": "Okay, And how was that?",
       "words": [
         {
           "text": "Okay,",
           "start": 245.91,
           "end": 246.11,
           "key": "okay"
-        }
-      ],
-      "zh": "好，",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Okay",
-          "pos": "int.",
-          "ipa": "/ˌəʊˈkeɪ/",
-          "zh": "好的",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "speaker": "Georgie",
-      "start": 246.19,
-      "end": 247.0,
-      "text": "And how was that?",
-      "words": [
+        },
         {
           "text": "And",
           "start": 246.19,
@@ -9650,21 +9610,31 @@
           "key": "that"
         }
       ],
-      "zh": "那感觉怎么样？",
+      "zh": "好，那感觉怎么样？",
       "notes": [
         {
           "words": [
             0
           ],
-          "text": "And",
-          "pos": "conj.",
-          "ipa": "/ænd/",
-          "zh": "那么，然后",
+          "text": "Okay",
+          "pos": "int.",
+          "ipa": "/ˌəʊˈkeɪ/",
+          "zh": "好，那么",
           "more": true
         },
         {
           "words": [
             1
+          ],
+          "text": "And",
+          "pos": "conj.",
+          "ipa": "/ænd/",
+          "zh": "那么，而且",
+          "more": true
+        },
+        {
+          "words": [
+            2
           ],
           "text": "how",
           "pos": "adv.",
@@ -9674,7 +9644,7 @@
         },
         {
           "words": [
-            2
+            3
           ],
           "text": "was",
           "pos": "v.",
@@ -9684,7 +9654,7 @@
         },
         {
           "words": [
-            3
+            4
           ],
           "text": "that",
           "pos": "pron.",
@@ -9695,7 +9665,7 @@
       ]
     },
     {
-      "id": 72,
+      "id": 70,
       "speaker": "Neil",
       "start": 247.46,
       "end": 252.39,
@@ -9750,7 +9720,7 @@
           "key": "time"
         }
       ],
-      "zh": "嗯，当时我倒不觉得缺了 caffeine，就是咖啡因。",
+      "zh": "嗯，当时我也没觉得缺咖啡因。",
       "notes": [
         {
           "words": [
@@ -9759,7 +9729,7 @@
           "text": "Well",
           "pos": "int.",
           "ipa": "/wel/",
-          "zh": "嗯（用于引出话）",
+          "zh": "嗯，那么",
           "more": true
         },
         {
@@ -9810,14 +9780,14 @@
           ],
           "text": "at the time",
           "pos": "词组",
-          "ipa": "/æt ðə taɪm/",
+          "ipa": "/æt ðə ˈtaɪm/",
           "zh": "当时",
           "more": true
         }
       ]
     },
     {
-      "id": 73,
+      "id": 71,
       "speaker": "Neil",
       "start": 252.39,
       "end": 258.63,
@@ -10069,7 +10039,7 @@
       ]
     },
     {
-      "id": 74,
+      "id": 72,
       "speaker": "Neil",
       "start": 258.63,
       "end": 261.32,
@@ -10094,7 +10064,7 @@
           "key": "care"
         }
       ],
-      "zh": "我不在乎了。",
+      "zh": "我不在乎。",
       "notes": [
         {
           "words": [
@@ -10123,26 +10093,26 @@
           "text": "care",
           "pos": "v.",
           "ipa": "/keə(r)/",
-          "zh": "在乎，在意",
+          "zh": "在意，在乎",
           "more": true
         }
       ]
     },
     {
-      "id": 75,
-      "speaker": "Neil",
+      "id": 73,
+      "speaker": "Georgie",
       "start": 266.2,
       "end": 266.66,
-      "text": "Okay,",
+      "text": "Okay.",
       "words": [
         {
-          "text": "Okay,",
+          "text": "Okay.",
           "start": 266.39,
           "end": 266.59,
           "key": "okay"
         }
       ],
-      "zh": "好，",
+      "zh": "好。",
       "notes": [
         {
           "words": [
@@ -10151,13 +10121,13 @@
           "text": "Okay",
           "pos": "int.",
           "ipa": "/ˌəʊˈkeɪ/",
-          "zh": "好的",
+          "zh": "好吧",
           "more": true
         }
       ]
     },
     {
-      "id": 76,
+      "id": 74,
       "speaker": "Georgie",
       "start": 266.71,
       "end": 271.02,
@@ -10285,7 +10255,7 @@
           "text": "recap",
           "pos": "v.",
           "ipa": "/ˈriːkæp/",
-          "zh": "回顾",
+          "zh": "回顾；总结",
           "more": true
         },
         {
@@ -10295,7 +10265,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这（些）",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -10325,7 +10295,7 @@
           "text": "used",
           "pos": "v.",
           "ipa": "/juːzd/",
-          "zh": "使用",
+          "zh": "使用（过去式）",
           "more": true
         },
         {
@@ -10345,7 +10315,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这（个）",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -10355,13 +10325,13 @@
           "text": "conversation",
           "pos": "n.",
           "ipa": "/ˌkɒnvəˈseɪʃn/",
-          "zh": "对话",
+          "zh": "对话；谈话",
           "more": true
         }
       ]
     },
     {
-      "id": 77,
+      "id": 75,
       "speaker": "Georgie",
       "start": 271.39,
       "end": 273.24,
@@ -10453,7 +10423,7 @@
       ]
     },
     {
-      "id": 78,
+      "id": 76,
       "speaker": "Georgie",
       "start": 273.34,
       "end": 275.49,
@@ -10593,7 +10563,7 @@
       ]
     },
     {
-      "id": 79,
+      "id": 77,
       "speaker": "Neil",
       "start": 275.73,
       "end": 280.26,
@@ -10813,7 +10783,7 @@
       ]
     },
     {
-      "id": 80,
+      "id": 78,
       "speaker": "Georgie",
       "start": 280.61,
       "end": 287.73,
@@ -11129,7 +11099,7 @@
       ]
     },
     {
-      "id": 81,
+      "id": 79,
       "speaker": "Neil",
       "start": 287.86,
       "end": 292.09,
@@ -11196,7 +11166,7 @@
           "key": "tea"
         }
       ],
-      "zh": "对，不过你也可以喝 decaffeinated coffee，也就是无咖啡因的咖啡，或者无咖啡因的茶。",
+      "zh": "对，不过你也可以喝decaffeinated coffee（无咖啡因咖啡）或者无咖啡因的茶。",
       "notes": [
         {
           "words": [
@@ -11255,7 +11225,7 @@
           "text": "get",
           "pos": "v.",
           "ipa": "/ɡet/",
-          "zh": "买到",
+          "zh": "买到，得到",
           "more": true
         },
         {
@@ -11264,8 +11234,8 @@
           ],
           "text": "decaffeinated",
           "pos": "adj.",
-          "ipa": "/diːˈkæfɪneɪtɪd/",
-          "zh": "无咖啡因的",
+          "ipa": "/ˌdiːˈkæfɪneɪtɪd/",
+          "zh": "不含咖啡因的",
           "more": true
         },
         {
@@ -11301,14 +11271,14 @@
       ]
     },
     {
-      "id": 82,
+      "id": 80,
       "speaker": "Neil",
       "start": 292.48,
       "end": 298.36,
-      "text": "–– it means there's no caffeine And we usually shorten that just to decaf, decaf coffee.",
+      "text": "– it means there's no caffeine And we usually shorten that just to decaf, decaf coffee.",
       "words": [
         {
-          "text": "––",
+          "text": "–",
           "start": 292.59,
           "end": 292.59,
           "key": ""
@@ -11404,16 +11374,16 @@
           "key": "coffee"
         }
       ],
-      "zh": "——意思就是里面没有caffeine（咖啡因）。我们一般把它缩短成decaf，就是decaf coffee（低因咖啡）。",
+      "zh": "意思就是没有caffeine（咖啡因），我们一般就简称为decaf（低因咖啡），decaf coffee（低因咖啡）。",
       "notes": [
         {
           "words": [
             0
           ],
-          "text": "––",
+          "text": "–",
           "pos": "int.",
           "ipa": "/–/",
-          "zh": "（说话停顿）",
+          "zh": "（表示停顿）",
           "more": true
         },
         {
@@ -11423,7 +11393,7 @@
           "text": "it",
           "pos": "pron.",
           "ipa": "/ɪt/",
-          "zh": "它（指 decaf）",
+          "zh": "它",
           "more": true
         },
         {
@@ -11451,7 +11421,7 @@
             4
           ],
           "text": "no",
-          "pos": "adj.",
+          "pos": "det.",
           "ipa": "/nəʊ/",
           "zh": "没有",
           "more": true
@@ -11513,7 +11483,7 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "那个（词）",
+          "zh": "那个",
           "more": true
         },
         {
@@ -11523,7 +11493,7 @@
           "text": "just",
           "pos": "adv.",
           "ipa": "/dʒʌst/",
-          "zh": "只，就",
+          "zh": "只是",
           "more": true
         },
         {
@@ -11532,8 +11502,8 @@
           ],
           "text": "to",
           "pos": "prep.",
-          "ipa": "/tə/",
-          "zh": "到，成",
+          "ipa": "/tuː/",
+          "zh": "到；成为",
           "more": true
         },
         {
@@ -11543,7 +11513,7 @@
           "text": "decaf",
           "pos": "n.",
           "ipa": "/ˈdiːkæf/",
-          "zh": "低因咖啡",
+          "zh": "脱咖啡因咖啡",
           "more": true
         },
         {
@@ -11553,7 +11523,7 @@
           "text": "decaf",
           "pos": "n.",
           "ipa": "/ˈdiːkæf/",
-          "zh": "低因咖啡",
+          "zh": "脱咖啡因咖啡",
           "more": true
         },
         {
@@ -11569,7 +11539,7 @@
       ]
     },
     {
-      "id": 83,
+      "id": 81,
       "speaker": "Georgie",
       "start": 298.85,
       "end": 304.48,
@@ -11678,7 +11648,7 @@
           "key": "something"
         }
       ],
-      "zh": "对，我们还听到了短语动词 cut down on，意思就是少来点某个东西。",
+      "zh": "对，我们还听到短语cut down on，意思就是少喝点、减少某样东西。",
       "notes": [
         {
           "words": [
@@ -11727,7 +11697,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个",
+          "zh": "这（特指）",
           "more": true
         },
         {
@@ -11769,7 +11739,7 @@
           "text": "which",
           "pos": "pron.",
           "ipa": "/wɪtʃ/",
-          "zh": "这（指代前文）",
+          "zh": "它（指前面词组）",
           "more": true
         },
         {
@@ -11818,7 +11788,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……的",
           "more": true
         },
@@ -11829,13 +11799,13 @@
           "text": "something",
           "pos": "pron.",
           "ipa": "/ˈsʌmθɪŋ/",
-          "zh": "某事物",
+          "zh": "某物",
           "more": true
         }
       ]
     },
     {
-      "id": 84,
+      "id": 82,
       "speaker": "Neil",
       "start": 304.48,
       "end": 307.07,
@@ -11973,7 +11943,7 @@
       ]
     },
     {
-      "id": 85,
+      "id": 83,
       "speaker": "Neil",
       "start": 307.19,
       "end": 308.36,
@@ -12039,66 +12009,35 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
           "words": [
-            3
-          ],
-          "text": "same",
-          "pos": "adj.",
-          "ipa": "/seɪm/",
-          "zh": "相同的",
-          "more": true
-        },
-        {
-          "words": [
+            3,
             4
           ],
-          "text": "thing",
-          "pos": "n.",
-          "ipa": "/θɪŋ/",
-          "zh": "事情",
+          "text": "same thing",
+          "pos": "词组",
+          "ipa": "/seɪm θɪŋ/",
+          "zh": "同一件事",
           "more": true
         }
       ]
     },
     {
-      "id": 86,
-      "speaker": "Neil",
+      "id": 84,
+      "speaker": "Georgie",
       "start": 308.6,
-      "end": 309.15,
-      "text": "Okay,",
+      "end": 314.09,
+      "text": "Okay, Well that is the end of this conversation about coffee in Real Easy English.",
       "words": [
         {
           "text": "Okay,",
           "start": 308.91,
           "end": 309.15,
           "key": "okay"
-        }
-      ],
-      "zh": "好，",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Okay",
-          "pos": "int.",
-          "ipa": "/ˌəʊˈkeɪ/",
-          "zh": "好的",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "speaker": "Georgie",
-      "start": 309.15,
-      "end": 314.09,
-      "text": "Well that is the end of this conversation about coffee in Real Easy English.",
-      "words": [
+        },
         {
           "text": "Well",
           "start": 309.23,
@@ -12184,62 +12123,81 @@
           "key": "english"
         }
       ],
-      "zh": "好了，这期 Real Easy English 聊咖啡就到这儿。",
+      "zh": "好啦，这集 Real Easy English 关于咖啡的聊天就到这儿了。",
       "notes": [
         {
           "words": [
             0
           ],
-          "text": "Well",
+          "text": "Okay",
           "pos": "int.",
-          "ipa": "/wel/",
-          "zh": "嗯（用于引出话题）",
+          "ipa": "/ˌəʊˈkeɪ/",
+          "zh": "好，好吧",
           "more": true
         },
         {
           "words": [
-            1,
+            1
+          ],
+          "text": "Well",
+          "pos": "int.",
+          "ipa": "/wel/",
+          "zh": "嗯，那么",
+          "more": true
+        },
+        {
+          "words": [
             2
           ],
-          "text": "that is",
-          "pos": "缩写",
-          "ipa": "/ðæt ɪz/",
-          "zh": "= that is 那是",
+          "text": "that",
+          "pos": "pron.",
+          "ipa": "/ðæt/",
+          "zh": "那，这",
           "more": true
         },
         {
           "words": [
             3
           ],
-          "text": "the",
-          "pos": "art.",
-          "ipa": "/ðə/",
-          "zh": "这（用于特指）",
+          "text": "is",
+          "pos": "v.",
+          "ipa": "/ɪz/",
+          "zh": "是",
           "more": true
         },
         {
           "words": [
             4
           ],
-          "text": "end",
-          "pos": "n.",
-          "ipa": "/end/",
-          "zh": "结束",
+          "text": "the",
+          "pos": "art.",
+          "ipa": "/ðə/",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
           "words": [
             5
           ],
-          "text": "of",
-          "pos": "prep.",
-          "ipa": "/əv/",
-          "zh": "……的",
+          "text": "end",
+          "pos": "n.",
+          "ipa": "/end/",
+          "zh": "结束，结尾",
           "more": true
         },
         {
           "words": [
             6
+          ],
+          "text": "of",
+          "pos": "prep.",
+          "ipa": "/ɒv/",
+          "zh": "……的",
+          "more": true
+        },
+        {
+          "words": [
+            7
           ],
           "text": "this",
           "pos": "pron.",
@@ -12249,17 +12207,17 @@
         },
         {
           "words": [
-            7
+            8
           ],
           "text": "conversation",
           "pos": "n.",
           "ipa": "/ˌkɒnvəˈseɪʃn/",
-          "zh": "谈话",
+          "zh": "谈话，对话",
           "more": true
         },
         {
           "words": [
-            8
+            9
           ],
           "text": "about",
           "pos": "prep.",
@@ -12269,7 +12227,7 @@
         },
         {
           "words": [
-            9
+            10
           ],
           "text": "coffee",
           "pos": "n.",
@@ -12279,7 +12237,7 @@
         },
         {
           "words": [
-            10
+            11
           ],
           "text": "in",
           "pos": "prep.",
@@ -12289,9 +12247,9 @@
         },
         {
           "words": [
-            11,
             12,
-            13
+            13,
+            14
           ],
           "text": "Real Easy English",
           "pos": "名字",
@@ -12302,7 +12260,7 @@
       ]
     },
     {
-      "id": 88,
+      "id": 85,
       "speaker": "Neil",
       "start": 314.23,
       "end": 319.75,
@@ -12411,7 +12369,7 @@
           "key": "do"
         }
       ],
-      "zh": "对，如果大家想看更多 Real Easy English 的节目，他们该怎么做呢？",
+      "zh": "对，那要是大家想多看几集 Real Easy English，该怎么做呢？",
       "notes": [
         {
           "words": [
@@ -12430,7 +12388,7 @@
           "text": "and",
           "pos": "conj.",
           "ipa": "/ænd/",
-          "zh": "并且",
+          "zh": "而且",
           "more": true
         },
         {
@@ -12469,7 +12427,7 @@
           ],
           "text": "to",
           "pos": "不定式",
-          "ipa": "/tu/",
+          "ipa": "/tuː/",
           "zh": "不用翻译",
           "more": true
         },
@@ -12500,7 +12458,7 @@
           "text": "episodes",
           "pos": "n.",
           "ipa": "/ˈepɪsəʊdz/",
-          "zh": "集（节目）",
+          "zh": "（节目）集",
           "more": true
         },
         {
@@ -12568,7 +12526,7 @@
       ]
     },
     {
-      "id": 89,
+      "id": 86,
       "speaker": "Georgie",
       "start": 319.75,
       "end": 326.49,
@@ -12891,7 +12849,7 @@
       ]
     },
     {
-      "id": 90,
+      "id": 87,
       "speaker": "Georgie",
       "start": 326.82,
       "end": 327.53,
@@ -12942,7 +12900,7 @@
       ]
     },
     {
-      "id": 91,
+      "id": 88,
       "speaker": "Neil",
       "start": 327.59,
       "end": 328.37,
@@ -12970,7 +12928,7 @@
       ]
     },
     {
-      "id": 92,
+      "id": 89,
       "speaker": "片头片尾",
       "start": 331.38,
       "end": 333.35,
@@ -13046,7 +13004,7 @@
       ]
     },
     {
-      "id": 93,
+      "id": 90,
       "speaker": "片头片尾",
       "start": 333.61,
       "end": 336.14,
@@ -13170,7 +13128,7 @@
       ]
     },
     {
-      "id": 94,
+      "id": 91,
       "speaker": "片头片尾",
       "start": 336.48,
       "end": 342.51,
@@ -13356,7 +13314,7 @@
       ]
     },
     {
-      "id": 95,
+      "id": 92,
       "speaker": "片头片尾",
       "start": 343.02,
       "end": 347.71,
@@ -13542,7 +13500,7 @@
       ]
     },
     {
-      "id": 96,
+      "id": 93,
       "speaker": "片头片尾",
       "start": 348.34,
       "end": 355.8,
@@ -13879,7 +13837,7 @@
       ]
     },
     {
-      "id": 97,
+      "id": 94,
       "speaker": "片头片尾",
       "start": 356.26,
       "end": 362.54,
@@ -14188,7 +14146,7 @@
       "hard": false
     },
     "coffees": {
-      "hard": true
+      "hard": false
     },
     "com": {
       "hard": false
@@ -14305,7 +14263,7 @@
       "hard": false
     },
     "first": {
-      "hard": true
+      "hard": false
     },
     "for": {
       "hard": false
@@ -14329,7 +14287,7 @@
       "hard": false
     },
     "got": {
-      "hard": true
+      "hard": false
     },
     "grumpy": {
       "hard": true
@@ -14362,7 +14320,7 @@
       "hard": false
     },
     "honey": {
-      "hard": false
+      "hard": true
     },
     "hot": {
       "hard": false
@@ -14403,9 +14361,6 @@
     "it's": {
       "hard": false
     },
-    "itmeans": {
-      "hard": false
-    },
     "just": {
       "hard": false
     },
@@ -14416,7 +14371,7 @@
       "hard": false
     },
     "lasted": {
-      "hard": true
+      "hard": false
     },
     "learn": {
       "hard": false
@@ -14560,13 +14515,13 @@
       "hard": true
     },
     "podcast": {
-      "hard": true
+      "hard": false
     },
     "podcasts": {
-      "hard": true
+      "hard": false
     },
     "powerful": {
-      "hard": true
+      "hard": false
     },
     "practice": {
       "hard": false
@@ -14650,7 +14605,7 @@
       "hard": false
     },
     "strong": {
-      "hard": true
+      "hard": false
     },
     "subtitles": {
       "hard": true
@@ -14710,7 +14665,7 @@
       "hard": false
     },
     "thing": {
-      "hard": false
+      "hard": true
     },
     "think": {
       "hard": false
@@ -14758,7 +14713,7 @@
       "hard": false
     },
     "verb": {
-      "hard": false
+      "hard": true
     },
     "version": {
       "hard": false
@@ -14815,7 +14770,7 @@
       "hard": false
     },
     "while": {
-      "hard": true
+      "hard": false
     },
     "white": {
       "hard": true
@@ -14839,7 +14794,7 @@
       "hard": false
     },
     "yep": {
-      "hard": true
+      "hard": false
     },
     "yes": {
       "hard": false
@@ -15046,7 +15001,6 @@
       "is": "tts/google_en-GB/is.mp3",
       "it": "tts/google_en-GB/it.mp3",
       "it's": "tts/google_en-GB/it_s.mp3",
-      "itmeans": "tts/google_en-GB/itmeans.mp3",
       "just": "tts/google_en-GB/just.mp3",
       "kind": "tts/google_en-GB/kind.mp3",
       "know": "tts/google_en-GB/know.mp3",

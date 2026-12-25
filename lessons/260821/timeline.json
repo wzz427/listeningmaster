@@ -675,25 +675,16 @@
     },
     {
       "id": 14,
-      "speaker": "Georgie",
+      "speaker": "Neil",
       "start": 47.07,
-      "end": 47.6,
-      "text": "So,",
+      "end": 49.76,
+      "text": "So, Georgie, we're talking about coffee.",
       "words": [
         {
           "text": "So,",
           "start": 47.2,
           "end": 47.6
-        }
-      ]
-    },
-    {
-      "id": 15,
-      "speaker": "Neil",
-      "start": 47.79,
-      "end": 49.76,
-      "text": "Georgie, we're talking about coffee.",
-      "words": [
+        },
         {
           "text": "Georgie,",
           "start": 47.96,
@@ -722,7 +713,7 @@
       ]
     },
     {
-      "id": 16,
+      "id": 15,
       "speaker": "Neil",
       "start": 50.03,
       "end": 58.09,
@@ -836,7 +827,7 @@
       ]
     },
     {
-      "id": 17,
+      "id": 16,
       "speaker": "Georgie",
       "start": 58.84,
       "end": 65.28,
@@ -955,7 +946,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 17,
       "speaker": "Georgie",
       "start": 65.55,
       "end": 76.41,
@@ -1084,7 +1075,7 @@
       ]
     },
     {
-      "id": 19,
+      "id": 18,
       "speaker": "Neil",
       "start": 76.64,
       "end": 77.08,
@@ -1098,11 +1089,11 @@
       ]
     },
     {
-      "id": 20,
+      "id": 19,
       "speaker": "Neil",
       "start": 77.14,
-      "end": 88.04,
-      "text": "And so we all know, because we make each other At BBC Learning English, we make each other coffee so we know how we take our coffee.",
+      "end": 83.94,
+      "text": "And so we all know, because we make each other At BBC Learning English, we make each other coffee.",
       "words": [
         {
           "text": "And",
@@ -1195,10 +1186,19 @@
           "end": 83.67
         },
         {
-          "text": "coffee",
+          "text": "coffee.",
           "start": 83.67,
           "end": 84.03
-        },
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "speaker": "Neil",
+      "start": 84.76,
+      "end": 88.04,
+      "text": "so we know how we take our coffee.",
+      "words": [
         {
           "text": "so",
           "start": 85.23,
@@ -2028,7 +2028,7 @@
     },
     {
       "id": 41,
-      "speaker": "Georgie",
+      "speaker": "Neil",
       "start": 136.67,
       "end": 138.15,
       "text": "Okay.",
@@ -2633,7 +2633,7 @@
     },
     {
       "id": 51,
-      "speaker": "Neil",
+      "speaker": "Georgie",
       "start": 180.62,
       "end": 181.15,
       "text": "Mmm.",
@@ -2696,25 +2696,16 @@
     },
     {
       "id": 53,
-      "speaker": "Georgie",
+      "speaker": "Neil",
       "start": 183.46,
-      "end": 184.13,
-      "text": "Oh,",
+      "end": 188.99,
+      "text": "Oh, then it's difficult to sleep because of the caffeine.",
       "words": [
         {
           "text": "Oh,",
           "start": 183.67,
           "end": 184.11
-        }
-      ]
-    },
-    {
-      "id": 54,
-      "speaker": "Neil",
-      "start": 184.34,
-      "end": 188.99,
-      "text": "then it's difficult to sleep because of the caffeine.",
-      "words": [
+        },
         {
           "text": "then",
           "start": 184.63,
@@ -2763,7 +2754,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 54,
       "speaker": "Neil",
       "start": 188.99,
       "end": 200.53,
@@ -2882,7 +2873,7 @@
       ]
     },
     {
-      "id": 56,
+      "id": 55,
       "speaker": "Georgie",
       "start": 201.44,
       "end": 206.35,
@@ -2946,7 +2937,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 56,
       "speaker": "Georgie",
       "start": 206.66,
       "end": 210.22,
@@ -3020,7 +3011,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 57,
       "speaker": "Georgie",
       "start": 210.79,
       "end": 212.0,
@@ -3039,7 +3030,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 58,
       "speaker": "Georgie",
       "start": 212.01,
       "end": 215.24,
@@ -3093,7 +3084,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 59,
       "speaker": "Neil",
       "start": 215.79,
       "end": 216.26,
@@ -3107,7 +3098,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 60,
       "speaker": "Georgie",
       "start": 216.31,
       "end": 218.01,
@@ -3146,7 +3137,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 61,
       "speaker": "Neil",
       "start": 218.37,
       "end": 219.1,
@@ -3165,7 +3156,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 62,
       "speaker": "Georgie",
       "start": 219.23,
       "end": 220.37,
@@ -3189,7 +3180,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 63,
       "speaker": "Neil",
       "start": 220.48,
       "end": 221.24,
@@ -3208,7 +3199,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 64,
       "speaker": "Georgie",
       "start": 222.71,
       "end": 225.41,
@@ -3267,7 +3258,7 @@
       ]
     },
     {
-      "id": 66,
+      "id": 65,
       "speaker": "Neil",
       "start": 226.39,
       "end": 228.64,
@@ -3311,7 +3302,7 @@
       ]
     },
     {
-      "id": 67,
+      "id": 66,
       "speaker": "Neil",
       "start": 229.61,
       "end": 236.18,
@@ -3405,7 +3396,7 @@
       ]
     },
     {
-      "id": 68,
+      "id": 67,
       "speaker": "Neil",
       "start": 236.52,
       "end": 237.16,
@@ -3419,7 +3410,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 68,
       "speaker": "Neil",
       "start": 237.17,
       "end": 245.01,
@@ -3508,26 +3499,17 @@
       ]
     },
     {
-      "id": 70,
-      "speaker": "Neil",
+      "id": 69,
+      "speaker": "Georgie",
       "start": 245.61,
-      "end": 246.11,
-      "text": "Okay,",
+      "end": 247.0,
+      "text": "Okay, And how was that?",
       "words": [
         {
           "text": "Okay,",
           "start": 245.91,
           "end": 246.11
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "speaker": "Georgie",
-      "start": 246.19,
-      "end": 247.0,
-      "text": "And how was that?",
-      "words": [
+        },
         {
           "text": "And",
           "start": 246.19,
@@ -3551,7 +3533,7 @@
       ]
     },
     {
-      "id": 72,
+      "id": 70,
       "speaker": "Neil",
       "start": 247.46,
       "end": 252.39,
@@ -3600,7 +3582,7 @@
       ]
     },
     {
-      "id": 73,
+      "id": 71,
       "speaker": "Neil",
       "start": 252.39,
       "end": 258.63,
@@ -3684,7 +3666,7 @@
       ]
     },
     {
-      "id": 74,
+      "id": 72,
       "speaker": "Neil",
       "start": 258.63,
       "end": 261.32,
@@ -3708,21 +3690,21 @@
       ]
     },
     {
-      "id": 75,
-      "speaker": "Neil",
+      "id": 73,
+      "speaker": "Georgie",
       "start": 266.2,
       "end": 266.66,
-      "text": "Okay,",
+      "text": "Okay.",
       "words": [
         {
-          "text": "Okay,",
+          "text": "Okay.",
           "start": 266.39,
           "end": 266.59
         }
       ]
     },
     {
-      "id": 76,
+      "id": 74,
       "speaker": "Georgie",
       "start": 266.71,
       "end": 271.02,
@@ -3791,7 +3773,7 @@
       ]
     },
     {
-      "id": 77,
+      "id": 75,
       "speaker": "Georgie",
       "start": 271.39,
       "end": 273.24,
@@ -3825,7 +3807,7 @@
       ]
     },
     {
-      "id": 78,
+      "id": 76,
       "speaker": "Georgie",
       "start": 273.34,
       "end": 275.49,
@@ -3874,7 +3856,7 @@
       ]
     },
     {
-      "id": 79,
+      "id": 77,
       "speaker": "Neil",
       "start": 275.73,
       "end": 280.26,
@@ -3948,7 +3930,7 @@
       ]
     },
     {
-      "id": 80,
+      "id": 78,
       "speaker": "Georgie",
       "start": 280.61,
       "end": 287.73,
@@ -4052,7 +4034,7 @@
       ]
     },
     {
-      "id": 81,
+      "id": 79,
       "speaker": "Neil",
       "start": 287.86,
       "end": 292.09,
@@ -4111,14 +4093,14 @@
       ]
     },
     {
-      "id": 82,
+      "id": 80,
       "speaker": "Neil",
       "start": 292.48,
       "end": 298.36,
-      "text": "–– it means there's no caffeine And we usually shorten that just to decaf, decaf coffee.",
+      "text": "– it means there's no caffeine And we usually shorten that just to decaf, decaf coffee.",
       "words": [
         {
-          "text": "––",
+          "text": "–",
           "start": 292.59,
           "end": 292.59
         },
@@ -4200,7 +4182,7 @@
       ]
     },
     {
-      "id": 83,
+      "id": 81,
       "speaker": "Georgie",
       "start": 298.85,
       "end": 304.48,
@@ -4294,7 +4276,7 @@
       ]
     },
     {
-      "id": 84,
+      "id": 82,
       "speaker": "Neil",
       "start": 304.48,
       "end": 307.07,
@@ -4348,7 +4330,7 @@
       ]
     },
     {
-      "id": 85,
+      "id": 83,
       "speaker": "Neil",
       "start": 307.19,
       "end": 308.36,
@@ -4382,26 +4364,17 @@
       ]
     },
     {
-      "id": 86,
-      "speaker": "Neil",
+      "id": 84,
+      "speaker": "Georgie",
       "start": 308.6,
-      "end": 309.15,
-      "text": "Okay,",
+      "end": 314.09,
+      "text": "Okay, Well that is the end of this conversation about coffee in Real Easy English.",
       "words": [
         {
           "text": "Okay,",
           "start": 308.91,
           "end": 309.15
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "speaker": "Georgie",
-      "start": 309.15,
-      "end": 314.09,
-      "text": "Well that is the end of this conversation about coffee in Real Easy English.",
-      "words": [
+        },
         {
           "text": "Well",
           "start": 309.23,
@@ -4475,7 +4448,7 @@
       ]
     },
     {
-      "id": 88,
+      "id": 85,
       "speaker": "Neil",
       "start": 314.23,
       "end": 319.75,
@@ -4569,7 +4542,7 @@
       ]
     },
     {
-      "id": 89,
+      "id": 86,
       "speaker": "Georgie",
       "start": 319.75,
       "end": 326.49,
@@ -4678,7 +4651,7 @@
       ]
     },
     {
-      "id": 90,
+      "id": 87,
       "speaker": "Georgie",
       "start": 326.82,
       "end": 327.53,
@@ -4702,7 +4675,7 @@
       ]
     },
     {
-      "id": 91,
+      "id": 88,
       "speaker": "Neil",
       "start": 327.59,
       "end": 328.37,
@@ -4716,7 +4689,7 @@
       ]
     },
     {
-      "id": 92,
+      "id": 89,
       "speaker": "片头片尾",
       "start": 331.38,
       "end": 333.35,
@@ -4745,7 +4718,7 @@
       ]
     },
     {
-      "id": 93,
+      "id": 90,
       "speaker": "片头片尾",
       "start": 333.61,
       "end": 336.14,
@@ -4789,7 +4762,7 @@
       ]
     },
     {
-      "id": 94,
+      "id": 91,
       "speaker": "片头片尾",
       "start": 336.48,
       "end": 342.51,
@@ -4858,7 +4831,7 @@
       ]
     },
     {
-      "id": 95,
+      "id": 92,
       "speaker": "片头片尾",
       "start": 343.02,
       "end": 347.71,
@@ -4927,7 +4900,7 @@
       ]
     },
     {
-      "id": 96,
+      "id": 93,
       "speaker": "片头片尾",
       "start": 348.34,
       "end": 355.8,
@@ -5046,7 +5019,7 @@
       ]
     },
     {
-      "id": 97,
+      "id": 94,
       "speaker": "片头片尾",
       "start": 356.26,
       "end": 362.54,
@@ -5120,5 +5093,7 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.1"
+  "engine": "slicing/1.2.0",
+  "recording": "5e860a2485b74b40dfe0d7b0ec699c52ce4fa74f8678844d98c04877a7b10a16",
+  "timelineVersion": "d3bbd9f75ea80ed2ec7a960c817364f32bd16857942e892bad90ecdca2f24981"
 }

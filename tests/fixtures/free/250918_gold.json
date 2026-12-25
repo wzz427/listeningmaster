@@ -6,8 +6,8 @@
       "id": 0,
       "speaker": "片头片尾",
       "start": 0.32,
-      "end": 11.8,
-      "text": "do you know someone who is starting to learn english? we have a new easy video series just for them, the london letter challenge.",
+      "end": 3.48,
+      "text": "do you know someone who is starting to learn english?",
       "words": [
         {
           "text": "do",
@@ -58,7 +58,16 @@
           "text": "english?",
           "start": 3.0,
           "end": 3.48
-        },
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "speaker": "片头片尾",
+      "start": 5.24,
+      "end": 11.8,
+      "text": "we have a new easy video series just for them, the london letter challenge.",
+      "words": [
         {
           "text": "we",
           "start": 5.24,
@@ -132,7 +141,7 @@
       ]
     },
     {
-      "id": 1,
+      "id": 2,
       "speaker": "片头片尾",
       "start": 12.28,
       "end": 19.4,
@@ -226,7 +235,7 @@
       ]
     },
     {
-      "id": 2,
+      "id": 3,
       "speaker": "片头片尾",
       "start": 20.83,
       "end": 26.39,
@@ -295,7 +304,7 @@
       ]
     },
     {
-      "id": 3,
+      "id": 4,
       "speaker": "片头片尾",
       "start": 28.85,
       "end": 33.37,
@@ -349,7 +358,7 @@
       ]
     },
     {
-      "id": 4,
+      "id": 5,
       "speaker": "Neil",
       "start": 35.73,
       "end": 39.21,
@@ -408,7 +417,7 @@
       ]
     },
     {
-      "id": 5,
+      "id": 6,
       "speaker": "Neil",
       "start": 39.33,
       "end": 39.81,
@@ -427,7 +436,7 @@
       ]
     },
     {
-      "id": 6,
+      "id": 7,
       "speaker": "Beth",
       "start": 40.05,
       "end": 41.09,
@@ -451,7 +460,7 @@
       ]
     },
     {
-      "id": 7,
+      "id": 8,
       "speaker": "Neil",
       "start": 41.45,
       "end": 50.09,
@@ -565,7 +574,7 @@
       ]
     },
     {
-      "id": 8,
+      "id": 9,
       "speaker": "Neil",
       "start": 50.77,
       "end": 60.49,
@@ -704,11 +713,11 @@
       ]
     },
     {
-      "id": 9,
+      "id": 10,
       "speaker": "Beth",
       "start": 60.97,
-      "end": 75.93,
-      "text": "but not everyone feels comfortable with the idea of inviting a human-like robot into their home neil, how would you feel about living with a robot? i really don't want to live with a robot i have enough people in my house.",
+      "end": 67.89,
+      "text": "but not everyone feels comfortable with the idea of inviting a human-like robot into their home.",
       "words": [
         {
           "text": "but",
@@ -786,10 +795,19 @@
           "end": 67.45
         },
         {
-          "text": "home",
+          "text": "home.",
           "start": 67.45,
           "end": 67.89
-        },
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "speaker": "Beth",
+      "start": 68.53,
+      "end": 71.61,
+      "text": "neil, how would you feel about living with a robot?",
+      "words": [
         {
           "text": "neil,",
           "start": 68.53,
@@ -839,7 +857,16 @@
           "text": "robot?",
           "start": 71.01,
           "end": 71.61
-        },
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "speaker": "Neil",
+      "start": 72.17,
+      "end": 75.93,
+      "text": "i really don't want to live with a robot i have enough people in my house.",
+      "words": [
         {
           "text": "i",
           "start": 72.17,
@@ -923,7 +950,7 @@
       ]
     },
     {
-      "id": 10,
+      "id": 13,
       "speaker": "Beth",
       "start": 76.81,
       "end": 84.33,
@@ -1007,7 +1034,7 @@
       ]
     },
     {
-      "id": 11,
+      "id": 14,
       "speaker": "Beth",
       "start": 84.8,
       "end": 92.24,
@@ -1116,7 +1143,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": 15,
       "speaker": "Beth",
       "start": 92.68,
       "end": 101.04,
@@ -1235,11 +1262,11 @@
       ]
     },
     {
-      "id": 13,
+      "id": 16,
       "speaker": "Beth",
       "start": 101.48,
-      "end": 112.1,
-      "text": "and as usual, we'll learn some useful new vocabulary, all of which you'll find over on our website, bbc learning english dot com first, i have a question for you, beth.",
+      "end": 109.52,
+      "text": "and as usual, we'll learn some useful new vocabulary, all of which you'll find over on our website, bbc learning english dot com.",
       "words": [
         {
           "text": "and",
@@ -1352,10 +1379,19 @@
           "end": 109.08
         },
         {
-          "text": "com",
+          "text": "com.",
           "start": 109.08,
           "end": 109.52
-        },
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "speaker": "Neil",
+      "start": 109.94,
+      "end": 112.1,
+      "text": "first, i have a question for you, beth.",
+      "words": [
         {
           "text": "first,",
           "start": 109.94,
@@ -1399,7 +1435,7 @@
       ]
     },
     {
-      "id": 14,
+      "id": 18,
       "speaker": "Neil",
       "start": 112.66,
       "end": 123.02,
@@ -1543,11 +1579,11 @@
       ]
     },
     {
-      "id": 15,
+      "id": 19,
       "speaker": "Neil",
       "start": 123.74,
-      "end": 135.42,
-      "text": "so, what is the name of pixar's friendly robot who picks up garbage on an uninhabited planet earth in the year 2805? is it a, roz?",
+      "end": 133.22,
+      "text": "so, what is the name of pixar's friendly robot who picks up garbage on an uninhabited planet earth in the year 2805?",
       "words": [
         {
           "text": "so,",
@@ -1658,7 +1694,16 @@
           "text": "2805?",
           "start": 131.9,
           "end": 133.22
-        },
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "speaker": "Neil",
+      "start": 133.66,
+      "end": 135.42,
+      "text": "is it a, roz?",
+      "words": [
         {
           "text": "is",
           "start": 133.66,
@@ -1682,11 +1727,11 @@
       ]
     },
     {
-      "id": 16,
+      "id": 21,
       "speaker": "Neil",
       "start": 135.83,
-      "end": 146.67,
-      "text": "b, wally, or c, r2-d2? i am pretty certain that the answer is b, wally well, we'll find out the answer later in the program.",
+      "end": 139.39,
+      "text": "b, wally, or c, r2-d2?",
       "words": [
         {
           "text": "b,",
@@ -1712,7 +1757,16 @@
           "text": "r2-d2?",
           "start": 138.43,
           "end": 139.39
-        },
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "speaker": "Beth",
+      "start": 140.03,
+      "end": 143.59,
+      "text": "i am pretty certain that the answer is b, wally.",
+      "words": [
         {
           "text": "i",
           "start": 140.03,
@@ -1759,10 +1813,19 @@
           "end": 142.95
         },
         {
-          "text": "wally",
+          "text": "wally.",
           "start": 143.11,
           "end": 143.59
-        },
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "speaker": "Neil",
+      "start": 143.91,
+      "end": 146.67,
+      "text": "well, we'll find out the answer later in the program.",
+      "words": [
         {
           "text": "well,",
           "start": 143.91,
@@ -1816,11 +1879,11 @@
       ]
     },
     {
-      "id": 17,
+      "id": 24,
       "speaker": "Neil",
       "start": 147.11,
-      "end": 160.79,
-      "text": "for five months during the covid pandemic, australian engineer grace brown had no human contact she used this time to build a home companion robot, abby, with the idea it would provide companionship.",
+      "end": 153.51,
+      "text": "for five months during the covid pandemic, australian engineer grace brown had no human contact.",
       "words": [
         {
           "text": "for",
@@ -1893,10 +1956,19 @@
           "end": 153.03
         },
         {
-          "text": "contact",
+          "text": "contact.",
           "start": 153.03,
           "end": 153.51
-        },
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "speaker": "Neil",
+      "start": 153.99,
+      "end": 160.79,
+      "text": "she used this time to build a home companion robot, abby, with the idea it would provide companionship.",
+      "words": [
         {
           "text": "she",
           "start": 153.99,
@@ -1990,7 +2062,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 26,
       "speaker": "Neil",
       "start": 161.02,
       "end": 162.86,
@@ -2024,7 +2096,7 @@
       ]
     },
     {
-      "id": 19,
+      "id": 27,
       "speaker": "Neil",
       "start": 163.22,
       "end": 173.98,
@@ -2158,7 +2230,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 28,
       "speaker": "Neil",
       "start": 174.06,
       "end": 178.78,
@@ -2227,7 +2299,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 29,
       "speaker": "片头片尾",
       "start": 179.57,
       "end": 186.85,
@@ -2341,7 +2413,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 30,
       "speaker": "片头片尾",
       "start": 187.41,
       "end": 188.65,
@@ -2370,7 +2442,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 31,
       "speaker": "片头片尾",
       "start": 188.77,
       "end": 190.65,
@@ -2404,7 +2476,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 32,
       "speaker": "片头片尾",
       "start": 190.73,
       "end": 196.09,
@@ -2528,7 +2600,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 33,
       "speaker": "Beth",
       "start": 196.33,
       "end": 201.17,
@@ -2592,7 +2664,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 34,
       "speaker": "Beth",
       "start": 201.61,
       "end": 205.93,
@@ -2641,7 +2713,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 35,
       "speaker": "Neil",
       "start": 206.25,
       "end": 211.89,
@@ -2730,7 +2802,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 36,
       "speaker": "Neil",
       "start": 212.21,
       "end": 216.29,
@@ -2814,7 +2886,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 37,
       "speaker": "Neil",
       "start": 216.89,
       "end": 230.33,
@@ -3003,11 +3075,11 @@
       ]
     },
     {
-      "id": 30,
+      "id": 38,
       "speaker": "Beth",
       "start": 230.81,
-      "end": 244.03,
-      "text": "Unlike the unpredictable and violent robots which are sometimes portrayed in sci fi movies abby is much more approachable and friendly, even funny she can blow bubbles from her hand.",
+      "end": 241.51,
+      "text": "Unlike the unpredictable and violent robots which are sometimes portrayed in sci fi movies abby is much more approachable and friendly, even funny.",
       "words": [
         {
           "text": "Unlike",
@@ -3120,10 +3192,19 @@
           "end": 241.03
         },
         {
-          "text": "funny",
+          "text": "funny.",
           "start": 241.03,
           "end": 241.51
-        },
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "speaker": "Beth",
+      "start": 241.75,
+      "end": 244.03,
+      "text": "she can blow bubbles from her hand.",
+      "words": [
         {
           "text": "she",
           "start": 241.75,
@@ -3162,7 +3243,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 40,
       "speaker": "Beth",
       "start": 244.55,
       "end": 257.75,
@@ -3331,11 +3412,11 @@
       ]
     },
     {
-      "id": 32,
+      "id": 41,
       "speaker": "片头片尾",
       "start": 258.03,
-      "end": 266.71,
-      "text": "i originally modelled her off the size of like a young child, so like a six, seven-year-old child, so she's about 110 centimetres tall she's got a whole splash of different colours.",
+      "end": 264.19,
+      "text": "i originally modelled her off the size of like a young child, so like a six, seven-year-old child, so she's about 110 centimetres tall.",
       "words": [
         {
           "text": "i",
@@ -3453,10 +3534,19 @@
           "end": 263.83
         },
         {
-          "text": "tall",
+          "text": "tall.",
           "start": 263.83,
           "end": 264.19
-        },
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "speaker": "片头片尾",
+      "start": 264.67,
+      "end": 266.71,
+      "text": "she's got a whole splash of different colours.",
+      "words": [
         {
           "text": "she's",
           "start": 264.67,
@@ -3500,7 +3590,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 43,
       "speaker": "片头片尾",
       "start": 267.08,
       "end": 269.92,
@@ -3544,7 +3634,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 44,
       "speaker": "片头片尾",
       "start": 270.0,
       "end": 278.96,
@@ -3713,7 +3803,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 45,
       "speaker": "Neil",
       "start": 279.32,
       "end": 282.12,
@@ -3772,7 +3862,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 46,
       "speaker": "Neil",
       "start": 282.28,
       "end": 292.8,
@@ -3966,7 +4056,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 47,
       "speaker": "Beth",
       "start": 293.58,
       "end": 296.62,
@@ -4005,7 +4095,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 48,
       "speaker": "Beth",
       "start": 297.06,
       "end": 302.7,
@@ -4089,7 +4179,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 49,
       "speaker": "Neil",
       "start": 303.58,
       "end": 310.34,
@@ -4193,7 +4283,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 50,
       "speaker": "Beth",
       "start": 310.54,
       "end": 317.46,
@@ -4307,7 +4397,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 51,
       "speaker": "Beth",
       "start": 317.78,
       "end": 321.06,
@@ -4376,7 +4466,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 52,
       "speaker": "Beth",
       "start": 321.58,
       "end": 324.9,
@@ -4445,11 +4535,11 @@
       ]
     },
     {
-      "id": 43,
+      "id": 53,
       "speaker": "Neil",
       "start": 325.34,
-      "end": 339.87,
-      "text": "I asked you for the name of Pixar's friendly robot who picks up garbage on an uninhabited planet Earth in the year 2805 and i said it was wally and you were correct yes that is the right answer.",
+      "end": 333.54,
+      "text": "I asked you for the name of Pixar's friendly robot who picks up garbage on an uninhabited planet Earth in the year 2805.",
       "words": [
         {
           "text": "I",
@@ -4562,10 +4652,19 @@
           "end": 332.54
         },
         {
-          "text": "2805",
+          "text": "2805.",
           "start": 332.54,
           "end": 333.54
-        },
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "speaker": "Beth",
+      "start": 334.03,
+      "end": 335.67,
+      "text": "and i said it was wally.",
+      "words": [
         {
           "text": "and",
           "start": 334.03,
@@ -4592,10 +4691,19 @@
           "end": 335.27
         },
         {
-          "text": "wally",
+          "text": "wally.",
           "start": 335.27,
           "end": 335.67
-        },
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "speaker": "Neil",
+      "start": 335.87,
+      "end": 338.11,
+      "text": "and you were correct yes.",
+      "words": [
         {
           "text": "and",
           "start": 335.87,
@@ -4617,10 +4725,19 @@
           "end": 337.67
         },
         {
-          "text": "yes",
+          "text": "yes.",
           "start": 337.79,
           "end": 338.11
-        },
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "speaker": "Neil",
+      "start": 338.59,
+      "end": 348.55,
+      "text": "that is the right answer okay, let's recap the vocabulary we've learned, starting with humanoid, an adjective meaning to have the appearance and behavior of a human.",
+      "words": [
         {
           "text": "that",
           "start": 338.59,
@@ -4642,19 +4759,10 @@
           "end": 339.59
         },
         {
-          "text": "answer.",
+          "text": "answer",
           "start": 339.59,
           "end": 339.87
-        }
-      ]
-    },
-    {
-      "id": 44,
-      "speaker": "Neil",
-      "start": 340.03,
-      "end": 353.03,
-      "text": "okay, let's recap the vocabulary we've learned, starting with humanoid, an adjective meaning to have the appearance and behavior of a human someone who is sassy is bold, confident, and cheeky.",
-      "words": [
+        },
         {
           "text": "okay,",
           "start": 340.03,
@@ -4761,10 +4869,19 @@
           "end": 348.27
         },
         {
-          "text": "human",
+          "text": "human.",
           "start": 348.27,
           "end": 348.55
-        },
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "speaker": "Beth",
+      "start": 348.99,
+      "end": 353.03,
+      "text": "someone who is sassy is bold, confident, and cheeky.",
+      "words": [
         {
           "text": "someone",
           "start": 348.99,
@@ -4813,7 +4930,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 58,
       "speaker": "Neil",
       "start": 353.27,
       "end": 357.43,
@@ -4892,7 +5009,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 59,
       "speaker": "Beth",
       "start": 357.81,
       "end": 365.41,
@@ -5016,7 +5133,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 60,
       "speaker": "Neil",
       "start": 365.69,
       "end": 372.65,
@@ -5140,7 +5257,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 61,
       "speaker": "Beth",
       "start": 372.97,
       "end": 378.41,
@@ -5209,7 +5326,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 62,
       "speaker": "Beth",
       "start": 378.85,
       "end": 380.77,
@@ -5253,7 +5370,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 63,
       "speaker": "Beth",
       "start": 381.17,
       "end": 389.05,
@@ -5377,7 +5494,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 64,
       "speaker": "Beth",
       "start": 389.37,
       "end": 391.49,
@@ -5416,7 +5533,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 65,
       "speaker": "Beth",
       "start": 391.93,
       "end": 394.33,
@@ -5470,7 +5587,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 66,
       "speaker": "Neil",
       "start": 394.77,
       "end": 395.17,
@@ -5484,7 +5601,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 67,
       "speaker": "片头片尾",
       "start": 396.49,
       "end": 400.97,

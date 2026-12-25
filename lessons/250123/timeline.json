@@ -273,25 +273,16 @@
     },
     {
       "id": 6,
-      "speaker": "Phil",
+      "speaker": "Beth",
       "start": 21.15,
-      "end": 22.03,
-      "text": "Um,",
+      "end": 23.36,
+      "text": "Um, not really, no.",
       "words": [
         {
           "text": "Um,",
           "start": 21.32,
           "end": 21.92
-        }
-      ]
-    },
-    {
-      "id": 7,
-      "speaker": "Beth",
-      "start": 22.05,
-      "end": 23.36,
-      "text": "not really, no.",
-      "words": [
+        },
         {
           "text": "not",
           "start": 22.2,
@@ -310,7 +301,7 @@
       ]
     },
     {
-      "id": 8,
+      "id": 7,
       "speaker": "Beth",
       "start": 23.36,
       "end": 29.33,
@@ -394,11 +385,11 @@
       ]
     },
     {
-      "id": 9,
+      "id": 8,
       "speaker": "Phil",
       "start": 29.41,
       "end": 38.87,
-      "text": "Well, whatever you think about them fast food brands like KFC, Domino's and, of course the big one, McDonald's, are incredibly successful.",
+      "text": "Well, whatever you think about them, fast food brands like KFC, Domino's and, of course the big one, McDonald's, are incredibly successful.",
       "words": [
         {
           "text": "Well,",
@@ -426,7 +417,7 @@
           "end": 31.08
         },
         {
-          "text": "them",
+          "text": "them,",
           "start": 31.08,
           "end": 31.5
         },
@@ -453,11 +444,11 @@
         {
           "text": "KFC,",
           "start": 33.22,
-          "end": 33.54
+          "end": 33.84
         },
         {
           "text": "Domino's",
-          "start": 33.54,
+          "start": 33.84,
           "end": 34.62
         },
         {
@@ -473,11 +464,11 @@
         {
           "text": "course",
           "start": 34.82,
-          "end": 35.02
+          "end": 35.1
         },
         {
           "text": "the",
-          "start": 35.02,
+          "start": 35.1,
           "end": 35.3
         },
         {
@@ -513,11 +504,11 @@
       ]
     },
     {
-      "id": 10,
+      "id": 9,
       "speaker": "Beth",
       "start": 39.11,
       "end": 46.51,
-      "text": "In this programme, we'll discussing the global spread fast food from its beginnings in 1950s America.",
+      "text": "In this programme, we'll be discussing the global spread of fast food from its beginnings in 1950s America.",
       "words": [
         {
           "text": "In",
@@ -540,28 +531,38 @@
           "end": 40.54
         },
         {
-          "text": "discussing",
+          "text": "be",
           "start": 40.54,
+          "end": 40.73
+        },
+        {
+          "text": "discussing",
+          "start": 40.73,
           "end": 41.34
         },
         {
           "text": "the",
           "start": 41.34,
-          "end": 41.58
+          "end": 41.62
         },
         {
           "text": "global",
-          "start": 41.58,
-          "end": 41.66
+          "start": 41.62,
+          "end": 42.13
         },
         {
           "text": "spread",
-          "start": 41.66,
+          "start": 42.13,
           "end": 42.79
         },
         {
-          "text": "fast",
+          "text": "of",
           "start": 42.79,
+          "end": 42.94
+        },
+        {
+          "text": "fast",
+          "start": 42.94,
           "end": 43.26
         },
         {
@@ -602,7 +603,7 @@
       ]
     },
     {
-      "id": 11,
+      "id": 10,
       "speaker": "Beth",
       "start": 46.89,
       "end": 50.38,
@@ -631,11 +632,11 @@
         {
           "text": "learning",
           "start": 48.1,
-          "end": 48.3
+          "end": 48.44
         },
         {
           "text": "some",
-          "start": 48.3,
+          "start": 48.44,
           "end": 48.7
         },
         {
@@ -666,7 +667,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": 11,
       "speaker": "Phil",
       "start": 50.75,
       "end": 58.51,
@@ -705,11 +706,11 @@
         {
           "text": "for",
           "start": 52.74,
-          "end": 52.78
+          "end": 52.86
         },
         {
           "text": "you,",
-          "start": 52.78,
+          "start": 52.86,
           "end": 53.1
         },
         {
@@ -775,7 +776,7 @@
       ]
     },
     {
-      "id": 13,
+      "id": 12,
       "speaker": "Phil",
       "start": 58.99,
       "end": 67.13,
@@ -834,11 +835,11 @@
       ]
     },
     {
-      "id": 14,
+      "id": 13,
       "speaker": "Beth",
       "start": 67.21,
-      "end": 71.18,
-      "text": "I'm going to go for b), 42,000 okay,",
+      "end": 70.66,
+      "text": "I'm going to go for b), 42,000.",
       "words": [
         {
           "text": "I'm",
@@ -871,24 +872,24 @@
           "end": 68.86
         },
         {
-          "text": "42,000",
+          "text": "42,000.",
           "start": 69.34,
           "end": 70.18
-        },
-        {
-          "text": "okay,",
-          "start": 71.02,
-          "end": 71.18
         }
       ]
     },
     {
-      "id": 15,
+      "id": 14,
       "speaker": "Phil",
-      "start": 71.18,
+      "start": 70.84,
       "end": 73.34,
-      "text": "well, later on we'll find out the answer.",
+      "text": "okay, well, later on we'll find out the answer.",
       "words": [
+        {
+          "text": "okay,",
+          "start": 71.02,
+          "end": 71.18
+        },
         {
           "text": "well,",
           "start": 71.26,
@@ -932,10 +933,10 @@
       ]
     },
     {
-      "id": 16,
+      "id": 15,
       "speaker": "Phil",
       "start": 73.9,
-      "end": 82.34,
+      "end": 81.71,
       "text": "In the United States, cheap and easy food like hamburgers, French fries, and milkshakes have been popular since the 1950s.",
       "words": [
         {
@@ -1041,9 +1042,9 @@
       ]
     },
     {
-      "id": 17,
+      "id": 16,
       "speaker": "Phil",
-      "start": 82.38,
+      "start": 82.11,
       "end": 94.47,
       "text": "Listen as Adam Chandler, author of the book drive-through dreams, which traces the history of American fast food, tells BBC World Service program The Food Chain how it all got started.",
       "words": [
@@ -1200,7 +1201,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 17,
       "speaker": "Adam Chandler",
       "start": 94.91,
       "end": 100.77,
@@ -1294,7 +1295,7 @@
       ]
     },
     {
-      "id": 19,
+      "id": 18,
       "speaker": "Adam Chandler",
       "start": 101.16,
       "end": 115.44,
@@ -1528,7 +1529,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 19,
       "speaker": "Adam Chandler",
       "start": 115.81,
       "end": 116.9,
@@ -1552,7 +1553,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 20,
       "speaker": "Adam Chandler",
       "start": 117.16,
       "end": 126.15,
@@ -1656,7 +1657,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 21,
       "speaker": "Adam Chandler",
       "start": 126.15,
       "end": 132.17,
@@ -1770,7 +1771,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 22,
       "speaker": "Beth",
       "start": 132.56,
       "end": 139.05,
@@ -1864,7 +1865,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 23,
       "speaker": "Beth",
       "start": 139.53,
       "end": 147.09,
@@ -1983,11 +1984,11 @@
       ]
     },
     {
-      "id": 25,
+      "id": 24,
       "speaker": "Phil",
       "start": 147.09,
       "end": 156.26,
-      "text": "In the 1950s, when the famous brands we know today were just beginning anyone with can-do attitude could sell fast food.",
+      "text": "In the 1950s, when the famous brands we know today were just beginning, anyone with a can-do attitude could sell fast food.",
       "words": [
         {
           "text": "In",
@@ -2050,23 +2051,28 @@
           "end": 151.32
         },
         {
-          "text": "beginning",
+          "text": "beginning,",
           "start": 151.32,
           "end": 151.8
         },
         {
           "text": "anyone",
           "start": 152.48,
-          "end": 152.88
+          "end": 153.0
         },
         {
           "text": "with",
-          "start": 152.88,
+          "start": 153.0,
           "end": 153.48
         },
         {
-          "text": "can-do",
+          "text": "a",
           "start": 153.48,
+          "end": 153.56
+        },
+        {
+          "text": "can-do",
+          "start": 153.56,
           "end": 154.4
         },
         {
@@ -2097,7 +2103,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 25,
       "speaker": "Phil",
       "start": 156.88,
       "end": 163.27,
@@ -2116,21 +2122,21 @@
         {
           "text": "attitude",
           "start": 157.76,
-          "end": 158.24
+          "end": 158.27
         },
         {
           "text": "describes",
-          "start": 158.24,
-          "end": 158.64
+          "start": 158.27,
+          "end": 158.69
         },
         {
           "text": "someone",
-          "start": 158.64,
-          "end": 158.97
+          "start": 158.69,
+          "end": 159.04
         },
         {
           "text": "who",
-          "start": 158.97,
+          "start": 159.04,
           "end": 159.16
         },
         {
@@ -2176,21 +2182,21 @@
         {
           "text": "achieve",
           "start": 162.36,
-          "end": 162.64
+          "end": 162.78
         },
         {
           "text": "results.",
-          "start": 162.64,
+          "start": 162.78,
           "end": 163.24
         }
       ]
     },
     {
-      "id": 27,
+      "id": 26,
       "speaker": "Beth",
       "start": 163.29,
-      "end": 181.53,
-      "text": "Which exactly what happened successful restaurants like Kentucky Fried Chicken and McDonald's many, these fast food brands symbolised The American dream the idea that anyone in the United States can achieve success through hard work and determination.",
+      "end": 169.11,
+      "text": "Which is exactly what happened at successful restaurants like Kentucky Fried Chicken and McDonald's.",
       "words": [
         {
           "text": "Which",
@@ -2198,23 +2204,33 @@
           "end": 163.72
         },
         {
-          "text": "exactly",
+          "text": "is",
           "start": 163.72,
+          "end": 163.9
+        },
+        {
+          "text": "exactly",
+          "start": 163.9,
           "end": 164.52
         },
         {
           "text": "what",
           "start": 164.52,
-          "end": 164.64
+          "end": 164.75
         },
         {
           "text": "happened",
-          "start": 164.64,
+          "start": 164.75,
           "end": 165.16
         },
         {
-          "text": "successful",
+          "text": "at",
           "start": 165.16,
+          "end": 165.43
+        },
+        {
+          "text": "successful",
+          "start": 165.43,
           "end": 166.16
         },
         {
@@ -2248,23 +2264,37 @@
           "end": 168.36
         },
         {
-          "text": "McDonald's",
+          "text": "McDonald's.",
           "start": 168.36,
           "end": 169.2
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "speaker": "Beth",
+      "start": 170.01,
+      "end": 181.53,
+      "text": "For many, these fast food brands symbolised The American dream the idea that anyone in the United States can achieve success through hard work and determination.",
+      "words": [
+        {
+          "text": "For",
+          "start": 170.04,
+          "end": 170.19
         },
         {
           "text": "many,",
-          "start": 170.04,
+          "start": 170.19,
           "end": 170.72
         },
         {
           "text": "these",
           "start": 170.72,
-          "end": 171.01
+          "end": 171.09
         },
         {
           "text": "fast",
-          "start": 171.01,
+          "start": 171.09,
           "end": 171.48
         },
         {
@@ -2275,11 +2305,11 @@
         {
           "text": "brands",
           "start": 171.8,
-          "end": 172.0
+          "end": 172.24
         },
         {
           "text": "symbolised",
-          "start": 172.0,
+          "start": 172.24,
           "end": 173.24
         },
         {
@@ -2290,11 +2320,11 @@
         {
           "text": "American",
           "start": 173.48,
-          "end": 173.88
+          "end": 174.04
         },
         {
           "text": "dream",
-          "start": 173.88,
+          "start": 174.04,
           "end": 174.52
         },
         {
@@ -2305,11 +2335,11 @@
         {
           "text": "idea",
           "start": 175.08,
-          "end": 175.4
+          "end": 175.41
         },
         {
           "text": "that",
-          "start": 175.4,
+          "start": 175.41,
           "end": 175.84
         },
         {
@@ -2345,16 +2375,16 @@
         {
           "text": "achieve",
           "start": 177.88,
-          "end": 178.04
+          "end": 178.3
         },
         {
           "text": "success",
-          "start": 178.04,
-          "end": 178.44
+          "start": 178.3,
+          "end": 178.58
         },
         {
           "text": "through",
-          "start": 178.44,
+          "start": 178.58,
           "end": 179.56
         },
         {
@@ -2903,7 +2933,7 @@
       "speaker": "Andie Sophia Fontaine",
       "start": 223.85,
       "end": 238.2,
-      "text": "They have their own take on a hamburger, wherein they'll use lettuce and raw cucumbers and a type of fry sauce that's called a shop burger and that's been around for ages.",
+      "text": "They have their own take on a hamburger, wherein they'll use lettuce and raw cucumbers and a type of fry sauce that's called a shop burger, and that's been around for ages.",
       "words": [
         {
           "text": "They",
@@ -3031,7 +3061,7 @@
           "end": 234.81
         },
         {
-          "text": "burger",
+          "text": "burger,",
           "start": 234.81,
           "end": 235.33
         },
@@ -3819,7 +3849,7 @@
       "speaker": "Phil",
       "start": 294.61,
       "end": 303.91,
-      "text": "I asked you if there were four thousand, forty two thousand or four million, And of course the answer is forty two thousand, so you were right well done.",
+      "text": "I asked you if there were four thousand, forty two thousand or four million, And of course the answer is forty two thousand, so you were right, well done.",
       "words": [
         {
           "text": "I",
@@ -3952,7 +3982,7 @@
           "end": 303.0
         },
         {
-          "text": "right",
+          "text": "right,",
           "start": 303.0,
           "end": 303.2
         },
@@ -4627,7 +4657,7 @@
       "speaker": "Beth",
       "start": 354.19,
       "end": 364.11,
-      "text": "Once again, our six minutes are up but why not head over to the BBC Learning English website where you'll find a worksheet and quiz especially for this program.",
+      "text": "Once again, our six minutes are up, but why not head over to the BBC Learning English website where you'll find a worksheet and quiz especially for this program.",
       "words": [
         {
           "text": "Once",
@@ -4660,7 +4690,7 @@
           "end": 356.0
         },
         {
-          "text": "up",
+          "text": "up,",
           "start": 356.0,
           "end": 356.28
         },
@@ -4821,7 +4851,7 @@
     },
     {
       "id": 53,
-      "speaker": "Phil",
+      "speaker": "片头片尾",
       "start": 367.79,
       "end": 373.44,
       "text": "Six minutes English from BBC Learning English dot com.",
@@ -4875,10 +4905,10 @@
     },
     {
       "id": 54,
-      "speaker": "Phil",
-      "start": 374.51,
+      "speaker": "片头片尾",
+      "start": 374.67,
       "end": 376.96,
-      "text": "Thanks for listening to six Minute English.",
+      "text": "Thanks for listening to six minute english.",
       "words": [
         {
           "text": "Thanks",
@@ -4906,12 +4936,12 @@
           "end": 376.23
         },
         {
-          "text": "Minute",
+          "text": "minute",
           "start": 376.23,
           "end": 376.55
         },
         {
-          "text": "English.",
+          "text": "english.",
           "start": 376.55,
           "end": 377.03
         }
@@ -4920,7 +4950,7 @@
     {
       "id": 55,
       "speaker": "片头片尾",
-      "start": 377.27,
+      "start": 377.31,
       "end": 379.57,
       "text": "Have you heard our new music series?",
       "words": [
@@ -4964,7 +4994,7 @@
     {
       "id": 56,
       "speaker": "片头片尾",
-      "start": 379.59,
+      "start": 379.71,
       "end": 382.71,
       "text": "My song, my home in each episode.",
       "words": [
@@ -5008,7 +5038,7 @@
     {
       "id": 57,
       "speaker": "片头片尾",
-      "start": 382.71,
+      "start": 382.83,
       "end": 387.36,
       "text": "We visit a different place in the uk and meet a musician that lives there.",
       "words": [
@@ -5092,7 +5122,7 @@
     {
       "id": 58,
       "speaker": "片头片尾",
-      "start": 387.98,
+      "start": 388.02,
       "end": 391.68,
       "text": "Learn english from songs and hear natural british speakers.",
       "words": [
@@ -5146,9 +5176,9 @@
     {
       "id": 59,
       "speaker": "片头片尾",
-      "start": 392.12,
-      "end": 392.71,
-      "text": "Find the",
+      "start": 392.18,
+      "end": 400.31,
+      "text": "Find the series on our website bbc learning english com or follow the learning english conversations podcast in your podcast app.",
       "words": [
         {
           "text": "Find",
@@ -5159,16 +5189,7 @@
           "text": "the",
           "start": 392.47,
           "end": 392.71
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "speaker": "片头片尾",
-      "start": 392.71,
-      "end": 400.31,
-      "text": "series on our website bbc learning english com or follow the learning english conversations podcast in your podcast app.",
-      "words": [
+        },
         {
           "text": "series",
           "start": 392.71,
@@ -5267,5 +5288,7 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.1"
+  "engine": "slicing/1.2.0",
+  "recording": "0325b324c3bd56bc3ea89576efd8faa3a11f530da5d9953b94ed59ab2eadc614",
+  "timelineVersion": "c024cb6afca18f6f6d6fbf6b7383bc41bc8f1a7b437c5062c34afe7e0adc5754"
 }

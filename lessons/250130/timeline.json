@@ -6,23 +6,14 @@
       "id": 0,
       "speaker": "片头片尾",
       "start": 1.08,
-      "end": 1.56,
-      "text": "Six",
+      "end": 5.52,
+      "text": "6 Minute English from BBC Learning English com.",
       "words": [
         {
-          "text": "Six",
+          "text": "6",
           "start": 1.08,
           "end": 1.56
-        }
-      ]
-    },
-    {
-      "id": 1,
-      "speaker": "Pippa",
-      "start": 1.56,
-      "end": 5.52,
-      "text": "Minute English from BBC Learning English com.",
-      "words": [
+        },
         {
           "text": "Minute",
           "start": 1.56,
@@ -41,11 +32,11 @@
         {
           "text": "BBC",
           "start": 2.96,
-          "end": 3.4
+          "end": 3.58
         },
         {
           "text": "Learning",
-          "start": 3.4,
+          "start": 3.58,
           "end": 4.08
         },
         {
@@ -61,20 +52,30 @@
       ]
     },
     {
-      "id": 2,
+      "id": 1,
       "speaker": "Pippa",
       "start": 5.96,
       "end": 9.88,
-      "text": "Hello this Minute English from BBC Learning English.",
+      "text": "Hello, this is 6 Minute English from BBC Learning English.",
       "words": [
         {
-          "text": "Hello",
+          "text": "Hello,",
           "start": 6.12,
           "end": 6.48
         },
         {
           "text": "this",
           "start": 6.72,
+          "end": 7.28
+        },
+        {
+          "text": "is",
+          "start": 7.28,
+          "end": 7.36
+        },
+        {
+          "text": "6",
+          "start": 7.36,
           "end": 7.64
         },
         {
@@ -95,11 +96,11 @@
         {
           "text": "BBC",
           "start": 8.6,
-          "end": 8.98
+          "end": 9.1
         },
         {
           "text": "Learning",
-          "start": 8.98,
+          "start": 9.1,
           "end": 9.48
         },
         {
@@ -110,7 +111,7 @@
       ]
     },
     {
-      "id": 3,
+      "id": 2,
       "speaker": "Pippa",
       "start": 9.88,
       "end": 10.64,
@@ -129,7 +130,7 @@
       ]
     },
     {
-      "id": 4,
+      "id": 3,
       "speaker": "Neil",
       "start": 10.64,
       "end": 11.42,
@@ -153,11 +154,11 @@
       ]
     },
     {
-      "id": 5,
+      "id": 4,
       "speaker": "Pippa",
       "start": 11.87,
       "end": 14.98,
-      "text": "Now, Neil, have you ever wanted to be musician?",
+      "text": "Now, Neil, have you ever wanted to be a musician?",
       "words": [
         {
           "text": "Now,",
@@ -192,26 +193,31 @@
         {
           "text": "to",
           "start": 13.84,
-          "end": 13.92
+          "end": 14.01
         },
         {
           "text": "be",
-          "start": 13.92,
-          "end": 14.1
+          "start": 14.01,
+          "end": 14.24
+        },
+        {
+          "text": "a",
+          "start": 14.24,
+          "end": 14.38
         },
         {
           "text": "musician?",
-          "start": 14.1,
+          "start": 14.38,
           "end": 15.0
         }
       ]
     },
     {
-      "id": 6,
+      "id": 5,
       "speaker": "Neil",
       "start": 15.09,
       "end": 18.08,
-      "text": "Oh yes, Pippa, I still want to be musician.",
+      "text": "Oh yes, Pippa, I still want to be a musician.",
       "words": [
         {
           "text": "Oh",
@@ -246,22 +252,27 @@
         {
           "text": "to",
           "start": 16.96,
-          "end": 17.04
+          "end": 17.12
         },
         {
           "text": "be",
-          "start": 17.04,
-          "end": 17.2
+          "start": 17.12,
+          "end": 17.33
+        },
+        {
+          "text": "a",
+          "start": 17.33,
+          "end": 17.47
         },
         {
           "text": "musician.",
-          "start": 17.2,
+          "start": 17.47,
           "end": 18.16
         }
       ]
     },
     {
-      "id": 7,
+      "id": 6,
       "speaker": "Neil",
       "start": 18.11,
       "end": 21.07,
@@ -290,11 +301,11 @@
         {
           "text": "guitar",
           "start": 19.68,
-          "end": 19.84
+          "end": 20.0
         },
         {
           "text": "since",
-          "start": 19.84,
+          "start": 20.0,
           "end": 20.28
         },
         {
@@ -315,7 +326,7 @@
       ]
     },
     {
-      "id": 8,
+      "id": 7,
       "speaker": "Pippa",
       "start": 21.27,
       "end": 21.6,
@@ -329,11 +340,11 @@
       ]
     },
     {
-      "id": 9,
+      "id": 8,
       "speaker": "Pippa",
       "start": 21.6,
       "end": 23.73,
-      "text": "Well, maybe day you'll, you'll manage it.",
+      "text": "Well, maybe one day you'll, you'll manage it.",
       "words": [
         {
           "text": "Well,",
@@ -346,8 +357,13 @@
           "end": 22.08
         },
         {
-          "text": "day",
+          "text": "one",
           "start": 22.08,
+          "end": 22.39
+        },
+        {
+          "text": "day",
+          "start": 22.39,
           "end": 22.72
         },
         {
@@ -373,8 +389,8 @@
       ]
     },
     {
-      "id": 10,
-      "speaker": "Pippa",
+      "id": 9,
+      "speaker": "Neil",
       "start": 23.98,
       "end": 24.73,
       "text": "Who knows.",
@@ -392,7 +408,7 @@
       ]
     },
     {
-      "id": 11,
+      "id": 10,
       "speaker": "Neil",
       "start": 24.79,
       "end": 25.79,
@@ -416,7 +432,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": 11,
       "speaker": "Pippa",
       "start": 26.06,
       "end": 28.84,
@@ -470,7 +486,7 @@
       ]
     },
     {
-      "id": 13,
+      "id": 12,
       "speaker": "Pippa",
       "start": 28.84,
       "end": 32.81,
@@ -574,7 +590,7 @@
       ]
     },
     {
-      "id": 14,
+      "id": 13,
       "speaker": "Neil",
       "start": 32.97,
       "end": 36.65,
@@ -638,7 +654,7 @@
       ]
     },
     {
-      "id": 15,
+      "id": 14,
       "speaker": "Neil",
       "start": 37.06,
       "end": 47.37,
@@ -817,7 +833,7 @@
       ]
     },
     {
-      "id": 16,
+      "id": 15,
       "speaker": "Pippa",
       "start": 48.04,
       "end": 50.77,
@@ -871,7 +887,7 @@
       ]
     },
     {
-      "id": 17,
+      "id": 16,
       "speaker": "Pippa",
       "start": 51.23,
       "end": 58.78,
@@ -1005,7 +1021,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 17,
       "speaker": "Pippa",
       "start": 59.02,
       "end": 64.6,
@@ -1089,7 +1105,7 @@
       ]
     },
     {
-      "id": 19,
+      "id": 18,
       "speaker": "Pippa",
       "start": 64.96,
       "end": 70.51,
@@ -1158,7 +1174,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 19,
       "speaker": "Neil",
       "start": 70.86,
       "end": 71.76,
@@ -1177,7 +1193,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 20,
       "speaker": "Neil",
       "start": 72.27,
       "end": 73.92,
@@ -1206,7 +1222,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 21,
       "speaker": "Neil",
       "start": 73.95,
       "end": 76.58,
@@ -1245,7 +1261,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 22,
       "speaker": "Pippa",
       "start": 77.07,
       "end": 80.36,
@@ -1309,7 +1325,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 23,
       "speaker": "Pippa",
       "start": 80.7,
       "end": 88.29,
@@ -1438,7 +1454,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 24,
       "speaker": "Bailey Tomkinson",
       "start": 88.77,
       "end": 90.72,
@@ -1502,7 +1518,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 25,
       "speaker": "Bailey Tomkinson",
       "start": 90.72,
       "end": 91.42,
@@ -1516,7 +1532,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 26,
       "speaker": "Bailey Tomkinson",
       "start": 91.42,
       "end": 95.01,
@@ -1585,7 +1601,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 27,
       "speaker": "Neil",
       "start": 95.62,
       "end": 96.8,
@@ -1609,7 +1625,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 28,
       "speaker": "Neil",
       "start": 96.8,
       "end": 100.7,
@@ -1683,7 +1699,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 29,
       "speaker": "Neil",
       "start": 100.97,
       "end": 104.47,
@@ -1757,7 +1773,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 30,
       "speaker": "Neil",
       "start": 104.88,
       "end": 108.99,
@@ -1826,7 +1842,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 31,
       "speaker": "Pippa",
       "start": 109.2,
       "end": 114.99,
@@ -1920,11 +1936,11 @@
       ]
     },
     {
-      "id": 33,
+      "id": 32,
       "speaker": "Bailey Tomkinson",
       "start": 115.23,
       "end": 136.28,
-      "text": "I would go to these songwriter circles at the Kettle and Wink on like a Friday night after school where I'd be like the youngest person by like 50 years, But I'd sit in a circle of a bunch of old men and they'd play James Taylor and Carole King and The Eagles and lots of 70s music and I guess that's influenced me massively.",
+      "text": "I would go to these songwriter circles at the Kettle and Wink on like a Friday night after school where I'd be like the youngest person by like 50 years, But I'd sit in a circle of a bunch of old men and they'd play James Taylor and Carole King and The Eagles and lots of 70s music, and I guess that's influenced me massively.",
       "words": [
         {
           "text": "I",
@@ -2212,7 +2228,7 @@
           "end": 133.8
         },
         {
-          "text": "music",
+          "text": "music,",
           "start": 133.8,
           "end": 134.0
         },
@@ -2254,7 +2270,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 33,
       "speaker": "Bailey Tomkinson",
       "start": 136.57,
       "end": 139.96,
@@ -2338,7 +2354,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 34,
       "speaker": "Neil",
       "start": 140.33,
       "end": 144.13,
@@ -2392,7 +2408,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 35,
       "speaker": "Neil",
       "start": 144.5,
       "end": 147.88,
@@ -2456,7 +2472,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 36,
       "speaker": "Pippa",
       "start": 148.54,
       "end": 151.23,
@@ -2510,7 +2526,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 37,
       "speaker": "Pippa",
       "start": 151.51,
       "end": 155.12,
@@ -2584,7 +2600,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 38,
       "speaker": "Neil",
       "start": 155.3,
       "end": 161.6,
@@ -2698,7 +2714,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 39,
       "speaker": "Neil",
       "start": 161.98,
       "end": 166.4,
@@ -2782,7 +2798,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 40,
       "speaker": "Pippa",
       "start": 166.86,
       "end": 169.46,
@@ -2816,7 +2832,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 41,
       "speaker": "Josh Robinson",
       "start": 170.36,
       "end": 175.75,
@@ -2895,7 +2911,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 42,
       "speaker": "Josh Robinson",
       "start": 176.4,
       "end": 179.48,
@@ -2964,7 +2980,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 43,
       "speaker": "Pippa",
       "start": 180.02,
       "end": 182.44,
@@ -3013,7 +3029,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 44,
       "speaker": "Pippa",
       "start": 182.63,
       "end": 186.72,
@@ -3097,7 +3113,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 45,
       "speaker": "Neil",
       "start": 187.0,
       "end": 191.46,
@@ -3181,11 +3197,11 @@
       ]
     },
     {
-      "id": 47,
+      "id": 46,
       "speaker": "Neil",
       "start": 191.69,
       "end": 198.8,
-      "text": "And as Josh told BBC Learning English programme My Song, My Home it can help musicians to get new opportunities.",
+      "text": "And as Josh told BBC Learning English programme My Song, My Home, it can help musicians to get new opportunities.",
       "words": [
         {
           "text": "And",
@@ -3243,7 +3259,7 @@
           "end": 195.36
         },
         {
-          "text": "Home",
+          "text": "Home,",
           "start": 195.36,
           "end": 195.68
         },
@@ -3290,7 +3306,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 47,
       "speaker": "Josh Robinson",
       "start": 199.53,
       "end": 204.88,
@@ -3394,7 +3410,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 48,
       "speaker": "Josh Robinson",
       "start": 205.24,
       "end": 209.0,
@@ -3448,7 +3464,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 49,
       "speaker": "Josh Robinson",
       "start": 209.19,
       "end": 211.49,
@@ -3512,7 +3528,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 50,
       "speaker": "Josh Robinson",
       "start": 211.92,
       "end": 213.44,
@@ -3556,11 +3572,11 @@
       ]
     },
     {
-      "id": 52,
+      "id": 51,
       "speaker": "Pippa",
       "start": 213.68,
       "end": 218.21,
-      "text": "Busking is Josh’s main earner it’s his main source of money.",
+      "text": "Busking is Josh’s main earner, it’s his main source of money.",
       "words": [
         {
           "text": "Busking",
@@ -3583,7 +3599,7 @@
           "end": 215.87
         },
         {
-          "text": "earner",
+          "text": "earner,",
           "start": 215.87,
           "end": 216.31
         },
@@ -3620,7 +3636,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 52,
       "speaker": "Neil",
       "start": 218.39,
       "end": 222.56,
@@ -3689,7 +3705,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 53,
       "speaker": "Neil",
       "start": 222.72,
       "end": 224.66,
@@ -3718,7 +3734,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 54,
       "speaker": "Neil",
       "start": 224.81,
       "end": 226.75,
@@ -3757,7 +3773,7 @@
       ]
     },
     {
-      "id": 56,
+      "id": 55,
       "speaker": "Pippa",
       "start": 227.07,
       "end": 229.49,
@@ -3806,7 +3822,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 56,
       "speaker": "Pippa",
       "start": 229.79,
       "end": 235.83,
@@ -3910,7 +3926,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 57,
       "speaker": "Pippa",
       "start": 236.44,
       "end": 239.96,
@@ -3979,7 +3995,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 58,
       "speaker": "Neil",
       "start": 239.99,
       "end": 240.8,
@@ -4008,7 +4024,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 59,
       "speaker": "Pippa",
       "start": 241.1,
       "end": 247.09,
@@ -4117,7 +4133,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 60,
       "speaker": "Pippa",
       "start": 247.2,
       "end": 248.57,
@@ -4146,7 +4162,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 61,
       "speaker": "Clip from song",
       "start": 252.96,
       "end": 256.24,
@@ -4190,7 +4206,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 62,
       "speaker": "Clip from song",
       "start": 256.88,
       "end": 261.37,
@@ -4234,7 +4250,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 63,
       "speaker": "Clip from song",
       "start": 261.91,
       "end": 268.39,
@@ -4298,7 +4314,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 64,
       "speaker": "Clip from song",
       "start": 268.86,
       "end": 272.29,
@@ -4337,7 +4353,7 @@
       ]
     },
     {
-      "id": 66,
+      "id": 65,
       "speaker": "Clip from song",
       "start": 272.85,
       "end": 276.82,
@@ -4381,7 +4397,7 @@
       ]
     },
     {
-      "id": 67,
+      "id": 66,
       "speaker": "Neil",
       "start": 280.42,
       "end": 281.91,
@@ -4425,7 +4441,7 @@
       ]
     },
     {
-      "id": 68,
+      "id": 67,
       "speaker": "Neil",
       "start": 281.91,
       "end": 283.08,
@@ -4459,7 +4475,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 68,
       "speaker": "Pippa",
       "start": 283.41,
       "end": 292.96,
@@ -4613,26 +4629,17 @@
       ]
     },
     {
-      "id": 70,
-      "speaker": "Pippa",
+      "id": 69,
+      "speaker": "Neil",
       "start": 293.25,
-      "end": 293.75,
-      "text": "Okay,",
+      "end": 295.44,
+      "text": "Okay, So what about your question.",
       "words": [
         {
           "text": "Okay,",
           "start": 293.55,
           "end": 293.75
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "speaker": "Neil",
-      "start": 293.78,
-      "end": 295.44,
-      "text": "So what about your question.",
-      "words": [
+        },
         {
           "text": "So",
           "start": 293.91,
@@ -4661,7 +4668,7 @@
       ]
     },
     {
-      "id": 72,
+      "id": 70,
       "speaker": "Neil",
       "start": 295.44,
       "end": 295.84,
@@ -4675,7 +4682,7 @@
       ]
     },
     {
-      "id": 73,
+      "id": 71,
       "speaker": "Pippa",
       "start": 296.23,
       "end": 301.6,
@@ -4759,7 +4766,7 @@
       ]
     },
     {
-      "id": 74,
+      "id": 72,
       "speaker": "Pippa",
       "start": 301.95,
       "end": 309.62,
@@ -4868,7 +4875,7 @@
       ]
     },
     {
-      "id": 75,
+      "id": 73,
       "speaker": "Pippa",
       "start": 309.62,
       "end": 314.27,
@@ -4937,7 +4944,7 @@
       ]
     },
     {
-      "id": 76,
+      "id": 74,
       "speaker": "Neil",
       "start": 314.44,
       "end": 316.13,
@@ -4966,7 +4973,7 @@
       ]
     },
     {
-      "id": 77,
+      "id": 75,
       "speaker": "Neil",
       "start": 316.13,
       "end": 317.13,
@@ -5005,7 +5012,7 @@
       ]
     },
     {
-      "id": 78,
+      "id": 76,
       "speaker": "Neil",
       "start": 318.12,
       "end": 327.29,
@@ -5134,7 +5141,7 @@
       ]
     },
     {
-      "id": 79,
+      "id": 77,
       "speaker": "Pippa",
       "start": 327.62,
       "end": 332.69,
@@ -5188,11 +5195,11 @@
         {
           "text": "their",
           "start": 331.76,
-          "end": 331.92
+          "end": 332.04
         },
         {
           "text": "own",
-          "start": 331.92,
+          "start": 332.04,
           "end": 332.4
         },
         {
@@ -5203,20 +5210,25 @@
       ]
     },
     {
-      "id": 80,
+      "id": 78,
       "speaker": "Neil",
       "start": 332.89,
       "end": 335.11,
-      "text": "bunch of people is group of people.",
+      "text": "A bunch of people is a group of people.",
       "words": [
         {
-          "text": "bunch",
+          "text": "A",
           "start": 333.0,
-          "end": 333.4
+          "end": 333.16
+        },
+        {
+          "text": "bunch",
+          "start": 333.16,
+          "end": 333.51
         },
         {
           "text": "of",
-          "start": 333.4,
+          "start": 333.51,
           "end": 333.64
         },
         {
@@ -5230,8 +5242,13 @@
           "end": 334.2
         },
         {
-          "text": "group",
+          "text": "a",
           "start": 334.2,
+          "end": 334.28
+        },
+        {
+          "text": "group",
+          "start": 334.28,
           "end": 334.6
         },
         {
@@ -5247,11 +5264,11 @@
       ]
     },
     {
-      "id": 81,
+      "id": 79,
       "speaker": "Pippa",
       "start": 335.4,
       "end": 339.79,
-      "text": "The expression someone under your wing means protect or guide someone.",
+      "text": "The expression take someone under your wing means to protect or guide someone.",
       "words": [
         {
           "text": "The",
@@ -5264,18 +5281,23 @@
           "end": 336.36
         },
         {
-          "text": "someone",
+          "text": "take",
           "start": 336.36,
+          "end": 336.62
+        },
+        {
+          "text": "someone",
+          "start": 336.62,
           "end": 337.08
         },
         {
           "text": "under",
           "start": 337.08,
-          "end": 337.2
+          "end": 337.23
         },
         {
           "text": "your",
-          "start": 337.2,
+          "start": 337.23,
           "end": 337.48
         },
         {
@@ -5286,36 +5308,41 @@
         {
           "text": "means",
           "start": 337.88,
-          "end": 338.12
+          "end": 338.17
+        },
+        {
+          "text": "to",
+          "start": 338.17,
+          "end": 338.27
         },
         {
           "text": "protect",
-          "start": 338.12,
-          "end": 338.36
+          "start": 338.27,
+          "end": 338.77
         },
         {
           "text": "or",
-          "start": 338.36,
+          "start": 338.77,
           "end": 339.04
         },
         {
           "text": "guide",
           "start": 339.04,
-          "end": 339.24
+          "end": 339.29
         },
         {
           "text": "someone.",
-          "start": 339.24,
+          "start": 339.29,
           "end": 339.84
         }
       ]
     },
     {
-      "id": 82,
+      "id": 80,
       "speaker": "Neil",
       "start": 340.13,
       "end": 346.73,
-      "text": "Busking performing in public place money, a busker someone who performs on the street money.",
+      "text": "Busking is performing in a public place for money, and a busker is someone who performs on the street for money.",
       "words": [
         {
           "text": "Busking",
@@ -5323,8 +5350,13 @@
           "end": 340.88
         },
         {
-          "text": "performing",
+          "text": "is",
           "start": 340.88,
+          "end": 341.03
+        },
+        {
+          "text": "performing",
+          "start": 341.03,
           "end": 341.56
         },
         {
@@ -5333,8 +5365,13 @@
           "end": 341.64
         },
         {
-          "text": "public",
+          "text": "a",
           "start": 341.64,
+          "end": 341.74
+        },
+        {
+          "text": "public",
+          "start": 341.74,
           "end": 342.16
         },
         {
@@ -5343,13 +5380,23 @@
           "end": 342.44
         },
         {
-          "text": "money,",
+          "text": "for",
           "start": 342.44,
+          "end": 342.56
+        },
+        {
+          "text": "money,",
+          "start": 342.56,
           "end": 343.2
         },
         {
-          "text": "a",
+          "text": "and",
           "start": 343.2,
+          "end": 343.53
+        },
+        {
+          "text": "a",
+          "start": 343.53,
           "end": 343.64
         },
         {
@@ -5358,44 +5405,54 @@
           "end": 344.08
         },
         {
-          "text": "someone",
+          "text": "is",
           "start": 344.08,
-          "end": 344.79
+          "end": 344.32
+        },
+        {
+          "text": "someone",
+          "start": 344.32,
+          "end": 344.9
         },
         {
           "text": "who",
-          "start": 344.79,
-          "end": 345.02
+          "start": 344.9,
+          "end": 345.43
         },
         {
           "text": "performs",
-          "start": 345.02,
-          "end": 345.64
+          "start": 345.43,
+          "end": 345.66
         },
         {
           "text": "on",
-          "start": 345.64,
+          "start": 345.66,
           "end": 345.68
         },
         {
           "text": "the",
           "start": 345.68,
-          "end": 345.8
+          "end": 345.88
         },
         {
           "text": "street",
-          "start": 345.8,
+          "start": 345.88,
           "end": 346.32
         },
         {
-          "text": "money.",
+          "text": "for",
           "start": 346.32,
+          "end": 346.44
+        },
+        {
+          "text": "money.",
+          "start": 346.44,
           "end": 346.84
         }
       ]
     },
     {
-      "id": 83,
+      "id": 81,
       "speaker": "Pippa",
       "start": 347.26,
       "end": 350.15,
@@ -5429,11 +5486,11 @@
         {
           "text": "main",
           "start": 348.84,
-          "end": 349.0
+          "end": 349.15
         },
         {
           "text": "source",
-          "start": 349.0,
+          "start": 349.15,
           "end": 349.56
         },
         {
@@ -5449,7 +5506,7 @@
       ]
     },
     {
-      "id": 84,
+      "id": 82,
       "speaker": "Neil",
       "start": 350.43,
       "end": 352.18,
@@ -5478,7 +5535,7 @@
       ]
     },
     {
-      "id": 85,
+      "id": 83,
       "speaker": "Pippa",
       "start": 352.39,
       "end": 359.56,
@@ -5597,7 +5654,7 @@
       ]
     },
     {
-      "id": 86,
+      "id": 84,
       "speaker": "Neil",
       "start": 359.8,
       "end": 367.06,
@@ -5721,7 +5778,7 @@
       ]
     },
     {
-      "id": 87,
+      "id": 85,
       "speaker": "Neil",
       "start": 367.59,
       "end": 371.67,
@@ -5805,7 +5862,7 @@
       ]
     },
     {
-      "id": 88,
+      "id": 86,
       "speaker": "Pippa",
       "start": 372.1,
       "end": 376.5,
@@ -5879,7 +5936,7 @@
       ]
     },
     {
-      "id": 89,
+      "id": 87,
       "speaker": "Pippa",
       "start": 376.58,
       "end": 377.31,
@@ -5903,7 +5960,7 @@
       ]
     },
     {
-      "id": 90,
+      "id": 88,
       "speaker": "Neil",
       "start": 377.44,
       "end": 378.16,
@@ -5917,8 +5974,8 @@
       ]
     },
     {
-      "id": 91,
-      "speaker": "Neil",
+      "id": 89,
+      "speaker": "片头片尾",
       "start": 379.26,
       "end": 383.74,
       "text": "Six Minute English from BBC Learning English dot com.",
@@ -5971,11 +6028,11 @@
       ]
     },
     {
-      "id": 92,
-      "speaker": "Neil",
-      "start": 385.91,
-      "end": 390.96,
-      "text": "Thanks for listening (to six minute english have you heard our new music series?",
+      "id": 90,
+      "speaker": "片头片尾",
+      "start": 386.06,
+      "end": 388.35,
+      "text": "Thanks for listening to six minute english.",
       "words": [
         {
           "text": "Thanks",
@@ -5993,7 +6050,7 @@
           "end": 386.99
         },
         {
-          "text": "(to",
+          "text": "to",
           "start": 386.99,
           "end": 387.31
         },
@@ -6008,12 +6065,21 @@
           "end": 387.95
         },
         {
-          "text": "english",
+          "text": "english.",
           "start": 387.95,
           "end": 388.43
-        },
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "speaker": "片头片尾",
+      "start": 388.7,
+      "end": 390.96,
+      "text": "Have you heard our new music series?",
+      "words": [
         {
-          "text": "have",
+          "text": "Have",
           "start": 388.79,
           "end": 388.99
         },
@@ -6050,9 +6116,9 @@
       ]
     },
     {
-      "id": 93,
-      "speaker": "Neil",
-      "start": 390.98,
+      "id": 92,
+      "speaker": "片头片尾",
+      "start": 391.11,
       "end": 394.11,
       "text": "My song, my home in each episode.",
       "words": [
@@ -6094,9 +6160,9 @@
       ]
     },
     {
-      "id": 94,
-      "speaker": "Neil",
-      "start": 394.11,
+      "id": 93,
+      "speaker": "片头片尾",
+      "start": 394.23,
       "end": 398.76,
       "text": "We visit a different place in the uk and meet a musician that lives there.",
       "words": [
@@ -6178,9 +6244,9 @@
       ]
     },
     {
-      "id": 95,
-      "speaker": "Neil",
-      "start": 399.38,
+      "id": 94,
+      "speaker": "片头片尾",
+      "start": 399.42,
       "end": 403.04,
       "text": "Learn english from songs and hear natural british speakers.",
       "words": [
@@ -6232,11 +6298,11 @@
       ]
     },
     {
-      "id": 96,
-      "speaker": "Neil",
-      "start": 403.51,
-      "end": 407.96,
-      "text": "Find the series on our website bbc learning english com or",
+      "id": 95,
+      "speaker": "片头片尾",
+      "start": 403.58,
+      "end": 411.71,
+      "text": "Find the series on our website bbc learning english com or follow the learning english conversations podcast in your podcast app.",
       "words": [
         {
           "text": "Find",
@@ -6292,16 +6358,7 @@
           "text": "or",
           "start": 407.71,
           "end": 408.07
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "speaker": "片头片尾",
-      "start": 408.07,
-      "end": 411.71,
-      "text": "follow the learning english conversations podcast in your podcast app.",
-      "words": [
+        },
         {
           "text": "follow",
           "start": 408.07,
@@ -6355,5 +6412,7 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.1"
+  "engine": "slicing/1.2.0",
+  "recording": "47165602091b2899160004a5bb7db4567c0e8e5d11afdd25bebaef256ca4640f",
+  "timelineVersion": "133329dbac8b2d379980aefc130b6cada9f4d994c9c485fcc64f7b65c31821a0"
 }

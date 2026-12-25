@@ -739,8 +739,8 @@
       "id": 12,
       "speaker": "Claudia Hammond",
       "start": 51.62,
-      "end": 58.04,
-      "text": "Now, if you've not heard that term before, it's not just about wellbeing, it's about your whole life being good flourishing",
+      "end": 56.84,
+      "text": "Now, if you've not heard that term before, it's not just about wellbeing, it's about your whole life being good.",
       "words": [
         {
           "text": "Now,",
@@ -838,24 +838,24 @@
           "end": 56.6
         },
         {
-          "text": "good",
+          "text": "good.",
           "start": 56.6,
           "end": 56.92
-        },
-        {
-          "text": "flourishing",
-          "start": 57.48,
-          "end": 58.04
         }
       ]
     },
     {
       "id": 13,
       "speaker": "Phil",
-      "start": 58.04,
+      "start": 57.02,
       "end": 67.27,
-      "text": "is a psychological buzzword, a word or phrase that has become fashionable and is being used a lot, especially on television and in newspapers.",
+      "text": "flourishing is a psychological buzzword, a word or phrase that has become fashionable and is being used a lot, especially on television and in newspapers.",
       "words": [
+        {
+          "text": "flourishing",
+          "start": 57.48,
+          "end": 58.04
+        },
         {
           "text": "is",
           "start": 58.04,
@@ -1203,8 +1203,8 @@
       "id": 18,
       "speaker": "Georgie",
       "start": 83.69,
-      "end": 88.02,
-      "text": "I have a good family and friends yeah, everything's going well.",
+      "end": 86.04,
+      "text": "I have a good family and friends.",
       "words": [
         {
           "text": "I",
@@ -1237,10 +1237,19 @@
           "end": 85.34
         },
         {
-          "text": "friends",
+          "text": "friends.",
           "start": 85.34,
           "end": 85.94
-        },
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "speaker": "Georgie",
+      "start": 86.64,
+      "end": 88.02,
+      "text": "yeah, everything's going well.",
+      "words": [
         {
           "text": "yeah,",
           "start": 86.78,
@@ -1264,7 +1273,7 @@
       ]
     },
     {
-      "id": 19,
+      "id": 20,
       "speaker": "Georgie",
       "start": 88.02,
       "end": 88.88,
@@ -1293,7 +1302,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 21,
       "speaker": "Phil",
       "start": 89.2,
       "end": 90.14,
@@ -1322,7 +1331,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 22,
       "speaker": "Phil",
       "start": 90.27,
       "end": 92.55,
@@ -1381,7 +1390,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 23,
       "speaker": "Georgie",
       "start": 92.88,
       "end": 93.59,
@@ -1395,7 +1404,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 24,
       "speaker": "Phil",
       "start": 94.27,
       "end": 104.18,
@@ -1519,11 +1528,11 @@
       ]
     },
     {
-      "id": 24,
+      "id": 25,
       "speaker": "Phil",
       "start": 104.62,
       "end": 113.96,
-      "text": "We'll learn some useful new words and phrases and remember, you'll find all this episode's vocabulary on our website, bbc learning english dot com.",
+      "text": "We'll learn some useful new words and phrases, and remember, you'll find all this episode's vocabulary on our website, bbc learning english dot com.",
       "words": [
         {
           "text": "We'll",
@@ -1561,7 +1570,7 @@
           "end": 106.57
         },
         {
-          "text": "phrases",
+          "text": "phrases,",
           "start": 106.57,
           "end": 107.01
         },
@@ -1648,7 +1657,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 26,
       "speaker": "Georgie",
       "start": 114.03,
       "end": 119.08,
@@ -1732,7 +1741,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 27,
       "speaker": "Georgie",
       "start": 119.42,
       "end": 124.62,
@@ -1811,7 +1820,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 28,
       "speaker": "Georgie",
       "start": 124.94,
       "end": 129.54,
@@ -1865,7 +1874,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 29,
       "speaker": "Georgie",
       "start": 129.96,
       "end": 130.55,
@@ -1879,7 +1888,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 30,
       "speaker": "Phil",
       "start": 130.59,
       "end": 133.36,
@@ -1913,7 +1922,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 31,
       "speaker": "Phil",
       "start": 133.36,
       "end": 133.84,
@@ -1932,7 +1941,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 32,
       "speaker": "Phil",
       "start": 134.05,
       "end": 134.45,
@@ -1946,7 +1955,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 33,
       "speaker": "Georgie",
       "start": 134.45,
       "end": 134.71,
@@ -1960,7 +1969,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 34,
       "speaker": "Georgie",
       "start": 134.72,
       "end": 137.73,
@@ -2024,7 +2033,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 35,
       "speaker": "Georgie",
       "start": 138.18,
       "end": 145.43,
@@ -2108,7 +2117,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 36,
       "speaker": "Georgie",
       "start": 145.83,
       "end": 150.26,
@@ -2182,7 +2191,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 37,
       "speaker": "Georgie",
       "start": 150.26,
       "end": 153.92,
@@ -2241,7 +2250,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 38,
       "speaker": "Claudia Hammond",
       "start": 154.31,
       "end": 156.76,
@@ -2285,7 +2294,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 39,
       "speaker": "Claudia Hammond",
       "start": 156.76,
       "end": 158.15,
@@ -2319,7 +2328,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 40,
       "speaker": "Dr Peter Olusoga",
       "start": 158.22,
       "end": 168.41,
@@ -2478,7 +2487,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 41,
       "speaker": "Dr Peter Olusoga",
       "start": 168.63,
       "end": 177.17,
@@ -2587,7 +2596,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 42,
       "speaker": "Phil",
       "start": 177.47,
       "end": 181.1,
@@ -2636,7 +2645,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 43,
       "speaker": "Phil",
       "start": 181.62,
       "end": 187.92,
@@ -2735,11 +2744,11 @@
       ]
     },
     {
-      "id": 43,
+      "id": 44,
       "speaker": "Georgie",
       "start": 187.93,
       "end": 195.35,
-      "text": "While richer countries scored higher on material happiness middle income countries did better in terms of kindness and social connection.",
+      "text": "While richer countries scored higher on material happiness, middle-income countries did better in terms of kindness and social connection.",
       "words": [
         {
           "text": "While",
@@ -2777,18 +2786,13 @@
           "end": 190.51
         },
         {
-          "text": "happiness",
+          "text": "happiness,",
           "start": 190.51,
           "end": 190.95
         },
         {
-          "text": "middle",
+          "text": "middle-income",
           "start": 191.35,
-          "end": 191.71
-        },
-        {
-          "text": "income",
-          "start": 191.71,
           "end": 192.07
         },
         {
@@ -2844,7 +2848,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 45,
       "speaker": "Georgie",
       "start": 195.81,
       "end": 198.2,
@@ -2893,11 +2897,11 @@
       ]
     },
     {
-      "id": 45,
+      "id": 46,
       "speaker": "Georgie",
       "start": 198.42,
       "end": 208.72,
-      "text": "For example, in Japan, women flourished more than men while in Brazil the opposite was true, And across all countries flourishing increased after the age of 50.",
+      "text": "For example, in Japan, women flourished more than men, while in Brazil the opposite was true, And across all countries flourishing increased after the age of 50.",
       "words": [
         {
           "text": "For",
@@ -2940,7 +2944,7 @@
           "end": 201.43
         },
         {
-          "text": "men",
+          "text": "men,",
           "start": 201.43,
           "end": 201.83
         },
@@ -3037,11 +3041,11 @@
       ]
     },
     {
-      "id": 46,
+      "id": 47,
       "speaker": "Phil",
       "start": 208.9,
-      "end": 216.56,
-      "text": "So does flourishing depend on your nationality? or are there things anyone can do to feel happier wherever they live?",
+      "end": 212.15,
+      "text": "So does flourishing depend on your nationality?",
       "words": [
         {
           "text": "So",
@@ -3077,7 +3081,16 @@
           "text": "nationality?",
           "start": 211.55,
           "end": 212.23
-        },
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "speaker": "Phil",
+      "start": 212.68,
+      "end": 216.56,
+      "text": "or are there things anyone can do to feel happier wherever they live?",
+      "words": [
         {
           "text": "or",
           "start": 212.75,
@@ -3146,7 +3159,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 49,
       "speaker": "Phil",
       "start": 217.0,
       "end": 223.28,
@@ -3250,7 +3263,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 50,
       "speaker": "Claudia Hammond",
       "start": 223.76,
       "end": 226.69,
@@ -3319,7 +3332,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 51,
       "speaker": "Claudia Hammond",
       "start": 226.69,
       "end": 227.51,
@@ -3348,7 +3361,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 52,
       "speaker": "Dr Peter Olusoga",
       "start": 227.51,
       "end": 230.77,
@@ -3442,7 +3455,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 53,
       "speaker": "Dr Peter Olusoga",
       "start": 230.77,
       "end": 245.89,
@@ -3686,7 +3699,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 54,
       "speaker": "Dr Peter Olusoga",
       "start": 245.89,
       "end": 248.34,
@@ -3745,7 +3758,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 55,
       "speaker": "Claudia Hammond",
       "start": 248.37,
       "end": 250.37,
@@ -3799,7 +3812,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 56,
       "speaker": "Dr Peter Olusoga",
       "start": 250.37,
       "end": 253.97,
@@ -3873,7 +3886,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 57,
       "speaker": "Georgie",
       "start": 254.43,
       "end": 260.94,
@@ -3977,7 +3990,7 @@
       ]
     },
     {
-      "id": 56,
+      "id": 58,
       "speaker": "Phil",
       "start": 261.34,
       "end": 268.44,
@@ -4076,7 +4089,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 59,
       "speaker": "Phil",
       "start": 268.92,
       "end": 273.59,
@@ -4140,7 +4153,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 60,
       "speaker": "Georgie",
       "start": 274.15,
       "end": 276.75,
@@ -4179,7 +4192,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 61,
       "speaker": "Georgie",
       "start": 277.06,
       "end": 281.93,
@@ -4253,7 +4266,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 62,
       "speaker": "Georgie",
       "start": 282.33,
       "end": 287.47,
@@ -4352,7 +4365,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 63,
       "speaker": "Phil",
       "start": 287.95,
       "end": 296.47,
@@ -4476,7 +4489,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 64,
       "speaker": "Phil",
       "start": 297.08,
       "end": 307.97,
@@ -4620,7 +4633,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 65,
       "speaker": "Phil",
       "start": 308.58,
       "end": 314.6,
@@ -4724,7 +4737,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 66,
       "speaker": "Phil",
       "start": 314.6,
       "end": 315.16,
@@ -4738,11 +4751,11 @@
       ]
     },
     {
-      "id": 65,
+      "id": 67,
       "speaker": "Georgie",
       "start": 315.16,
       "end": 320.92,
-      "text": "Yes, Phil, I asked you \"In the Global Flourishing Study, which country came out on top?\"?",
+      "text": "Yes, Phil, I asked you \"In the Global Flourishing Study, which country came out on top?\"",
       "words": [
         {
           "text": "Yes,",
@@ -4820,14 +4833,14 @@
           "end": 320.64
         },
         {
-          "text": "top?\"?",
+          "text": "top?\"",
           "start": 320.64,
           "end": 321.0
         }
       ]
     },
     {
-      "id": 66,
+      "id": 68,
       "speaker": "Georgie",
       "start": 321.08,
       "end": 324.3,
@@ -4876,11 +4889,11 @@
       ]
     },
     {
-      "id": 67,
+      "id": 69,
       "speaker": "Phil",
       "start": 324.6,
       "end": 326.09,
-      "text": "And I said \"Denmark.\".",
+      "text": "And I said \"Denmark.\"",
       "words": [
         {
           "text": "And",
@@ -4898,14 +4911,14 @@
           "end": 325.76
         },
         {
-          "text": "\"Denmark.\".",
+          "text": "\"Denmark.\"",
           "start": 325.76,
           "end": 326.16
         }
       ]
     },
     {
-      "id": 68,
+      "id": 70,
       "speaker": "Georgie",
       "start": 326.31,
       "end": 329.22,
@@ -4959,7 +4972,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 71,
       "speaker": "Georgie",
       "start": 329.26,
       "end": 331.17,
@@ -4993,7 +5006,7 @@
       ]
     },
     {
-      "id": 70,
+      "id": 72,
       "speaker": "Georgie",
       "start": 331.87,
       "end": 340.73,
@@ -5127,7 +5140,7 @@
       ]
     },
     {
-      "id": 71,
+      "id": 73,
       "speaker": "Phil",
       "start": 341.05,
       "end": 348.29,
@@ -5246,7 +5259,7 @@
       ]
     },
     {
-      "id": 72,
+      "id": 74,
       "speaker": "Georgie",
       "start": 348.8,
       "end": 351.64,
@@ -5310,7 +5323,7 @@
       ]
     },
     {
-      "id": 73,
+      "id": 75,
       "speaker": "Phil",
       "start": 352.01,
       "end": 354.8,
@@ -5359,7 +5372,7 @@
       ]
     },
     {
-      "id": 74,
+      "id": 76,
       "speaker": "Georgie",
       "start": 355.04,
       "end": 360.56,
@@ -5443,7 +5456,7 @@
       ]
     },
     {
-      "id": 75,
+      "id": 77,
       "speaker": "Phil",
       "start": 360.97,
       "end": 366.33,
@@ -5522,11 +5535,11 @@
       ]
     },
     {
-      "id": 76,
+      "id": 78,
       "speaker": "Phil",
       "start": 367.06,
       "end": 378.07,
-      "text": "Once again, our six minutes are up but if you want ways to help your English flourish, try the quiz and worksheet for this episode available now on our website, BBC Learning English dot com.",
+      "text": "Once again, our six minutes are up, but if you want ways to help your English flourish, try the quiz and worksheet for this episode, available now on our website, BBC Learning English dot com.",
       "words": [
         {
           "text": "Once",
@@ -5559,7 +5572,7 @@
           "end": 368.71
         },
         {
-          "text": "up",
+          "text": "up,",
           "start": 368.71,
           "end": 368.91
         },
@@ -5649,7 +5662,7 @@
           "end": 373.59
         },
         {
-          "text": "episode",
+          "text": "episode,",
           "start": 373.59,
           "end": 374.03
         },
@@ -5706,8 +5719,8 @@
       ]
     },
     {
-      "id": 77,
-      "speaker": "Georgie",
+      "id": 79,
+      "speaker": "Phil",
       "start": 378.42,
       "end": 379.15,
       "text": "Goodbye for now.",
@@ -5730,7 +5743,7 @@
       ]
     },
     {
-      "id": 78,
+      "id": 80,
       "speaker": "Georgie",
       "start": 379.25,
       "end": 379.86,
@@ -5744,11 +5757,11 @@
       ]
     },
     {
-      "id": 79,
-      "speaker": "Georgie",
+      "id": 81,
+      "speaker": "片头片尾",
       "start": 381.7,
-      "end": 383.3,
-      "text": "Six Minute English",
+      "end": 387.35,
+      "text": "Six minute English from BBC Learning English dot com.",
       "words": [
         {
           "text": "Six",
@@ -5756,7 +5769,7 @@
           "end": 382.14
         },
         {
-          "text": "Minute",
+          "text": "minute",
           "start": 382.14,
           "end": 382.54
         },
@@ -5764,16 +5777,7 @@
           "text": "English",
           "start": 382.54,
           "end": 383.3
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "speaker": "片头片尾",
-      "start": 383.3,
-      "end": 387.35,
-      "text": "from BBC Learning English dot com.",
-      "words": [
+        },
         {
           "text": "from",
           "start": 383.3,
@@ -5807,5 +5811,7 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.1"
+  "engine": "slicing/1.2.0",
+  "recording": "30eb80b08d3aa5b459bc197a72c32643284aaf5957536821bf5ccc6eeb7c02ac",
+  "timelineVersion": "5a0d80c3a6dfc07d299d586c1b533bec1114883d729e85b22822d7370d4d758c"
 }

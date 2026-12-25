@@ -3,26 +3,29 @@
   "title": "Grown-ups buying kids' toys",
   "source": "BBC Learning English · 6 Minute English",
   "audio": "audio.m4a",
+  "engine": "slicing/1.2.0",
+  "recording": "38e2a62a450579f4a3f34b1f63bf50ebd67860bed4cb310b7c1923ebf727d179",
+  "timelineVersion": "6ef724b66cf684c34af934dccbfbf165b8f124bd2c77d2bc0fce81471ab15231",
   "bodyStart": 31.25,
   "sections": [
     {
       "first": 5,
-      "last": 26,
+      "last": 24,
       "title": "大人也爱玩玩具"
     },
     {
-      "first": 27,
-      "last": 34,
+      "first": 25,
+      "last": 32,
       "title": "她为什么又开始买玩具"
     },
     {
-      "first": 35,
-      "last": 49,
+      "first": 33,
+      "last": 47,
       "title": "疫情让收藏玩具变贵"
     },
     {
-      "first": 50,
-      "last": 59,
+      "first": 48,
+      "last": 56,
       "title": "复习单词和道别"
     }
   ],
@@ -1772,17 +1775,26 @@
           "key": "phil"
         }
       ],
-      "zh": "Phil，你还有小时候的玩具吗？",
+      "zh": "菲尔，你小时候的玩具还留着吗？",
       "notes": [
         {
           "words": [
-            0,
+            0
+          ],
+          "text": "Do",
+          "pos": "aux.",
+          "ipa": "/duː/",
+          "zh": "（构成一般疑问句）",
+          "more": true
+        },
+        {
+          "words": [
             1
           ],
-          "text": "Do you",
-          "pos": "词组",
-          "ipa": "/duː juː/",
-          "zh": "你（用于提问）",
+          "text": "you",
+          "pos": "pron.",
+          "ipa": "/juː/",
+          "zh": "你",
           "more": true
         },
         {
@@ -1792,7 +1804,7 @@
           "text": "still",
           "pos": "adv.",
           "ipa": "/stɪl/",
-          "zh": "还，仍然",
+          "zh": "仍然",
           "more": true
         },
         {
@@ -1810,7 +1822,7 @@
             4
           ],
           "text": "any",
-          "pos": "adj.",
+          "pos": "det.",
           "ipa": "/ˈeni/",
           "zh": "一些（用于疑问句）",
           "more": true
@@ -1822,7 +1834,7 @@
           "text": "toys",
           "pos": "n.",
           "ipa": "/tɔɪz/",
-          "zh": "玩具",
+          "zh": "玩具（复数）",
           "more": true
         },
         {
@@ -1862,7 +1874,7 @@
           "text": "were",
           "pos": "v.",
           "ipa": "/wɜː(r)/",
-          "zh": "是（be的过去式）",
+          "zh": "是（are的过去式）",
           "more": true
         },
         {
@@ -1899,39 +1911,17 @@
     },
     {
       "id": 10,
-      "speaker": "Beth",
+      "speaker": "Phil",
       "start": 49.11,
-      "end": 49.71,
-      "text": "Um,",
+      "end": 51.65,
+      "text": "Um, a couple, but I gave them to my kids.",
       "words": [
         {
           "text": "Um,",
           "start": 49.4,
           "end": 49.68,
           "key": "um"
-        }
-      ],
-      "zh": "嗯，",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Um",
-          "pos": "int.",
-          "ipa": "/ʌm/",
-          "zh": "嗯（表示犹豫）",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "speaker": "Phil",
-      "start": 49.85,
-      "end": 51.65,
-      "text": "a couple, but I gave them to my kids.",
-      "words": [
+        },
         {
           "text": "a",
           "start": 49.92,
@@ -1987,22 +1977,32 @@
           "key": "kids"
         }
       ],
-      "zh": "有几个，但我给我孩子了。",
+      "zh": "嗯，有几个，不过都给我孩子了。",
       "notes": [
         {
           "words": [
-            0,
-            1
+            0
           ],
-          "text": "a couple",
-          "pos": "词组",
-          "ipa": "/ə ˈkʌpl/",
-          "zh": "几个；两三个",
+          "text": "Um",
+          "pos": "int.",
+          "ipa": "/ʌm/",
+          "zh": "嗯（犹豫时用）",
           "more": true
         },
         {
           "words": [
+            1,
             2
+          ],
+          "text": "a couple",
+          "pos": "词组",
+          "ipa": "/ə ˈkʌpl/",
+          "zh": "几个；一些",
+          "more": true
+        },
+        {
+          "words": [
+            3
           ],
           "text": "but",
           "pos": "conj.",
@@ -2012,7 +2012,7 @@
         },
         {
           "words": [
-            3
+            4
           ],
           "text": "I",
           "pos": "pron.",
@@ -2022,37 +2022,37 @@
         },
         {
           "words": [
-            4
+            5
           ],
           "text": "gave",
           "pos": "v.",
           "ipa": "/ɡeɪv/",
-          "zh": "给（give 的过去式）",
-          "more": true
-        },
-        {
-          "words": [
-            5
-          ],
-          "text": "them",
-          "pos": "pron.",
-          "ipa": "/ðem/",
-          "zh": "它们",
+          "zh": "给（give的过去式）",
           "more": true
         },
         {
           "words": [
             6
           ],
-          "text": "to",
-          "pos": "prep.",
-          "ipa": "/tə/",
-          "zh": "给；向",
+          "text": "them",
+          "pos": "pron.",
+          "ipa": "/ðem/",
+          "zh": "它们（指玩具）",
           "more": true
         },
         {
           "words": [
             7
+          ],
+          "text": "to",
+          "pos": "prep.",
+          "ipa": "/tuː/",
+          "zh": "给；向",
+          "more": true
+        },
+        {
+          "words": [
+            8
           ],
           "text": "my",
           "pos": "pron.",
@@ -2062,7 +2062,7 @@
         },
         {
           "words": [
-            8
+            9
           ],
           "text": "kids",
           "pos": "n.",
@@ -2073,7 +2073,7 @@
       ]
     },
     {
-      "id": 12,
+      "id": 11,
       "speaker": "Beth",
       "start": 51.92,
       "end": 56.85,
@@ -2158,7 +2158,7 @@
           "key": "think"
         }
       ],
-      "zh": "其实现在啊，大人玩玩具这事儿，比你想象的常见多了。",
+      "zh": "其实现在，大人玩玩具比你想的要常见多了。",
       "notes": [
         {
           "words": [
@@ -2167,7 +2167,7 @@
           "text": "Well",
           "pos": "int.",
           "ipa": "/wel/",
-          "zh": "嗯（用于引出话题）",
+          "zh": "嗯，那么",
           "more": true
         },
         {
@@ -2207,7 +2207,7 @@
           "text": "with",
           "pos": "prep.",
           "ipa": "/wɪð/",
-          "zh": "用……玩",
+          "zh": "和……一起玩",
           "more": true
         },
         {
@@ -2293,11 +2293,11 @@
       ]
     },
     {
-      "id": 13,
+      "id": 12,
       "speaker": "Beth",
       "start": 57.25,
       "end": 75.93,
-      "text": "Recent estimates suggest that adults buying kids' toys for themselves account for between 30 and 40%% of the entire toy market so many that advertisers have come up with a term for them, kidults, adults who are interested in toys and games intended for children.",
+      "text": "Recent estimates suggest that adults buying kids' toys for themselves account for between 30 and 40% of the entire toy market, so many that advertisers have come up with a term for them, kidults, adults who are interested in toys and games intended for children.",
       "words": [
         {
           "text": "Recent",
@@ -2390,7 +2390,7 @@
           "key": "and"
         },
         {
-          "text": "40%%",
+          "text": "40%",
           "start": 64.1,
           "end": 64.94,
           "key": "40"
@@ -2420,7 +2420,7 @@
           "key": "toy"
         },
         {
-          "text": "market",
+          "text": "market,",
           "start": 66.34,
           "end": 66.74,
           "key": "market"
@@ -2570,7 +2570,7 @@
           "key": "children"
         }
       ],
-      "zh": "最近的估计说，给自己买儿童玩具的成年人占了整个玩具市场的 30% 到 40%，多到广告商给他们起了个名字：kidults，就是喜欢儿童玩具和游戏的成年人。",
+      "zh": "最近的估计说，大人给自己买小孩玩具，占了整个玩具市场的30%到40%。人太多了，广告商就给他们起了个名字叫 kidult，就是爱玩小孩玩具和游戏的大人。",
       "notes": [
         {
           "words": [
@@ -2637,9 +2637,9 @@
             6
           ],
           "text": "kids'",
-          "pos": "adj.",
+          "pos": "n.",
           "ipa": "/kɪdz/",
-          "zh": "儿童的",
+          "zh": "孩子们的",
           "more": true
         },
         {
@@ -2659,7 +2659,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "为",
+          "zh": "给",
           "more": true
         },
         {
@@ -2709,7 +2709,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -2717,9 +2717,9 @@
           "words": [
             15
           ],
-          "text": "40%%",
+          "text": "40%",
           "pos": "num.",
-          "ipa": "/ˈfɔːti pəˈsent/",
+          "ipa": "/ˈfɔːti pə ˈsent/",
           "zh": "百分之四十",
           "more": true
         },
@@ -2729,7 +2729,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……的",
           "more": true
         },
@@ -2740,7 +2740,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（定冠词）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -2775,32 +2775,14 @@
         },
         {
           "words": [
-            21
-          ],
-          "text": "so",
-          "pos": "adv.",
-          "ipa": "/səʊ/",
-          "zh": "如此",
-          "more": true
-        },
-        {
-          "words": [
-            22
-          ],
-          "text": "many",
-          "pos": "adj.",
-          "ipa": "/ˈmeni/",
-          "zh": "多",
-          "more": true
-        },
-        {
-          "words": [
+            21,
+            22,
             23
           ],
-          "text": "that",
-          "pos": "conj.",
-          "ipa": "/ðæt/",
-          "zh": "以至于",
+          "text": "so many that",
+          "pos": "词组",
+          "ipa": "/səʊ ˈmeni ðæt/",
+          "zh": "如此多以至于",
           "more": true
         },
         {
@@ -2819,8 +2801,8 @@
           ],
           "text": "have",
           "pos": "aux.",
-          "ipa": "/həv/",
-          "zh": "（构成完成时）",
+          "ipa": "/hæv/",
+          "zh": "（构成现在完成时）",
           "more": true
         },
         {
@@ -2852,7 +2834,7 @@
           "text": "term",
           "pos": "n.",
           "ipa": "/tɜːm/",
-          "zh": "术语",
+          "zh": "术语；称呼",
           "more": true
         },
         {
@@ -2862,7 +2844,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "给",
+          "zh": "用于；给",
           "more": true
         },
         {
@@ -2871,7 +2853,7 @@
           ],
           "text": "them",
           "pos": "pron.",
-          "ipa": "/ðəm/",
+          "ipa": "/ðem/",
           "zh": "他们",
           "more": true
         },
@@ -2882,7 +2864,7 @@
           "text": "kidults",
           "pos": "n.",
           "ipa": "/ˈkɪdʌlts/",
-          "zh": "成年儿童",
+          "zh": "大小孩（成人儿童）",
           "more": true
         },
         {
@@ -2902,7 +2884,7 @@
           "text": "who",
           "pos": "pron.",
           "ipa": "/huː/",
-          "zh": "……的人",
+          "zh": "（引导定语从句）",
           "more": true
         },
         {
@@ -2917,22 +2899,13 @@
         },
         {
           "words": [
-            37
-          ],
-          "text": "interested",
-          "pos": "adj.",
-          "ipa": "/ˈɪntrəstɪd/",
-          "zh": "感兴趣的",
-          "more": true
-        },
-        {
-          "words": [
+            37,
             38
           ],
-          "text": "in",
-          "pos": "prep.",
-          "ipa": "/ɪn/",
-          "zh": "对……",
+          "text": "interested in",
+          "pos": "词组",
+          "ipa": "/ˈɪntrəstɪd ɪn/",
+          "zh": "对……感兴趣",
           "more": true
         },
         {
@@ -2951,7 +2924,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -2972,7 +2945,7 @@
           "text": "intended",
           "pos": "v.",
           "ipa": "/ɪnˈtendɪd/",
-          "zh": "专为……设计",
+          "zh": "为……设计的",
           "more": true
         },
         {
@@ -2998,7 +2971,7 @@
       ]
     },
     {
-      "id": 14,
+      "id": 13,
       "speaker": "Phil",
       "start": 76.48,
       "end": 84.79,
@@ -3101,7 +3074,7 @@
           "key": "themselves"
         }
       ],
-      "zh": "光去年十月到十二月，美国的 kidults 就给自己花了超过 15 亿美元买玩具。",
+      "zh": "光去年10月到12月，美国的 kidult 就给自己花了超过15亿美元买玩具。",
       "notes": [
         {
           "words": [
@@ -3110,7 +3083,7 @@
           "text": "Between",
           "pos": "prep.",
           "ipa": "/bɪˈtwiːn/",
-          "zh": "在…期间",
+          "zh": "在……之间",
           "more": true
         },
         {
@@ -3139,7 +3112,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -3160,7 +3133,7 @@
           "text": "alone",
           "pos": "adv.",
           "ipa": "/əˈləʊn/",
-          "zh": "仅仅（这期间）",
+          "zh": "仅仅",
           "more": true
         },
         {
@@ -3180,7 +3153,7 @@
           "text": "kidults",
           "pos": "n.",
           "ipa": "/ˈkɪdʌlts/",
-          "zh": "大小孩（爱玩具的成人）",
+          "zh": "成年儿童（爱玩玩具的成年人）",
           "more": true
         },
         {
@@ -3209,7 +3182,7 @@
           ],
           "text": "$1.5",
           "pos": "num.",
-          "ipa": "/ˈwʌn pɔɪnt faɪv ˈdɒləz/",
+          "ipa": "/wʌn pɔɪnt faɪv ˈdɒləz/",
           "zh": "1.5美元",
           "more": true
         },
@@ -3230,7 +3203,7 @@
           "text": "on",
           "pos": "prep.",
           "ipa": "/ɒn/",
-          "zh": "在…上（花费）",
+          "zh": "在……上（花费）",
           "more": true
         },
         {
@@ -3266,7 +3239,7 @@
       ]
     },
     {
-      "id": 15,
+      "id": 14,
       "speaker": "Phil",
       "start": 85.45,
       "end": 93.07,
@@ -3637,7 +3610,7 @@
       ]
     },
     {
-      "id": 16,
+      "id": 15,
       "speaker": "Phil",
       "start": 93.35,
       "end": 98.86,
@@ -3921,7 +3894,7 @@
       ]
     },
     {
-      "id": 17,
+      "id": 16,
       "speaker": "Beth",
       "start": 99.24,
       "end": 109.23,
@@ -4365,7 +4338,7 @@
       ]
     },
     {
-      "id": 18,
+      "id": 17,
       "speaker": "Beth",
       "start": 109.45,
       "end": 112.13,
@@ -4414,7 +4387,7 @@
           "key": "vocabulary"
         }
       ],
-      "zh": "我们还会学一些有用的新词汇。",
+      "zh": "我们还会学一些有用的新词。",
       "notes": [
         {
           "words": [
@@ -4433,7 +4406,7 @@
           "text": "also",
           "pos": "adv.",
           "ipa": "/ˈɔːlsəʊ/",
-          "zh": "也",
+          "zh": "也，还",
           "more": true
         },
         {
@@ -4443,7 +4416,7 @@
           "text": "learn",
           "pos": "v.",
           "ipa": "/lɜːn/",
-          "zh": "学习",
+          "zh": "学习，学会",
           "more": true
         },
         {
@@ -4489,11 +4462,11 @@
       ]
     },
     {
-      "id": 19,
+      "id": 18,
       "speaker": "Beth",
       "start": 112.13,
       "end": 120.97,
-      "text": "And remember, you'll find a transcript for this episode, along with all the new words and phrases on our website, bbc learning English dot com.",
+      "text": "And remember, you'll find a transcript for this episode, along with all the new words and phrases on our website, bbc learning english dot com.",
       "words": [
         {
           "text": "And",
@@ -4628,7 +4601,7 @@
           "key": "learning"
         },
         {
-          "text": "English",
+          "text": "english",
           "start": 120.12,
           "end": 120.48,
           "key": "english"
@@ -4646,7 +4619,7 @@
           "key": "com"
         }
       ],
-      "zh": "记住，你可以在我们的网站 bbc learning English dot com 找到这一集的文字稿和所有新词和短语。",
+      "zh": "对了，这集的文字稿和所有新词新短语，都能在我们网站 bbc learning english dot com 上找到。",
       "notes": [
         {
           "words": [
@@ -4654,7 +4627,7 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "而且",
           "more": true
         },
@@ -4675,7 +4648,7 @@
           "text": "you'll",
           "pos": "缩写",
           "ipa": "/juːl/",
-          "zh": "= you will 你将会",
+          "zh": "= you will 你会",
           "more": true
         },
         {
@@ -4715,7 +4688,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "给",
+          "zh": "关于",
           "more": true
         },
         {
@@ -4723,9 +4696,9 @@
             7
           ],
           "text": "this",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/ðɪs/",
-          "zh": "这个",
+          "zh": "这",
           "more": true
         },
         {
@@ -4754,7 +4727,7 @@
             11
           ],
           "text": "all",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/ɔːl/",
           "zh": "所有的",
           "more": true
@@ -4766,7 +4739,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这（些）",
           "more": true
         },
         {
@@ -4795,7 +4768,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -4845,10 +4818,10 @@
             21,
             22
           ],
-          "text": "bbc learning English",
+          "text": "bbc learning english",
           "pos": "名字",
           "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ/",
-          "zh": "网站名",
+          "zh": "节目名",
           "more": false
         },
         {
@@ -4874,7 +4847,7 @@
       ]
     },
     {
-      "id": 20,
+      "id": 19,
       "speaker": "Phil",
       "start": 121.22,
       "end": 123.49,
@@ -4935,7 +4908,7 @@
           "key": "beth"
         }
       ],
-      "zh": "但首先，Beth，我有个问题问你。",
+      "zh": "不过先问你个问题，贝丝。",
       "notes": [
         {
           "words": [
@@ -5030,7 +5003,7 @@
       ]
     },
     {
-      "id": 21,
+      "id": 20,
       "speaker": "Phil",
       "start": 123.9,
       "end": 128.8,
@@ -5218,7 +5191,7 @@
       ]
     },
     {
-      "id": 22,
+      "id": 21,
       "speaker": "Phil",
       "start": 128.88,
       "end": 134.93,
@@ -5436,7 +5409,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 22,
       "speaker": "Phil",
       "start": 135.3,
       "end": 144.46,
@@ -5710,7 +5683,7 @@
       ]
     },
     {
-      "id": 24,
+      "id": 23,
       "speaker": "Beth",
       "start": 145.05,
       "end": 148.62,
@@ -5777,7 +5750,7 @@
           "key": "potter"
         }
       ],
-      "zh": "我猜霍格沃茨，因为我喜欢哈利波特。",
+      "zh": "我猜是霍格沃茨，因为我喜欢哈利·波特。",
       "notes": [
         {
           "words": [
@@ -5796,8 +5769,8 @@
           ],
           "text": "going to",
           "pos": "词组",
-          "ipa": "/ˈɡəʊɪŋ tə/",
-          "zh": "打算（做某事）",
+          "ipa": "/ˈɡəʊɪŋ tuː/",
+          "zh": "将要，打算",
           "more": true
         },
         {
@@ -5817,7 +5790,7 @@
           "text": "Hogwarts",
           "pos": "名字",
           "ipa": "/ˈhɒɡwɔːts/",
-          "zh": "霍格沃茨（魔法学校名）",
+          "zh": "霍格沃茨（学校名）",
           "more": false
         },
         {
@@ -5864,40 +5837,18 @@
       ]
     },
     {
-      "id": 25,
-      "speaker": "Beth",
+      "id": 24,
+      "speaker": "Phil",
       "start": 149.02,
-      "end": 149.45,
-      "text": "Okay,",
+      "end": 152.7,
+      "text": "Okay, Well, we'll find out the answer later in the program.",
       "words": [
         {
           "text": "Okay,",
           "start": 149.25,
           "end": 149.45,
           "key": "okay"
-        }
-      ],
-      "zh": "好的，",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Okay",
-          "pos": "int.",
-          "ipa": "/ˌəʊˈkeɪ/",
-          "zh": "好；好吧",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 26,
-      "speaker": "Phil",
-      "start": 149.45,
-      "end": 152.97,
-      "text": "Well, we'll find out the answer later in the program.",
-      "words": [
+        },
         {
           "text": "Well,",
           "start": 149.53,
@@ -5959,21 +5910,31 @@
           "key": "program"
         }
       ],
-      "zh": "嗯，我们稍后在节目里揭晓答案。",
+      "zh": "好，答案我们节目后面再揭晓。",
       "notes": [
         {
           "words": [
             0
           ],
-          "text": "Well",
+          "text": "Okay",
           "pos": "int.",
-          "ipa": "/wel/",
-          "zh": "嗯（用于引出话）",
+          "ipa": "/ˌəʊˈkeɪ/",
+          "zh": "好的",
           "more": true
         },
         {
           "words": [
             1
+          ],
+          "text": "Well",
+          "pos": "int.",
+          "ipa": "/wel/",
+          "zh": "嗯（表示停顿）",
+          "more": true
+        },
+        {
+          "words": [
+            2
           ],
           "text": "we'll",
           "pos": "缩写",
@@ -5983,28 +5944,28 @@
         },
         {
           "words": [
-            2,
-            3
+            3,
+            4
           ],
           "text": "find out",
           "pos": "词组",
           "ipa": "/faɪnd aʊt/",
-          "zh": "查明；弄清",
-          "more": true
-        },
-        {
-          "words": [
-            4
-          ],
-          "text": "the",
-          "pos": "art.",
-          "ipa": "/ðə/",
-          "zh": "这（特指）",
+          "zh": "查明，找出",
           "more": true
         },
         {
           "words": [
             5
+          ],
+          "text": "the",
+          "pos": "art.",
+          "ipa": "/ðə/",
+          "zh": "这，那（定冠词）",
+          "more": true
+        },
+        {
+          "words": [
+            6
           ],
           "text": "answer",
           "pos": "n.",
@@ -6014,17 +5975,17 @@
         },
         {
           "words": [
-            6
+            7
           ],
           "text": "later",
           "pos": "adv.",
           "ipa": "/ˈleɪtə(r)/",
-          "zh": "稍后；后来",
+          "zh": "稍后，后来",
           "more": true
         },
         {
           "words": [
-            7
+            8
           ],
           "text": "in",
           "pos": "prep.",
@@ -6034,17 +5995,17 @@
         },
         {
           "words": [
-            8
+            9
           ],
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这（特指）",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
           "words": [
-            9
+            10
           ],
           "text": "program",
           "pos": "n.",
@@ -6055,7 +6016,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 25,
       "speaker": "Phil",
       "start": 153.34,
       "end": 161.49,
@@ -6206,7 +6167,7 @@
           "key": "online"
         }
       ],
-      "zh": "Lisa Lee 是个住在温哥华的玩具制作者，也是 Leather Monsters 的老板，这是一个皮革毛绒玩具品牌，她在网上做广告。",
+      "zh": "丽莎·李是温哥华的玩具制作者，也是 Leather Monsters 的老板，这是个皮制 plushies 的品牌，她在网上做广告。",
       "notes": [
         {
           "words": [
@@ -6266,7 +6227,7 @@
           "text": "based",
           "pos": "adj.",
           "ipa": "/beɪst/",
-          "zh": "位于……的",
+          "zh": "总部设在……的",
           "more": true
         },
         {
@@ -6295,7 +6256,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -6433,7 +6394,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 26,
       "speaker": "Phil",
       "start": 161.87,
       "end": 169.42,
@@ -6738,7 +6699,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 27,
       "speaker": "Lise Lee",
       "start": 169.83,
       "end": 184.65,
@@ -7003,7 +6964,7 @@
           "key": "joy"
         }
       ],
-      "zh": "当我有了稳定的工作和 disposable income（可支配收入）后，我有点重新发现了对毛绒玩具的热爱，又开始买它们了，因为我一直喜欢收集东西，因为，你知道，它们给我带来快乐，带来欢乐。",
+      "zh": "等我有了稳定工作、有了 disposable income，我就又找回了对毛绒玩具的爱，又开始买了。因为我一直喜欢收集东西，它们能给我快乐，让我开心。",
       "notes": [
         {
           "words": [
@@ -7032,8 +6993,8 @@
           ],
           "text": "kind of",
           "pos": "词组",
-          "ipa": "/kaɪnd əv/",
-          "zh": "有点儿",
+          "ipa": "/ˈkaɪnd əv/",
+          "zh": "有点儿，算是",
           "more": true
         },
         {
@@ -7083,7 +7044,7 @@
           "text": "with",
           "pos": "prep.",
           "ipa": "/wɪð/",
-          "zh": "有",
+          "zh": "有，带有",
           "more": true
         },
         {
@@ -7093,7 +7054,7 @@
           "text": "disposable",
           "pos": "adj.",
           "ipa": "/dɪˈspəʊzəbl/",
-          "zh": "可支配的",
+          "zh": "可自由支配的",
           "more": true
         },
         {
@@ -7123,8 +7084,8 @@
           ],
           "text": "kind of",
           "pos": "词组",
-          "ipa": "/kaɪnd əv/",
-          "zh": "有点儿",
+          "ipa": "/ˈkaɪnd əv/",
+          "zh": "有点儿，算是",
           "more": true
         },
         {
@@ -7164,7 +7125,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "对",
+          "zh": "对……的",
           "more": true
         },
         {
@@ -7174,7 +7135,7 @@
           "text": "soft",
           "pos": "adj.",
           "ipa": "/sɒft/",
-          "zh": "软的",
+          "zh": "柔软的",
           "more": true
         },
         {
@@ -7193,8 +7154,8 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "然后",
+          "ipa": "/ænd/",
+          "zh": "而且，并且",
           "more": true
         },
         {
@@ -7233,7 +7194,7 @@
           ],
           "text": "them",
           "pos": "pron.",
-          "ipa": "/ðəm/",
+          "ipa": "/ðem/",
           "zh": "它们",
           "more": true
         },
@@ -7244,7 +7205,7 @@
           "text": "again",
           "pos": "adv.",
           "ipa": "/əˈɡen/",
-          "zh": "又",
+          "zh": "又，再",
           "more": true
         },
         {
@@ -7274,7 +7235,7 @@
           "text": "always",
           "pos": "adv.",
           "ipa": "/ˈɔːlweɪz/",
-          "zh": "一直",
+          "zh": "一直，总是",
           "more": true
         },
         {
@@ -7284,7 +7245,7 @@
           "text": "loved",
           "pos": "v.",
           "ipa": "/lʌvd/",
-          "zh": "喜欢",
+          "zh": "喜爱",
           "more": true
         },
         {
@@ -7411,11 +7372,11 @@
       ]
     },
     {
-      "id": 30,
+      "id": 28,
       "speaker": "Lise Lee",
       "start": 184.65,
       "end": 196.02,
-      "text": "And I think also a big pillar of my channel and my content is reconnecting with my childhood and healing that inner child and I think the toys also play a part in that.",
+      "text": "And I think also a big pillar of my channel and my content is reconnecting with my childhood and healing that inner child, and I think the toys also play a part in that.",
       "words": [
         {
           "text": "And",
@@ -7550,7 +7511,7 @@
           "key": "inner"
         },
         {
-          "text": "child",
+          "text": "child,",
           "start": 192.57,
           "end": 192.85,
           "key": "child"
@@ -7622,7 +7583,7 @@
           "key": "that"
         }
       ],
-      "zh": "我觉得我频道和内容的一大支柱就是重新连接我的童年，治愈那个 inner child（内心小孩），我觉得玩具也在其中起了作用。",
+      "zh": "我觉得我频道和内容的一大支柱，就是重新连接童年、治愈那个 inner child，玩具在这当中也起了作用。",
       "notes": [
         {
           "words": [
@@ -7630,7 +7591,7 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "而且",
           "more": true
         },
@@ -7691,7 +7652,7 @@
           "text": "pillar",
           "pos": "n.",
           "ipa": "/ˈpɪlə(r)/",
-          "zh": "支柱；核心部分",
+          "zh": "支柱",
           "more": true
         },
         {
@@ -7730,7 +7691,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -7781,7 +7742,7 @@
           "text": "with",
           "pos": "prep.",
           "ipa": "/wɪð/",
-          "zh": "与……",
+          "zh": "与",
           "more": true
         },
         {
@@ -7810,7 +7771,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -7842,7 +7803,7 @@
           "text": "inner child",
           "pos": "词组",
           "ipa": "/ˈɪnə tʃaɪld/",
-          "zh": "内心的孩子",
+          "zh": "内心小孩",
           "more": true
         },
         {
@@ -7851,7 +7812,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "而且",
           "more": true
         },
@@ -7931,7 +7892,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 29,
       "speaker": "Beth",
       "start": 196.02,
       "end": 201.4,
@@ -8016,7 +7977,7 @@
           "key": "income"
         }
       ],
-      "zh": "Lisa 成年后开始收集玩具，那时她有工作和 disposable income（可支配收入）。",
+      "zh": "丽莎是成年后有了工作和 disposable income 才开始收集玩具的。",
       "notes": [
         {
           "words": [
@@ -8024,8 +7985,8 @@
           ],
           "text": "Lisa",
           "pos": "名字",
-          "ipa": "/ˈliːzə/",
-          "zh": "人名（主持人）",
+          "ipa": "/ˈliːsə/",
+          "zh": "人名（莉萨）",
           "more": false
         },
         {
@@ -8105,7 +8066,7 @@
           "text": "a",
           "pos": "art.",
           "ipa": "/ə/",
-          "zh": "一个",
+          "zh": "一份",
           "more": true
         },
         {
@@ -8124,7 +8085,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -8135,14 +8096,14 @@
           ],
           "text": "disposable income",
           "pos": "词组",
-          "ipa": "/dɪˈspəʊzəbl ˈɪnkʌm/",
+          "ipa": "/dɪˌspəʊzəbl ˈɪnkʌm/",
           "zh": "可支配收入",
           "more": true
         }
       ]
     },
     {
-      "id": 32,
+      "id": 30,
       "speaker": "Beth",
       "start": 201.86,
       "end": 206.75,
@@ -8351,7 +8312,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 31,
       "speaker": "Beth",
       "start": 207.05,
       "end": 209.23,
@@ -8507,7 +8468,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 32,
       "speaker": "Phil",
       "start": 209.82,
       "end": 221.83,
@@ -9063,7 +9024,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 33,
       "speaker": "Beth",
       "start": 222.23,
       "end": 226.91,
@@ -9283,7 +9244,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 34,
       "speaker": "Beth",
       "start": 227.45,
       "end": 235.73,
@@ -9572,7 +9533,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 35,
       "speaker": "Beth",
       "start": 236.14,
       "end": 244.53,
@@ -9900,7 +9861,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 36,
       "speaker": "Jay Glatfelter",
       "start": 244.72,
       "end": 250.66,
@@ -10009,7 +9970,7 @@
           "key": "collecting"
         }
       ],
-      "zh": "然后发生的是，一大群新收藏者有点跳进了玩具收藏。",
+      "zh": "后来发生的事就是，一大帮新收藏者一下子涌进了玩具收藏圈。",
       "notes": [
         {
           "words": [
@@ -10017,8 +9978,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "然后",
+          "ipa": "/ænd/",
+          "zh": "然后，接着",
           "more": true
         },
         {
@@ -10028,7 +9989,7 @@
           "text": "then",
           "pos": "adv.",
           "ipa": "/ðen/",
-          "zh": "然后",
+          "zh": "然后，接着",
           "more": true
         },
         {
@@ -10038,7 +9999,7 @@
           "text": "what",
           "pos": "pron.",
           "ipa": "/wɒt/",
-          "zh": "……的事",
+          "zh": "什么（引导主语从句）",
           "more": true
         },
         {
@@ -10058,7 +10019,7 @@
           "text": "was",
           "pos": "v.",
           "ipa": "/wɒz/",
-          "zh": "是",
+          "zh": "是（系动词）",
           "more": true
         },
         {
@@ -10074,22 +10035,13 @@
         {
           "words": [
             6,
-            7
+            7,
+            8
           ],
           "text": "a whole bunch of",
           "pos": "词组",
           "ipa": "/ə həʊl bʌntʃ əv/",
-          "zh": "一大堆",
-          "more": true
-        },
-        {
-          "words": [
-            8
-          ],
-          "text": "of",
-          "pos": "prep.",
-          "ipa": "/əv/",
-          "zh": "……的",
+          "zh": "一大堆，许多",
           "more": true
         },
         {
@@ -10119,8 +10071,8 @@
           ],
           "text": "kind of",
           "pos": "词组",
-          "ipa": "/kaɪnd əv/",
-          "zh": "有点儿",
+          "ipa": "/ˈkaɪnd əv/",
+          "zh": "有点儿，有点",
           "more": true
         },
         {
@@ -10130,7 +10082,7 @@
           "text": "jumped",
           "pos": "v.",
           "ipa": "/dʒʌmpt/",
-          "zh": "跳进",
+          "zh": "跳进，投入",
           "more": true
         },
         {
@@ -10139,8 +10091,8 @@
           ],
           "text": "into",
           "pos": "prep.",
-          "ipa": "/ˈɪntə/",
-          "zh": "进入",
+          "ipa": "/ˈɪntuː/",
+          "zh": "进入，到……里",
           "more": true
         },
         {
@@ -10166,11 +10118,11 @@
       ]
     },
     {
-      "id": 39,
+      "id": 37,
       "speaker": "Jay Glatfelter",
       "start": 250.66,
       "end": 266.67,
-      "text": "And for those of us that were into it before, we saw the prices, the secondary market prices, like explode once the pandemic happened because you had people that had time on their hands maybe they had extra money because they're not spending it by going out and now they're putting it into collecting toys.",
+      "text": "And for those of us that were into it before, we saw the prices, the secondary market prices, like explode once the pandemic happened because you had people that had time on their hands, maybe they had extra money because they're not spending it by going out, and now they're putting it into collecting toys.",
       "words": [
         {
           "text": "And",
@@ -10371,7 +10323,7 @@
           "key": "their"
         },
         {
-          "text": "hands",
+          "text": "hands,",
           "start": 261.05,
           "end": 261.41,
           "key": "hands"
@@ -10449,7 +10401,7 @@
           "key": "going"
         },
         {
-          "text": "out",
+          "text": "out,",
           "start": 263.77,
           "end": 263.97,
           "key": "out"
@@ -10503,7 +10455,7 @@
           "key": "toys"
         }
       ],
-      "zh": "对于我们这些之前就喜欢的人来说，我们看到价格，二手市场价格，在疫情发生后像爆炸一样涨，因为人们有 time on their hands（手头有时间），也许他们有额外的钱，因为他们不出去花钱了，现在他们把的钱投入到收集玩具上。",
+      "zh": "对我们这些早就喜欢的人来说，疫情一来，二手市场的价格就爆了。因为大家 time on their hands，手头有时间，可能还多出点钱，因为不出门不花钱了，现在都拿来买玩具收藏了。",
       "notes": [
         {
           "words": [
@@ -10512,7 +10464,7 @@
           "text": "And",
           "pos": "conj.",
           "ipa": "/ænd/",
-          "zh": "而",
+          "zh": "而且",
           "more": true
         },
         {
@@ -10541,7 +10493,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……中的",
           "more": true
         },
@@ -10562,7 +10514,7 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "……的人",
+          "zh": "（引导定语从句）",
           "more": true
         },
         {
@@ -10572,18 +10524,27 @@
           "text": "were",
           "pos": "v.",
           "ipa": "/wɜː(r)/",
-          "zh": "是（be 的过去式）",
+          "zh": "是（be的过去式）",
           "more": true
         },
         {
           "words": [
-            7,
+            7
+          ],
+          "text": "into",
+          "pos": "prep.",
+          "ipa": "/ˈɪntuː/",
+          "zh": "对……感兴趣",
+          "more": true
+        },
+        {
+          "words": [
             8
           ],
-          "text": "into it",
-          "pos": "词组",
-          "ipa": "/ˈɪntuː ɪt/",
-          "zh": "对……感兴趣",
+          "text": "it",
+          "pos": "pron.",
+          "ipa": "/ɪt/",
+          "zh": "它",
           "more": true
         },
         {
@@ -10613,7 +10574,7 @@
           "text": "saw",
           "pos": "v.",
           "ipa": "/sɔː/",
-          "zh": "看到（see 的过去式）",
+          "zh": "看到（see的过去式）",
           "more": true
         },
         {
@@ -10623,7 +10584,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这（些）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -10633,7 +10594,7 @@
           "text": "prices",
           "pos": "n.",
           "ipa": "/ˈpraɪsɪz/",
-          "zh": "价格",
+          "zh": "价格（复数）",
           "more": true
         },
         {
@@ -10643,19 +10604,37 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这（些）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
           "words": [
-            15,
-            16,
+            15
+          ],
+          "text": "secondary",
+          "pos": "adj.",
+          "ipa": "/ˈsekəndri/",
+          "zh": "二手的",
+          "more": true
+        },
+        {
+          "words": [
+            16
+          ],
+          "text": "market",
+          "pos": "n.",
+          "ipa": "/ˈmɑːkɪt/",
+          "zh": "市场",
+          "more": true
+        },
+        {
+          "words": [
             17
           ],
-          "text": "secondary market prices",
-          "pos": "词组",
-          "ipa": "/ˈsekəndri ˈmɑːkɪt ˈpraɪsɪz/",
-          "zh": "二级市场价格",
+          "text": "prices",
+          "pos": "n.",
+          "ipa": "/ˈpraɪsɪz/",
+          "zh": "价格（复数）",
           "more": true
         },
         {
@@ -10665,7 +10644,7 @@
           "text": "like",
           "pos": "adv.",
           "ipa": "/laɪk/",
-          "zh": "像（口语填充词）",
+          "zh": "好像（口语）",
           "more": true
         },
         {
@@ -10675,7 +10654,7 @@
           "text": "explode",
           "pos": "v.",
           "ipa": "/ɪkˈspləʊd/",
-          "zh": "激增",
+          "zh": "暴涨",
           "more": true
         },
         {
@@ -10695,7 +10674,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这（场）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -10705,7 +10684,7 @@
           "text": "pandemic",
           "pos": "n.",
           "ipa": "/pænˈdemɪk/",
-          "zh": "疫情",
+          "zh": "大流行病",
           "more": true
         },
         {
@@ -10715,7 +10694,7 @@
           "text": "happened",
           "pos": "v.",
           "ipa": "/ˈhæpənd/",
-          "zh": "发生（happen 的过去式）",
+          "zh": "发生（happen的过去式）",
           "more": true
         },
         {
@@ -10735,7 +10714,7 @@
           "text": "you",
           "pos": "pron.",
           "ipa": "/juː/",
-          "zh": "你（们）",
+          "zh": "你（泛指人们）",
           "more": true
         },
         {
@@ -10745,7 +10724,7 @@
           "text": "had",
           "pos": "v.",
           "ipa": "/hæd/",
-          "zh": "有（have 的过去式）",
+          "zh": "有（have的过去式）",
           "more": true
         },
         {
@@ -10765,20 +10744,29 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "……的人",
+          "zh": "（引导定语从句）",
           "more": true
         },
         {
           "words": [
-            29,
+            29
+          ],
+          "text": "had",
+          "pos": "v.",
+          "ipa": "/hæd/",
+          "zh": "有（have的过去式）",
+          "more": true
+        },
+        {
+          "words": [
             30,
             31,
             32,
             33
           ],
-          "text": "had time on their hands",
+          "text": "time on their hands",
           "pos": "词组",
-          "ipa": "/hæd taɪm ɒn ðeə hændz/",
+          "ipa": "/taɪm ɒn ðeə hændz/",
           "zh": "有空闲时间",
           "more": true
         },
@@ -10809,7 +10797,7 @@
           "text": "had",
           "pos": "v.",
           "ipa": "/hæd/",
-          "zh": "有（have 的过去式）",
+          "zh": "有（have的过去式）",
           "more": true
         },
         {
@@ -10899,7 +10887,7 @@
           ],
           "text": "going out",
           "pos": "词组",
-          "ipa": "/ˈɡəʊɪŋ aʊt/",
+          "ipa": "/ˌɡəʊɪŋ ˈaʊt/",
           "zh": "外出",
           "more": true
         },
@@ -10960,7 +10948,7 @@
           "text": "into",
           "pos": "prep.",
           "ipa": "/ˈɪntuː/",
-          "zh": "到……中",
+          "zh": "到……里",
           "more": true
         },
         {
@@ -10968,7 +10956,7 @@
             53
           ],
           "text": "collecting",
-          "pos": "n.",
+          "pos": "v.",
           "ipa": "/kəˈlektɪŋ/",
           "zh": "收集",
           "more": true
@@ -10980,13 +10968,13 @@
           "text": "toys",
           "pos": "n.",
           "ipa": "/tɔɪz/",
-          "zh": "玩具",
+          "zh": "玩具（复数）",
           "more": true
         }
       ]
     },
     {
-      "id": 40,
+      "id": 38,
       "speaker": "Phil",
       "start": 266.95,
       "end": 275.13,
@@ -11143,7 +11131,7 @@
           "key": "it"
         }
       ],
-      "zh": "疫情期间，人们有 time on their hands，这个习语意思是有很多空闲时间，没什么可做的。",
+      "zh": "疫情期间，人们 time on their hands，这个习语意思是空闲时间很多，没什么事可做。",
       "notes": [
         {
           "words": [
@@ -11162,7 +11150,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这、那",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -11206,7 +11194,7 @@
           "text": "an",
           "pos": "art.",
           "ipa": "/ən/",
-          "zh": "一个",
+          "zh": "一个（用于元音前）",
           "more": true
         },
         {
@@ -11216,7 +11204,7 @@
           "text": "idiom",
           "pos": "n.",
           "ipa": "/ˈɪdiəm/",
-          "zh": "习语",
+          "zh": "习语；成语",
           "more": true
         },
         {
@@ -11266,8 +11254,8 @@
           ],
           "text": "a lot of",
           "pos": "词组",
-          "ipa": "/ə lɒt əv/",
-          "zh": "很多",
+          "ipa": "/ə ˈlɒt əv/",
+          "zh": "许多",
           "more": true
         },
         {
@@ -11296,8 +11284,8 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "和",
+          "ipa": "/ænd/",
+          "zh": "和；并且",
           "more": true
         },
         {
@@ -11337,7 +11325,7 @@
           "text": "with",
           "pos": "prep.",
           "ipa": "/wɪð/",
-          "zh": "用；拿",
+          "zh": "用；对",
           "more": true
         },
         {
@@ -11353,7 +11341,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 39,
       "speaker": "Phil",
       "start": 275.59,
       "end": 279.89,
@@ -11573,7 +11561,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 40,
       "speaker": "Beth",
       "start": 280.28,
       "end": 290.33,
@@ -11886,7 +11874,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 41,
       "speaker": "Phil",
       "start": 291.0,
       "end": 305.73,
@@ -12461,7 +12449,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 42,
       "speaker": "Beth",
       "start": 306.06,
       "end": 311.43,
@@ -12720,7 +12708,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 43,
       "speaker": "Phil",
       "start": 311.7,
       "end": 312.53,
@@ -12764,7 +12752,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 44,
       "speaker": "Phil",
       "start": 312.7,
       "end": 316.01,
@@ -12968,7 +12956,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 45,
       "speaker": "Phil",
       "start": 316.52,
       "end": 319.11,
@@ -13090,7 +13078,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 46,
       "speaker": "Phil",
       "start": 319.66,
       "end": 332.5,
@@ -13247,7 +13235,7 @@
           "key": "news"
         }
       ],
-      "zh": "嗯，恐怕答案其实是乐高星球大战千年隼，根据 fsn 新闻，它的英国零售价是 734.99 英镑。",
+      "zh": "恐怕答案其实是乐高星球大战千年隼，据 fsn 新闻说，英国零售价是734.99英镑。",
       "notes": [
         {
           "words": [
@@ -13276,7 +13264,7 @@
           "text": "afraid",
           "pos": "adj.",
           "ipa": "/əˈfreɪd/",
-          "zh": "恐怕，遗憾",
+          "zh": "恐怕",
           "more": true
         },
         {
@@ -13286,7 +13274,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（定冠词）这，那",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -13316,7 +13304,7 @@
           "text": "actually",
           "pos": "adv.",
           "ipa": "/ˈæktʃuəli/",
-          "zh": "实际上，其实",
+          "zh": "实际上",
           "more": true
         },
         {
@@ -13326,7 +13314,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（定冠词）这，那",
+          "zh": "这，那（定冠词）",
           "more": true
         },
         {
@@ -13339,8 +13327,8 @@
           ],
           "text": "Lego Star Wars Millennium Falcon",
           "pos": "名字",
-          "ipa": "/ˈleɡəʊ stɑː(r) wɔːz mɪˈleniəm ˈfɔːlkən/",
-          "zh": "乐高星球大战千年隼（玩具名）",
+          "ipa": "/ˈleɡəʊ stɑː wɔːz mɪˈleniəm ˈfɔːlkən/",
+          "zh": "乐高星球大战千年隼号",
           "more": false
         },
         {
@@ -13350,7 +13338,7 @@
           "text": "which",
           "pos": "pron.",
           "ipa": "/wɪtʃ/",
-          "zh": "（关系代词）那个",
+          "zh": "它（指代前面的事物）",
           "more": true
         },
         {
@@ -13360,7 +13348,7 @@
           "text": "had",
           "pos": "v.",
           "ipa": "/hæd/",
-          "zh": "有（have的过去式）",
+          "zh": "有",
           "more": true
         },
         {
@@ -13409,7 +13397,7 @@
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……的",
           "more": true
         },
@@ -13419,9 +13407,9 @@
           ],
           "text": "£734.99",
           "pos": "num.",
-          "ipa": "/ˌsevn ˈhʌndrəd ənd ˈθɜːti fɔː ˈpaʊndz ənd ˈnaɪnti naɪn pəns/",
+          "ipa": "/ˈsevn ˈhʌndrəd ˌθɜːti fɔː ˈpaʊndz ənd ˈnaɪnti naɪn ˈpens/",
           "zh": "734.99英镑",
-          "more": true
+          "more": false
         },
         {
           "words": [
@@ -13430,7 +13418,7 @@
           ],
           "text": "according to",
           "pos": "词组",
-          "ipa": "/əˈkɔːdɪŋ tə/",
+          "ipa": "/əˈkɔːdɪŋ tuː/",
           "zh": "根据",
           "more": true
         },
@@ -13442,17 +13430,17 @@
           "text": "fsn news",
           "pos": "名字",
           "ipa": "/ˌef es ˈen njuːz/",
-          "zh": "fsn新闻（新闻网站名）",
+          "zh": "新闻网站名",
           "more": false
         }
       ]
     },
     {
-      "id": 49,
+      "id": 47,
       "speaker": "Beth",
       "start": 332.67,
-      "end": 334.74,
-      "text": "That's crazy okay,",
+      "end": 333.94,
+      "text": "That's crazy.",
       "words": [
         {
           "text": "That's",
@@ -13461,19 +13449,13 @@
           "key": "that's"
         },
         {
-          "text": "crazy",
+          "text": "crazy.",
           "start": 333.28,
           "end": 334.0,
           "key": "crazy"
-        },
-        {
-          "text": "okay,",
-          "start": 334.44,
-          "end": 334.76,
-          "key": "okay"
         }
       ],
-      "zh": "那太疯狂了，好吧，",
+      "zh": "太夸张了。",
       "notes": [
         {
           "words": [
@@ -13482,7 +13464,7 @@
           "text": "That's",
           "pos": "缩写",
           "ipa": "/ðæts/",
-          "zh": "= That is 那太",
+          "zh": "= That is 那真是",
           "more": true
         },
         {
@@ -13494,26 +13476,22 @@
           "ipa": "/ˈkreɪzi/",
           "zh": "疯狂的；难以置信的",
           "more": true
-        },
-        {
-          "words": [
-            2
-          ],
-          "text": "okay",
-          "pos": "int.",
-          "ipa": "/ˌəʊˈkeɪ/",
-          "zh": "好吧",
-          "more": true
         }
       ]
     },
     {
-      "id": 50,
+      "id": 48,
       "speaker": "Phil",
-      "start": 334.85,
+      "start": 334.19,
       "end": 342.0,
-      "text": "It's time to recap the vocabulary we've learned, starting with kidult, an adult who likes playing with toys and games intended for children.",
+      "text": "okay, It's time to recap the vocabulary we've learned, starting with kidult, an adult who likes playing with toys and games intended for children.",
       "words": [
+        {
+          "text": "okay,",
+          "start": 334.44,
+          "end": 334.76,
+          "key": "okay"
+        },
         {
           "text": "It's",
           "start": 334.92,
@@ -13653,11 +13631,21 @@
           "key": "children"
         }
       ],
-      "zh": "该复习一下我们学过的词了，先从 kidult 开始，就是喜欢玩小孩玩具和游戏的成年人。",
+      "zh": "好，我们来复习一下学过的词。先说 kidult，就是爱玩小孩玩具和游戏的大人。",
       "notes": [
         {
           "words": [
             0
+          ],
+          "text": "okay",
+          "pos": "int.",
+          "ipa": "/ˌəʊˈkeɪ/",
+          "zh": "好，那么",
+          "more": true
+        },
+        {
+          "words": [
+            1
           ],
           "text": "It's",
           "pos": "缩写",
@@ -13667,7 +13655,7 @@
         },
         {
           "words": [
-            1
+            2
           ],
           "text": "time",
           "pos": "n.",
@@ -13677,37 +13665,37 @@
         },
         {
           "words": [
-            2
+            3
           ],
           "text": "to",
           "pos": "不定式",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "不用翻译",
-          "more": true
-        },
-        {
-          "words": [
-            3
-          ],
-          "text": "recap",
-          "pos": "v.",
-          "ipa": "/ˈriːkæp/",
-          "zh": "回顾",
           "more": true
         },
         {
           "words": [
             4
           ],
-          "text": "the",
-          "pos": "art.",
-          "ipa": "/ðə/",
-          "zh": "（特指）",
+          "text": "recap",
+          "pos": "v.",
+          "ipa": "/ˈriːkæp/",
+          "zh": "回顾，总结",
           "more": true
         },
         {
           "words": [
             5
+          ],
+          "text": "the",
+          "pos": "art.",
+          "ipa": "/ðə/",
+          "zh": "这，那（定冠词）",
+          "more": true
+        },
+        {
+          "words": [
+            6
           ],
           "text": "vocabulary",
           "pos": "n.",
@@ -13717,7 +13705,7 @@
         },
         {
           "words": [
-            6
+            7
           ],
           "text": "we've",
           "pos": "缩写",
@@ -13727,57 +13715,48 @@
         },
         {
           "words": [
-            7
+            8
           ],
           "text": "learned",
           "pos": "v.",
           "ipa": "/lɜːnd/",
-          "zh": "学到",
+          "zh": "学会，学到",
           "more": true
         },
         {
           "words": [
-            8
-          ],
-          "text": "starting",
-          "pos": "v.",
-          "ipa": "/ˈstɑːtɪŋ/",
-          "zh": "开始",
-          "more": true
-        },
-        {
-          "words": [
-            9
-          ],
-          "text": "with",
-          "pos": "prep.",
-          "ipa": "/wɪð/",
-          "zh": "从……开始",
-          "more": true
-        },
-        {
-          "words": [
+            9,
             10
           ],
-          "text": "kidult",
-          "pos": "n.",
-          "ipa": "/ˈkɪdʌlt/",
-          "zh": "大小孩",
+          "text": "starting with",
+          "pos": "词组",
+          "ipa": "/ˈstɑːtɪŋ wɪð/",
+          "zh": "从……开始",
           "more": true
         },
         {
           "words": [
             11
           ],
-          "text": "an",
-          "pos": "art.",
-          "ipa": "/ən/",
-          "zh": "一个",
+          "text": "kidult",
+          "pos": "n.",
+          "ipa": "/ˈkɪdʌlt/",
+          "zh": "大小孩（爱玩玩具的成年人）",
           "more": true
         },
         {
           "words": [
             12
+          ],
+          "text": "an",
+          "pos": "art.",
+          "ipa": "/ən/",
+          "zh": "一个（用于元音前）",
+          "more": true
+        },
+        {
+          "words": [
+            13
           ],
           "text": "adult",
           "pos": "n.",
@@ -13787,17 +13766,17 @@
         },
         {
           "words": [
-            13
+            14
           ],
           "text": "who",
           "pos": "pron.",
           "ipa": "/huː/",
-          "zh": "……的人",
+          "zh": "（关系代词）……的人",
           "more": true
         },
         {
           "words": [
-            14
+            15
           ],
           "text": "likes",
           "pos": "v.",
@@ -13807,7 +13786,7 @@
         },
         {
           "words": [
-            15
+            16
           ],
           "text": "playing",
           "pos": "v.",
@@ -13817,17 +13796,17 @@
         },
         {
           "words": [
-            16
+            17
           ],
           "text": "with",
           "pos": "prep.",
           "ipa": "/wɪð/",
-          "zh": "和……一起",
+          "zh": "用，玩（某物）",
           "more": true
         },
         {
           "words": [
-            17
+            18
           ],
           "text": "toys",
           "pos": "n.",
@@ -13837,7 +13816,7 @@
         },
         {
           "words": [
-            18
+            19
           ],
           "text": "and",
           "pos": "conj.",
@@ -13847,7 +13826,7 @@
         },
         {
           "words": [
-            19
+            20
           ],
           "text": "games",
           "pos": "n.",
@@ -13857,27 +13836,27 @@
         },
         {
           "words": [
-            20
+            21
           ],
           "text": "intended",
           "pos": "v.",
           "ipa": "/ɪnˈtendɪd/",
-          "zh": "专为……设计",
-          "more": true
-        },
-        {
-          "words": [
-            21
-          ],
-          "text": "for",
-          "pos": "prep.",
-          "ipa": "/fɔː(r)/",
-          "zh": "给",
+          "zh": "为……设计的",
           "more": true
         },
         {
           "words": [
             22
+          ],
+          "text": "for",
+          "pos": "prep.",
+          "ipa": "/fɔː(r)/",
+          "zh": "给，供",
+          "more": true
+        },
+        {
+          "words": [
+            23
           ],
           "text": "children",
           "pos": "n.",
@@ -13888,7 +13867,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 49,
       "speaker": "Beth",
       "start": 342.34,
       "end": 348.6,
@@ -13997,7 +13976,7 @@
           "key": "filling"
         }
       ],
-      "zh": "Plushie 是 plush toy 的简称，就是里面塞了软布填充物的玩具娃娃或动物。",
+      "zh": "Plushie 是 plush toy 的简称，就是里面塞着软软填充物的玩具娃娃或动物。",
       "notes": [
         {
           "words": [
@@ -14129,7 +14108,7 @@
           "text": "cloth",
           "pos": "n.",
           "ipa": "/klɒθ/",
-          "zh": "布料",
+          "zh": "布",
           "more": true
         },
         {
@@ -14145,7 +14124,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 50,
       "speaker": "Phil",
       "start": 349.13,
       "end": 355.36,
@@ -14468,7 +14447,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 51,
       "speaker": "Beth",
       "start": 355.61,
       "end": 362.52,
@@ -14766,7 +14745,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 52,
       "speaker": "Phil",
       "start": 362.82,
       "end": 367.06,
@@ -14986,7 +14965,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 53,
       "speaker": "Beth",
       "start": 367.65,
       "end": 374.76,
@@ -15119,7 +15098,7 @@
           "key": "it"
         }
       ],
-      "zh": "最后，to have time on your hands 这个习语意思是闲得没事干。",
+      "zh": "最后，习语 to have time on your hands 意思是空闲时间很多，没什么事可做。",
       "notes": [
         {
           "words": [
@@ -15127,8 +15106,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而，并且",
+          "ipa": "/ænd/",
+          "zh": "而且",
           "more": true
         },
         {
@@ -15148,7 +15127,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个（特指）",
+          "zh": "这个（定冠词）",
           "more": true
         },
         {
@@ -15158,7 +15137,7 @@
           "text": "idiom",
           "pos": "n.",
           "ipa": "/ˈɪdiəm/",
-          "zh": "习语，成语",
+          "zh": "习语",
           "more": true
         },
         {
@@ -15172,7 +15151,7 @@
           ],
           "text": "to have time on your hands",
           "pos": "词组",
-          "ipa": "/tə hæv taɪm ɒn jɔː hændz/",
+          "ipa": "/tə hæv ˈtaɪm ɒn jɔː ˈhændz/",
           "zh": "有空闲时间",
           "more": true
         },
@@ -15193,7 +15172,7 @@
           "text": "having",
           "pos": "v.",
           "ipa": "/ˈhævɪŋ/",
-          "zh": "有",
+          "zh": "拥有",
           "more": true
         },
         {
@@ -15222,8 +15201,8 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "和，并且",
+          "ipa": "/ænd/",
+          "zh": "并且",
           "more": true
         },
         {
@@ -15273,7 +15252,7 @@
           "text": "with",
           "pos": "prep.",
           "ipa": "/wɪð/",
-          "zh": "用，拿",
+          "zh": "用；对",
           "more": true
         },
         {
@@ -15289,11 +15268,11 @@
       ]
     },
     {
-      "id": 56,
+      "id": 54,
       "speaker": "Beth",
       "start": 375.14,
       "end": 388.0,
-      "text": "Once again, our six minutes are up but remember, you'll find episodes about plenty more trending topics, along with a quiz and worksheet for this episode on our website, bbc learning english dot com.",
+      "text": "Once again, our six minutes are up, but remember, you'll find episodes about plenty more trending topics, along with a quiz and worksheet for this episode on our website, bbc learning english dot com.",
       "words": [
         {
           "text": "Once",
@@ -15332,7 +15311,7 @@
           "key": "are"
         },
         {
-          "text": "up",
+          "text": "up,",
           "start": 377.13,
           "end": 377.37,
           "key": "up"
@@ -15500,7 +15479,7 @@
           "key": "com"
         }
       ],
-      "zh": "又到了六分钟结束的时候，但记住，你可以在我们网站 bbc learning english dot com 上找到更多热门话题的节目，还有这集的测验和练习。",
+      "zh": "六分钟又到了。不过记得，我们网站 bbc learning english dot com 上还有更多热门话题的节目，这集的小测验和练习纸也在那儿。",
       "notes": [
         {
           "words": [
@@ -15510,7 +15489,7 @@
           "text": "Once again",
           "pos": "词组",
           "ipa": "/wʌns əˈɡen/",
-          "zh": "又一次",
+          "zh": "再一次",
           "more": true
         },
         {
@@ -15551,7 +15530,7 @@
           "text": "are up",
           "pos": "词组",
           "ipa": "/ɑːr ʌp/",
-          "zh": "结束了",
+          "zh": "（时间）到了",
           "more": true
         },
         {
@@ -15691,7 +15670,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "和",
           "more": true
         },
@@ -15702,7 +15681,7 @@
           "text": "worksheet",
           "pos": "n.",
           "ipa": "/ˈwɜːkʃiːt/",
-          "zh": "练习页",
+          "zh": "练习纸",
           "more": true
         },
         {
@@ -15712,7 +15691,7 @@
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "供……用的",
+          "zh": "给；用于",
           "more": true
         },
         {
@@ -15720,7 +15699,7 @@
             24
           ],
           "text": "this",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/ðɪs/",
           "zh": "这个",
           "more": true
@@ -15800,11 +15779,11 @@
       ]
     },
     {
-      "id": 57,
+      "id": 55,
       "speaker": "Beth",
       "start": 388.17,
       "end": 390.4,
-      "text": "See you there soon but for now, it's goodbye.",
+      "text": "See you there soon, but for now, it's goodbye.",
       "words": [
         {
           "text": "See",
@@ -15825,7 +15804,7 @@
           "key": "there"
         },
         {
-          "text": "soon",
+          "text": "soon,",
           "start": 388.81,
           "end": 389.05,
           "key": "soon"
@@ -15861,7 +15840,7 @@
           "key": "goodbye"
         }
       ],
-      "zh": "咱们网上见，现在先拜拜。",
+      "zh": "回头见，先拜拜啦。",
       "notes": [
         {
           "words": [
@@ -15891,7 +15870,7 @@
           "text": "soon",
           "pos": "adv.",
           "ipa": "/suːn/",
-          "zh": "不久",
+          "zh": "很快",
           "more": true
         },
         {
@@ -15911,8 +15890,8 @@
           ],
           "text": "for now",
           "pos": "词组",
-          "ipa": "/fɔː(r) naʊ/",
-          "zh": "暂时",
+          "ipa": "/fə ˈnaʊ/",
+          "zh": "目前",
           "more": true
         },
         {
@@ -15938,7 +15917,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 56,
       "speaker": "Phil",
       "start": 390.46,
       "end": 391.06,
@@ -15966,11 +15945,11 @@
       ]
     },
     {
-      "id": 59,
-      "speaker": "Phil",
+      "id": 57,
+      "speaker": "片头片尾",
       "start": 392.21,
-      "end": 394.21,
-      "text": "Six Minute English from",
+      "end": 396.69,
+      "text": "Six Minute English from BBC Learning English dot com.",
       "words": [
         {
           "text": "Six",
@@ -15995,41 +15974,7 @@
           "start": 393.81,
           "end": 394.21,
           "key": "from"
-        }
-      ],
-      "zh": "Six Minute English 来自",
-      "notes": [
-        {
-          "words": [
-            0,
-            1,
-            2
-          ],
-          "text": "Six Minute English",
-          "pos": "名字",
-          "ipa": "/sɪks ˈmɪnɪt ˈɪŋɡlɪʃ/",
-          "zh": "节目名",
-          "more": false
         },
-        {
-          "words": [
-            3
-          ],
-          "text": "from",
-          "pos": "prep.",
-          "ipa": "/frɒm/",
-          "zh": "来自",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "speaker": "片头片尾",
-      "start": 394.21,
-      "end": 396.69,
-      "text": "BBC Learning English dot com.",
-      "words": [
         {
           "text": "BBC",
           "start": 394.21,
@@ -16061,7 +16006,7 @@
           "key": "com"
         }
       ],
-      "zh": "BBC Learning English dot com。",
+      "zh": "来自BBC Learning English的六分钟英语，网址是 bbc learning english dot com。",
       "notes": [
         {
           "words": [
@@ -16069,15 +16014,37 @@
             1,
             2
           ],
-          "text": "BBC Learning English",
+          "text": "Six Minute English",
           "pos": "名字",
-          "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ/",
+          "ipa": "/sɪks ˈmɪnɪt ˈɪŋɡlɪʃ/",
           "zh": "节目名",
           "more": false
         },
         {
           "words": [
             3
+          ],
+          "text": "from",
+          "pos": "prep.",
+          "ipa": "/frɒm/",
+          "zh": "来自",
+          "more": true
+        },
+        {
+          "words": [
+            4,
+            5,
+            6
+          ],
+          "text": "BBC Learning English",
+          "pos": "名字",
+          "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ/",
+          "zh": "网站名",
+          "more": false
+        },
+        {
+          "words": [
+            7
           ],
           "text": "dot",
           "pos": "n.",
@@ -16087,12 +16054,12 @@
         },
         {
           "words": [
-            4
+            8
           ],
           "text": "com",
           "pos": "n.",
           "ipa": "/kɒm/",
-          "zh": "（网址）com",
+          "zh": "（网址后缀）com",
           "more": true
         }
       ]
@@ -16121,7 +16088,7 @@
       "hard": false
     },
     "account": {
-      "hard": false
+      "hard": true
     },
     "action": {
       "hard": false
@@ -16498,7 +16465,7 @@
     "goodbye": {
       "hard": false
     },
-    "grown": {
+    "grownups": {
       "hard": false
     },
     "guess": {
@@ -16625,7 +16592,7 @@
       "hard": false
     },
     "jebby": {
-      "hard": true
+      "hard": false
     },
     "job": {
       "hard": false
@@ -16700,7 +16667,7 @@
       "hard": false
     },
     "lockdowns": {
-      "hard": false
+      "hard": true
     },
     "lot": {
       "hard": false
@@ -16754,7 +16721,7 @@
       "hard": false
     },
     "millennium": {
-      "hard": true
+      "hard": false
     },
     "minute": {
       "hard": false
@@ -17081,7 +17048,7 @@
       "hard": false
     },
     "surely": {
-      "hard": false
+      "hard": true
     },
     "talk": {
       "hard": false
@@ -17168,10 +17135,10 @@
       "hard": true
     },
     "trending": {
-      "hard": false
+      "hard": true
     },
     "trends": {
-      "hard": false
+      "hard": true
     },
     "uk": {
       "hard": false
@@ -17187,9 +17154,6 @@
     },
     "up": {
       "hard": true
-    },
-    "ups": {
-      "hard": false
     },
     "us": {
       "hard": false
@@ -17288,9 +17252,6 @@
       "hard": false
     },
     "youtube": {
-      "hard": false
-    },
-    "grownups": {
       "hard": false
     }
   },
@@ -17491,7 +17452,6 @@
       "geek": "tts/google_en-GB/geek.mp3",
       "going": "tts/google_en-GB/going.mp3",
       "goodbye": "tts/google_en-GB/goodbye.mp3",
-      "grown": "tts/google_en-GB/grown.mp3",
       "grownups": "tts/google_en-GB/grownups.mp3",
       "guess": "tts/google_en-GB/guess.mp3",
       "had": "tts/google_en-GB/had.mp3",
@@ -17715,7 +17675,6 @@
       "under": "tts/google_en-GB/under.mp3",
       "understand": "tts/google_en-GB/understand.mp3",
       "up": "tts/google_en-GB/up.mp3",
-      "ups": "tts/google_en-GB/ups.mp3",
       "us": "tts/google_en-GB/us.mp3",
       "use": "tts/google_en-GB/use.mp3",
       "useful": "tts/google_en-GB/useful.mp3",

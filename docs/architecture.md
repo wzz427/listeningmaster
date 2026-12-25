@@ -36,6 +36,8 @@
 
 ## 目录
 
+切割专项的历史依据见[首轮复查](research/2026-12-25-slicing-review.md)和[第三批复验](research/2026-12-25-slicing-repair.md)。旧编号只在当版内有效。
+
 | 位置 | 干什么 | 规格 |
 |---|---|---|
 | `demand.md` | owner 的需求原话、优先级、不做什么、约束 | — |
@@ -51,7 +53,7 @@
 | `pipeline/slicing/asr_probe.py` | 上传临时存储、调百炼录音文件识别，存 `asr_raw.json` | SPEC-003 |
 | `pipeline/slicing/transcript.py` | 从 BBC 讲稿 PDF／TXT 读出「谁说了什么」 | SPEC-003 |
 | `pipeline/slicing/align.py` | 识别结果对齐讲稿、说话人、片头片尾、切句，写 `timeline.json`、`align_report.md`（有讲稿走这条） | SPEC-003 |
-| `pipeline/slicing/no_transcript.py` | 无讲稿路的对齐（SPEC-013）：拼词、巨词大模型加空格＋词频兜底、标点并半句、编号归并起名，同样写 `timeline.json`、`align_report.md`；大模型回答缓存 `llm_cache.json` | SPEC-013 |
+| `pipeline/slicing/no_transcript.py` | 无讲稿路的对齐（SPEC-013）：拼词、巨词大模型加空格＋词频兜底、编号归并起名、同人半句合并，同样写 `timeline.json`、`align_report.md`；大模型回答缓存 `llm_cache.json` | SPEC-013 |
 | `pipeline/slicing/refine_bounds.py` | 按音量精修句子起止，写 `bounds_report.md` | SPEC-004 |
 | `pipeline/slicing/ear.py` | 机器耳朵：一段声音交给百炼 `qwen-audio-3.1-asr-flash` 听出是哪些词，直连 HTTP＋Base64 上传，带限流重试与静音处理 | SPEC-004 |
 | `pipeline/slicing/ear_bounds.py` | 机器耳朵查每句开头结尾、往外挪，最后照 `bounds_manual.json`、`speaker_manual.json` 改，写 `ear_report.md`；真听过的片段记进 `ear_cache.json` | SPEC-004 |

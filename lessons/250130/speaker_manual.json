@@ -1,0 +1,11 @@
+{
+  "说明": "2026-12-25 复听原声。讲稿此句的说话人与原声不符。",
+  "sentences": {
+    "9": {
+      "speaker": "Neil",
+      "text": "Who knows.",
+      "word_start": 24.16,
+      "why": "男主持接话说 Who knows，接着问 What about you?"
+    }
+  }
+}

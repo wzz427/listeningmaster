@@ -892,7 +892,7 @@
       "speaker": "Annie Gray",
       "start": 70.09,
       "end": 75.83,
-      "text": "I like salted peanuts and I love a banana preferably together actually, I find that they hit the spot.",
+      "text": "I like salted peanuts and I love a banana preferably together, actually, I find that they hit the spot.",
       "words": [
         {
           "text": "I",
@@ -945,7 +945,7 @@
           "end": 73.86
         },
         {
-          "text": "together",
+          "text": "together,",
           "start": 73.86,
           "end": 74.14
         },
@@ -1733,25 +1733,16 @@
     },
     {
       "id": 21,
-      "speaker": "Beth",
+      "speaker": "Neil",
       "start": 126.09,
-      "end": 126.5,
-      "text": "Okay,",
+      "end": 128.64,
+      "text": "Okay, But first, I have a question for you, Beth.",
       "words": [
         {
           "text": "Okay,",
           "start": 126.3,
           "end": 126.5
-        }
-      ]
-    },
-    {
-      "id": 22,
-      "speaker": "Neil",
-      "start": 126.5,
-      "end": 128.64,
-      "text": "But first, I have a question for you, Beth.",
-      "words": [
+        },
         {
           "text": "But",
           "start": 126.58,
@@ -1800,7 +1791,7 @@
       ]
     },
     {
-      "id": 23,
+      "id": 22,
       "speaker": "Neil",
       "start": 129.02,
       "end": 135.76,
@@ -1889,11 +1880,11 @@
       ]
     },
     {
-      "id": 24,
+      "id": 23,
       "speaker": "Neil",
       "start": 135.98,
-      "end": 142.5,
-      "text": "Is it a), crisps? b), confectionery and chocolate? or c), savoury snacks and biscuits?",
+      "end": 137.31,
+      "text": "Is it a), crisps?",
       "words": [
         {
           "text": "Is",
@@ -1914,7 +1905,16 @@
           "text": "crisps?",
           "start": 136.85,
           "end": 137.37
-        },
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "speaker": "Neil",
+      "start": 137.75,
+      "end": 139.64,
+      "text": "b), confectionery and chocolate?",
+      "words": [
         {
           "text": "b),",
           "start": 137.85,
@@ -1934,7 +1934,16 @@
           "text": "chocolate?",
           "start": 139.37,
           "end": 139.73
-        },
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "speaker": "Neil",
+      "start": 139.64,
+      "end": 142.5,
+      "text": "or c), savoury snacks and biscuits?",
+      "words": [
         {
           "text": "or",
           "start": 140.01,
@@ -1968,7 +1977,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 26,
       "speaker": "Beth",
       "start": 142.91,
       "end": 147.37,
@@ -2037,11 +2046,11 @@
       ]
     },
     {
-      "id": 26,
+      "id": 27,
       "speaker": "Neil",
       "start": 147.39,
-      "end": 150.18,
-      "text": "Well, we'll find out the answer later in the program me.",
+      "end": 150.25,
+      "text": "Well, we'll find out the answer later in the programme.",
       "words": [
         {
           "text": "Well,",
@@ -2089,19 +2098,14 @@
           "end": 149.89
         },
         {
-          "text": "program",
+          "text": "programme.",
           "start": 149.89,
-          "end": 150.2
-        },
-        {
-          "text": "me.",
-          "start": 150.2,
           "end": 150.29
         }
       ]
     },
     {
-      "id": 27,
+      "id": 28,
       "speaker": "Neil",
       "start": 150.74,
       "end": 159.59,
@@ -2210,7 +2214,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 29,
       "speaker": "Neil",
       "start": 160.02,
       "end": 166.55,
@@ -2314,11 +2318,11 @@
       ]
     },
     {
-      "id": 29,
+      "id": 30,
       "speaker": "Christine Cochran",
       "start": 167.19,
       "end": 180.19,
-      "text": "A snack is an affordable luxury so if you've had a bad day or money is tight, this is something that you can turn to and I think that is why you see it as so popular.",
+      "text": "A snack is an affordable luxury, so if you've had a bad day or money is tight, this is something that you can turn to, and I think that is why you see it as so popular.",
       "words": [
         {
           "text": "A",
@@ -2346,7 +2350,7 @@
           "end": 168.94
         },
         {
-          "text": "luxury",
+          "text": "luxury,",
           "start": 168.94,
           "end": 169.5
         },
@@ -2441,7 +2445,7 @@
           "end": 176.1
         },
         {
-          "text": "to",
+          "text": "to,",
           "start": 176.1,
           "end": 176.34
         },
@@ -2508,7 +2512,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 31,
       "speaker": "Christine Cochran",
       "start": 180.36,
       "end": 186.99,
@@ -2582,7 +2586,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 32,
       "speaker": "Christine Cochran",
       "start": 187.2,
       "end": 191.64,
@@ -2676,7 +2680,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 33,
       "speaker": "Christine Cochran",
       "start": 191.64,
       "end": 192.88,
@@ -2715,7 +2719,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 34,
       "speaker": "Christine Cochran",
       "start": 192.88,
       "end": 198.52,
@@ -2804,7 +2808,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 35,
       "speaker": "Christine Cochran",
       "start": 198.6,
       "end": 204.27,
@@ -2868,7 +2872,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 36,
       "speaker": "Christine Cochran",
       "start": 204.27,
       "end": 207.9,
@@ -2912,7 +2916,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 37,
       "speaker": "Beth",
       "start": 208.15,
       "end": 217.99,
@@ -3036,7 +3040,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 38,
       "speaker": "Neil",
       "start": 218.58,
       "end": 228.23,
@@ -3210,7 +3214,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 39,
       "speaker": "Beth",
       "start": 228.53,
       "end": 233.23,
@@ -3284,7 +3288,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 40,
       "speaker": "Beth",
       "start": 233.53,
       "end": 235.48,
@@ -3323,7 +3327,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 41,
       "speaker": "Beth",
       "start": 235.82,
       "end": 241.8,
@@ -3437,7 +3441,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 42,
       "speaker": "Neil",
       "start": 242.37,
       "end": 245.12,
@@ -3481,7 +3485,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 43,
       "speaker": "Neil",
       "start": 245.37,
       "end": 255.89,
@@ -3650,7 +3654,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 44,
       "speaker": "Beth",
       "start": 256.33,
       "end": 259.95,
@@ -3709,7 +3713,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 45,
       "speaker": "Beth",
       "start": 260.2,
       "end": 263.73,
@@ -3788,7 +3792,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 46,
       "speaker": "Beth",
       "start": 264.27,
       "end": 269.93,
@@ -3847,7 +3851,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 47,
       "speaker": "Beth",
       "start": 270.37,
       "end": 278.24,
@@ -3966,11 +3970,11 @@
       ]
     },
     {
-      "id": 47,
+      "id": 48,
       "speaker": "Barbara Oievari",
       "start": 278.5,
       "end": 297.72,
-      "text": "Personally, I enjoy cooking and eating more natural, simpler snacks, but of course I can't swim against the current and if my nine year old wants to eat the little baked snacks that have cheddar… ironically, it is something baked with cheese in it, which is similar to what I enjoy it's just the modern twist to it.",
+      "text": "Personally, I enjoy cooking and eating more natural, simpler snacks, but of course I can't swim against the current, and if my nine year old wants to eat the little baked snacks that have cheddar… ironically, it is something baked with cheese in it, which is similar to what I enjoy it's just the modern twist to it.",
       "words": [
         {
           "text": "Personally,",
@@ -4063,7 +4067,7 @@
           "end": 285.9
         },
         {
-          "text": "current",
+          "text": "current,",
           "start": 285.9,
           "end": 286.14
         },
@@ -4265,7 +4269,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 49,
       "speaker": "Neil",
       "start": 297.76,
       "end": 304.06,
@@ -4349,7 +4353,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 50,
       "speaker": "Neil",
       "start": 304.5,
       "end": 307.85,
@@ -4398,7 +4402,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 51,
       "speaker": "Neil",
       "start": 308.26,
       "end": 314.53,
@@ -4512,7 +4516,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 52,
       "speaker": "Beth",
       "start": 314.89,
       "end": 317.8,
@@ -4566,7 +4570,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 53,
       "speaker": "Beth",
       "start": 318.15,
       "end": 320.9,
@@ -4630,7 +4634,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 54,
       "speaker": "Neil",
       "start": 321.29,
       "end": 322.02,
@@ -4654,7 +4658,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 55,
       "speaker": "Neil",
       "start": 322.02,
       "end": 328.61,
@@ -4758,7 +4762,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 56,
       "speaker": "Neil",
       "start": 328.7,
       "end": 332.65,
@@ -4812,11 +4816,11 @@
       ]
     },
     {
-      "id": 56,
+      "id": 57,
       "speaker": "Neil",
       "start": 332.73,
       "end": 342.15,
-      "text": "And the answer was…... 。 b) confectionery and chocolate, which 45%% of Britons indulge in weekly according to that survey.",
+      "text": "And the answer was…... 。 b) confectionery and chocolate, which 45% of Britons indulge in weekly according to that survey.",
       "words": [
         {
           "text": "And",
@@ -4869,7 +4873,7 @@
           "end": 338.42
         },
         {
-          "text": "45%%",
+          "text": "45%",
           "start": 338.42,
           "end": 339.02
         },
@@ -4921,7 +4925,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 58,
       "speaker": "Neil",
       "start": 342.58,
       "end": 351.51,
@@ -5055,7 +5059,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 59,
       "speaker": "Beth",
       "start": 351.9,
       "end": 356.95,
@@ -5144,7 +5148,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 60,
       "speaker": "Neil",
       "start": 357.15,
       "end": 361.75,
@@ -5223,7 +5227,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 61,
       "speaker": "Beth",
       "start": 361.87,
       "end": 366.73,
@@ -5307,11 +5311,11 @@
       ]
     },
     {
-      "id": 61,
+      "id": 62,
       "speaker": "Neil",
       "start": 366.98,
       "end": 372.87,
-      "text": "Mental clarity is a state in which your mind is fully focused and active not dull or foggy.",
+      "text": "Mental clarity is a state in which your mind is fully focused and active, not dull or foggy.",
       "words": [
         {
           "text": "Mental",
@@ -5379,7 +5383,7 @@
           "end": 371.13
         },
         {
-          "text": "active",
+          "text": "active,",
           "start": 371.13,
           "end": 371.45
         },
@@ -5406,7 +5410,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 63,
       "speaker": "Beth",
       "start": 373.1,
       "end": 380.65,
@@ -5515,7 +5519,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 64,
       "speaker": "Beth",
       "start": 381.15,
       "end": 390.7,
@@ -5669,7 +5673,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 65,
       "speaker": "Beth",
       "start": 390.88,
       "end": 391.88,
@@ -5698,7 +5702,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 66,
       "speaker": "Neil",
       "start": 392.0,
       "end": 392.74,
@@ -5712,11 +5716,11 @@
       ]
     },
     {
-      "id": 66,
-      "speaker": "Neil",
-      "start": 394.4,
-      "end": 396.42,
-      "text": "Six minutes English from",
+      "id": 67,
+      "speaker": "片头片尾",
+      "start": 394.42,
+      "end": 398.9,
+      "text": "Six minutes English from BBC Learning English dot com.",
       "words": [
         {
           "text": "Six",
@@ -5737,16 +5741,7 @@
           "text": "from",
           "start": 396.02,
           "end": 396.42
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "speaker": "片头片尾",
-      "start": 396.42,
-      "end": 398.9,
-      "text": "BBC Learning English dot com.",
-      "words": [
+        },
         {
           "text": "BBC",
           "start": 396.42,
@@ -5775,5 +5770,7 @@
       ]
     }
   ],
-  "engine": "slicing/1.1.1"
+  "engine": "slicing/1.2.0",
+  "recording": "3ed2f3e2b10e22c5249b2d4cd16867920ca292cc6f3341f9d9a45d74852a9048",
+  "timelineVersion": "c02b0bf8262ec4120b3bf259af0b0da769ae3f1eae7e28741d135c2c4aad72c7"
 }

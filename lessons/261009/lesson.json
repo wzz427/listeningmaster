@@ -3,6 +3,9 @@
   "title": "The cinema",
   "source": "BBC Learning English · Real Easy English",
   "audio": "audio.m4a",
+  "engine": "slicing/1.2.0",
+  "recording": "5ed075fd52df1a2f331d89411507f0521e3811f5505720a5128675bae50e3f2e",
+  "timelineVersion": "547bece47056d017f5972f8460649920ac7dbe9eddd167b2a2d8605f0dbc9d40",
   "bodyStart": 0.0,
   "sections": [
     {
@@ -12,16 +15,16 @@
     },
     {
       "first": 12,
-      "last": 33,
+      "last": 32,
       "title": "去电影院的频率"
     },
     {
-      "first": 34,
-      "last": 65,
+      "first": 33,
+      "last": 64,
       "title": "在家看还是去影院"
     },
     {
-      "first": 66,
+      "first": 65,
       "last": 76,
       "title": "复习词汇和道别"
     }
@@ -4236,7 +4239,7 @@
       "speaker": "Phil",
       "start": 104.18,
       "end": 110.0,
-      "text": "I like, I like the cinema as an event so the last time I went, I went with my kids.",
+      "text": "I like, I like the cinema as an event, so the last time I went, I went with my kids.",
       "words": [
         {
           "text": "I",
@@ -4287,7 +4290,7 @@
           "key": "an"
         },
         {
-          "text": "event",
+          "text": "event,",
           "start": 106.7,
           "end": 107.3,
           "key": "event"
@@ -4359,7 +4362,7 @@
           "key": "kids"
         }
       ],
-      "zh": "我喜欢，我喜欢把去电影院当成一个活动，所以上次去是跟我的孩子们一起去的。",
+      "zh": "我挺喜欢把去电影院当成一件特别的事，所以上次去的时候，我是跟孩子们一起去的。",
       "notes": [
         {
           "words": [
@@ -4408,7 +4411,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这、那",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -4438,7 +4441,7 @@
           "text": "an",
           "pos": "art.",
           "ipa": "/ən/",
-          "zh": "一个",
+          "zh": "一个（不定冠词）",
           "more": true
         },
         {
@@ -4448,7 +4451,7 @@
           "text": "event",
           "pos": "n.",
           "ipa": "/ɪˈvent/",
-          "zh": "活动",
+          "zh": "活动；事件",
           "more": true
         },
         {
@@ -4468,7 +4471,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）这、那",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -4499,7 +4502,7 @@
           "text": "went",
           "pos": "v.",
           "ipa": "/went/",
-          "zh": "去（go 的过去式）",
+          "zh": "去（go的过去式）",
           "more": true
         },
         {
@@ -4519,7 +4522,7 @@
           "text": "went",
           "pos": "v.",
           "ipa": "/went/",
-          "zh": "去（go 的过去式）",
+          "zh": "去（go的过去式）",
           "more": true
         },
         {
@@ -4558,8 +4561,8 @@
       "id": 23,
       "speaker": "Phil",
       "start": 110.46,
-      "end": 116.5,
-      "text": "Um, I can't remember what film, but it was a big thing for them to go, and they're excited about it, but.",
+      "end": 117.55,
+      "text": "Um, I can't remember what film, but it was a big thing for them to go, and they're excited about it, but I don't know.",
       "words": [
         {
           "text": "Um,",
@@ -4688,13 +4691,31 @@
           "key": "it"
         },
         {
-          "text": "but.",
+          "text": "but",
           "start": 116.14,
           "end": 116.61,
           "key": "but"
+        },
+        {
+          "text": "I",
+          "start": 117.03,
+          "end": 117.19,
+          "key": "i"
+        },
+        {
+          "text": "don't",
+          "start": 117.19,
+          "end": 117.35,
+          "key": "don't"
+        },
+        {
+          "text": "know.",
+          "start": 117.35,
+          "end": 117.55,
+          "key": "know"
         }
       ],
-      "zh": "嗯，我不记得是什么电影了，但对他们来说去电影院是件大事，他们很兴奋，但是。",
+      "zh": "嗯，我记不清看的是什么电影了，不过对他们来说，去电影院是件大事，他们特别兴奋，不过我也说不好。",
       "notes": [
         {
           "words": [
@@ -4842,7 +4863,7 @@
           ],
           "text": "to",
           "pos": "不定式",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "不用翻译",
           "more": true
         },
@@ -4862,7 +4883,7 @@
           ],
           "text": "and",
           "pos": "conj.",
-          "ipa": "/ənd/",
+          "ipa": "/ænd/",
           "zh": "而且",
           "more": true
         },
@@ -4893,7 +4914,7 @@
           "text": "about",
           "pos": "prep.",
           "ipa": "/əˈbaʊt/",
-          "zh": "对……",
+          "zh": "关于",
           "more": true
         },
         {
@@ -4915,40 +4936,10 @@
           "ipa": "/bʌt/",
           "zh": "但是",
           "more": true
-        }
-      ]
-    },
-    {
-      "id": 24,
-      "speaker": "Phil",
-      "start": 116.9,
-      "end": 117.55,
-      "text": "I don't know.",
-      "words": [
-        {
-          "text": "I",
-          "start": 117.03,
-          "end": 117.19,
-          "key": "i"
         },
-        {
-          "text": "don't",
-          "start": 117.19,
-          "end": 117.35,
-          "key": "don't"
-        },
-        {
-          "text": "know.",
-          "start": 117.35,
-          "end": 117.55,
-          "key": "know"
-        }
-      ],
-      "zh": "我不知道。",
-      "notes": [
         {
           "words": [
-            0
+            22
           ],
           "text": "I",
           "pos": "pron.",
@@ -4958,7 +4949,7 @@
         },
         {
           "words": [
-            1
+            23
           ],
           "text": "don't",
           "pos": "缩写",
@@ -4968,7 +4959,7 @@
         },
         {
           "words": [
-            2
+            24
           ],
           "text": "know",
           "pos": "v.",
@@ -4979,7 +4970,7 @@
       ]
     },
     {
-      "id": 25,
+      "id": 24,
       "speaker": "Phil",
       "start": 117.57,
       "end": 119.93,
@@ -5022,7 +5013,7 @@
           "key": "screen"
         }
       ],
-      "zh": "我，我喜欢大屏幕。",
+      "zh": "我，我喜欢大银幕。",
       "notes": [
         {
           "words": [
@@ -5061,7 +5052,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个（特指）",
+          "zh": "这（定冠词）",
           "more": true
         },
         {
@@ -5087,7 +5078,7 @@
       ]
     },
     {
-      "id": 26,
+      "id": 25,
       "speaker": "Phil",
       "start": 120.39,
       "end": 121.6,
@@ -5163,7 +5154,7 @@
       ]
     },
     {
-      "id": 27,
+      "id": 26,
       "speaker": "Phil",
       "start": 121.86,
       "end": 123.04,
@@ -5239,7 +5230,7 @@
       ]
     },
     {
-      "id": 28,
+      "id": 27,
       "speaker": "Phil",
       "start": 123.71,
       "end": 130.76,
@@ -5537,7 +5528,7 @@
       ]
     },
     {
-      "id": 29,
+      "id": 28,
       "speaker": "Phil",
       "start": 131.23,
       "end": 132.35,
@@ -5629,7 +5620,7 @@
       ]
     },
     {
-      "id": 30,
+      "id": 29,
       "speaker": "Phil",
       "start": 132.56,
       "end": 133.84,
@@ -5689,7 +5680,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 30,
       "speaker": "Phil",
       "start": 134.34,
       "end": 144.44,
@@ -6211,7 +6202,7 @@
       ]
     },
     {
-      "id": 32,
+      "id": 31,
       "speaker": "Georgie",
       "start": 144.44,
       "end": 155.68,
@@ -6836,7 +6827,7 @@
       ]
     },
     {
-      "id": 33,
+      "id": 32,
       "speaker": "Phil",
       "start": 155.68,
       "end": 163.5,
@@ -7356,7 +7347,7 @@
       ]
     },
     {
-      "id": 34,
+      "id": 33,
       "speaker": "Georgie",
       "start": 163.89,
       "end": 166.96,
@@ -7519,7 +7510,7 @@
       ]
     },
     {
-      "id": 35,
+      "id": 34,
       "speaker": "Georgie",
       "start": 167.03,
       "end": 172.15,
@@ -7746,7 +7737,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 35,
       "speaker": "Georgie",
       "start": 172.6,
       "end": 186.14,
@@ -8275,7 +8266,7 @@
       ]
     },
     {
-      "id": 37,
+      "id": 36,
       "speaker": "Georgie",
       "start": 186.6,
       "end": 188.49,
@@ -8374,7 +8365,7 @@
       ]
     },
     {
-      "id": 38,
+      "id": 37,
       "speaker": "Georgie",
       "start": 188.55,
       "end": 189.78,
@@ -8450,7 +8441,7 @@
       ]
     },
     {
-      "id": 39,
+      "id": 38,
       "speaker": "Georgie",
       "start": 189.78,
       "end": 191.47,
@@ -8579,7 +8570,7 @@
       ]
     },
     {
-      "id": 40,
+      "id": 39,
       "speaker": "Phil",
       "start": 191.77,
       "end": 196.07,
@@ -8861,7 +8852,7 @@
       ]
     },
     {
-      "id": 41,
+      "id": 40,
       "speaker": "Phil",
       "start": 196.38,
       "end": 201.76,
@@ -9225,7 +9216,7 @@
       ]
     },
     {
-      "id": 42,
+      "id": 41,
       "speaker": "Phil",
       "start": 202.06,
       "end": 203.68,
@@ -9365,7 +9356,7 @@
       ]
     },
     {
-      "id": 43,
+      "id": 42,
       "speaker": "Georgie",
       "start": 203.89,
       "end": 207.83,
@@ -9585,7 +9576,7 @@
       ]
     },
     {
-      "id": 44,
+      "id": 43,
       "speaker": "Georgie",
       "start": 207.85,
       "end": 210.13,
@@ -9709,7 +9700,7 @@
       ]
     },
     {
-      "id": 45,
+      "id": 44,
       "speaker": "Georgie",
       "start": 210.53,
       "end": 220.54,
@@ -10281,7 +10272,7 @@
       ]
     },
     {
-      "id": 46,
+      "id": 45,
       "speaker": "Georgie",
       "start": 220.85,
       "end": 230.82,
@@ -10746,7 +10737,7 @@
       ]
     },
     {
-      "id": 47,
+      "id": 46,
       "speaker": "Georgie",
       "start": 230.87,
       "end": 232.82,
@@ -10893,7 +10884,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 47,
       "speaker": "Phil",
       "start": 233.57,
       "end": 257.69,
@@ -11886,7 +11877,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 48,
       "speaker": "Georgie",
       "start": 257.88,
       "end": 259.4,
@@ -11946,7 +11937,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 49,
       "speaker": "Georgie",
       "start": 259.49,
       "end": 266.82,
@@ -12267,7 +12258,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 50,
       "speaker": "Georgie",
       "start": 266.88,
       "end": 270.37,
@@ -12446,7 +12437,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 51,
       "speaker": "Georgie",
       "start": 270.9,
       "end": 277.13,
@@ -12591,7 +12582,7 @@
           "key": "annoying"
         }
       ],
-      "zh": "偶尔这样小声说没问题，但如果他们整场电影一直在说话，那就真的很烦。",
+      "zh": "偶尔小声说两句还行，但要是他们整场电影都在说话，那就真的很烦人。",
       "notes": [
         {
           "words": [
@@ -12600,7 +12591,7 @@
           "text": "It's",
           "pos": "缩写",
           "ipa": "/ɪts/",
-          "zh": "= It is 它是",
+          "zh": "= It is 这是",
           "more": true
         },
         {
@@ -12619,7 +12610,7 @@
           ],
           "text": "to",
           "pos": "不定式",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "不用翻译",
           "more": true
         },
@@ -12640,7 +12631,7 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "那个",
+          "zh": "那件事",
           "more": true
         },
         {
@@ -12652,8 +12643,8 @@
           ],
           "text": "every now and again",
           "pos": "词组",
-          "ipa": "/ˌevri naʊ ən əˈɡen/",
-          "zh": "偶尔",
+          "ipa": "/ˌevri naʊ ənd əˈɡen/",
+          "zh": "偶尔，时不时",
           "more": true
         },
         {
@@ -12683,7 +12674,7 @@
           "text": "they're",
           "pos": "缩写",
           "ipa": "/ðeə(r)/",
-          "zh": "= they are 他们是",
+          "zh": "= they are 他们正在",
           "more": true
         },
         {
@@ -12704,8 +12695,8 @@
           ],
           "text": "all the way",
           "pos": "词组",
-          "ipa": "/ˌɔːl ðə ˈweɪ/",
-          "zh": "一直",
+          "ipa": "/ɔːl ðə weɪ/",
+          "zh": "一直，全程",
           "more": true
         },
         {
@@ -12715,7 +12706,7 @@
           "text": "through",
           "pos": "prep.",
           "ipa": "/θruː/",
-          "zh": "贯穿",
+          "zh": "贯穿，从头到尾",
           "more": true
         },
         {
@@ -12725,7 +12716,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这个",
+          "zh": "这，那",
           "more": true
         },
         {
@@ -12765,7 +12756,7 @@
           "text": "really",
           "pos": "adv.",
           "ipa": "/ˈrɪəli/",
-          "zh": "真的",
+          "zh": "真的，非常",
           "more": true
         },
         {
@@ -12775,46 +12766,24 @@
           "text": "annoying",
           "pos": "adj.",
           "ipa": "/əˈnɔɪɪŋ/",
-          "zh": "令人恼火的",
+          "zh": "令人烦的",
           "more": true
         }
       ]
     },
     {
-      "id": 53,
+      "id": 52,
       "speaker": "Phil",
       "start": 277.9,
-      "end": 278.18,
-      "text": "Yeah.",
+      "end": 278.99,
+      "text": "Yeah, I can't stand that.",
       "words": [
         {
-          "text": "Yeah.",
+          "text": "Yeah,",
           "start": 278.02,
           "end": 278.18,
           "key": "yeah"
-        }
-      ],
-      "zh": "是啊。",
-      "notes": [
-        {
-          "words": [
-            0
-          ],
-          "text": "Yeah",
-          "pos": "int.",
-          "ipa": "/jeə/",
-          "zh": "是的",
-          "more": true
-        }
-      ]
-    },
-    {
-      "id": 54,
-      "speaker": "Phil",
-      "start": 278.18,
-      "end": 278.99,
-      "text": "I can't stand that.",
-      "words": [
+        },
         {
           "text": "I",
           "start": 278.22,
@@ -12840,11 +12809,21 @@
           "key": "that"
         }
       ],
-      "zh": "我受不了这个。",
+      "zh": "是啊，我受不了这个。",
       "notes": [
         {
           "words": [
             0
+          ],
+          "text": "Yeah",
+          "pos": "int.",
+          "ipa": "/jeə/",
+          "zh": "是的；对",
+          "more": true
+        },
+        {
+          "words": [
+            1
           ],
           "text": "I",
           "pos": "pron.",
@@ -12854,7 +12833,7 @@
         },
         {
           "words": [
-            1
+            2
           ],
           "text": "can't",
           "pos": "缩写",
@@ -12864,7 +12843,7 @@
         },
         {
           "words": [
-            2
+            3
           ],
           "text": "stand",
           "pos": "v.",
@@ -12874,18 +12853,18 @@
         },
         {
           "words": [
-            3
+            4
           ],
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "那个",
+          "zh": "那；那个",
           "more": true
         }
       ]
     },
     {
-      "id": 55,
+      "id": 53,
       "speaker": "Georgie",
       "start": 279.46,
       "end": 282.75,
@@ -12984,14 +12963,23 @@
         },
         {
           "words": [
-            1,
+            1
+          ],
+          "text": "what",
+          "pos": "pron.",
+          "ipa": "/wɒt/",
+          "zh": "什么",
+          "more": true
+        },
+        {
+          "words": [
             2,
             3
           ],
-          "text": "what kind of",
+          "text": "kind of",
           "pos": "词组",
-          "ipa": "/wɒt kaɪnd əv/",
-          "zh": "什么样的",
+          "ipa": "/ˈkaɪnd əv/",
+          "zh": "哪种；什么样的",
           "more": true
         },
         {
@@ -13011,7 +12999,7 @@
           "text": "do",
           "pos": "aux.",
           "ipa": "/duː/",
-          "zh": "（构成疑问句）",
+          "zh": "（构成疑问句，无实义）",
           "more": true
         },
         {
@@ -13040,7 +13028,7 @@
           ],
           "text": "to",
           "pos": "不定式",
-          "ipa": "/tə/",
+          "ipa": "/tuː/",
           "zh": "不用翻译",
           "more": true
         },
@@ -13061,7 +13049,7 @@
           "text": "at",
           "pos": "prep.",
           "ipa": "/æt/",
-          "zh": "在（电影院）",
+          "zh": "在（某处）",
           "more": true
         },
         {
@@ -13071,7 +13059,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "（特指）",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -13087,7 +13075,7 @@
       ]
     },
     {
-      "id": 56,
+      "id": 54,
       "speaker": "Phil",
       "start": 283.21,
       "end": 288.54,
@@ -13160,7 +13148,7 @@
           "key": "place"
         }
       ],
-      "zh": "我觉得是那种能带你进入另一个世界的电影。",
+      "zh": "我觉得是那种能带你到另一个地方去的电影。",
       "notes": [
         {
           "words": [
@@ -13209,7 +13197,7 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "那部（电影）",
+          "zh": "（引导定语从句）",
           "more": true
         },
         {
@@ -13275,11 +13263,11 @@
       ]
     },
     {
-      "id": 57,
+      "id": 55,
       "speaker": "Phil",
       "start": 289.3,
-      "end": 293.99,
-      "text": "So something that's quite spectacular there's a lot happening.",
+      "end": 291.89,
+      "text": "So something that's quite spectacular.",
       "words": [
         {
           "text": "So",
@@ -13306,37 +13294,13 @@
           "key": "quite"
         },
         {
-          "text": "spectacular",
+          "text": "spectacular.",
           "start": 291.02,
           "end": 291.98,
           "key": "spectacular"
-        },
-        {
-          "text": "there's",
-          "start": 292.78,
-          "end": 292.98,
-          "key": "there's"
-        },
-        {
-          "text": "a",
-          "start": 292.98,
-          "end": 293.1,
-          "key": "a"
-        },
-        {
-          "text": "lot",
-          "start": 293.1,
-          "end": 293.5,
-          "key": "lot"
-        },
-        {
-          "text": "happening.",
-          "start": 293.5,
-          "end": 293.98,
-          "key": "happening"
         }
       ],
-      "zh": "就是那种很壮观（spectacular）的，有很多事情发生。",
+      "zh": "就是那种特别 spectacular 的，特别壮观、特别震撼的。",
       "notes": [
         {
           "words": [
@@ -13355,7 +13319,7 @@
           "text": "something",
           "pos": "pron.",
           "ipa": "/ˈsʌmθɪŋ/",
-          "zh": "某事物",
+          "zh": "某物，某事",
           "more": true
         },
         {
@@ -13385,12 +13349,48 @@
           "text": "spectacular",
           "pos": "adj.",
           "ipa": "/spekˈtækjələ(r)/",
-          "zh": "壮观的",
+          "zh": "壮观的，精彩的",
           "more": true
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "speaker": "Phil",
+      "start": 292.37,
+      "end": 293.99,
+      "text": "there's a lot happening.",
+      "words": [
+        {
+          "text": "there's",
+          "start": 292.78,
+          "end": 292.98,
+          "key": "there's"
         },
         {
+          "text": "a",
+          "start": 292.98,
+          "end": 293.1,
+          "key": "a"
+        },
+        {
+          "text": "lot",
+          "start": 293.1,
+          "end": 293.5,
+          "key": "lot"
+        },
+        {
+          "text": "happening.",
+          "start": 293.5,
+          "end": 293.98,
+          "key": "happening"
+        }
+      ],
+      "zh": "有很多事情在发生。",
+      "notes": [
+        {
           "words": [
-            5
+            0
           ],
           "text": "there's",
           "pos": "缩写",
@@ -13400,29 +13400,29 @@
         },
         {
           "words": [
-            6
+            1,
+            2
           ],
-          "text": "a",
-          "pos": "art.",
-          "ipa": "/ə/",
-          "zh": "一（个）",
+          "text": "a lot",
+          "pos": "词组",
+          "ipa": "/ə ˈlɒt/",
+          "zh": "很多",
           "more": true
         },
         {
           "words": [
-            7,
-            8
+            3
           ],
-          "text": "a lot happening",
-          "pos": "词组",
-          "ipa": "/ə lɒt ˈhæpənɪŋ/",
-          "zh": "许多事情在发生",
+          "text": "happening",
+          "pos": "v.",
+          "ipa": "/ˈhæpənɪŋ/",
+          "zh": "发生",
           "more": true
         }
       ]
     },
     {
-      "id": 58,
+      "id": 57,
       "speaker": "Phil",
       "start": 294.09,
       "end": 295.39,
@@ -13479,7 +13479,7 @@
           "text": "a lot",
           "pos": "词组",
           "ipa": "/ə lɒt/",
-          "zh": "很多",
+          "zh": "许多；很多",
           "more": true
         },
         {
@@ -13499,13 +13499,13 @@
           "text": "see",
           "pos": "v.",
           "ipa": "/siː/",
-          "zh": "看",
+          "zh": "看；看到",
           "more": true
         }
       ]
     },
     {
-      "id": 59,
+      "id": 58,
       "speaker": "Phil",
       "start": 295.93,
       "end": 301.99,
@@ -13819,7 +13819,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 59,
       "speaker": "Phil",
       "start": 302.05,
       "end": 309.47,
@@ -14142,7 +14142,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 60,
       "speaker": "Phil",
       "start": 309.93,
       "end": 312.43,
@@ -14298,7 +14298,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 61,
       "speaker": "Georgie",
       "start": 312.5,
       "end": 313.5,
@@ -14358,7 +14358,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 62,
       "speaker": "Georgie",
       "start": 313.52,
       "end": 317.36,
@@ -14578,7 +14578,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 63,
       "speaker": "Georgie",
       "start": 317.58,
       "end": 318.5,
@@ -14645,7 +14645,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 64,
       "speaker": "Georgie",
       "start": 318.5,
       "end": 321.03,
@@ -14769,7 +14769,7 @@
       ]
     },
     {
-      "id": 66,
+      "id": 65,
       "speaker": "Georgie",
       "start": 328.46,
       "end": 338.39,
@@ -15243,7 +15243,7 @@
       ]
     },
     {
-      "id": 67,
+      "id": 66,
       "speaker": "Phil",
       "start": 338.64,
       "end": 341.37,
@@ -15342,7 +15342,7 @@
       ]
     },
     {
-      "id": 68,
+      "id": 67,
       "speaker": "Phil",
       "start": 341.65,
       "end": 344.08,
@@ -15434,7 +15434,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 68,
       "speaker": "Phil",
       "start": 344.56,
       "end": 350.0,
@@ -15604,7 +15604,7 @@
       ]
     },
     {
-      "id": 70,
+      "id": 69,
       "speaker": "Phil",
       "start": 350.41,
       "end": 353.02,
@@ -15808,7 +15808,7 @@
       ]
     },
     {
-      "id": 71,
+      "id": 70,
       "speaker": "Georgie",
       "start": 353.33,
       "end": 360.24,
@@ -16140,7 +16140,7 @@
       ]
     },
     {
-      "id": 72,
+      "id": 71,
       "speaker": "Phil",
       "start": 360.96,
       "end": 373.21,
@@ -16339,7 +16339,7 @@
           "key": "film"
         }
       ],
-      "zh": "我们还聊到了 distractions，就是让你分心的东西，让你去看你本来不想看的东西，比如别人的手机屏幕，而不是电影。",
+      "zh": "我们还讲了 distractions，就是分心的事，让你去看一些你本来不想看的东西，比如看别人的手机屏幕，而不是看电影。",
       "notes": [
         {
           "words": [
@@ -16347,8 +16347,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而，并且",
+          "ipa": "/ænd/",
+          "zh": "而且；并且",
           "more": true
         },
         {
@@ -16363,22 +16363,13 @@
         },
         {
           "words": [
-            2
-          ],
-          "text": "talked",
-          "pos": "v.",
-          "ipa": "/tɔːkt/",
-          "zh": "谈论",
-          "more": true
-        },
-        {
-          "words": [
+            2,
             3
           ],
-          "text": "about",
-          "pos": "prep.",
-          "ipa": "/əˈbaʊt/",
-          "zh": "关于",
+          "text": "talked about",
+          "pos": "词组",
+          "ipa": "/tɔːkt əˈbaʊt/",
+          "zh": "谈论；讨论",
           "more": true
         },
         {
@@ -16388,7 +16379,7 @@
           "text": "distractions",
           "pos": "n.",
           "ipa": "/dɪˈstrækʃnz/",
-          "zh": "使人分心的事物",
+          "zh": "让人分心的事物",
           "more": true
         },
         {
@@ -16398,7 +16389,7 @@
           "text": "Things",
           "pos": "n.",
           "ipa": "/θɪŋz/",
-          "zh": "事物，东西",
+          "zh": "东西；事物",
           "more": true
         },
         {
@@ -16408,7 +16399,7 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "……的（引导定语从句）",
+          "zh": "（引导定语从句）",
           "more": true
         },
         {
@@ -16428,7 +16419,7 @@
           "text": "distractions",
           "pos": "n.",
           "ipa": "/dɪˈstrækʃnz/",
-          "zh": "使人分心的事物",
+          "zh": "让人分心的事物",
           "more": true
         },
         {
@@ -16438,7 +16429,7 @@
           "text": "things",
           "pos": "n.",
           "ipa": "/θɪŋz/",
-          "zh": "事物，东西",
+          "zh": "东西；事物",
           "more": true
         },
         {
@@ -16448,7 +16439,7 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "……的（引导定语从句）",
+          "zh": "（引导定语从句）",
           "more": true
         },
         {
@@ -16458,7 +16449,7 @@
           "text": "make",
           "pos": "v.",
           "ipa": "/meɪk/",
-          "zh": "使，让",
+          "zh": "使；让",
           "more": true
         },
         {
@@ -16473,22 +16464,13 @@
         },
         {
           "words": [
-            13
-          ],
-          "text": "look",
-          "pos": "v.",
-          "ipa": "/lʊk/",
-          "zh": "看",
-          "more": true
-        },
-        {
-          "words": [
+            13,
             14
           ],
-          "text": "at",
-          "pos": "prep.",
-          "ipa": "/æt/",
-          "zh": "朝，向",
+          "text": "look at",
+          "pos": "词组",
+          "ipa": "/lʊk æt/",
+          "zh": "看",
           "more": true
         },
         {
@@ -16498,7 +16480,7 @@
           "text": "something",
           "pos": "pron.",
           "ipa": "/ˈsʌmθɪŋ/",
-          "zh": "某事物",
+          "zh": "某物；某事",
           "more": true
         },
         {
@@ -16534,42 +16516,24 @@
         {
           "words": [
             19,
-            20
-          ],
-          "text": "have wanted",
-          "pos": "词组",
-          "ipa": "/həv ˈwɒntɪd/",
-          "zh": "本来想要",
-          "more": true
-        },
-        {
-          "words": [
+            20,
             21
           ],
-          "text": "to",
-          "pos": "不定式",
-          "ipa": "/tə/",
-          "zh": "不用翻译",
+          "text": "have wanted to",
+          "pos": "词组",
+          "ipa": "/hæv ˈwɒntɪd tuː/",
+          "zh": "本来想（做某事）",
           "more": true
         },
         {
           "words": [
-            22
-          ],
-          "text": "look",
-          "pos": "v.",
-          "ipa": "/lʊk/",
-          "zh": "看",
-          "more": true
-        },
-        {
-          "words": [
+            22,
             23
           ],
-          "text": "at",
-          "pos": "prep.",
-          "ipa": "/æt/",
-          "zh": "朝，向",
+          "text": "look at",
+          "pos": "词组",
+          "ipa": "/lʊk æt/",
+          "zh": "看",
           "more": true
         },
         {
@@ -16579,7 +16543,7 @@
           "text": "like",
           "pos": "prep.",
           "ipa": "/laɪk/",
-          "zh": "像，例如",
+          "zh": "像；比如",
           "more": true
         },
         {
@@ -16630,7 +16594,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这，那（定冠词）",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -16646,11 +16610,11 @@
       ]
     },
     {
-      "id": 73,
+      "id": 72,
       "speaker": "Georgie",
       "start": 373.65,
-      "end": 379.29,
-      "text": "And the things that you watch in the cinema are called films or sometimes called movies as well okay,",
+      "end": 378.6,
+      "text": "And the things that you watch in the cinema are called films or sometimes called movies as well.",
       "words": [
         {
           "text": "And",
@@ -16755,19 +16719,13 @@
           "key": "as"
         },
         {
-          "text": "well",
+          "text": "well.",
           "start": 378.29,
           "end": 378.65,
           "key": "well"
-        },
-        {
-          "text": "okay,",
-          "start": 379.05,
-          "end": 379.29,
-          "key": "okay"
         }
       ],
-      "zh": "你在电影院看的东西叫 films，有时候也叫 movies，好了，",
+      "zh": "在电影院看的东西叫 films，有时候也叫 movies。",
       "notes": [
         {
           "words": [
@@ -16775,8 +16733,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而，并且",
+          "ipa": "/ænd/",
+          "zh": "而且；并且",
           "more": true
         },
         {
@@ -16786,7 +16744,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这（些）",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -16796,7 +16754,7 @@
           "text": "things",
           "pos": "n.",
           "ipa": "/θɪŋz/",
-          "zh": "东西，事物",
+          "zh": "东西；事物",
           "more": true
         },
         {
@@ -16806,7 +16764,7 @@
           "text": "that",
           "pos": "pron.",
           "ipa": "/ðæt/",
-          "zh": "……的（引导定语从句）",
+          "zh": "（引导定语从句）",
           "more": true
         },
         {
@@ -16816,7 +16774,7 @@
           "text": "you",
           "pos": "pron.",
           "ipa": "/juː/",
-          "zh": "你",
+          "zh": "你；你们",
           "more": true
         },
         {
@@ -16846,7 +16804,7 @@
           "text": "the",
           "pos": "art.",
           "ipa": "/ðə/",
-          "zh": "这（个）",
+          "zh": "这；那（定冠词）",
           "more": true
         },
         {
@@ -16936,29 +16894,25 @@
           ],
           "text": "as well",
           "pos": "词组",
-          "ipa": "/əz wel/",
-          "zh": "也，还",
-          "more": true
-        },
-        {
-          "words": [
-            18
-          ],
-          "text": "okay",
-          "pos": "int.",
-          "ipa": "/ˌəʊˈkeɪ/",
-          "zh": "好，好吧",
+          "ipa": "/æz wel/",
+          "zh": "也；还",
           "more": true
         }
       ]
     },
     {
-      "id": 74,
+      "id": 73,
       "speaker": "Phil",
-      "start": 379.29,
+      "start": 378.71,
       "end": 388.82,
-      "text": "And that's it for this week's episode of Real Easy English but don't worry, we'll be back next week with another episode in easy English.",
+      "text": "okay, And that's it for this week's episode of Real Easy English, but don't worry, we'll be back next week with another episode in easy English.",
       "words": [
+        {
+          "text": "okay,",
+          "start": 379.05,
+          "end": 379.29,
+          "key": "okay"
+        },
         {
           "text": "And",
           "start": 379.37,
@@ -17020,7 +16974,7 @@
           "key": "easy"
         },
         {
-          "text": "English",
+          "text": "English,",
           "start": 382.97,
           "end": 383.29,
           "key": "english"
@@ -17110,22 +17064,32 @@
           "key": "english"
         }
       ],
-      "zh": "这就是本周 Real Easy English 的全部内容了，但别担心，我们下周会带着新一集简单英语回来。",
+      "zh": "好，这周的 Real Easy English 就到这儿了，不过别担心，下周我们还会带来新的一集，还是用简单英语。",
       "notes": [
         {
           "words": [
             0
           ],
-          "text": "And",
-          "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而；并且",
+          "text": "okay",
+          "pos": "int.",
+          "ipa": "/ˌəʊˈkeɪ/",
+          "zh": "好，那么",
           "more": true
         },
         {
           "words": [
-            1,
-            2
+            1
+          ],
+          "text": "And",
+          "pos": "conj.",
+          "ipa": "/ænd/",
+          "zh": "而且，还有",
+          "more": true
+        },
+        {
+          "words": [
+            2,
+            3
           ],
           "text": "that's it",
           "pos": "词组",
@@ -17135,27 +17099,27 @@
         },
         {
           "words": [
-            3
+            4
           ],
           "text": "for",
           "pos": "prep.",
           "ipa": "/fɔː(r)/",
-          "zh": "对于；就……而言",
+          "zh": "对于",
           "more": true
         },
         {
           "words": [
-            4
+            5
           ],
           "text": "this",
-          "pos": "adj.",
+          "pos": "pron.",
           "ipa": "/ðɪs/",
           "zh": "这个",
           "more": true
         },
         {
           "words": [
-            5
+            6
           ],
           "text": "week's",
           "pos": "n.",
@@ -17165,39 +17129,39 @@
         },
         {
           "words": [
-            6
+            7
           ],
           "text": "episode",
           "pos": "n.",
           "ipa": "/ˈepɪsəʊd/",
-          "zh": "（节目）一集",
+          "zh": "（节目）一期",
           "more": true
         },
         {
           "words": [
-            7
+            8
           ],
           "text": "of",
           "pos": "prep.",
-          "ipa": "/əv/",
+          "ipa": "/ɒv/",
           "zh": "……的",
           "more": true
         },
         {
           "words": [
-            8,
             9,
-            10
+            10,
+            11
           ],
           "text": "Real Easy English",
           "pos": "名字",
-          "ipa": "/rɪəl ˈiːzi ˈɪŋɡlɪʃ/",
+          "ipa": "/ˈrɪəl ˈiːzi ˈɪŋɡlɪʃ/",
           "zh": "节目名",
           "more": false
         },
         {
           "words": [
-            11
+            12
           ],
           "text": "but",
           "pos": "conj.",
@@ -17207,7 +17171,7 @@
         },
         {
           "words": [
-            12
+            13
           ],
           "text": "don't",
           "pos": "缩写",
@@ -17217,7 +17181,7 @@
         },
         {
           "words": [
-            13
+            14
           ],
           "text": "worry",
           "pos": "v.",
@@ -17227,7 +17191,7 @@
         },
         {
           "words": [
-            14
+            15
           ],
           "text": "we'll",
           "pos": "缩写",
@@ -17237,17 +17201,17 @@
         },
         {
           "words": [
-            15
+            16
           ],
           "text": "be",
           "pos": "v.",
           "ipa": "/biː/",
-          "zh": "是；在",
+          "zh": "是，在",
           "more": true
         },
         {
           "words": [
-            16
+            17
           ],
           "text": "back",
           "pos": "adv.",
@@ -17257,7 +17221,7 @@
         },
         {
           "words": [
-            17
+            18
           ],
           "text": "next",
           "pos": "adj.",
@@ -17267,47 +17231,47 @@
         },
         {
           "words": [
-            18
+            19
           ],
           "text": "week",
           "pos": "n.",
           "ipa": "/wiːk/",
-          "zh": "星期；周",
-          "more": true
-        },
-        {
-          "words": [
-            19
-          ],
-          "text": "with",
-          "pos": "prep.",
-          "ipa": "/wɪð/",
-          "zh": "带有；和……一起",
+          "zh": "星期，周",
           "more": true
         },
         {
           "words": [
             20
           ],
-          "text": "another",
-          "pos": "adj.",
-          "ipa": "/əˈnʌðə(r)/",
-          "zh": "另一个",
+          "text": "with",
+          "pos": "prep.",
+          "ipa": "/wɪð/",
+          "zh": "带有，有",
           "more": true
         },
         {
           "words": [
             21
           ],
-          "text": "episode",
-          "pos": "n.",
-          "ipa": "/ˈepɪsəʊd/",
-          "zh": "（节目）一集",
+          "text": "another",
+          "pos": "pron.",
+          "ipa": "/əˈnʌðə(r)/",
+          "zh": "另一个",
           "more": true
         },
         {
           "words": [
             22
+          ],
+          "text": "episode",
+          "pos": "n.",
+          "ipa": "/ˈepɪsəʊd/",
+          "zh": "（节目）一期",
+          "more": true
+        },
+        {
+          "words": [
+            23
           ],
           "text": "in",
           "pos": "prep.",
@@ -17317,7 +17281,7 @@
         },
         {
           "words": [
-            23
+            24
           ],
           "text": "easy",
           "pos": "adj.",
@@ -17327,7 +17291,7 @@
         },
         {
           "words": [
-            24
+            25
           ],
           "text": "English",
           "pos": "n.",
@@ -17338,11 +17302,11 @@
       ]
     },
     {
-      "id": 75,
+      "id": 74,
       "speaker": "Georgie",
       "start": 389.0,
-      "end": 396.13,
-      "text": "And don't forget to download a free worksheet to test what you've learned at bbc learning english dot com goodbye for now.",
+      "end": 394.69,
+      "text": "And don't forget to download a free worksheet to test what you've learned at bbc learning english dot com.",
       "words": [
         {
           "text": "And",
@@ -17453,31 +17417,13 @@
           "key": "dot"
         },
         {
-          "text": "com",
+          "text": "com.",
           "start": 394.37,
           "end": 394.77,
           "key": "com"
-        },
-        {
-          "text": "goodbye",
-          "start": 395.57,
-          "end": 395.73,
-          "key": "goodbye"
-        },
-        {
-          "text": "for",
-          "start": 395.73,
-          "end": 395.89,
-          "key": "for"
-        },
-        {
-          "text": "now.",
-          "start": 395.89,
-          "end": 396.13,
-          "key": "now"
         }
       ],
-      "zh": "别忘了去 bbc learning english 点 com 下载免费练习表，测测你学的东西。先拜拜啦。",
+      "zh": "别忘了去 bbc learning english dot com 下载一份免费练习单，测测你学到了什么。",
       "notes": [
         {
           "words": [
@@ -17485,8 +17431,8 @@
           ],
           "text": "And",
           "pos": "conj.",
-          "ipa": "/ənd/",
-          "zh": "而且",
+          "ipa": "/ænd/",
+          "zh": "而且；还有",
           "more": true
         },
         {
@@ -17556,7 +17502,7 @@
           "text": "worksheet",
           "pos": "n.",
           "ipa": "/ˈwɜːkʃiːt/",
-          "zh": "练习页",
+          "zh": "练习纸",
           "more": true
         },
         {
@@ -17576,7 +17522,7 @@
           "text": "test",
           "pos": "v.",
           "ipa": "/test/",
-          "zh": "测试",
+          "zh": "测试；检验",
           "more": true
         },
         {
@@ -17615,8 +17561,8 @@
           ],
           "text": "at",
           "pos": "prep.",
-          "ipa": "/ət/",
-          "zh": "在",
+          "ipa": "/æt/",
+          "zh": "在（网站）",
           "more": true
         },
         {
@@ -17628,7 +17574,7 @@
           "text": "bbc learning english",
           "pos": "名字",
           "ipa": "/ˌbiː biː ˈsiː ˈlɜːnɪŋ ˈɪŋɡlɪʃ/",
-          "zh": "网站名（BBC学英语）",
+          "zh": "BBC英语学习网站",
           "more": false
         },
         {
@@ -17638,7 +17584,7 @@
           "text": "dot",
           "pos": "n.",
           "ipa": "/dɒt/",
-          "zh": "点",
+          "zh": "点（网址里的 .）",
           "more": true
         },
         {
@@ -17648,12 +17594,42 @@
           "text": "com",
           "pos": "n.",
           "ipa": "/kɒm/",
-          "zh": "（网址）com",
+          "zh": "（网址后缀）.com",
           "more": true
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "speaker": "Georgie",
+      "start": 395.43,
+      "end": 396.13,
+      "text": "goodbye for now.",
+      "words": [
+        {
+          "text": "goodbye",
+          "start": 395.57,
+          "end": 395.73,
+          "key": "goodbye"
         },
         {
+          "text": "for",
+          "start": 395.73,
+          "end": 395.89,
+          "key": "for"
+        },
+        {
+          "text": "now.",
+          "start": 395.89,
+          "end": 396.13,
+          "key": "now"
+        }
+      ],
+      "zh": "先说到这儿，再见。",
+      "notes": [
+        {
           "words": [
-            19
+            0
           ],
           "text": "goodbye",
           "pos": "int.",
@@ -17663,13 +17639,13 @@
         },
         {
           "words": [
-            20,
-            21
+            1,
+            2
           ],
           "text": "for now",
           "pos": "词组",
-          "ipa": "/fə naʊ/",
-          "zh": "暂时；就到这里",
+          "ipa": "/fə ˈnaʊ/",
+          "zh": "暂时；眼下",
           "more": true
         }
       ]
@@ -17711,7 +17687,7 @@
       "hard": false
     },
     "action": {
-      "hard": false
+      "hard": true
     },
     "actually": {
       "hard": false
@@ -17750,7 +17726,7 @@
       "hard": false
     },
     "annoying": {
-      "hard": false
+      "hard": true
     },
     "another": {
       "hard": false
@@ -17771,7 +17747,7 @@
       "hard": false
     },
     "away": {
-      "hard": false
+      "hard": true
     },
     "back": {
       "hard": false
@@ -17798,7 +17774,7 @@
       "hard": false
     },
     "big": {
-      "hard": false
+      "hard": true
     },
     "bit": {
       "hard": false
@@ -17837,7 +17813,7 @@
       "hard": false
     },
     "comedy": {
-      "hard": false
+      "hard": true
     },
     "comfortable": {
       "hard": false
@@ -17915,7 +17891,7 @@
       "hard": false
     },
     "event": {
-      "hard": false
+      "hard": true
     },
     "every": {
       "hard": false
@@ -17933,7 +17909,7 @@
       "hard": false
     },
     "fan": {
-      "hard": false
+      "hard": true
     },
     "feel": {
       "hard": false
@@ -18092,7 +18068,7 @@
       "hard": false
     },
     "lie": {
-      "hard": true
+      "hard": false
     },
     "like": {
       "hard": false
@@ -18239,7 +18215,7 @@
       "hard": false
     },
     "recent": {
-      "hard": false
+      "hard": true
     },
     "relax": {
       "hard": false
@@ -18335,7 +18311,7 @@
       "hard": false
     },
     "stand": {
-      "hard": false
+      "hard": true
     },
     "started": {
       "hard": false
@@ -18425,7 +18401,7 @@
       "hard": false
     },
     "through": {
-      "hard": true
+      "hard": false
     },
     "throughout": {
       "hard": true
@@ -18434,7 +18410,7 @@
       "hard": false
     },
     "tiny": {
-      "hard": true
+      "hard": false
     },
     "to": {
       "hard": false
@@ -18461,7 +18437,7 @@
       "hard": false
     },
     "up": {
-      "hard": true
+      "hard": false
     },
     "upright": {
       "hard": true
@@ -18476,7 +18452,7 @@
       "hard": false
     },
     "vocabulary": {
-      "hard": true
+      "hard": false
     },
     "want": {
       "hard": false
@@ -18497,7 +18473,7 @@
       "hard": false
     },
     "way": {
-      "hard": true
+      "hard": false
     },
     "we": {
       "hard": false
