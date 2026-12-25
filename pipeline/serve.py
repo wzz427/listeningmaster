@@ -95,10 +95,17 @@ class PrepFailed(Exception):
 
 
 def _prep_classify(step: str, code: int = 0) -> str:
-    if step == "slicing/run.py" and code == 10:   # 引擎的退出码（SPEC-012「一条命令」）
-        return "这份音频没读出来，换一份再试"
-    if step == "slicing/run.py" and code == 20:
-        return "语音识别没成功，稍后重试"
+    if step == "slicing/run.py":   # SPEC-012。只展示固定提示，不能回显子进程输出。
+        messages = {
+            10: "这份音频没读出来，换一份再试",
+            20: "语音识别没成功，稍后重试",
+            31: "没读出讲稿，请点「＋讲稿」换一份带说话人的讲稿再重试",
+            32: "讲稿和录音对上的词不到八成。请核对版本，点「＋讲稿」可替换。",
+            33: "没识别出可听的英文正文，请检查录音或补传讲稿",
+            34: "句子起止时间有误，请检查录音后重试",
+        }
+        if code in messages:
+            return messages[code]
     return "备课没成功，稍后再试或换一份材料"
 
 
@@ -118,12 +125,14 @@ def _run_prep(server: "Server", email: str, mid: str) -> None:
     materials_root, lessons_root = _prep_roots(server.hosted_config)
     stage_m, stage_l = materials_root / mid, lessons_root / mid
     meta = _read_meta(mdir)
+    meta.pop("failed_step", None)
     meta.update({"state": "prepping", "prepping_since": int(time.time()), "error": None})
     _write_json(mdir / "meta.json", meta)
     try:
-        shutil.rmtree(stage_m, ignore_errors=True)
-        shutil.rmtree(stage_l, ignore_errors=True)
-        stage_m.mkdir(parents=True, exist_ok=True)
+        for folder in (stage_m, stage_l):
+            if folder.exists():
+                shutil.rmtree(folder)
+        stage_m.mkdir(parents=True)
         for f in sorted(mdir.glob("audio.*")):
             shutil.copy2(f, stage_m / f.name)
         if (mdir / "script.txt").exists():
@@ -138,17 +147,29 @@ def _run_prep(server: "Server", email: str, mid: str) -> None:
                                   capture_output=True, timeout=PREP_TIMEOUT)
             if proc.returncode != 0:
                 raise PrepFailed("备课没成功，稍后再试", step="自定义命令")
-        else:  # 引擎一条命令（退出码 10 音频／20 识别／30 其他，SPEC-012）＋teach.py，都带课名
+        else:  # 引擎＋教学。复用范围限定在账号内同一份上传，切割入口还会核对录音。
+            from slicing.slice_workspace import copy_retry_cache
+
+            copy_retry_cache(mdir / "retry", stage_l)
             for name in PREP_STEPS:
                 proc = subprocess.run([sys.executable, str(ROOT / "pipeline" / name), mid],
                                       capture_output=True, timeout=PREP_TIMEOUT)
                 if proc.returncode != 0:
+                    if proc.returncode != 10:
+                        try:
+                            copy_retry_cache(stage_l, mdir / "retry")
+                        except OSError:  # 不能掩盖原来的失败原因
+                            shutil.rmtree(mdir / "retry", ignore_errors=True)
+                    else:
+                        shutil.rmtree(mdir / "retry", ignore_errors=True)
                     raise PrepFailed(_prep_classify(name, proc.returncode), step=name)
         if not (stage_l / "lesson.json").exists():
             raise PrepFailed("备课没成功，稍后再试", step="生成课程文件")
         dest = Path(acc.dir) / aid / "lessons" / mid
-        shutil.rmtree(dest, ignore_errors=True)
+        if dest.exists():
+            raise PrepFailed("已有同名课程，请保留原课，重新上传材料", step="保存课程")
         shutil.move(str(stage_l), str(dest))
+        shutil.rmtree(mdir / "retry", ignore_errors=True)
         shutil.rmtree(stage_m, ignore_errors=True)
         meta.update({"state": "done", "lesson": mid, "prepping_since": None})
     except PrepFailed as e:
@@ -662,6 +683,7 @@ class RangeHandler(SimpleHTTPRequestHandler):
         if meta.get("state") == "done":
             self.send_json(400, {"error": "这集已经备好了"})
             return
+        meta.pop("failed_step", None)
         meta.update({"state": "prepping", "prepping_since": int(time.time()), "error": None})
         with self.server.stop_lock:   # 和「更新」「退出」决定停下互斥：服务已经要停了还收，这一集就没人跑、停在「备课中」
             if self.server.exit_code:

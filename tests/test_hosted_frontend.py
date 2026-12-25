@@ -239,6 +239,11 @@ def run(page) -> None:
     page.locator("#libMaterialList .lib-row").filter(has_text="坏材料").locator(".mini-btn", has_text="备课").click()
     failed = page.locator("#libMaterialList .lib-row.failed")
     failed.wait_for(state="visible", timeout=10000)
+    check("失败原因占一整行，操作按钮不挤占文字", failed.evaluate("""row => {
+      const sub = row.querySelector('.lib-sub').getBoundingClientRect();
+      return sub.width > 0.65 * row.clientWidth &&
+        [...row.querySelectorAll('button')].every(b => b.getBoundingClientRect().top >= sub.bottom);
+    }"""))
     check("失败停在那、一句人话原因、能重试", "备课没成功" in failed.locator(".lib-sub").inner_text()
           and failed.locator(".mini-btn", has_text="重试").count() == 1, failed.locator(".lib-sub").inner_text())
     with page.expect_response(lambda r: "/api/material/script" in r.url) as got_script:   # 钉住补讲稿的请求

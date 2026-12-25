@@ -24,6 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))          # 同包的 al
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # pipeline/ 根上的 llm
 from align import MEGA, OUTSIDE, Sentence, Word, normalize  # noqa: E402
 from llm import call  # noqa: E402
+from quality import QualityError, has_words, recognized_sentences  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 MODEL = "deepseek-flash"   # 和备课其余大模型调用同款（SPEC-000 R5）
@@ -69,7 +70,7 @@ def merge_words(asr: dict) -> list[Sentence]:
     """R3 拼词：照识别词片的前导空格拼整词，规则与带讲稿路相同——少了「按讲稿重切」那一半，
     拼出巨词的留给 R4 加空格。每句的 speaker 暂存识别给的编号（spk0、spk1…）。"""
     out: list[Sentence] = []
-    for sent in asr["transcripts"][0]["sentences"]:
+    for sent in recognized_sentences(asr):
         words: list[Word] = []
         for tok in sent.get("words") or []:
             piece = tok["text"] + tok.get("punctuation", "")
@@ -255,6 +256,8 @@ def build(lesson: str, root: Path = ROOT) -> dict:
     had = len(cache)
 
     sentences = merge_words(asr)
+    if not any(has_words(s.text) for s in sentences):
+        raise QualityError(33, "未识别到英文正文")
     mega = split_megas(sentences, cache)
     # 起名在并句之前：吃识别的原句（选型探针同口径），并句的就地改动进不了提示词——
     # 两条规则解耦，调并句不用重问起名（考卷的缓存键也稳）

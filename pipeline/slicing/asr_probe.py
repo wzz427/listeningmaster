@@ -70,7 +70,8 @@ def transcribe(audio_path: Path, out_path: Path) -> dict:
 
 
 def summarize(data: dict) -> None:
-    sentences = data["transcripts"][0]["sentences"]
+    channels = data.get("transcripts") or []
+    sentences = (channels[0].get("sentences") or []) if channels else []
     words = [w for s in sentences for w in s.get("words", [])]
     print(f"\n句子数：{len(sentences)}　词数：{len(words)}")
     speakers = sorted({s.get("speaker_id") for s in sentences})

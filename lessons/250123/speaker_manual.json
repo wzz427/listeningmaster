@@ -2,22 +2,32 @@
   "说明": "人定过的说话人（盖过机器）。2026-10-28 接这集时结尾 30 秒 BBC 节目预告误匹配进讲稿词表、被当成正文说话人（Phil），当时手工改在 timeline 里——重跑就丢，2026-11-03 搬进这个文件（SPEC-002 R7、SPEC-012）。只改了这个文件时重跑 ear_bounds 就行。自动剔预告是以后的活。",
   "sentences": {
     "55": {
+      "text": "Have you heard our new music series?",
+      "word_start": 377.39,
       "speaker": "片头片尾",
       "why": "结尾 BBC 节目预告（音乐系列宣传片），不是节目正文"
     },
     "56": {
+      "text": "My song, my home in each episode.",
+      "word_start": 379.71,
       "speaker": "片头片尾",
       "why": "同上，预告连着念的"
     },
     "57": {
+      "text": "We visit a different place in the uk and meet a musician that lives there.",
+      "word_start": 382.83,
       "speaker": "片头片尾",
       "why": "同上"
     },
     "58": {
+      "text": "Learn english from songs and hear natural british speakers.",
+      "word_start": 388.19,
       "speaker": "片头片尾",
       "why": "同上"
     },
     "59": {
+      "text": "Find the",
+      "word_start": 392.27,
       "speaker": "片头片尾",
       "why": "同上（预告被识别拆成两句：Find the ／ series on our website…，后一句第 60 句机器本来就标成片头片尾）"
     }

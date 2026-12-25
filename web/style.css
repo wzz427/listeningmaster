@@ -837,7 +837,17 @@ body.introing #warmBtn { display: none; }   /* 环节还没进，不给回头入
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .lib-sub { display: block; margin-top: 1px; font-size: 12px; line-height: 1.45; color: var(--muted); }
-.lib-row.failed .lib-sub { color: #f3b8a8; }
+/* 失败原因用完整行宽，补讲稿和重试放在下面，窄屏也能读清。 */
+.lib-row.mat.failed {
+  display: grid;
+  grid-template-columns: 18px auto auto minmax(0, 1fr) 26px;
+  gap: 8px 10px;
+}
+.lib-row.failed .mat-warn { align-self: start; }
+.lib-row.failed .lib-main { grid-column: 2 / -1; }
+.lib-row.failed .lib-sub { margin-top: 4px; line-height: 1.55; color: #f3b8a8; }
+.lib-row.failed .mini-btn:first-of-type { grid-column: 2; }
+.lib-row.failed .x-btn { grid-column: -2; }
 .mini-btn {
   flex: none; background: var(--surface-2); border: 1px solid var(--line-2); color: var(--cream);
   border-radius: 999px; padding: 5px 13px; font-size: 12.5px;

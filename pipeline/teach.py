@@ -20,6 +20,7 @@ import json
 import math
 import re
 import sys
+import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -27,6 +28,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from llm import call  # noqa: E402
 import explain  # noqa: E402
 import tts  # noqa: E402
+from slicing.audio import to_mono_16k_wav  # noqa: E402
+from slicing.quality import check_recording  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 MODEL = "deepseek-flash"   # 选型见 lessons/260821/model_compare.md
@@ -239,6 +242,12 @@ def build(lesson: str, fresh: bool = False, resplit: bool = False, renote: bool 
     lesson_dir = ROOT / "lessons" / lesson
     timeline = json.loads((lesson_dir / "timeline.json").read_text(encoding="utf-8"))
     sentences = timeline["sentences"]
+    if not timeline.get("engine"):
+        raise ValueError("切割尚未完成，请先用 run.py 生成完整时间轴")
+    wav = lesson_dir / "audio_16k.wav"
+    if not wav.exists():  # 参考声不进仓库，换机后按原始录音补出
+        to_mono_16k_wav(next((ROOT / "materials" / lesson).glob("*.mp3")), wav)
+    check_recording(sentences, wav)
     context = " ".join(s["text"] for s in sentences)
 
     forms = sorted({normalize(w["text"]) for s in sentences for w in s["words"]} - {""})
@@ -300,8 +309,10 @@ def build(lesson: str, fresh: bool = False, resplit: bool = False, renote: bool 
         # 单词朗读：备课时存好的文件，孩子那边不连任何外部服务（决策 D27）
         "tts": {"voice": tts.LABEL, "files": tts.build(lesson_dir, sorted(glossary))},
     }
-    (lesson_dir / "lesson.json").write_text(
-        json.dumps(lesson_data, ensure_ascii=False, indent=2), encoding="utf-8")
+    with tempfile.TemporaryDirectory(dir=lesson_dir) as tmp:
+        new = Path(tmp) / "lesson.json"
+        new.write_text(json.dumps(lesson_data, ensure_ascii=False, indent=2), encoding="utf-8")
+        new.replace(lesson_dir / "lesson.json")
     hard = sum(1 for g in glossary.values() if g["hard"])
     print(f"写出 lesson.json：{len(sentences)} 句带中文，{len(glossary)} 个词条，其中标为生词的 {hard} 个，"
           f"正文分 {len(sections)} 段")

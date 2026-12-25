@@ -19,6 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from transcript import Turn, read_turns  # noqa: E402
+from quality import QualityError, check_match, has_words, recognized_sentences  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 OUTSIDE = "片头片尾"      # 讲稿里没有的部分
@@ -103,9 +104,9 @@ def merge_tokens(asr: dict, turns: list[Turn]) -> tuple[list[list[Word]], int]:
     b = "".join(parts)
     out: list[list[Word]] = []
     respaced = 0
-    for sent in asr["transcripts"][0]["sentences"]:
+    for sent in recognized_sentences(asr):
         words: list[Word] = []
-        toks = sent["words"]
+        toks = sent.get("words") or []
         for tok in toks:
             piece = tok["text"] + tok.get("punctuation", "")
             if words and not tok["text"].startswith(" "):
@@ -399,22 +400,36 @@ def merge_fragments(sentences: list[Sentence], script: list[tuple[int, str]] | N
     return count
 
 
-def build(lesson: str, root: Path = ROOT) -> dict:
+def load_script(lesson: str, root: Path) -> list[Turn]:
+    material_dir = root / "materials" / lesson
+    script = next(material_dir.glob("*transcript.pdf"), None) or next(material_dir.glob("transcript.txt"), None)
+    if script is None:
+        raise QualityError(31, "没有讲稿时请用 run.py 走无讲稿流程")
+    try:
+        turns = read_turns(script)
+    except Exception as exc:
+        raise QualityError(31, "讲稿无法读取，请检查 PDF 或文本编码") from exc
+    if not any(has_words(t.text) for t in turns):
+        raise QualityError(31, "没读出带说话人的原话，请检查讲稿格式")
+    return turns
+
+
+def build(lesson: str, root: Path = ROOT, turns: list[Turn] | None = None) -> dict:
     lesson_dir = root / "lessons" / lesson
     asr = json.loads((lesson_dir / "asr_raw.json").read_text(encoding="utf-8"))
     material_dir = root / "materials" / lesson
-    script = next(material_dir.glob("*transcript.pdf"), None) or next(material_dir.glob("transcript.txt"), None)
-    if script is None:  # 对外版 v1 要讲稿（SPEC-009 R5）；没讲稿的路是 SPEC-002 R8 的欠账
-        raise SystemExit("这份材料没有讲稿，暂时备不了：在资料库里这条材料上点「＋讲稿」，"
-                         "把 BBC 页面的讲稿传上来（TXT、PDF、MD 都行）再备课")
-    turns = read_turns(script)
+    if turns is None:
+        turns = load_script(lesson, root)
 
     sentences_tokens, respaced = merge_tokens(asr, turns)
     all_words = [w for s in sentences_tokens for w in s]
+    if not any(has_words(w.text) for w in all_words):
+        raise QualityError(33, "未识别到英文正文")
     matched, script_total = match_script(all_words, turns)
     pair_fixed, pair_gained = split_glued_pairs(sentences_tokens, turns)
     split_fixed = merge_split_pairs(sentences_tokens, turns)
     matched += pair_gained + split_fixed
+    check_match(matched, script_total)
     all_words = [w for s in sentences_tokens for w in s]   # 拆粘词改了句内的词列表，重新摊平
     smoothed = smooth_turns(all_words)
     _attach_leading_unmatched(sentences_tokens, turns)

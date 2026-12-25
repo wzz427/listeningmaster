@@ -2,18 +2,26 @@
   "说明": "人耳确认过的句子起止点（秒）。pipeline/ear_bounds.py 最后照这里改，盖过机器挪的结果。只改了这个文件时跑 ear_bounds.py 260821 --manual，再跑 teach.py。",
   "sentences": {
     "5": {
+      "text": "I'm very well, thank you, Georgie.",
+      "word_start": 22.36,
       "start": 22.27,
       "why": "owner 2026-09-22 在对比页听了三种（现在的、往前多留 0.24 秒静音、连着上一句不切）都听不出 I'm：说话人自己吞掉了，不是切口的问题。开口前 0.09 秒是 -65 分贝的静音"
     },
     "47": {
+      "text": "Oh, interesting.",
+      "word_start": 169.43,
       "end": 170.19,
       "why": "owner 2026-09-22 听过：结尾提前到 170.03 秒会把 interesting 切掉。170.01 到 170.04 那一下安静是 -ting 的 t 闭嘴，不是两句之间的空当"
     },
     "48": {
+      "text": "I have it kind of, I don't know, work time, nine o'clock.",
+      "word_start": 170.31,
       "start": 170.31,
       "why": "owner 2026-09-22 听过：170.31 正好；从 170.03 开始反而带进上一句的尾音。开头的 I 说话人几乎没发出来，哪种切法都听不出"
     },
     "76": {
+      "text": "Neil, it's time to recap the vocabulary we used in the conversation.",
+      "word_start": 266.71,
       "start": 266.71,
       "why": "owner 2026-09-22 听过，开头的 Neil 是完整的；机器耳朵听不到是它自己的毛病"
     }

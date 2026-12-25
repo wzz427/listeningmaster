@@ -15,6 +15,8 @@ dist/
 .DS_Store
 *.wav
 lessons/*/audio_16k.wav
+materials/*/.slice-*/
+lessons/*/slicing_source.json
 
 # 试听和声音检查的输出，随时能重新生成
 lessons/*/tts_try/

@@ -35,6 +35,8 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ear import hear, words_of  # noqa: E402
+from audio import to_mono_16k_wav  # noqa: E402
+from quality import QualityError, check_recording, check_sentences  # noqa: E402
 from refine_bounds import FRAME, PREROLL, loudness  # noqa: E402
 from version import ENGINE_VERSION  # noqa: E402
 
@@ -61,17 +63,30 @@ def onset(db: np.ndarray, at: float, floor: float) -> float:
     return k * FRAME
 
 
+def verified_fixes(path: Path, sentences: list[dict]):
+    """重切可能让同一编号指向别句。原话相同的短应答还要核对识别首词时刻。"""
+    if not path.exists():
+        return
+    by_id = {s["id"]: s for s in sentences}
+    for sid, fix in json.loads(path.read_text(encoding="utf-8"))["sentences"].items():
+        s = by_id.get(int(sid))
+        if (not s or s["text"] != fix.get("text") or not s.get("words")
+                or s["words"][0]["start"] != fix.get("word_start")):
+            raise QualityError(34, f"{path.name} 第 {sid} 句与原修订不符，请重新核对原话和首词时间")
+        yield sid, s, fix
+
+
 def apply_manual(lesson_dir: Path, sentences: list[dict]) -> list[str]:
     """照 bounds_manual.json 改人耳确认过的起止点，返回改了哪些（给报告用）。"""
     path = lesson_dir / "bounds_manual.json"
-    if not path.exists():
-        return []
-    by_id = {s["id"]: s for s in sentences}
     done = []
-    for sid, fix in json.loads(path.read_text(encoding="utf-8"))["sentences"].items():
-        s = by_id[int(sid)]
+    for sid, s, fix in verified_fixes(path, sentences):
         for side in ("start", "end"):
-            if side in fix and s[side] != fix[side]:
+            if side not in fix:
+                continue
+            if type(fix[side]) not in (float, int):
+                raise QualityError(34, f"第 {sid} 句修订时间无效")
+            if s[side] != fix[side]:
                 done.append(f"第 {sid} 句{'开头' if side == 'start' else '结尾'} {s[side]:.2f} → {fix[side]:.2f}")
                 s[side] = fix[side]
     return done
@@ -80,12 +95,8 @@ def apply_manual(lesson_dir: Path, sentences: list[dict]) -> list[str]:
 def apply_speaker(lesson_dir: Path, sentences: list[dict]) -> list[str]:
     """照 speaker_manual.json 改人定过的说话人，返回改了哪些（给报告用）。"""
     path = lesson_dir / "speaker_manual.json"
-    if not path.exists():
-        return []
-    by_id = {s["id"]: s for s in sentences}
     done = []
-    for sid, fix in json.loads(path.read_text(encoding="utf-8"))["sentences"].items():
-        s = by_id[int(sid)]
+    for sid, s, fix in verified_fixes(path, sentences):
         if "speaker" in fix and s["speaker"] != fix["speaker"]:
             done.append(f"第 {sid} 句说话人 {s['speaker']} → {fix['speaker']}")
             s["speaker"] = fix["speaker"]
@@ -97,9 +108,17 @@ def manual_only(lesson: str, root: Path = ROOT) -> None:
     timeline_path = lesson_dir / "timeline.json"
     timeline = json.loads(timeline_path.read_text(encoding="utf-8"))
     done = apply_manual(lesson_dir, timeline["sentences"])
-    timeline["engine"] = ENGINE_VERSION
-    timeline_path.write_text(json.dumps(timeline, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("\n".join(done) if done else "人耳确认过的起止点都已经是这样了，没有要改的")
+    done += apply_speaker(lesson_dir, timeline["sentences"])
+    wav = lesson_dir / "audio_16k.wav"
+    if not wav.exists():
+        to_mono_16k_wav(next((root / "materials" / lesson).glob("*.mp3")), wav)
+    check_recording(timeline["sentences"], wav)
+    # 仅更新人工项，保留上次完整切割的版本。
+    with tempfile.TemporaryDirectory(dir=lesson_dir) as tmp:
+        new = Path(tmp) / timeline_path.name
+        new.write_text(json.dumps(timeline, ensure_ascii=False, indent=2), encoding="utf-8")
+        new.replace(timeline_path)
+    print("\n".join(done) if done else "人工修订已经生效，没有要改的")
 
 
 def main(lesson: str, root: Path = ROOT) -> dict:
@@ -110,6 +129,12 @@ def main(lesson: str, root: Path = ROOT) -> dict:
     timeline = json.loads(timeline_path.read_text(encoding="utf-8"))
     sentences = timeline["sentences"]
     total = len(ref) / RATE
+    check_recording(sentences, lesson_dir / "audio_16k.wav")
+    # 先在副本核对旧修订，再花钱复听。机器移动切点后还要按最终结果复核。
+    preview = [s.copy() for s in sentences]
+    apply_manual(lesson_dir, preview)
+    apply_speaker(lesson_dir, preview)
+    check_sentences(preview, total)
     db = loudness(lesson_dir / "audio_16k.wav")
 
     # 机器耳朵缓存（SPEC-012 R7）：键＝片段起止两位小数，值＝听出来的原文；重放不调接口
@@ -180,6 +205,7 @@ def main(lesson: str, root: Path = ROOT) -> dict:
 
     manual = apply_manual(lesson_dir, sentences)
     speaker = apply_speaker(lesson_dir, sentences)
+    check_recording(sentences, lesson_dir / "audio_16k.wav")
     timeline["engine"] = ENGINE_VERSION
     timeline_path.write_text(json.dumps(timeline, ensure_ascii=False, indent=2), encoding="utf-8")
     lines = [f"# 机器耳朵查句子边界 · {lesson}", "",
@@ -202,4 +228,8 @@ def main(lesson: str, root: Path = ROOT) -> dict:
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    (manual_only if "--manual" in sys.argv else main)(args[0] if args else "260821")
+    try:
+        (manual_only if "--manual" in sys.argv else main)(args[0] if args else "260821")
+    except QualityError as err:
+        print(err, file=sys.stderr)
+        sys.exit(err.code)

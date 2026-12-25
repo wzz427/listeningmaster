@@ -26,6 +26,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from audio import to_mono_16k_wav  # noqa: E402
+from quality import shift_summary  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 FRAME = 0.01        # 每帧 10 毫秒
@@ -114,15 +115,11 @@ def build(lesson: str, root: Path = ROOT) -> dict:
     stats = refine(timeline["sentences"], loudness(wav))
     timeline_path.write_text(json.dumps(timeline, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    ms = lambda v: f"{np.median(v) * 1000:+.0f}"  # noqa: E731
     lines = [
         f"# 句子边界精修报告 · {lesson}", "",
         f"- 相邻句交界 {stats['boundaries']} 处：句末找到安静段的 {stats['end_found']} 处，"
         f"句首找到安静段的 {stats['start_found']} 处，其余保持识别给的时间",
-        f"- 句首平均挪动 {ms(stats['start_shift'])} 毫秒（负数是往前挪，说明识别给的起点偏晚）",
-        f"- 句末平均挪动 {ms(stats['end_shift'])} 毫秒",
-        f"- 挪得最远的：句首 {max(abs(v) for v in stats['start_shift']) * 1000:.0f} 毫秒，"
-        f"句末 {max(abs(v) for v in stats['end_shift']) * 1000:.0f} 毫秒（设计上限 {SEARCH * 1000:.0f} 毫秒加一点余量）",
+        f"- {shift_summary(stats)}",
     ]
     (lesson_dir / "bounds_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines[2:]))

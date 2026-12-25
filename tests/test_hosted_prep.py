@@ -14,6 +14,8 @@ import sys
 import tempfile
 import threading
 import time
+from types import SimpleNamespace
+from unittest.mock import patch
 from pathlib import Path
 from urllib.parse import quote
 
@@ -136,6 +138,20 @@ try:
     check("重试后变课", row is not False)
     _, data = get(conn, "/api/library", cookie)
     check("资料库两节课都在", len(json.loads(data)["lessons"]) == 2)
+    meta = json.loads((base / "materials" / mid2 / "meta.json").read_text(encoding="utf-8"))
+    check("重试成功清掉旧的失败步骤", "failed_step" not in meta)
+
+    # 走实际的两步调度，仅替换子进程，一旦切割不通过就不能调用 teach.py。
+    del server.hosted_config["prep_command"]
+    for code, hint in [(31, "没读出讲稿"), (32, "不到八成"), (33, "正文"), (34, "起止时间")]:
+        mid = upload(conn, cookie, f"error-{code}.mp3", script="Sam: Hi")
+        with patch.object(serve_mod.subprocess, "run", return_value=SimpleNamespace(returncode=code)) as steps:
+            post_json(conn, "/api/prep", {"id": mid}, cookie=cookie)
+            row = wait_state(conn, cookie, mid, "failed")
+            check(f"切割失败 {code} 不进教学，资料库提示原因", bool(row) and hint in row["error"]
+                  and row["has_script"] and steps.call_count == 1 and not (base / "lessons" / mid).exists())
+    _, data = get(conn, "/api/library", cookie)
+    check("错误课程没入库，旧课都在", len(json.loads(data)["lessons"]) == 2)
 finally:
     server.shutdown()
     server.server_close()

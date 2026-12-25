@@ -29,7 +29,7 @@ def _clean_lines(path: Path) -> tuple[list[str], set[str]]:
     explicit: set[str] = set()
     if path.suffix.lower() == ".txt":  # 纯文本讲稿：行当 PDF 抽出来的行用
         raw_lines: list[str] = []
-        for raw in path.read_text(encoding="utf-8").splitlines():
+        for raw in path.read_text(encoding="utf-8-sig").splitlines():
             m = re.fullmatch(
                 r"([A-Z][a-zA-Z0-9.'-]*(?: (?:[A-Z][a-zA-Z0-9.'-]*|\d+)){0,3}):\s*(.+)",
                 raw.strip(),

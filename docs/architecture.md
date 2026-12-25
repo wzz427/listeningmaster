@@ -55,7 +55,9 @@
 | `pipeline/slicing/refine_bounds.py` | 按音量精修句子起止，写 `bounds_report.md` | SPEC-004 |
 | `pipeline/slicing/ear.py` | 机器耳朵：一段声音交给百炼 `qwen-audio-3.1-asr-flash` 听出是哪些词，直连 HTTP＋Base64 上传，带限流重试与静音处理 | SPEC-004 |
 | `pipeline/slicing/ear_bounds.py` | 机器耳朵查每句开头结尾、往外挪，最后照 `bounds_manual.json`、`speaker_manual.json` 改，写 `ear_report.md`；真听过的片段记进 `ear_cache.json` | SPEC-004 |
-| `pipeline/slicing/run.py` | 引擎一条命令：串六步（识别已有就跳过）、按材料夹里有没有讲稿挑 align／no_transcript、写 `quality_report.md`（无讲稿课不出对上率）；退出码 10 音频／20 识别／30 其他，serve.py 按码报人话 | SPEC-012、SPEC-013 |
+| `pipeline/slicing/run.py` | 切割入口按有无讲稿选分支，写 `quality_report.md`。退出码 10 音频或缓存、20 识别、30 其他、31 讲稿格式、32 对齐不足、33 无可用正文、34 时间轴异常。服务按码提示，只有成功后才生成课程 | SPEC-012、SPEC-013 |
+| `pipeline/slicing/quality.py` | 检查八成匹配线、正文、时间顺序、录音范围与静音，汇总切点变化 | SPEC-012 |
+| `pipeline/slicing/slice_workspace.py` | 核对录音和缓存文件，管理临时副本、结果替换与重试缓存。只有完整切割才更新旧时间轴 | SPEC-012 |
 | `pipeline/slicing/version.py` | 引擎版本唯一出处，`timeline.json` 的 engine 字段从这读 | SPEC-012 |
 | `pipeline/slicing/__init__.py` | 包标记＋导览注释 | SPEC-012 |
 | `pipeline/measure_bounds.py` | 只看音量量句子边界干不干净，比较改边界前后 | SPEC-004 |
@@ -82,6 +84,7 @@
 | `tests/test_audio.py` | 录下 Chrome 实播并核对位置、调用识别、生成试听页。目前固定使用 260821 | SPEC-004 |
 | `tests/test_tts_library_lock.py` | 建库命令的锁：临时目录里跑 `tts.py library`，不带 `--allow-write` 要拒绝、退出码 2、一个文件不写、话里指了两条路；带钥匙真往临时库里写；不连网、不碰真的发音库 | SPEC-007、决策 D66 |
 | `tests/test_slicing.py` | 临时目录离线重放。有讲稿比完整时间轴，无讲稿比对齐输出。另查人工修订、嘉宾归属与检查能否捕获退步 | SPEC-012、013、003 |
+| `tests/test_slicing_safety.py` | 用真实样例与模拟服务核对失败提示、单句、正文、人工修订、拆并、同名替换和失败回退 | SPEC-012 |
 | `tests/make_free_fixtures.py` | 造无讲稿考卷的考题和答案（调一次大模型、几分钱）：识别考题＋`llm_cache`＋free 金样写进 `tests/fixtures/free/`；改了无讲稿的提示词或规则后重跑 | SPEC-013 |
 | `tests/test_docs.py` | 文档和代码对不对得上 | `docs/workflow.md` |
 | `tests/test_accounts.py` | 账号模块的单元检查（注册、登录、会话、连错锁、密码不落盘），临时目录里跑 | SPEC-009 |
@@ -104,6 +107,7 @@
 | 文件 | 谁写 | 谁读 | 进仓库 |
 |---|---|---|---|
 | `audio_16k.wav` | `slicing/asr_probe.py`（没有时 `slicing/refine_bounds.py` 补） | 精修、机器耳朵 | 不进，随时能重转 |
+| `slicing_source.json` | 切割入口记录 MP3 和已生成缓存文件的内容摘要 | 重跑或重试前核对文件，旧课另核录音 | 不进，随本机缓存生成 |
 | `audio.m4a` | `slicing/audio.py` | 播放器 | 进 |
 | `asr_raw.json` | `slicing/asr_probe.py` | `slicing/align.py` 或 `slicing/no_transcript.py` | 进（识别结果供重放） |
 | `timeline.json` | 对齐分支生成，`refine_bounds.py` 和 `ear_bounds.py` 调整边界并应用人工修正，写入引擎版本 | `teach.py` 和有讲稿重放 | 进 |
