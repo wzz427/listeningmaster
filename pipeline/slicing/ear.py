@@ -23,6 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # keys.py 在 p
 from keys import read_key  # noqa: E402
 
 MODEL = "qwen-audio-3.1-asr-flash"
+PARAMETERS = {"language_hints": ["en"]}
 ENDPOINT = "https://dashscope.aliyuncs.com/api/v1/services/aigc/multimodal-generation/generation"
 # 机器耳朵的写法和讲稿不一样、但说的是同一个词
 ALIASES = {"ok": "okay", "hmm": "mmm", "mm": "mmm", "hm": "mmm", "yep": "yep", "yup": "yep"}
@@ -40,7 +41,7 @@ def hear(path: Path, tries: int = 6) -> str:
         "input": {"messages": [{"role": "user", "content": [
             {"type": "input_audio", "input_audio": {"data": data_uri}}
         ]}]},
-        "parameters": {"format": fmt, "language_hints": ["en"]},
+        "parameters": {"format": fmt, **PARAMETERS},
     }).encode("utf-8")
     headers = {
         "Authorization": f"Bearer {read_key('qwen')}",

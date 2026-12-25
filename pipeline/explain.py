@@ -13,6 +13,7 @@
 抽查用：<pywork python> pipeline/explain.py sample [课] [句数] [--more]
 """
 
+import hashlib
 import json
 import random
 import re
@@ -148,15 +149,15 @@ def lines_for(sentences: list[dict], n: int) -> list[dict]:
     return notes
 
 
-def prepare(sentences: list[dict], known: dict[str, list]) -> dict[str, list]:
-    """备课时给每句写好那一行，返回 {英文句子: notes}。known 是上一版写过的，句子没变就沿用。"""
-    todo = [n for n, s in enumerate(sentences) if s["text"] not in known]
+def prepare(sentences: list[dict], known: dict[int, list]) -> dict[int, list]:
+    """逐句生成，重复的英文也要各用自己的上下文。known 已由 teach 对应到本版编号。"""
+    todo = [n for n, s in enumerate(sentences) if s["id"] not in known]
     started = time.time()
     with ThreadPoolExecutor(WORKERS) as pool:
-        fresh = dict(zip((sentences[n]["text"] for n in todo), pool.map(lambda n: lines_for(sentences, n), todo)))
-    out = {s["text"]: known.get(s["text"]) or fresh.get(s["text"]) or [] for s in sentences}
+        fresh = dict(zip((sentences[n]["id"] for n in todo), pool.map(lambda n: lines_for(sentences, n), todo)))
+    out = {**known, **fresh}
     words = sum(len(s["words"]) for s in sentences)
-    covered = sum(len(x["words"]) for s in sentences for x in out[s["text"]])
+    covered = sum(len(x["words"]) for s in sentences for x in out[s["id"]])
     print(f"  每个词的那一行：新写 {len(todo)} 句、沿用 {len(sentences) - len(todo)} 句，{time.time() - started:.0f} 秒；"
           f"{words} 个词里写到 {covered} 个，漏的点了再补查")
     return out
@@ -179,76 +180,70 @@ def ask_more(sentences: list[dict], n: int, note: dict) -> dict:
             "example": data.get("example") if isinstance(data.get("example"), dict) else None}
 
 
-def _where(lesson: str, sid: int, root: Path | None = None) -> tuple[list[dict], int]:
-    sentences = _load(lesson, root)["sentences"]
-    return sentences, next(k for k, s in enumerate(sentences) if s["id"] == sid)
-
-
-def _store(lesson: str, sid: int, note: dict, root: Path | None = None) -> None:
-    with LOCK:
-        cache = _read_cache(lesson, root)
-        for k in note["words"]:  # 词组里的每个词都指向同一条，点哪个都不用再查
-            cache[f"{sid}:{k}"] = note
-        _write_cache(lesson, cache, root)
-
-
-def explain(lesson: str, sid: int, i: int, root: Path | None = None) -> dict:
-    """第 sid 句第 i 个词的那一行：查过的（展开过的连展开的一起）→ 备课时写好的 → 现在补查。
-    root：课目录的根（对外模式传该账号的 lessons 目录，SPEC-009；不传用仓库的 lessons/）。"""
-    with LOCK:
-        note = _read_cache(lesson, root).get(f"{sid}:{i}")
-    if note:
-        return note
-    sentences, n = _where(lesson, sid, root)
-    note = next((x for x in sentences[n].get("notes") or [] if i in x["words"]), None)
-    if note:
-        return note
-    note = ask(sentences, n, i)
-    _store(lesson, sid, note, root)
-    return note
-
-
-def explain_more(lesson: str, sid: int, i: int, root: Path | None = None) -> dict:
-    """点了「展开」：第 sid 句第 i 个词的常见意思、搭配、例句。"""
-    note = explain(lesson, sid, i, root=root)
-    if note.get("detail"):
-        return note["detail"]
-    sentences, n = _where(lesson, sid, root)
-    note = {**note, "detail": ask_more(sentences, n, note)}
-    _store(lesson, sid, note, root)
-    return note["detail"]
-
-
-def warm_sentence(lesson: str, wi: int, root: Path | None = None) -> dict:
-    """预热配句摆成正文句子的形状：词按空格拆、key 照 teach.normalize 的同一套规矩，
-    前端拆词的 JS 也按同一规矩来（web/app.js 的 wNorm），两边的词序号才对得上。"""
-    entry = _load(lesson, root)["warmup"]["words"][wi]
+def _warm_sentence(entry: dict, wi: int) -> dict:
+    """预热配句按空格拆词，和 web/app.js 的 warmSentence 使用相同的词序。"""
     words = [{"text": t, "key": re.sub(r"[^a-z0-9']", "", t.lower().replace("\u2019", "'"))}
              for t in entry["sentence"].split()]
     return {"id": f"w{wi}", "text": entry["sentence"], "words": words}
 
 
-def warm_explain(lesson: str, wi: int, i: int, root: Path | None = None) -> dict:
-    """预热配句第 i 个词的那一行：查过的沿用，没有的现查。键是 w<第几个词>，不碰正文的句号（owner 2026-11-03：句中每个词都能点）。"""
+class LessonChanged(ValueError):
+    """页面拿到的是旧版本，旧编号不能发给新课程。"""
+
+
+def lookup(lesson: str, sid: int | str, i: int, root: Path | None = None, *,
+           more: bool = False, version: str | None = None) -> dict:
+    """SPEC-006 A124。一次请求只读一份快照，重备期间返回的旧答案也只写入旧版的键。"""
+    raw = ((root or ROOT / "lessons") / lesson / "lesson.json").read_bytes()
+    current = hashlib.sha256(raw).hexdigest()
+    if version is not None and version != current:
+        raise LessonChanged
+    data = json.loads(raw)
+    if isinstance(sid, str) and sid.startswith("w"):
+        wi = int(sid[1:])
+        sentences = [_warm_sentence(data["warmup"]["words"][wi], wi)]
+        n = 0
+    else:
+        sentences = data["sentences"]
+        n = next(k for k, s in enumerate(sentences) if s["id"] == int(sid))
+    if not 0 <= i < len(sentences[n]["words"]):
+        raise ValueError("词位超出本句")
+    prefix = f"{current}:{sid}:"
     with LOCK:
-        note = _read_cache(lesson, root).get(f"w{wi}:{i}")
-    if note:
-        return note
-    s = warm_sentence(lesson, wi, root)
-    note = _note(s, _ask(LINE, {**_context([s], 0), "clicked": i}), i)
-    _store(lesson, f"w{wi}", note, root)
-    return note
+        cached = _read_cache(lesson, root).get(prefix + str(i))
+    note = cached or next((x for x in sentences[n].get("notes") or [] if i in x["words"]), None)
+    if note and (not more or note.get("detail")):
+        return note["detail"] if more else note
+    if not note:
+        note = ask(sentences, n, i)
+    if more:
+        note = {**note, "detail": ask_more(sentences, n, note)}
+    with LOCK:
+        cache = _read_cache(lesson, root)
+        for k in note["words"]:
+            cache[prefix + str(k)] = note
+        _write_cache(lesson, cache, root)
+    return note["detail"] if more else note
+
+
+def explain(lesson: str, sid: int, i: int, root: Path | None = None) -> dict:
+    return lookup(lesson, sid, i, root)
+
+
+def explain_more(lesson: str, sid: int, i: int, root: Path | None = None) -> dict:
+    return lookup(lesson, sid, i, root, more=True)
+
+
+def warm_sentence(lesson: str, wi: int, root: Path | None = None) -> dict:
+    return _warm_sentence(_load(lesson, root)["warmup"]["words"][wi], wi)
+
+
+def warm_explain(lesson: str, wi: int, i: int, root: Path | None = None) -> dict:
+    return lookup(lesson, f"w{wi}", i, root)
 
 
 def warm_more(lesson: str, wi: int, i: int, root: Path | None = None) -> dict:
-    """预热配句里点的词也能展开：同 explain_more 的路子。"""
-    note = warm_explain(lesson, wi, i, root=root)
-    if note.get("detail"):
-        return note["detail"]
-    s = warm_sentence(lesson, wi, root)
-    note = {**note, "detail": ask_more([s], 0, note)}
-    _store(lesson, f"w{wi}", note, root)
-    return note["detail"]
+    return lookup(lesson, f"w{wi}", i, root, more=True)
 
 
 def speak(lesson: str, key: str, text: str, root: Path | None = None) -> str:

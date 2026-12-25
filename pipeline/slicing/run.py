@@ -67,6 +67,8 @@ def run(lesson: str, root: Path = ROOT, force_asr: bool = False) -> dict:
         scratch = Path(tmp)
         stage = scratch / "lessons" / lesson
         signature = _do(10, "核对录音", lambda: slice_workspace.prepare(lesson, root, scratch, force_asr))
+        if signature["legacy"]:
+            print("沿用早期缓存，生成时的条件未完整记录：" + "、".join(signature["legacy"]))
         try:
             stats = _build(lesson, scratch, force_asr)
         except StageError as err:
@@ -88,7 +90,7 @@ def _build(lesson: str, root: Path, force_asr: bool) -> dict:
     if force_asr or not (lesson_dir / "asr_raw.json").exists():
         _do(20, "识别", lambda: asr_probe.build(lesson, root))
     else:
-        print("识别结果已在（asr_raw.json），沿用不重识别；要重来加 --asr")
+        print("沿用已核对的识别缓存（asr_raw.json），要重来加 --asr")
     if turns is not None:
         stats["align"] = _do(30, "对齐", lambda: align.build(lesson, root, turns))
     else:   # 没带讲稿：句子、文字、说话人全凭识别（SPEC-013）；出课的其余各步和带讲稿同一条链

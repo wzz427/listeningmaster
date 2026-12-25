@@ -35,7 +35,7 @@ let lesson = null;
 let body = [];            // 正文句子（不含片头片尾）
 let idx = 0;              // 当前是 lesson.sentences 的第几句
 let rate = 1;
-let records = {};
+let locations;
 let stopAt = null;        // 这次播放要在哪一秒停（null 表示不停）
 let stopKind = null;      // 'sentence'：只播一句，停在句末
 let fadedFor = null;      // 已经为哪个停点安排过渐弱
@@ -53,6 +53,14 @@ let shownPart = -1;       // 进度条现在画的是哪一项
 
 async function boot() {
   const r = await fetch(BASE + 'lesson.json');
+  if (r.status === 409) {
+    $('emptyTitle').textContent = '这节课暂时无法播放';
+    $('emptyText').textContent = (await r.json()).error;
+    $('emptyAct').hidden = true;
+    $('emptyHint').hidden = false;
+    document.body.classList.add('no-lesson');
+    return;
+  }
   if (!r.ok) {  // 这课不在了（对外模式下账号里没有它）：交给资料库那层换个去处
     if (typeof hostedLessonMissing === 'function') { hostedLessonMissing(); return; }
     throw new Error(`lesson.json ${r.status}`);
@@ -75,7 +83,7 @@ async function boot() {
   $('title').textContent = lesson.title || '听力练习';
   document.title = lesson.title ? `${lesson.title} · 听力练习` : '听力练习';  // 标签页上认得出在听哪一集
   $('source').textContent = lesson.source || '';
-  records = readJSON(recordKey(), {});
+  locations = new RecordLocations(lesson, recordKey());
   buildLegend();
   buildFullText();
   idx = Math.max(0, lesson.sentences.indexOf(body[0]));
@@ -99,14 +107,8 @@ const cls = (s) => (s.speaker === OUTSIDE ? 'o' : speakerClass[s.speaker] || 'o'
 const part = (i = idx) => parts[partOf[i]];
 const isSectionLast = (i = idx) => part(i).kind === 'section' && part(i).last === i;
 
-function readJSON(key, fallback) {
-  try { return JSON.parse(localStorage.getItem(key)) || fallback; } catch { return fallback; }
-}
-
-function record(patch, sentence = cur()) {
-  const old = records[sentence.id] || { replays: 0, sawText: false, sawZh: false, words: [] };
-  records[sentence.id] = Object.assign({}, old, patch(old));
-  localStorage.setItem(recordKey(), JSON.stringify(records));
+function record(patch) {
+  locations.record(idx, patch);
   markStuck();
 }
 
@@ -445,10 +447,7 @@ function buildTimeline() {
 }
 
 function markStuck() {
-  const stuck = (i) => {
-    const r = records[lesson.sentences[i].id];
-    return !!r && r.replays > 0;
-  };
+  const stuck = (i) => locations.marked.has(lesson.sentences[i].id);
   document.querySelectorAll('.seg').forEach((el) => el.classList.toggle('stuck', stuck(Number(el.dataset.i))));
   document.querySelectorAll('#fullList li.line').forEach((li) => li.classList.toggle('stuck', stuck(Number(li.dataset.i))));
 }
@@ -618,9 +617,9 @@ function loadNotes() {
 async function api(path, body) {
   const r = await fetch(path, {
     method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(Object.assign({ lesson: LESSON }, body)),
+    body: JSON.stringify(Object.assign({ lesson: LESSON, lessonVersion: lesson.lessonVersion }, body)),
   });
-  if (!r.ok) throw new Error(`${path} ${r.status}`);
+  if (!r.ok) throw Object.assign(new Error(`${path} ${r.status}`), { status: r.status });
   return r.json();
 }
 
@@ -648,11 +647,11 @@ function askWord(s, i, tag) {
   api('/api/explain', { sentence: s.id, word: i }).then((note) => {
     note.words.forEach((k) => { store[`${s.id}:${k}`] = note; });
     if (ticket === asking && shown && shown.s === s && shown.i === i && !$('wordbox').hidden) showNote(s, i, note);
-  }).catch(() => {
+  }).catch((error) => {
     if (ticket !== asking || !shown || shown.s !== s || shown.i !== i) return;
-    $('wordZh').textContent = '没查到，点这里再试一次';
+    $('wordZh').textContent = error.status === 409 ? '课程已更新，点这里刷新' : '没查到，点这里再试一次';
     $('wordZh').className = 'word-zh retry';
-    $('wordZh').onclick = () => askWord(s, i, tag);
+    $('wordZh').onclick = error.status === 409 ? reloadHere : () => askWord(s, i, tag);
   });
 }
 
@@ -697,11 +696,11 @@ function loadMore(at) {
   api('/api/more', { sentence: at.s.id, word: at.i }).then((detail) => {
     at.note.detail = detail;
     if (shown === at && !$('wordbox').hidden) fillMore(detail);
-  }).catch(() => {
+  }).catch((error) => {
     if (shown !== at) return;
-    $('moreWait').textContent = '没查到，点这里再试一次';
+    $('moreWait').textContent = error.status === 409 ? '课程已更新，点这里刷新' : '没查到，点这里再试一次';
     $('moreWait').className = 'more-wait retry';
-    $('moreWait').onclick = () => loadMore(at);
+    $('moreWait').onclick = error.status === 409 ? reloadHere : () => loadMore(at);
   });
 }
 
@@ -1048,7 +1047,7 @@ $('settingsBtn').onclick = (e) => {
 };
 $('settings').onclick = (e) => e.stopPropagation();
 $('exportBtn').onclick = () => {
-  const blob = new Blob([JSON.stringify({ lesson: LESSON, records }, null, 2)], { type: 'application/json' });
+  const blob = new Blob([JSON.stringify({ lesson: LESSON, ...locations.exportData() }, null, 2)], { type: 'application/json' });
   const link = document.createElement('a');
   link.href = URL.createObjectURL(blob);
   link.download = `listening-${LESSON}.json`;
@@ -1189,19 +1188,21 @@ async function checkVersion() {
 
 /* 刷新前记下在哪一句，刷新后回到这一句（只在这个页签里记，关了就没了） */
 function reloadHere() {
-  try { sessionStorage.setItem(RESUME, String(cur().id)); } catch { /* 记不下就从头开始 */ }
+  try { sessionStorage.setItem(RESUME, JSON.stringify(locations.snapshot(idx))); } catch { /* 从头开始 */ }
   location.reload();
 }
 
 function backToPlace() {
-  let id = null;
+  let source;
   try {
-    id = sessionStorage.getItem(RESUME);
+    const saved = sessionStorage.getItem(RESUME);
     sessionStorage.removeItem(RESUME);
+    source = JSON.parse(saved);
   } catch {
     return;
   }
-  const i = lesson.sentences.findIndex((s) => String(s.id) === id);
+  const [id] = locations.locate(source);
+  const i = lesson.sentences.findIndex((s) => s.id === id);
   if (i >= 0) idx = i;
 }
 

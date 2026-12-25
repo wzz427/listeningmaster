@@ -94,7 +94,8 @@ def main() -> None:
     print("\n【自动检查的编号和规格对得上】")
     tests = {x for f in ("tests/test_player.py", "tests/test_stable_copy.py", "tests/test_hosted_frontend.py", "tests/test_slicing.py")
              for x in re.findall(r'check\(\s*"(A[0-9A-Za-z-]+)', read(f))}
-    tests.update(re.findall(r"def test_(A\d+)_", read("tests/test_slicing_safety.py")))
+    for name in ("test_slicing_safety", "test_resegment"):
+        tests.update(re.findall(r"def test_(A\d+)_", read(f"tests/{name}.py")))
     spec_text = "\n".join(read(f"specs/{p.name}") for p in sorted((ROOT / "specs").glob("SPEC-[0-9]*.md")))
     in_specs, manual = set(), set()
     for m in ID.finditer(spec_text):

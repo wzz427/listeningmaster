@@ -10,6 +10,9 @@ from pathlib import Path
 import imageio_ffmpeg
 
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
+WAV_OPTIONS = ["-ac", "1", "-ar", "16000", "-sample_fmt", "s16"]
+# -vn 忽略 BBC 下载文件内嵌的封面，否则可能生成空文件。
+M4A_OPTIONS = ["-vn", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart"]
 
 
 def to_mono_16k_wav(src: Path, dst: Path) -> Path:
@@ -17,7 +20,7 @@ def to_mono_16k_wav(src: Path, dst: Path) -> Path:
     dst.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(
         [FFMPEG, "-y", "-loglevel", "error", "-i", str(src),
-         "-ac", "1", "-ar", "16000", "-sample_fmt", "s16", str(dst)],
+         *WAV_OPTIONS, str(dst)],
         check=True,
     )
     return dst
@@ -44,10 +47,7 @@ def to_m4a(src: Path, dst: Path) -> Path:
     dst.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(
         [FFMPEG, "-y", "-loglevel", "error", "-i", str(src),
-         # -vn：BBC 2025 起下载的 mp3 里嵌着封面图（一条 mjpeg 视频流），不丢掉它 ffmpeg
-         # 拒绝写进 m4a 容器、产出 0 字节（2026-10-28，250123 踩到）
-         "-vn",
-         "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", str(dst)],
+         *M4A_OPTIONS, str(dst)],
         check=True,
     )
     return dst

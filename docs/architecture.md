@@ -31,7 +31,7 @@
 
 - **一句和一段**。引擎确定一句的文字、说话人和时间。`teach.py` 另按话题把正文句子组织成段，补入每词的 `key`、每句的 `zh` 和 `notes`。浏览器按成课文件播放，点词补查、展开和现读才调用对应服务。音量淡入淡出和句末停在浏览器执行。
 - **目录归属**。命令行使用开发版课目录。网站由 `_run_prep` 备课，成功后成课目录移入当前账号。登录用户优先用自己同名的课，访客仅取公共课库。开发版或体验版本机的公共课目录取决于 `shared_root`。正式版公共课与账号材料独立保存。
-- **版本与记录**。`engine` 标记切割算法版本。句子 `id` 是当前时间轴内的编号，重切后不能假定其含义不变。播放器的学习行为另存浏览器，当前没有随账号同步。复用与重切检查见[第一阶段](slicing-and-learning-plan.md)。
+- **版本与记录**。`engine` 标记切割算法版本。`recording` 是播放用 M4A 的 SHA-256，`timelineVersion` 是按顺序取每句的编号、起止、角色、原文及每个词的文字与时间生成的 SHA-256。后两者分别回答播放文件是否相同、句子和词位是否相同。编号本身只在当版有效。学习动作只存在浏览器，没有随账号同步。复用与重切检查见[第一阶段](slicing-and-learning-plan.md)。
 - **对照定位**。先比原录音和 `timeline.json`，再比 `lesson.json`，最后听浏览器实播。只更新切割结果不会自动更新已生成课程。
 
 ## 目录
@@ -59,6 +59,7 @@
 | `pipeline/slicing/quality.py` | 检查八成匹配线、正文、时间顺序、录音范围与静音，汇总切点变化 | SPEC-012 |
 | `pipeline/slicing/slice_workspace.py` | 核对录音和缓存文件，管理临时副本、结果替换与重试缓存。只有完整切割才更新旧时间轴 | SPEC-012 |
 | `pipeline/slicing/version.py` | 引擎版本唯一出处，`timeline.json` 的 engine 字段从这读 | SPEC-012 |
+| `pipeline/slicing/revision.py` | 播放文件和逐句结果的摘要。切割、教学、网站共用 | SPEC-012 |
 | `pipeline/slicing/__init__.py` | 包标记＋导览注释 | SPEC-012 |
 | `pipeline/measure_bounds.py` | 只看音量量句子边界干不干净，比较改边界前后 | SPEC-004 |
 | `pipeline/teach.py` | 读取时间轴和材料元信息，生成中文、分段、生词、词卡、预热和朗读映射，写 `lesson.json`、`teach_raw.json` | SPEC-005、006、007、010 |
@@ -75,6 +76,7 @@
 | `pipeline/compare_models.py` | 一次性：比较两个模型写的中文和生词判断，出 `model_compare.md` | SPEC-005 |
 | `pipeline/ablation_no_transcript.py` | 一次性（2026-11-03）：无讲稿消融——识别原样（`asr_raw.json`）对金样 `timeline.json` 逐词逐句比对，说话人／巨词／预告漏进／碎句四个指标；离线不花钱，细账出 `ablation/`（不进仓库） | —（实验，结论住 `docs/research/2026-11-03-no-transcript-ablation.md`） |
 | `web/index.html`、`web/style.css`、`web/app.js` | 播放器，见下面「播放器」 | SPEC-001 |
+| `web/record-locations.js` | 本机学习动作与原句快照，查找重切后的对应句，恢复位置和导出 | SPEC-001 |
 | `web/login.html` | 登录页（对外模式专用）：注册（要邀请码）／登录（只要邮箱密码，记住了邮箱第二次只输密码），注册成功即登录；底部「先直接体验」直达 /web/（v7：访客默认不经过这页）；自包含样式，不依赖 style.css | SPEC-009 |
 | `web/library.js` | 网站模式含体验版。`web/app.js` 依据 `hosted` 或 `copy=hosted` 调用。资料库、选课、账号入口、上传和补讲稿、备课轮询、进度点 | SPEC-009 |
 | `web/speak-lab.html` | 口语实验页（决策 D52，自包含单文件）：两个实时语音模型 A/B 一键切换、孩子/大人两种口吻、麦克风收发（AudioWorklet，上行 16k 下行 24k）、实时转写、每轮「接话」延迟、10 分钟封顶、聊完存转写（文本和 JSON）、「事件」面板看原始事件（协议排错用）。只连本地 8771 的桥，不直接连百炼 | —（实验，同 `pipeline/speak_lab.py`） |
@@ -85,6 +87,7 @@
 | `tests/test_tts_library_lock.py` | 建库命令的锁：临时目录里跑 `tts.py library`，不带 `--allow-write` 要拒绝、退出码 2、一个文件不写、话里指了两条路；带钥匙真往临时库里写；不连网、不碰真的发音库 | SPEC-007、决策 D66 |
 | `tests/test_slicing.py` | 临时目录离线重放。有讲稿比完整时间轴，无讲稿比对齐输出。另查人工修订、嘉宾归属与检查能否捕获退步 | SPEC-012、013、003 |
 | `tests/test_slicing_safety.py` | 用真实样例与模拟服务核对失败提示、单句、正文、人工修订、拆并、同名替换和失败回退 | SPEC-012 |
+| `tests/test_resegment.py` | 临时网站重切《Coffee》，用无头浏览器验播放位置、圆点、导出、换版、词卡和旧数据 | SPEC-001、006、012 |
 | `tests/make_free_fixtures.py` | 造无讲稿考卷的考题和答案（调一次大模型、几分钱）：识别考题＋`llm_cache`＋free 金样写进 `tests/fixtures/free/`；改了无讲稿的提示词或规则后重跑 | SPEC-013 |
 | `tests/test_docs.py` | 文档和代码对不对得上 | `docs/workflow.md` |
 | `tests/test_accounts.py` | 账号模块的单元检查（注册、登录、会话、连错锁、密码不落盘），临时目录里跑 | SPEC-009 |
@@ -107,7 +110,7 @@
 | 文件 | 谁写 | 谁读 | 进仓库 |
 |---|---|---|---|
 | `audio_16k.wav` | `slicing/asr_probe.py`（没有时 `slicing/refine_bounds.py` 补） | 精修、机器耳朵 | 不进，随时能重转 |
-| `slicing_source.json` | 切割入口记录 MP3 和已生成缓存文件的内容摘要 | 重跑或重试前核对文件，旧课另核录音 | 不进，随本机缓存生成 |
+| `slicing_source.json` | 切割入口记录原 MP3、缓存文件摘要、转码和模型参数，标明沿用的旧缓存 | 重跑或重试前核对，旧课另核录音 | 不进，随本机缓存生成 |
 | `audio.m4a` | `slicing/audio.py` | 播放器 | 进 |
 | `asr_raw.json` | `slicing/asr_probe.py` | `slicing/align.py` 或 `slicing/no_transcript.py` | 进（识别结果供重放） |
 | `timeline.json` | 对齐分支生成，`refine_bounds.py` 和 `ear_bounds.py` 调整边界并应用人工修正，写入引擎版本 | `teach.py` 和有讲稿重放 | 进 |
@@ -126,7 +129,7 @@
 
 ## 课程文件 `lesson.json`
 
-播放器只认这一份。字段（`tests/test_docs.py` 会拿第一集的文件核对下表每个字段都在）：
+播放器只认这一份。新生成的文件从最终时间轴带入 `engine`、`recording`、`timelineVersion`。网站正常读取旧课时现场算后两个摘要，不猜旧引擎版本，也不回写旧课。网页拿到的 `lessonVersion` 是课程文件原始字节的 SHA-256，专供点词请求核对。已有摘要不匹配时网站返回 409。旧课和新课都有下表字段，`tests/test_docs.py` 用首课核对。
 
 | 字段 | 是什么 |
 |---|---|
@@ -147,8 +150,8 @@
 - 本地播放器模式监听 127.0.0.1。默认 8766，打开 http://localhost:8766/web/ ，用 `?lesson=<课>` 指定课，默认 260821。网站模式按配置或显式端口启动，端口清单见[环境](environment.md)。
 - 静态文件：支持 Range（从文件中间取一段），不然音频跳不到指定的秒数；一律不缓存，改了代码刷新就生效。`python -m http.server` 不支持 Range，不能用（`docs/lessons.md` 2026-09-12）。
 - 以下三个点词接口接收 JSON，都带 `lesson`；课名只许字母数字、下划线、连字符，防止借路径读别的文件：
-  - `POST /api/explain` `{sentence, word}` → 那一行：先查缓存，再查 `lesson.json` 里备课写好的，都没有才问模型。`sentence` 是 `w<数字>` 时是预热配句（第几个关键词），走 `explain.warm_explain`，缓存键同样带 `w` 前缀，不碰正文的句号（SPEC-010 R5）。
-  - `POST /api/more` `{sentence, word}` → 展开的内容，查过的存进缓存；`w<数字>` 同上走 `explain.warm_more`。
+  - `POST /api/explain` `{sentence, word, lessonVersion}` → 词卡首行。按课件摘要、句子编号和词位查缓存，再查预写的首行，都没有才补查。`w<数字>` 表示预热配句。旧缓存无版本时不采用。
+  - `POST /api/more` `{sentence, word, lessonVersion}` → 展开内容。两者都调用 `explain.lookup`，请求携带的版本与当前课程不符时返回 409，提示刷新。
   - `POST /api/speak` `{key, text}` → `{file}`：词组或词典里没有的词的朗读文件，没有就让 Emily 现读、存下来。
   - 出错只回 `{"error": 错误的种类}`，不回详情：详情里可能带着请求头（SPEC-000 R2）。
 - 换版本、退出的三个接口（SPEC-008），不带 `lesson`：
@@ -174,7 +177,8 @@
 - 纯 HTML、JavaScript 和 CSS，无构建步骤。核心页面 `web/index.html` 使用 `web/style.css` 和 `web/app.js`。网站另用 `web/library.js` 和 `web/login.html`。口语实验独立运行。
 - `app.js` 按功能分块，块头有注释：启动、分段、声音（渐强渐弱、准点停）、跳句（两种播法）、画面、进度条、单词、全文、按钮和键盘。开头写着几条要记住的理由。
 - 声音走 Web Audio 的音量节点，停之前在上面做渐弱（SPEC-001 R16）；验声音时在同一个节点后面接录音（`tests/test_audio.py`）。
-- 同一浏览器来源下，`listening:<课>` 按句子编号保存 `replays`、`sawText`、`sawZh`、`words`。同课按拼写去重的范围是单句。导出只含课号和这些记录。另有 `:warmup-done`、`:listen-intro-done` 和 `:done` 标记。登录身份没有写入这些键。现有缺口见[待办表](debts.md)。
+- 同一浏览器来源下，`listening:<课>:origins` 先按播放文件摘要、再按时间轴摘要和原编号分组。每项存原句快照 `source` 和累积动作 `actions`（重听次数、是否看英文和中文、按拼写去重的词）。旧键 `listening:<课>` 原样保留。另有 `:warmup-done`、`:listen-intro-done` 和 `:done` 标记。登录身份没有写入这些键。现有缺口见[待办表](debts.md)。
+- 导出只列当前录音的有依据记录和本课未定的旧编号。以 `origins` 为准，各项的 `sentenceIds` 给当前对应句，无法确定时为空且 `status` 为 `unknown`。兼容汇总 `records` 只含能落到单句的动作，不能与原始动作相加。旧编号放在 `unknown.legacy`，不画点。拆成多句时各句画点，原动作只算一次。并入更长的句子仍保留原始起止秒数，点该句仍按新版整句播放。
 - 字体全在 `web/fonts/`，中文用系统字体（决策 D19）。
 - 换版本（SPEC-008）：每分钟、切回页签时问一次 `/api/version`；服务换了版本挂「这一页旧了」；「更新」「退出」只在体验版里有——「更新」平时灰着、钉了新版本亮起来（D55），「退出」点一下网站就关、页面留着告诉他下次双击桌面图标（D62）。正在备课时两颗都被服务拒绝，它那句话挂在顶上、留到他关掉。刷新前把当前句子记在 `sessionStorage`，刷新后回到这一句。
 

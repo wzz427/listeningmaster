@@ -3,7 +3,7 @@
  * 本地模式没有账号和上传，这层整个不动。
  * 给 app.js 的两个入口：hostedStart()（开页选课——回 false 表示不进播放器：跳去别的课、或一节课都没有）、
  * hostedLessonMissing()（要播的课不在了，换个去处）。
- * 学习记录的键跟 app.js 一致：listening:<课名>（进行中）、listening:<课名>:done（整集听完，app.js 在最后一段
+ * 学习记录的键跟 app.js 一致：listening:<课名>:origins（旧课只有 listening:<课名>）、listening:<课名>:done（整集听完，app.js 在最后一段
  * 播完时写下）——进度点：空心没开始 / 半满进行中 / 实心听完。
  *
  * 2026-09-28 owner 验收后的五条（SPEC-009 v6）：登录只问邮箱密码（记住邮箱，第二次只输密码）；
@@ -189,7 +189,7 @@ function renderLibrary() {
 function lessonRow(x, pageLesson) {
   const row = document.createElement('div');
   const done = safeGet(`listening:${x.lesson}:done`) === '1';
-  const started = !done && !!safeGet(`listening:${x.lesson}`);
+  const started = !done && !!(safeGet(`listening:${x.lesson}:origins`) || safeGet(`listening:${x.lesson}`));
   row.className = 'lib-row lesson' + (x.lesson === pageLesson ? ' current' : '')
     + (freshLessons.has(x.lesson) ? ' fresh' : '');
   row.innerHTML =

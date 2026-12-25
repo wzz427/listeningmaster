@@ -36,6 +36,7 @@ Linux（对外模式部署）保持默认开，重启才不卡在 TIME_WAIT。
   --managed  由 stable_copy.py run 起的：有人负责换完版本把它拉起来，「更新」才能用
 """
 
+import hashlib
 import http.cookies
 import json
 import os
@@ -67,10 +68,15 @@ DRAIN_SECONDS = 10                            # 等对方把请求体发完最�
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import stable_copy  # noqa: E402
 
+# SPEC-009 R7。Windows 上资料库正读 meta.json 时，替换它会报 WinError 5。
+# 只锁很小的状态文件，备课、上传和读课程都不占这把锁。
+_META_LOCK = threading.Lock()
+
 
 def _read_json(path) -> dict:
     try:
-        return json.loads(Path(path).read_text(encoding="utf-8"))
+        with _META_LOCK:
+            return json.loads(Path(path).read_text(encoding="utf-8"))
     except Exception:
         return {}
 
@@ -78,8 +84,16 @@ def _read_json(path) -> dict:
 def _write_json(path, obj) -> None:
     path = Path(path)
     tmp = path.with_suffix(path.suffix + ".tmp")
-    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
-    os.replace(tmp, path)  # 原子替换，写一半断电不毁原文件
+    with _META_LOCK:
+        tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=1), encoding="utf-8")
+        for delay in (0.02, 0.05, 0.1, 0):
+            try:
+                os.replace(tmp, path)
+                return
+            except PermissionError:  # 进程外短暂占用，仍然只做原子替换
+                if not delay:
+                    raise
+                time.sleep(delay)
 
 
 def _read_meta(mdir) -> dict:
@@ -184,6 +198,9 @@ def _prep_worker(server: "Server") -> None:
         email, mid = server.prep_queue.get()
         try:
             _run_prep(server, email, mid)
+        except OSError as err:
+            # 连状态都写不下时保留已有文件，重启清账。不能让后面排队的课全部停住。
+            print(f"备课状态未能保存：{type(err).__name__}", file=sys.stderr)
         finally:
             server.prep_queue.task_done()
 
@@ -441,6 +458,26 @@ class RangeHandler(SimpleHTTPRequestHandler):
                 return
         range_header = self.headers.get("Range")
         path_fs = self.translate_path(self.path)
+        if not range_header and re.fullmatch(r"/lessons/[0-9A-Za-z_-]+/lesson\.json", path):
+            # 旧课只在读取时补录音与时间轴标识，不改课件，也不读取可能已重切的另一份时间轴。
+            from slicing.revision import identify
+            course = Path(path_fs)
+            try:
+                raw = course.read_bytes()
+                data = json.loads(raw)
+                identify(data, course.parent)
+            except FileNotFoundError:
+                if course.is_file():
+                    self.send_json(409, {"error": "缺少播放录音，请核对后重新备课"})
+                    return
+                self.send_error(404)
+                return
+            except (KeyError, ValueError, TypeError, OSError):
+                self.send_json(409, {"error": "课程和录音不一致，请核对后重新备课"})
+                return
+            data["lessonVersion"] = hashlib.sha256(raw).hexdigest()
+            self.send_json(200, data)
+            return
         if not range_header or os.path.isdir(path_fs):
             super().do_GET()
             return
@@ -479,7 +516,10 @@ class RangeHandler(SimpleHTTPRequestHandler):
                 chunk = handle.read(min(CHUNK, remaining))
                 if not chunk:
                     break
-                self.wfile.write(chunk)
+                try:
+                    self.wfile.write(chunk)
+                except (ConnectionAbortedError, ConnectionResetError, BrokenPipeError):
+                    return  # 刷新、换课或拖动进度时，浏览器会取消上一次分段请求。
                 remaining -= len(chunk)
 
     def do_HEAD(self) -> None:  # noqa: N802
@@ -564,17 +604,14 @@ class RangeHandler(SimpleHTTPRequestHandler):
             import explain
             # 句号是数字＝正文第几句；w<数字>＝预热第几个词的配句（SPEC-010：句中每个词都能点，同一套讲解）
             sid = str(body.get("sentence", ""))
-            wi = int(sid[1:]) if sid.startswith("w") and sid[1:].isdigit() else None
-            if self.path == "/api/explain":
-                if wi is not None:
-                    self.send_json(200, explain.warm_explain(lesson, wi, int(body["word"]), root=lessons_root))
-                else:
-                    self.send_json(200, explain.explain(lesson, int(sid), int(body["word"]), root=lessons_root))
-            elif self.path == "/api/more":
-                if wi is not None:
-                    self.send_json(200, explain.warm_more(lesson, wi, int(body["word"]), root=lessons_root))
-                else:
-                    self.send_json(200, explain.explain_more(lesson, int(sid), int(body["word"]), root=lessons_root))
+            if self.path in ("/api/explain", "/api/more"):
+                try:
+                    result = explain.lookup(lesson, sid, int(body["word"]), root=lessons_root,
+                                            more=self.path == "/api/more", version=body.get("lessonVersion"))
+                except explain.LessonChanged:
+                    self.send_json(409, {"error": "课程已更新，请刷新后再点词"})
+                    return
+                self.send_json(200, result)
             elif self.path == "/api/speak":
                 self.send_json(200, {"file": explain.speak(lesson, str(body.get("key", "")), str(body.get("text", "")), root=lessons_root)})
             else:
@@ -676,19 +713,19 @@ class RangeHandler(SimpleHTTPRequestHandler):
         if not mdir.is_dir():
             self.send_json(404, {"error": "没有这个材料"})
             return
-        meta = _read_meta(mdir)
-        if meta.get("state") == "prepping":
-            self.send_json(409, {"error": "正在备课，不用重复点"})
-            return
-        if meta.get("state") == "done":
-            self.send_json(400, {"error": "这集已经备好了"})
-            return
-        meta.pop("failed_step", None)
-        meta.update({"state": "prepping", "prepping_since": int(time.time()), "error": None})
         with self.server.stop_lock:   # 和「更新」「退出」决定停下互斥：服务已经要停了还收，这一集就没人跑、停在「备课中」
             if self.server.exit_code:
                 self.send_json(409, {"error": "体验版正在更新或者退出，现在不收备课，回头再点一次"})
                 return
+            meta = _read_meta(mdir)
+            if meta.get("state") == "prepping":
+                self.send_json(409, {"error": "正在备课，不用重复点"})
+                return
+            if meta.get("state") == "done":
+                self.send_json(400, {"error": "这集已经备好了"})
+                return
+            meta.pop("failed_step", None)
+            meta.update({"state": "prepping", "prepping_since": int(time.time()), "error": None})
             _write_json(mdir / "meta.json", meta)
             self.server.prep_queue.put((email, mid))
         self.send_json(200, {"ok": True})

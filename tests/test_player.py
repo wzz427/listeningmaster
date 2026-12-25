@@ -327,13 +327,13 @@ def run(page, shots: Path | None) -> None:
     page.wait_for_timeout(1300)  # 等过 1 秒的反应延迟保护，这样重听记在本句头上
     page.click("#replayBtn")
     page.wait_for_timeout(200)
-    saved = page.evaluate(f"JSON.parse(localStorage.getItem('listening:{LESSON}') || '{{}}')")
+    saved = saved_actions(page)
     check("A9 重听被记了下来", saved.get(str(body[12]["id"]), {}).get("replays", 0) >= 1)
     goto_body(page, 14)
     page.wait_for_timeout(200)
     page.click("#replayBtn")
     page.wait_for_timeout(200)
-    saved = page.evaluate(f"JSON.parse(localStorage.getItem('listening:{LESSON}') || '{{}}')")
+    saved = saved_actions(page)
     check("A9b 刚开始就按重听，这次记在上一句头上",
           saved.get(str(body[13]["id"]), {}).get("replays", 0) >= 1)
     # 小圆点画在当前这段的进度条上：两次重听的句子分属两段时（250918 分段短），当前这条上只有一颗
@@ -984,6 +984,13 @@ def warmup_run(page, shots: Path | None) -> None:
           and page.is_hidden("#warmBtn")
           and not errors, "; ".join(errors[:2]))
     page.unroute("**/lessons/260821/lesson.json")
+
+
+def saved_actions(page) -> dict:
+    saved = page.evaluate(f"JSON.parse(localStorage.getItem('listening:{LESSON}:origins') || '{{}}')")
+    audio_id, version = page.evaluate("[lesson.recording, lesson.timelineVersion]")
+    return {str(row["source"]["id"]): row["actions"] for row in saved.get(audio_id, {}).values()
+            if row["source"]["timelineVersion"] == version}
 
 
 def main() -> int:

@@ -38,6 +38,7 @@ from ear import hear, words_of  # noqa: E402
 from audio import to_mono_16k_wav  # noqa: E402
 from quality import QualityError, check_recording, check_sentences  # noqa: E402
 from refine_bounds import FRAME, PREROLL, loudness  # noqa: E402
+from revision import identify  # noqa: E402
 from version import ENGINE_VERSION  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent.parent
@@ -107,6 +108,7 @@ def manual_only(lesson: str, root: Path = ROOT) -> None:
     lesson_dir = root / "lessons" / lesson
     timeline_path = lesson_dir / "timeline.json"
     timeline = json.loads(timeline_path.read_text(encoding="utf-8"))
+    identify(timeline, lesson_dir)
     done = apply_manual(lesson_dir, timeline["sentences"])
     done += apply_speaker(lesson_dir, timeline["sentences"])
     wav = lesson_dir / "audio_16k.wav"
@@ -114,6 +116,7 @@ def manual_only(lesson: str, root: Path = ROOT) -> None:
         to_mono_16k_wav(next((root / "materials" / lesson).glob("*.mp3")), wav)
     check_recording(timeline["sentences"], wav)
     # 仅更新人工项，保留上次完整切割的版本。
+    identify(timeline, lesson_dir, edited=True)
     with tempfile.TemporaryDirectory(dir=lesson_dir) as tmp:
         new = Path(tmp) / timeline_path.name
         new.write_text(json.dumps(timeline, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -207,6 +210,7 @@ def main(lesson: str, root: Path = ROOT) -> dict:
     speaker = apply_speaker(lesson_dir, sentences)
     check_recording(sentences, lesson_dir / "audio_16k.wav")
     timeline["engine"] = ENGINE_VERSION
+    identify(timeline, lesson_dir)
     timeline_path.write_text(json.dumps(timeline, ensure_ascii=False, indent=2), encoding="utf-8")
     lines = [f"# 机器耳朵查句子边界 · {lesson}", "",
              f"听了 {len(body)} 句。挪好了 {len(fixed)} 处，挪到头也没听到的 {len(unfixed)} 处（要人耳查）。", "",

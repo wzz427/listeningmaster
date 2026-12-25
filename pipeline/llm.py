@@ -20,6 +20,12 @@ def _strip_fence(text: str) -> str:
     return re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.MULTILINE).strip()
 
 
+def parameters(model: str) -> dict:
+    """传给模型的选项也供无讲稿切割核对缓存。"""
+    extra = {"thinking": {"type": "disabled"}} if model.startswith("deepseek") else {}
+    return {"response_format": {"type": "json_object"}, "temperature": 0.3, "extra_body": extra}
+
+
 def call(model: str, system: str, user: str) -> tuple[dict, float]:
     """返回（解析好的 JSON，耗时秒数）。"""
     from openai import OpenAI
@@ -32,13 +38,10 @@ def call(model: str, system: str, user: str) -> tuple[dict, float]:
     started = time.time()
     # deepseek-flash 默认开着思考模式：一次 1.5 秒、先想 186 个字；关掉 0.4 秒（2026-09-22 量的）。
     # owner 要求不开（点词时现查，要快）
-    extra = {"thinking": {"type": "disabled"}} if model.startswith("deepseek") else {}
     completion = client.chat.completions.create(
         model=model,
         messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
-        response_format={"type": "json_object"},
-        temperature=0.3,
-        extra_body=extra,
+        **parameters(model),
     )
     text = completion.choices[0].message.content
     return json.loads(_strip_fence(text)), time.time() - started

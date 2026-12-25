@@ -1,6 +1,7 @@
-"""SPEC-012 A115–A120。拿公开课副本制造错误，付费调用一律替换。"""
+"""SPEC-012 与 SPEC-005。拿公开课副本制造错误，付费调用一律替换。"""
 
 import contextlib
+import copy
 import io
 import json
 import shutil
@@ -29,6 +30,22 @@ def load(path):
 
 def write(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf8")
+
+
+def edited_asr(mode):
+    """复查报告中的两个反例。只改分句提示，不动录音和词时间。"""
+    raw = load(ORIGINAL / "asr_raw.json")
+    parts = raw["transcripts"][0]["sentences"]
+    if mode == "merge":
+        parts[8]["words"][-1]["punctuation"] = ","
+    else:
+        i = next(i for i, s in enumerate(parts) if "occasionally" in s["text"].lower())
+        words = parts[i]["words"]
+        j = next(j for j, w in enumerate(words) if w["text"].strip().lower() == "i"
+                 and words[j-1].get("punctuation") == ",")
+        words[j-1]["punctuation"] = "."
+        parts[i:i+1] = [dict(parts[i], words=g) for g in (words[:j], words[j:])]
+    return raw
 
 
 class SlicingSafety(unittest.TestCase):
@@ -171,18 +188,7 @@ class SlicingSafety(unittest.TestCase):
     def test_A118_resegment(self):
         for mode in ("split", "merge"):
             with self.subTest(mode=mode):
-                raw = load(ORIGINAL / "asr_raw.json")
-                parts = raw["transcripts"][0]["sentences"]
-                if mode == "merge":
-                    parts[8]["words"][-1]["punctuation"] = ","
-                else:
-                    i = next(i for i, s in enumerate(parts) if "occasionally" in s["text"].lower())
-                    words = parts[i]["words"]
-                    j = next(j for j, w in enumerate(words) if w["text"].strip().lower() == "i"
-                             and words[j-1].get("punctuation") == ",")
-                    words[j-1]["punctuation"] = "."
-                    parts[i:i+1] = [dict(parts[i], words=g) for g in (words[:j], words[j:])]
-                write(self.raw, raw)
+                write(self.raw, edited_asr(mode))
                 self.blocked(34)
         self.hear.assert_not_called()
 
@@ -261,6 +267,12 @@ class SlicingSafety(unittest.TestCase):
         self.blocked(10)
         self.asr.assert_not_called()
 
+    def test_A122_wrong_playback(self):
+        shutil.copy2(ROOT / "lessons" / "250123" / "audio.m4a", self.ld)
+        self.blocked(10)
+        self.asr.assert_not_called()
+        self.hear.assert_not_called()
+
     def test_A120_publish_rollback(self):
         original = Path.replace
         broken = []
@@ -291,6 +303,120 @@ class SlicingSafety(unittest.TestCase):
         self.run_engine()
         self.asr.assert_not_called()
         self.hear.assert_not_called()
+
+    def test_A121_asr_settings(self):
+        self.run_engine()
+        self.asr.assert_not_called()
+        with patch.object(engine.asr_probe, "MODEL", "different"):
+            self.blocked(20)
+        self.asr.assert_called_once()
+        with patch.dict(engine.asr_probe.PARAMETERS, diarization_enabled=False):
+            self.blocked(20)
+        with patch.object(engine.audio, "WAV_OPTIONS", ["-ac", "1"]):
+            self.blocked(20)
+        self.assertEqual(self.asr.call_count, 3)
+        self.run_engine()
+        self.assertEqual(self.asr.call_count, 3)
+
+    def test_A121_ear_settings(self):
+        import ear
+        self.run_engine()
+        self.hear.assert_not_called()
+        self.hear.side_effect = RuntimeError
+        with patch.object(ear, "MODEL", "different"):
+            self.blocked(30)
+        self.assertTrue(self.hear.called)
+        self.asr.assert_not_called()
+
+    def test_A121_free_model(self):
+        self.short_input()
+        self.llm.side_effect = None
+        self.llm.return_value = ({"labels": {"0": "Sam"}}, None)
+        self.run_engine()
+        self.run_engine()
+        self.llm.assert_called_once()
+        with patch.object(engine.no_transcript, "MODEL", "different"):
+            self.run_engine()
+        self.assertEqual(self.llm.call_count, 2)
+
+    def teach_cached(self):
+        with (patch.object(teach, "ROOT", self.root), patch.object(teach, "call", side_effect=AssertionError),
+              patch.object(teach.explain, "call", side_effect=AssertionError), patch.object(teach, "warmup_audio"),
+              patch.object(teach.tts, "build", return_value={})):
+            teach.build(LESSON)
+        return load(self.ld / "lesson.json")
+
+    def test_A122_versions(self):
+        self.run_engine()
+        old = load(self.ld / "timeline.json")
+        lesson = self.teach_cached()
+        self.assertEqual(lesson["recording"], old["recording"])
+        self.assertEqual(lesson["engine"], old["engine"])
+        self.assertEqual(lesson["timelineVersion"], old["timelineVersion"])
+        fix = load(self.manual)
+        fix["sentences"]["47"]["end"] = 170.18
+        write(self.manual, fix)
+        engine.ear_bounds.manual_only(LESSON, self.root)
+        updated = self.teach_cached()
+        self.assertEqual(updated["recording"], old["recording"])
+        self.assertNotEqual(updated["timelineVersion"], old["timelineVersion"])
+        self.assertEqual(updated["sections"], lesson["sections"])
+        self.assertEqual(updated["sentences"][47]["zh"], lesson["sentences"][47]["zh"])
+        path = self.ld / "timeline.json"
+        changed = load(path)
+        changed["sentences"][65]["words"][0]["start"] += .01
+        write(path, changed)
+        with self.assertRaises(ValueError):
+            self.teach_cached()
+        self.assertEqual(load(self.ld / "lesson.json"), updated)
+
+    def test_A123_repeat(self):
+        rows = load(ORIGINAL / "lesson.json")["sentences"][6:10]
+        rows[2]["text"] = rows[0]["text"]
+        for i, row in enumerate(rows):
+            row.update(id=i, zh=str(i), notes=[dict(words=[0], zh=str(i))])
+        cuts = [{"first": 0, "title": "甲"}, {"first": 2, "title": "乙"}]
+        write(self.ld / "lesson.json", dict(sentences=rows, sections=cuts, warmup={"words": ["old"]}))
+        new = copy.deepcopy(rows)
+        new[0]["end"] -= .01
+        zh, _, sections, notes, warm = teach.load_previous(self.ld, new, "same")
+        self.assertEqual([zh[0], zh[2]], ["0", "2"])
+        self.assertEqual([notes[i][0]["zh"] for i in [0, 2]], ["0", "2"])
+        self.assertEqual(sections, cuts)
+        self.assertTrue(warm)
+        new[1]["text"] = "Different context."
+        zh, _, sections, notes, warm = teach.load_previous(self.ld, new, "same")
+        self.assertEqual(list(zh), [3])
+        self.assertEqual(list(notes), [3])
+        self.assertFalse(sections or warm)
+        with patch.object(teach.explain, "lines_for", side_effect=lambda s, n: rows[n]["notes"]):
+            fresh = teach.explain.prepare(new, {})
+        self.assertEqual([fresh[i][0]["zh"] for i in [0, 2]], ["0", "2"])
+
+    def test_A123_teaching_failure(self):
+        self.run_engine()
+        path = self.ld / "teach_raw.json"
+        write(path, {"old": True})
+        original = Path.replace
+
+        def stop_at_lesson(src, target):
+            if target == self.ld / "lesson.json":
+                raise OSError("lesson busy")
+            return original(src, target)
+
+        before = self.snapshot()
+        with patch.object(Path, "replace", stop_at_lesson), self.assertRaises(OSError):
+            self.teach_cached()
+        self.assertEqual(load(path), {"old": True})
+        self.assertEqual(before, self.snapshot())
+
+    def test_A123_warmup_audio(self):
+        first = {"term": "coffee", "sentence": "I drink coffee."}
+        second = {"term": "coffee", "sentence": "Coffee, please."}
+        with patch.object(teach.tts, "synthesize", side_effect=lambda text: text.encode()):
+            teach.warmup_audio(LESSON, self.ld, [first, second])
+        self.assertNotEqual(first["sentenceAudio"], second["sentenceAudio"])
+        self.assertIn(b"please", (self.ld / second["sentenceAudio"]).read_bytes())
 
 
 if __name__ == "__main__":

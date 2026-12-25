@@ -16,6 +16,7 @@
 只重挑预热关键词就加 --rewarmup（SPEC-010）。
 """
 
+import hashlib
 import json
 import math
 import re
@@ -30,6 +31,8 @@ import explain  # noqa: E402
 import tts  # noqa: E402
 from slicing.audio import to_mono_16k_wav  # noqa: E402
 from slicing.quality import check_recording  # noqa: E402
+from slicing.revision import identify  # noqa: E402
+from slicing.slice_workspace import replace_outputs  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 MODEL = "deepseek-flash"   # 选型见 lessons/260821/model_compare.md
@@ -206,41 +209,54 @@ def warmup_audio(lesson: str, lesson_dir: Path, words: list[dict]) -> None:
         if in_dict:
             w["termAudio"] = f"tts/{tts.FIRST}/{tts.file_name(single)}"   # 发音词典里拷来的谷歌英音
         else:
-            w["termAudio"] = explain.speak(lesson, w["term"].lower(), w["term"])  # 词组、生僻词：Emily 现读
-        w["sentenceAudio"] = explain.speak(lesson, "warmup " + w["term"].lower(), w["sentence"])
+            w["termAudio"] = explain.speak(lesson, w["term"].lower(), w["term"], root=lesson_dir.parent)
+        # 同一个关键词重新造的例句可能完全不同。保留随旧课带来的原路径，新句按原文另存。
+        if not w.get("sentenceAudio") or not (lesson_dir / w["sentenceAudio"]).is_file():
+            key = "warmup " + hashlib.sha256(w["sentence"].encode()).hexdigest()[:24]
+            w["sentenceAudio"] = explain.speak(lesson, key, w["sentence"], root=lesson_dir.parent)
     print(f"  预热读音：{len(words)} 个词的例句音频都备好了")
 
 
-def load_previous(lesson_dir: Path) -> tuple[dict[str, str], dict[str, dict], dict[str, str], dict[str, list], list[dict]]:
-    """上一版课程文件里已有的内容：{英文句子: 中文}、词条、{每段第一句的英文: 小标题}、
-    {英文句子: 每个词的那一行}、预热关键词（含例句和读音路径）。"""
+def teaching_keys(sentences: list[dict]) -> list[tuple]:
+    """SPEC-005 R7。相同英文在两处出现，可能有不同词义。只调播放起止不影响教学内容。"""
+    def line(s):
+        return s["speaker"], s["text"]
+
+    return [(line(s), tuple((w["text"], w["start"], w["end"]) for w in s["words"]),
+             line(sentences[n - 1]) if n else None,
+             line(sentences[n + 1]) if n + 1 < len(sentences) else None)
+            for n, s in enumerate(sentences)]
+
+
+def load_previous(lesson_dir: Path, sentences: list[dict], recording: str) -> tuple:
     path = lesson_dir / "lesson.json"
     if not path.exists():
-        return {}, {}, {}, {}, []
+        return {}, {}, [], {}, []
     old = json.loads(path.read_text(encoding="utf-8"))
-    text_of = {s["id"]: s["text"] for s in old["sentences"]}
-    return ({s["text"]: s["zh"] for s in old["sentences"] if s.get("zh")},
-            {w: {"hard": bool(g.get("hard"))} for w, g in old.get("glossary", {}).items()},
-            {text_of[x["first"]]: x["title"] for x in old.get("sections", [])},
-            {s["text"]: s["notes"] for s in old["sentences"] if s.get("notes")},
-            (old.get("warmup") or {}).get("words") or [])
-
-
-def reuse_sections(old: dict[str, str], body: list[dict]) -> list[dict] | None:
-    """上一版的每个分段起点都还在，就按英文原句找回来；缺一个就整体重切。"""
-    if not old:
-        return None
-    first_of = {s["text"]: s["id"] for s in body}
-    if any(text not in first_of for text in old):
-        return None
-    return sorted(({"first": first_of[text], "title": title} for text, title in old.items()),
-                  key=lambda x: x["first"])
+    if old.get("recording", recording) != recording:
+        return {}, {}, [], {}, []
+    previous = teaching_keys(old["sentences"])
+    current = teaching_keys(sentences)
+    # 以原声词位和语境找回对应句，之后一律用本版 id，避免相同英文相互覆盖。
+    by_key = {}
+    for key, row in zip(previous, old["sentences"]):
+        by_key[key] = None if key in by_key else row
+    matched = {s["id"]: by_key[k] for s, k in zip(sentences, current) if by_key.get(k)}
+    zh = {i: s["zh"] for i, s in matched.items() if s.get("zh")}
+    notes = {i: s["notes"] for i, s in matched.items() if s.get("notes")}
+    if current != previous:
+        return zh, {}, [], notes, []
+    glossary = {w: {"hard": bool(g.get("hard"))} for w, g in old.get("glossary", {}).items()}
+    sections = [{"first": x["first"], "title": x["title"]} for x in old.get("sections", [])]
+    return zh, glossary, sections, notes, (old.get("warmup") or {}).get("words") or []
 
 
 def build(lesson: str, fresh: bool = False, resplit: bool = False, renote: bool = False,
           rewarmup: bool = False) -> None:
     lesson_dir = ROOT / "lessons" / lesson
-    timeline = json.loads((lesson_dir / "timeline.json").read_text(encoding="utf-8"))
+    timeline_path = lesson_dir / "timeline.json"
+    original = timeline_path.read_bytes()
+    timeline = json.loads(original)
     sentences = timeline["sentences"]
     if not timeline.get("engine"):
         raise ValueError("切割尚未完成，请先用 run.py 生成完整时间轴")
@@ -248,10 +264,12 @@ def build(lesson: str, fresh: bool = False, resplit: bool = False, renote: bool 
     if not wav.exists():  # 参考声不进仓库，换机后按原始录音补出
         to_mono_16k_wav(next((ROOT / "materials" / lesson).glob("*.mp3")), wav)
     check_recording(sentences, wav)
+    identify(timeline, lesson_dir)
     context = " ".join(s["text"] for s in sentences)
 
     forms = sorted({normalize(w["text"]) for s in sentences for w in s["words"]} - {""})
-    known_zh, glossary, old_sections, known_notes, old_warmup = ({}, {}, {}, {}, []) if fresh else load_previous(lesson_dir)
+    known_zh, glossary, old_sections, known_notes, old_warmup = (
+        ({}, {}, [], {}, []) if fresh else load_previous(lesson_dir, sentences, timeline["recording"]))
     if renote:
         known_notes = {}
     if rewarmup:
@@ -259,7 +277,7 @@ def build(lesson: str, fresh: bool = False, resplit: bool = False, renote: bool 
     for s in sentences:
         for w in s["words"]:
             w["key"] = normalize(w["text"])
-    todo_sentences = [s for s in sentences if s["text"] not in known_zh]
+    todo_sentences = [s for s in sentences if s["id"] not in known_zh]
     todo_words = [w for w in forms if w not in glossary]
     print(f"{len(sentences)} 句，{len(forms)} 个不同的词；"
           f"要新生成的：{len(todo_sentences)} 句、{len(todo_words)} 个词")
@@ -267,15 +285,17 @@ def build(lesson: str, fresh: bool = False, resplit: bool = False, renote: bool 
     new_zh = translate(todo_sentences, context) if todo_sentences else {}
     if todo_words:
         glossary.update(mark_hard(todo_words, sentences, context))
-    zh_map = {s["id"]: new_zh.get(s["id"]) or known_zh.get(s["text"], "") for s in sentences}
+    zh_map = {s["id"]: known_zh.get(s["id"]) or new_zh.get(s["id"], "") for s in sentences}
+    if not all(zh_map.values()):
+        raise ValueError("有句子缺少翻译，请重试教学步骤")
     notes = explain.prepare(sentences, known_notes)
 
-    body =[s for s in sentences if s["speaker"] != OUTSIDE]
-    cuts = None if resplit else reuse_sections(old_sections, body)
+    body = [s for s in sentences if s["speaker"] != OUTSIDE]
+    cuts = None if resplit else old_sections
     print("分段：沿用上一版" if cuts else "分段：让模型按话题切")
     sections = with_last(cuts or split_sections(body), body)
 
-    # 预热关键词（SPEC-010）：重跑默认沿用（按词认，词集没变就不重新挑）；--rewarmup 重挑。
+    # 预热关键词（SPEC-010）：原话与词位未变时复用，--rewarmup 重挑。
     # 音频在沿用时也补一遍：speak 见文件在就不重读，成本为零，还兜住上一版没音频的旧课
     if old_warmup:
         print("预热：沿用上一版")
@@ -284,14 +304,9 @@ def build(lesson: str, fresh: bool = False, resplit: bool = False, renote: bool 
         warm_words = warmup(body, sorted(w for w, g in glossary.items() if g.get("hard")))
     warmup_audio(lesson, lesson_dir, warm_words)
 
-    (lesson_dir / "teach_raw.json").write_text(
-        json.dumps({"zh": zh_map, "glossary": glossary, "sections": sections, "warmup": warm_words},
-                   ensure_ascii=False, indent=2),
-        encoding="utf-8")
-
     for s in sentences:
         s["zh"] = zh_map.get(s["id"], "")
-        s["notes"] = notes[s["text"]]
+        s["notes"] = notes[s["id"]]
 
     meta_path = ROOT / "materials" / lesson / "meta.json"   # 对外版上传时带的标题和来源（SPEC-009）
     meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
@@ -300,6 +315,9 @@ def build(lesson: str, fresh: bool = False, resplit: bool = False, renote: bool 
         "title": meta.get("title") or lesson,
         "source": meta.get("source") or "BBC Learning English",
         "audio": "audio.m4a",
+        "engine": timeline["engine"],
+        "recording": timeline["recording"],
+        "timelineVersion": timeline["timelineVersion"],
         "bodyStart": body[0]["start"] if body else 0,
         "sections": sections,
         "sentences": sentences,
@@ -310,9 +328,14 @@ def build(lesson: str, fresh: bool = False, resplit: bool = False, renote: bool 
         "tts": {"voice": tts.LABEL, "files": tts.build(lesson_dir, sorted(glossary))},
     }
     with tempfile.TemporaryDirectory(dir=lesson_dir) as tmp:
-        new = Path(tmp) / "lesson.json"
-        new.write_text(json.dumps(lesson_data, ensure_ascii=False, indent=2), encoding="utf-8")
-        new.replace(lesson_dir / "lesson.json")
+        stage = Path(tmp)
+        raw = {"zh": zh_map, "glossary": glossary, "sections": sections, "warmup": warm_words}
+        for name, content in (("teach_raw.json", raw), ("lesson.json", lesson_data)):
+            (stage / name).write_text(json.dumps(content, ensure_ascii=False, indent=2), encoding="utf-8")
+        if timeline_path.read_bytes() != original:
+            raise ValueError("生成课程期间时间轴已变化，请重试教学步骤")
+        identify(lesson_data, lesson_dir)
+        replace_outputs(lesson_dir, stage, ["teach_raw.json", "lesson.json"])
     hard = sum(1 for g in glossary.values() if g["hard"])
     print(f"写出 lesson.json：{len(sentences)} 句带中文，{len(glossary)} 个词条，其中标为生词的 {hard} 个，"
           f"正文分 {len(sections)} 段")

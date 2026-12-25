@@ -36,6 +36,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "pipeline" / "slicing"))
 import ear_bounds  # noqa: E402
 import no_transcript  # noqa: E402
+from revision import identify  # noqa: E402
 import run as engine  # noqa: E402  —— 名字太通用，用 engine 称呼
 import transcript  # noqa: E402
 import version  # noqa: E402
@@ -47,6 +48,7 @@ def _no_network(path, tries=6):
 
 
 ear_bounds.hear = _no_network   # 考卷只吃缓存，想联网就大声失败，绝不悄悄花钱
+engine.asr_probe.build = _no_network
 
 LESSONS = ["260821", "250918", "261009", "250123"]
 MANUAL_LESSON = "260821"   # bounds_manual.json 只第一集有（SPEC-004 R5）
@@ -125,8 +127,9 @@ def main() -> None:
         timeline, stats = replay(lesson)
         replays[lesson] = (timeline, stats)
         gold = golden(lesson)
-        strip_engine = lambda d: {k: v for k, v in d.items() if k != "engine"}  # noqa: E731 版本字段归 A3 专管
-        check(f"A1 {lesson} 一条命令重放＝金样，逐句完全一致", strip_engine(timeline) == strip_engine(gold))
+        # 旧金样只有引擎版本。保留原件，按金样自己的录音和逐句数据补算两个摘要。
+        identify(gold, ROOT / "lessons" / lesson)
+        check(f"A1 {lesson} 一条命令重放＝金样，逐句完全一致", timeline == gold)
         check(f"A2 {lesson} 对上率 ≥ 80%", stats["align"]["match_rate"] >= 0.80,
               f"{stats['align']['matched']}/{stats['align']['script_words']}（{stats['align']['match_rate']:.0%}）")
         check(f"A3 {lesson} engine 版本＝version.py", timeline.get("engine") == version.ENGINE_VERSION
@@ -144,7 +147,8 @@ def main() -> None:
     try:
         ear_bounds.PAD = 0.10   # 只改本地计算、不改听哪些片段（考卷才离线得起来，SPEC-012 R6）
         sabotaged, _ = replay(MANUAL_LESSON)
-        check("A5 改坏参数后重放 ≠ 金样（考卷能查出退步）", sabotaged != golden(MANUAL_LESSON))
+        check("A5 改坏参数后重放 ≠ 金样（考卷能查出退步）",
+              sabotaged["sentences"] != golden(MANUAL_LESSON)["sentences"])
     finally:
         ear_bounds.PAD = saved
 

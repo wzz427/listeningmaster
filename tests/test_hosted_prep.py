@@ -106,6 +106,39 @@ try:
     resp, _ = post_json(conn, "/api/register", {"email": "p@example.com", "password": "passwd123", "invite": "测试邀请码"})
     cookie = (resp.getheader("Set-Cookie") or "").split(";")[0]
 
+    # Windows 上资料库读取状态文件时，短暂拒绝替换会让整个队列退出。
+    # 先模拟一次短暂占用，再确认真正的下一节课还能完成。
+    meta_file = tmp / "probe" / "meta.json"
+    meta_file.parent.mkdir()
+    serve_mod._write_json(meta_file, {"state": "new"})
+    original_replace = os.replace
+    attempts = []
+
+    def busy_once(src, dest):
+        attempts.append(dest)
+        if len(attempts) == 1:
+            raise PermissionError("file busy")
+        original_replace(src, dest)
+
+    with patch.object(serve_mod.os, "replace", busy_once):
+        try:
+            serve_mod._write_json(meta_file, {"state": "prepping"})
+        except PermissionError:
+            pass
+    check("状态文件短暂占用后完成替换", len(attempts) == 2 and serve_mod._read_json(meta_file)["state"] == "prepping")
+
+    # 单份材料持续写不进去，后续队列仍能运行。限制等待时间，让坏掉的旧实现明确报错。
+    progressed = threading.Event()
+    def fail_first(_server, _email, mid):
+        if mid == "busy":
+            raise PermissionError("file busy")
+        progressed.set()
+
+    with patch.object(serve_mod, "_run_prep", fail_first):
+        server.prep_queue.put(("p@example.com", "busy"))
+        server.prep_queue.put(("p@example.com", "following"))
+        check("单份材料写入失败不会停掉后续备课", progressed.wait(3))
+
     # 备课中不许重复点
     mid1 = upload(conn, cookie, "slow.mp3", script="ok")
     resp, data = post_json(conn, "/api/prep", {"id": mid1}, cookie=cookie)

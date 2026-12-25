@@ -24,6 +24,7 @@ from audio import probe, to_mono_16k_wav  # noqa: E402
 from keys import read_key  # noqa: E402
 
 MODEL = "qwen-audio-3.0-asr-flash-filetrans"
+PARAMETERS = {"language_hints": ["en"], "diarization_enabled": True}
 ROOT = Path(__file__).resolve().parent.parent.parent
 
 
@@ -46,8 +47,7 @@ def transcribe(audio_path: Path, out_path: Path) -> dict:
     task = Transcription.async_call(
         model=MODEL,
         file_urls=[oss_url],
-        language_hints=["en"],
-        diarization_enabled=True,
+        **PARAMETERS,
         headers={"X-DashScope-OssResourceResolve": "enable"},
     )
     if task.status_code != HTTPStatus.OK:

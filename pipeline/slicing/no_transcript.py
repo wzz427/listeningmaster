@@ -23,7 +23,7 @@ from wordfreq import word_frequency
 sys.path.insert(0, str(Path(__file__).resolve().parent))          # 同包的 align
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # pipeline/ 根上的 llm
 from align import MEGA, OUTSIDE, Sentence, Word, normalize  # noqa: E402
-from llm import call  # noqa: E402
+from llm import call, parameters  # noqa: E402
 from quality import QualityError, has_words, recognized_sentences  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent.parent
@@ -58,9 +58,22 @@ NAME_SYSTEM = (
 )
 
 
+def model_settings() -> dict:
+    return {"model": MODEL, **parameters(MODEL)}
+
+
+LEGACY_SETTINGS = {"model": "deepseek-flash", "response_format": {"type": "json_object"},
+                   "temperature": 0.3, "extra_body": {"thinking": {"type": "disabled"}}}
+
+
 def ask(system: str, user: str, cache: dict) -> dict:
     """带缓存的大模型调用：同样的问法只问一次。缓存由 build 落盘（llm_cache.json）。"""
-    key = hashlib.sha1((system + "\x00" + user).encode("utf8")).hexdigest()
+    settings = model_settings()
+    if settings == LEGACY_SETTINGS:
+        old = hashlib.sha1((system + "\x00" + user).encode("utf8")).hexdigest()
+        if old in cache:
+            return cache[old]
+    key = hashlib.sha256(json.dumps([settings, system, user], sort_keys=True).encode()).hexdigest()
     if key not in cache:
         cache[key], _ = call(MODEL, system, user)
     return cache[key]
