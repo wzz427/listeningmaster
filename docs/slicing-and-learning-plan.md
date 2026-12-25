@@ -58,6 +58,8 @@ $py = Join-Path $env:USERPROFILE '.conda\envs\pywork\python.exe'
 
 ## 第二阶段　让学习记录找得回原声
 
+已完成[进度和学习记录复查](research/2026-12-25-learning-records-review.md)。报告含实播结果、旧记录处理建议和拟议导出示例，修复安排待确认。
+
 等第一阶段明确重切后怎样识别同一句，再按[播放器学习记录](../specs/SPEC-001-player.md)和[资料库进度](../specs/SPEC-009-hosted-trial.md)推进。预计首版 2～4 个工作日。先补能重现问题的检查，再改实现。
 
 - 《Coffee》有四段。连续播放到第一段末、最后一段末、单句跳播和刷新，分别核对「未开始、在听、听完」。

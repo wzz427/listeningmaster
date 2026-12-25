@@ -36,7 +36,7 @@
 
 ## 目录
 
-切割专项的历史依据见[首轮复查](research/2026-12-25-slicing-review.md)和[第三批复验](research/2026-12-25-slicing-repair.md)。旧编号只在当版内有效。
+切割专项的历史依据见[首轮复查](research/2026-12-25-slicing-review.md)和[第三批复验](research/2026-12-25-slicing-repair.md)。旧编号只在当版内有效。真实播放、重切前后的学习记录与共用浏览器的检查见[第二阶段复查](research/2026-12-25-learning-records-review.md)。
 
 | 位置 | 干什么 | 规格 |
 |---|---|---|
