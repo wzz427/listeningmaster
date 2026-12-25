@@ -1,32 +1,38 @@
 # 技术架构
 
-> 答什么：这个软件由哪几块拼成、数据怎么从一份音频流到孩子的屏幕、每个文件是干什么的、调了哪些外部服务、密钥在哪。要做什么、为什么这么做住 `specs/`，这里只画「现在长什么样」。
-> 谁何时读：接手时读一遍；加文件、改文件格式、接新的外部服务、上服务器之前。改完代码顺手改这里，再跑 `tests/test_docs.py`：这里写到的文件不存在、代码文件这里没写到、课程文件的字段对不上，它都会报错。
+> 查文件归属、数据怎样传递、浏览器请求和服务依赖时读。按症状找入口看[业务场景](task-guide.md)，决定先做什么看[执行计划](slicing-and-learning-plan.md)。
+> 改文件布局、课程格式、接口或外部服务时更新本页。保留「每一集的文件」和「课程文件」两表的结构，`tests/test_docs.py` 按列读取。实际检查范围见[开发流程](workflow.md)。
 > 怎么变短：只写现在的结构；换掉的写一句进 `docs/decisions.md`，这里删掉。
 
-## 一张图
+## 数据从录音到学习记录
 
-```
-  materials/<课>/                     仓库外：WordsAudio/（发音词典，5 万词的谷歌英音）
-  音频 mp3 + 讲稿 PDF                          │ 备课时拷这集用到的词
-        │                                      ▼
-        │  备课：pipeline/ 里六个程序依次跑（SPEC-002）
-        │  ── 百炼：录音文件识别、临时存储、机器耳朵
-        │  ── DeepSeek：每句中文、生词、每个词的那一行、分段
-        ▼
-  lessons/<课>/  lesson.json · audio.m4a · tts/ · 报告
-        │
-        │  本地服务 pipeline/serve.py（只听本机 127.0.0.1）
-        │  ── 静态文件，支持从文件中间取一段（音频才跳得动）
-        │  ── /api/explain、/api/more：点词补查、展开（带着密钥问 DeepSeek）
-        │  ── /api/speak：词组和词典里没有的词现读（带着密钥问百炼 Emily）
-        ▼
-  web/ 播放器（浏览器里，五个文件，没有构建步骤）
-        学习记录存在浏览器本地，能导出；
-        对外模式下另有资料库侧边栏（web/library.js）
+```text
+开发版课目录                   网站账号下的材料
+  │                              │ 手动点备课，排队，复制到临时工作目录
+  └────────── MP3 和可选讲稿 ──────┘
+                     ↓
+        pipeline/slicing/run.py
+        转码、识别 → 有讲稿对齐 / 无讲稿还原
+        → 调整边界、复听、人工修正
+                     ↓
+        timeline.json（含 engine）及质量报告
+                     ↓
+        pipeline/teach.py
+        中文、话题段、生词、词卡、预热及朗读
+                     ↓
+        lesson.json + audio.m4a + tts/
+                     ↓
+        pipeline/serve.py 读取课程并提供接口
+                     ↓
+        web/app.js 播放、点词、记录    web/library.js 选课与资料库
+                     ↓
+        当前浏览器 localStorage → 导出本课学习记录
 ```
 
-模块之间只通过文件交接：备课写文件，播放器读文件；播放器唯一连出去的是本地服务。
+- **一句和一段**。引擎确定一句的文字、说话人和时间。`teach.py` 另按话题把正文句子组织成段，补入每词的 `key`、每句的 `zh` 和 `notes`。浏览器按成课文件播放，点词补查、展开和现读才调用对应服务。音量淡入淡出和句末停在浏览器执行。
+- **目录归属**。命令行使用开发版课目录。网站由 `_run_prep` 备课，成功后成课目录移入当前账号。登录用户优先用自己同名的课，访客仅取公共课库。开发版或体验版本机的公共课目录取决于 `shared_root`。正式版公共课与账号材料独立保存。
+- **版本与记录**。`engine` 标记切割算法版本。句子 `id` 是当前时间轴内的编号，重切后不能假定其含义不变。播放器的学习行为另存浏览器，当前没有随账号同步。复用与重切检查见[第一阶段](slicing-and-learning-plan.md)。
+- **对照定位**。先比原录音和 `timeline.json`，再比 `lesson.json`，最后听浏览器实播。只更新切割结果不会自动更新已生成课程。
 
 ## 目录
 
@@ -36,10 +42,11 @@
 | `AGENTS.md` | ZCode 自动读到的入口：指针、开机三步、红线摘录；第一读物仍是 `CLAUDE.md`（决策 D36） | — |
 | `idea.txt` | owner 起步时写的最初想法，只作历史 | — |
 | `specs/` | 规格：`SPEC-000-overview.md` 是总需求和模块表，其余一块一份；`SPEC-template.md` 是空模板 | — |
-| `docs/` | 本文、`workflow.md`（开发流程和验证）、`copies-and-release.md`（三版管理与发版的操作手册：改→测→交→验→上）、`environment.md`（开发环境和工具）、`deploy-listen-app.md`（对外版上线到阿里云的操作手册和日常运维）、`how-to-report.md`（发给 owner 的汇报怎么编排和自检，D59）、`decisions.md`、`lessons.md`、`debts.md`、`handoff.md`、`listening-led-course.md`（课程方案：理念、一集六步、单元阶段）、`project-feature-introduction.md`（给外人看的功能介绍：拿一集课走一遍、网站版、备课、现状，2026-12-22）；`research/` 放调研产出——`2026-09-12-products-teaching-tech-survey.md` 是三轮调研摘要（产品、教学研究、技术），报告一篇一文件、文件名带日期前缀（D46）；`refs/qwen-asr-api.md` 是百炼识别的官方文档存档；`history/` 放整批搬走的旧交接记录 | — |
+| [业务场景索引](task-guide.md) / [执行计划](slicing-and-learning-plan.md) | 索引按任务定位规则、代码和验证。计划维护下一阶段顺序与交付物。进度在[交接](handoff.md)，未结项在[待办](debts.md) | D67 |
+| `docs/` | [开发流程](workflow.md)、[环境](environment.md)、[三版手册](copies-and-release.md)、[上线](deploy-listen-app.md)、[汇报](how-to-report.md)、[决策](decisions.md)、[故障](lessons.md)、[课程](listening-led-course.md)、[功能介绍](project-feature-introduction.md)。`research/` 放调研，`refs/` 放参考快照，`history/` 放历史交接与待办 | — |
 | `materials/<课>/` | 原始素材：音频、讲稿、练习 | SPEC-002 |
 | `lessons/<课>/` | 备好的一集，见下面「每一集的文件」 | SPEC-002 |
-| `pipeline/slicing/` | 语义切割引擎（owner 2026-11-03 拍板收进一个包，算法一行没动）：六道工序＋一条命令＋版本＋金样考卷；怎么切准的细则住 SPEC-003、SPEC-004，怎么包住 SPEC-012 | SPEC-012 |
+| `pipeline/slicing/` | [语义切割引擎](../specs/SPEC-012-slicing-engine.md)。有讲稿和无讲稿两路共用前后处理，当前版本从 `version.py` 读 | SPEC-003、004、012、013 |
 | `pipeline/slicing/audio.py` | 转音频：16k 单声道 wav（识别、量音量用）、m4a（播放器用）；用 imageio-ffmpeg 自带的 ffmpeg | SPEC-002 |
 | `pipeline/slicing/asr_probe.py` | 上传临时存储、调百炼录音文件识别，存 `asr_raw.json` | SPEC-003 |
 | `pipeline/slicing/transcript.py` | 从 BBC 讲稿 PDF／TXT 读出「谁说了什么」 | SPEC-003 |
@@ -52,13 +59,13 @@
 | `pipeline/slicing/version.py` | 引擎版本唯一出处，`timeline.json` 的 engine 字段从这读 | SPEC-012 |
 | `pipeline/slicing/__init__.py` | 包标记＋导览注释 | SPEC-012 |
 | `pipeline/measure_bounds.py` | 只看音量量句子边界干不干净，比较改边界前后 | SPEC-004 |
-| `pipeline/teach.py` | 备课最后一步：每句中文、挑生词、调 `explain.prepare` 写那一行、分段、调 `tts.build` 拷朗读，写 `lesson.json`、`teach_raw.json` | SPEC-005 |
+| `pipeline/teach.py` | 读取时间轴和材料元信息，生成中文、分段、生词、词卡、预热和朗读映射，写 `lesson.json`、`teach_raw.json` | SPEC-005、006、007、010 |
 | `pipeline/explain.py` | 单词卡的内容：备课时整句写那一行；点词时补查、展开、词组现读；缓存 | SPEC-006 |
 | `pipeline/tts.py` | 发音词典（建、查、拷进课程文件夹）、百炼 Emily 合成、抽听页。建库命令 `library` 会往冻结的公共核心里写，不带 `--allow-write` 拒绝运行、退出码 2（决策 D66） | SPEC-007 |
 | `pipeline/tts_check.html` | `tts.py check` 用的抽听页模板 | SPEC-007 |
 | `pipeline/llm.py` | 调大模型的统一口：deepseek 开头走 DeepSeek，qwen 开头走百炼兼容接口；关掉 deepseek 的思考模式 | SPEC-000 R5 |
 | `pipeline/keys.py` | 从 `api-keys.txt` 读密钥，只读进内存 | SPEC-000 R2 |
-| `pipeline/serve.py` | 本地服务，见下面「本地服务」；`--hosted` 起对外模式（SPEC-009 v7，线上、体验版、开发版看网站都是它）：**访客免登录直接听公共课库**（线上 `server-data/shared/lessons/`，本机两份就是仓库里的 `lessons/`，R14）、点词现查开放；注册/登录/登出、上传/资料库/删材料、讲稿补传（TXT/PDF/MD 文件，`/api/material/script`）、备课任务（串行队列：切割引擎一条命令＋`teach.py`，SPEC-012；或配置 `prep_command` 换假命令测试）仍要登录会话；服务一起来先清账——上一份服务停在备课时留在「备课中」的材料改成「失败」（SPEC-009 R7） | SPEC-001 R12、SPEC-009 |
+| `pipeline/serve.py` | 本地播放器服务或网站模式。提供课程文件和点词接口，网站另管访客、登录、上传与备课队列。备课依次执行引擎和教学生成，服务启动时处理被中断的任务 | SPEC-001、008、009、012 |
 | `pipeline/speak_lab.py` | 口语实验页的服务端（决策 D52，实验件、不进播放器和对外版）：8770 出页面和陪练提示词（拿 `lesson.json` 的标题、分段、生词、几句原话拼，教学规矩也在提示词里）；8771 当 WebSocket 桥，网页 ⇄ 百炼 Realtime 原样转发，密钥只在这一个进程；`mock` 假模型不花钱走整条事件链；`--selftest omni38\|audio31` 连真模型放一段课程音频验证 | —（实验，正式规格等 A/B 结论） |
 | `pipeline/accounts.py` | 邮箱账号（对外版地基）：注册要邀请码、登录发会话、连错锁、密码只存 PBKDF2 哈希；数据住 `server-data/`（不进 git），布局 `server-data/<账号id>/{materials/<材料id>/{audio.*, script.txt, meta.json}, lessons/<课>/}`——材料 meta.json 的 state 就是 SPEC-009 的状态机（new/prepping/done/failed） | SPEC-009 |
 | `pipeline/stable_copy.py` | 体验版和开发版：建体验版（自带网站配置和数据目录）、钉版本（要两份测试全过）、换版本（失败退回、留下用出来的数据）、退回上一版、双击后起网站的循环（服务因「更新」停下就换版本再起，因「退出」停下就收摊）；`stop` 关掉开着的体验版网站；`shortcut` 在桌面放「听力体验版」图标；换版本换了图标的文件就叫资源管理器把存的图标作废重读（`icons_changed`，它不会自己发现文件变了）；桌面图标那条路上没有窗口——字写进运行记录、用锁保证只开一份、要他看见的话弹对话框；见下面「三个住处、一套代码」 | SPEC-008 |
@@ -67,14 +74,14 @@
 | `pipeline/ablation_no_transcript.py` | 一次性（2026-11-03）：无讲稿消融——识别原样（`asr_raw.json`）对金样 `timeline.json` 逐词逐句比对，说话人／巨词／预告漏进／碎句四个指标；离线不花钱，细账出 `ablation/`（不进仓库） | —（实验，结论住 `docs/research/2026-11-03-no-transcript-ablation.md`） |
 | `web/index.html`、`web/style.css`、`web/app.js` | 播放器，见下面「播放器」 | SPEC-001 |
 | `web/login.html` | 登录页（对外模式专用）：注册（要邀请码）／登录（只要邮箱密码，记住了邮箱第二次只输密码），注册成功即登录；底部「先直接体验」直达 /web/（v7：访客默认不经过这页）；自包含样式，不依赖 style.css | SPEC-009 |
-| `web/library.js` | 资料库侧边栏、上传面板（拖放区主角＋讲稿文件）、空库的播放器（不挡路，卡片里一句邀请）（对外模式专用）：app.js 只在服务报 `copy=hosted` 时进来（hostedStart/hostedLessonMissing 两个入口）；两区四状态、备课轮询、材料变课的高亮和通知、进度点（读 app.js 的学习记录键）、「＋讲稿」补传、登出。v7 匿名态（`/api/library` 的 `user` 为 null）：只见课区（标题「听力材料」＝公共库）、没有上传和材料区、底部小「登录」。本地模式一个字节都不执行 | SPEC-009 R8 |
+| `web/library.js` | 网站模式含体验版。`web/app.js` 依据 `hosted` 或 `copy=hosted` 调用。资料库、选课、账号入口、上传和补讲稿、备课轮询、进度点 | SPEC-009 |
 | `web/speak-lab.html` | 口语实验页（决策 D52，自包含单文件）：两个实时语音模型 A/B 一键切换、孩子/大人两种口吻、麦克风收发（AudioWorklet，上行 16k 下行 24k）、实时转写、每轮「接话」延迟、10 分钟封顶、聊完存转写（文本和 JSON）、「事件」面板看原始事件（协议排错用）。只连本地 8771 的桥，不直接连百炼 | —（实验，同 `pipeline/speak_lab.py`） |
 | `web/fonts/` | 放在本地的字体：Literata（英文正文）、DM Mono（数字）、Noto Serif 裁出来的音标字体，各带许可证 | SPEC-001 R22、SPEC-006 R8 |
 | `web/art/` | 环节进入页（节目卡）的两张固定配图：`warmup.jpg`（开场：调频）、`listen.jpg`（正片：夜听），百炼 qwen-image 生成后转 jpg；换图＝换这两个文件。`trial-shortcut.ico` 是桌面图标「听力体验版」的图案，`pipeline/draw_shortcut_icon.py` 画出来存的（换图案＝改那个脚本、重跑），`stable_copy.py shortcut` 指过去 | SPEC-011 R1、SPEC-008 R2 |
 | `tests/test_player.py` | 播放器的自动检查（Playwright），编号对应各规格的 A 编号 | `docs/workflow.md` |
-| `tests/test_audio.py` | 验声音：录下真的 Chrome 放出来的声音，对时间、机器耳朵听、出试听页 | SPEC-004 R7 |
+| `tests/test_audio.py` | 录下 Chrome 实播并核对位置、调用识别、生成试听页。目前固定使用 260821 | SPEC-004 |
 | `tests/test_tts_library_lock.py` | 建库命令的锁：临时目录里跑 `tts.py library`，不带 `--allow-write` 要拒绝、退出码 2、一个文件不写、话里指了两条路；带钥匙真往临时库里写；不连网、不碰真的发音库 | SPEC-007、决策 D66 |
-| `tests/test_slicing.py` | 切割引擎的金样考卷：四课离线重放，timeline 逐句对标准答案，另带咬人自检；无讲稿路同四课对 `tests/fixtures/free/` 的 free 金样（识别＋大模型缓存都在那，不联网）；改 `pipeline/slicing/` 必过 | SPEC-012、SPEC-013 |
+| `tests/test_slicing.py` | 临时目录离线重放。有讲稿比完整时间轴，无讲稿比对齐输出。另查人工修订、嘉宾归属与检查能否捕获退步 | SPEC-012、013、003 |
 | `tests/make_free_fixtures.py` | 造无讲稿考卷的考题和答案（调一次大模型、几分钱）：识别考题＋`llm_cache`＋free 金样写进 `tests/fixtures/free/`；改了无讲稿的提示词或规则后重跑 | SPEC-013 |
 | `tests/test_docs.py` | 文档和代码对不对得上 | `docs/workflow.md` |
 | `tests/test_accounts.py` | 账号模块的单元检查（注册、登录、会话、连错锁、密码不落盘），临时目录里跑 | SPEC-009 |
@@ -92,12 +99,14 @@
 
 ## 每一集的文件（`lessons/<课>/`）
 
+本表的入库规则只适用于已确认的公共样例。私人材料、账号目录和实验输出不适用。无讲稿对齐另有 `llm_cache.json`，固定测试数据在 `tests/fixtures/free/`。
+
 | 文件 | 谁写 | 谁读 | 进仓库 |
 |---|---|---|---|
 | `audio_16k.wav` | `slicing/asr_probe.py`（没有时 `slicing/refine_bounds.py` 补） | 精修、机器耳朵 | 不进，随时能重转 |
 | `audio.m4a` | `slicing/audio.py` | 播放器 | 进 |
-| `asr_raw.json` | `slicing/asr_probe.py` | `slicing/align.py` | 进（识别要花钱，留着原样） |
-| `timeline.json` | `slicing/align.py`，`slicing/refine_bounds.py`、`slicing/ear_bounds.py` 原地改起止、最后盖 engine 版本 | `teach.py`；`tests/test_slicing.py` 拿它当标准答案 | 进 |
+| `asr_raw.json` | `slicing/asr_probe.py` | `slicing/align.py` 或 `slicing/no_transcript.py` | 进（识别结果供重放） |
+| `timeline.json` | 对齐分支生成，`refine_bounds.py` 和 `ear_bounds.py` 调整边界并应用人工修正，写入引擎版本 | `teach.py` 和有讲稿重放 | 进 |
 | `ear_cache.json` | `slicing/ear_bounds.py`（真听时记：这一段听成了什么） | `slicing/ear_bounds.py`（重放）、`tests/test_slicing.py` | 进（机器耳朵花过钱换来的，考卷离线重放的前提） |
 | `align_report.md`、`bounds_report.md`、`ear_report.md`、`quality_report.md` | 第 3、4、5 步、`slicing/run.py` | 人 | 进 |
 | `bounds_manual.json` | 人（owner 听过定的） | `slicing/ear_bounds.py` | 进 |
@@ -106,7 +115,7 @@
 | `teach_raw.json` | `teach.py` | 人 | 进 |
 | `explain_cache.json` | 本地服务（点词补查、展开） | 本地服务 | 不进，运行时按处累积（线上在挂载卷、本机在本地）；重查一遍只花几分钱，换来的是仓库不动账（2026-11-03 改：原来写着进，实际早就各存各的，还把 `260821` 一份裹进了仓库六周没人发现——`tests/test_docs.py` D6 拿这张表双向对账） |
 | `tts/google_en-GB/` | `teach.py` 从发音词典拷 | 播放器 | 进 |
-| `tts/bailian_emily/` | 本地服务（词组、词典里没有的词现读） | 播放器 | 进 |
+| `tts/bailian_emily/` | 预热备音、服务现读词组与缺音 | 播放器 | 进 |
 | `model_compare.md` | `compare_models.py` | 人 | 进 |
 | `audio_check/`、`tts_check/` | `tests/test_audio.py`、`tts.py check` | 人 | 不进，随时能重新生成 |
 | `tts_try/`、`tts_compare/`、`bounds_try/` | 一次性对比页（选声音、选边界时做的） | 人 | 不进 |
@@ -118,7 +127,7 @@
 | 字段 | 是什么 |
 |---|---|
 | `lesson` | 课名，和文件夹同名 |
-| `title`、`source` | 标题、出处（现在写死在 `teach.py` 里，SPEC-002 R9） |
+| `title`、`source` | 来自材料的 `meta.json`。`teach.py` 缺值时回退到课号和默认来源 |
 | `audio` | 播放器放的音频文件名 |
 | `bodyStart` | 正文第一句的开始秒数 |
 | `sections[].first`、`sections[].last`、`sections[].title` | 每段的第一句、最后一句的编号和中文小标题（SPEC-005） |
@@ -131,9 +140,9 @@
 
 ## 本地服务（`pipeline/serve.py`）
 
-- 只听本机 127.0.0.1，默认端口 8766（claude 自己看播放器、`tests/test_player.py` 的服务都是这个模式）；网页地址 http://localhost:8766/web/ ，`?lesson=<课>` 选哪一集（默认 260821）。
+- 本地播放器模式监听 127.0.0.1。默认 8766，打开 http://localhost:8766/web/ ，用 `?lesson=<课>` 指定课，默认 260821。网站模式按配置或显式端口启动，端口清单见[环境](environment.md)。
 - 静态文件：支持 Range（从文件中间取一段），不然音频跳不到指定的秒数；一律不缓存，改了代码刷新就生效。`python -m http.server` 不支持 Range，不能用（`docs/lessons.md` 2026-09-12）。
-- 接口，请求都是 JSON，都带 `lesson`；课名只许字母数字、下划线、连字符，防止借路径读别的文件：
+- 以下三个点词接口接收 JSON，都带 `lesson`；课名只许字母数字、下划线、连字符，防止借路径读别的文件：
   - `POST /api/explain` `{sentence, word}` → 那一行：先查缓存，再查 `lesson.json` 里备课写好的，都没有才问模型。`sentence` 是 `w<数字>` 时是预热配句（第几个关键词），走 `explain.warm_explain`，缓存键同样带 `w` 前缀，不碰正文的句号（SPEC-010 R5）。
   - `POST /api/more` `{sentence, word}` → 展开的内容，查过的存进缓存；`w<数字>` 同上走 `explain.warm_more`。
   - `POST /api/speak` `{key, text}` → `{file}`：词组或词典里没有的词的朗读文件，没有就让 Emily 现读、存下来。
@@ -145,11 +154,11 @@
   - 这两个 POST 认 Origin：带着别的网站的 Origin 来的一律 403——体验版的网站只在本机听，可他的浏览器里开着别的网页，别的网页也能往 `localhost:8790` 发请求。命令行工具不带 Origin，照旧放行。
 - 命令行：`serve.py [端口] [--open] [--managed]`（本地模式）、`serve.py --hosted [--port N] ...`（对外模式）。`--open` 起来后打开浏览器；`--managed` 表示有 `stable_copy.py run` 负责换完版本把它拉起来。开发版旁边有体验版时，开发版拿 8790 当场拒绝（看网站用 8791、播放器用 8766）。
 - 独占端口：Python 自带的 HTTPServer 在 Windows 上允许两个服务同时占一个端口，这里关掉了（`docs/lessons.md` 2026-09-24）。
-- **对外模式**（`serve.py --hosted`，读仓库根 `server-config.json`（不进 git）：invite、port（默认 8790）、bind、data_dir、shared_root、secure_cookie。三个住处都用它：线上、owner 本机的体验版（双击桌面图标「听力体验版」，或 `start-trial.bat`）、claude 自己看网站（8791）；SPEC-009 v7）：
+- **网站模式**（`serve.py --hosted`）读取不入库的本地配置。开发网站用 8791，体验版网站用 8790，正式版见[上线手册](deploy-listen-app.md)。
   - **访客免登录**：`/web/` 页面、`/lessons/` 音频、`GET /api/library`、点词三个接口（explain/more/speak）匿名放行——课指到公共库 `server-data/shared/lessons/`（R14，只放 owner 拍板可公开的课）。
   - 按身份指路：已登录 `/lessons/` 先指自己账号目录（`server-data/<账号id>/lessons/`，互不可见）、没有的课落公共库；匿名只有公共库；点词接口的课目录同一套逻辑。
   - `/api/library` 返回 `{user（null＝匿名）, materials（匿名恒空）, lessons（已登录＝自己的＋公共库，重名自己优先）}`。
-  - 要会话的（匿名 401）：注册/登录/登出（`pipeline/accounts.py`）、上传、备课、删材料、补讲稿。
+  - 注册、登录、登出由账号模块处理，注册需邀请码。上传、备课、删除未成课材料、补讲稿要求会话，未登录返回 401。详见 `pipeline/accounts.py` 和 `pipeline/serve.py`。
   - 备课 `POST /api/prep {id}` 回 409 的两种情况：这份材料正在备课（不用重复点）；体验版的网站已经决定要停（「更新」「退出」刚点下去、还没停完——这时候收下也没人跑）。查「有没有在备课」和记下「要停了」在 `Server.stop_lock` 这一把锁里做完，两头同时发生不会漏出一集没人跑的（SPEC-008 R13）。
   - 服务一起来先清账（`settle_interrupted_preps`，SPEC-009 R7）：起对外模式、端口占上以后，把所有账号里停在「备课中」的材料改成「失败」（`error` 是「备课被中断了，点「重试」就好」，`failed_step` 是「备课被中断」），拆掉它们的备课台；Windows 上按命令行里的材料号找到没死的备课子进程、连它带起来的一起收掉（起它的那份服务还活着的不算孤儿，不动）。清了哪几集各印一行；任何一步出岔子都不挡服务起来。
   - 所有 JSON 回话（`send_json`）回以前先把还没读的请求体读完（`drain_body`：最多 4MB、最多等 10 秒，更大的改成关连接）：不读完就关连接，Windows 发「重置」，刚回的那句话会被冲掉（SPEC-008 R13）。
@@ -158,10 +167,10 @@
 
 ## 播放器（`web/`）
 
-- 三个文件，纯 HTML + JavaScript + CSS，不用框架、没有构建步骤（决策 D14）。
+- 纯 HTML、JavaScript 和 CSS，无构建步骤。核心页面 `web/index.html` 使用 `web/style.css` 和 `web/app.js`。网站另用 `web/library.js` 和 `web/login.html`。口语实验独立运行。
 - `app.js` 按功能分块，块头有注释：启动、分段、声音（渐强渐弱、准点停）、跳句（两种播法）、画面、进度条、单词、全文、按钮和键盘。开头写着几条要记住的理由。
 - 声音走 Web Audio 的音量节点，停之前在上面做渐弱（SPEC-001 R16）；验声音时在同一个节点后面接录音（`tests/test_audio.py`）。
-- 学习记录和设置存在浏览器本地（`localStorage`，按课名分开），「导出」存成文件（决策 D9）。另有按课记的一次性开关：`warmup-done`（这课预热过没有，SPEC-010）、`listen-intro-done`（这课过没过「精听」节目卡，SPEC-011）。
+- 同一浏览器来源下，`listening:<课>` 按句子编号保存 `replays`、`sawText`、`sawZh`、`words`。同课按拼写去重的范围是单句。导出只含课号和这些记录。另有 `:warmup-done`、`:listen-intro-done` 和 `:done` 标记。登录身份没有写入这些键。现有缺口见[待办表](debts.md)。
 - 字体全在 `web/fonts/`，中文用系统字体（决策 D19）。
 - 换版本（SPEC-008）：每分钟、切回页签时问一次 `/api/version`；服务换了版本挂「这一页旧了」；「更新」「退出」只在体验版里有——「更新」平时灰着、钉了新版本亮起来（D55），「退出」点一下网站就关、页面留着告诉他下次双击桌面图标（D62）。正在备课时两颗都被服务拒绝，它那句话挂在顶上、留到他关掉。刷新前把当前句子记在 `sessionStorage`，刷新后回到这一句。
 
@@ -181,20 +190,19 @@
 |---|---|---|---|---|
 | 百炼 录音文件识别 `qwen-audio-3.0-asr-flash-filetrans` + 临时存储 | `pipeline/slicing/asr_probe.py` | 备课第 2 步 | 不要 | 百炼 |
 | 百炼 `qwen-audio-3.1-asr-flash`（机器耳朵） | `pipeline/slicing/ear.py`（`slicing/ear_bounds.py`、`tests/test_audio.py`、`tts.py check` 用） | 备课第 5 步、验声音 | 不要 | 百炼 |
-| 百炼 `cosyvoice-v3-flash`，声音 `loongemily_v3` | `tts.py`（经 `explain.py` 的现读） | 孩子点「听朗读」、词组或词典里没有的词 | 不要 | 百炼 |
-| DeepSeek `deepseek-flash`（不开思考模式） | `llm.py`（`teach.py`、`explain.py` 用） | 备课第 6 步；孩子点「展开」、备课漏了的词 | 不要 | DeepSeek |
+| 百炼 `cosyvoice-v3-flash`，声音 `loongemily_v3` | `tts.py` 经 `explain.py` 使用 | 预热备音和缺词、词组现读 | 不要 | 百炼 |
+| DeepSeek `deepseek-flash`（关思考） | `llm.py` | 无讲稿拼词与人物归并、教学内容、点词补查与展开 | 不要 | DeepSeek |
 | 百炼兼容接口的 qwen 文字模型 | `llm.py`（只有 `compare_models.py` 用） | 比较模型时 | 不要 | 百炼 |
 | 百炼 Realtime `qwen3.8-omni-flash-realtime`（口语实验模型 A） | `speak_lab.py` 的桥 | 口语实验页开聊（D52，实验） | 不要 | 百炼 |
 | 百炼 Realtime `qwen-audio-3.1-realtime-plus`（口语实验模型 B） | `speak_lab.py` 的桥 | 同上 | 不要 | 百炼 |
-| 谷歌翻译的朗读 `translate.google.com/translate_tts` | `tts.py library` | 只在建发音词典时，一台电脑一次 | **要** | 不要（非正式接口，只在家里和熟人之间用） |
+| 谷歌英音文件 | 备课通过 `tts.py` 读已建词典 | 现用公共核心只读，换机迁移已有副本（D66） | 使用时不要 | 无 |
 
 孩子和家长那一端（浏览器）不直接连任何外部服务，只连本机的本地服务（SPEC-000 R1）。
 
 ## 密钥
 
-- `api-keys.txt`（仓库根目录，`.gitignore` 第一行）里分段写，`#qwen` 一段是百炼的、`#deepseek` 一段是 DeepSeek 的；只有 `pipeline/keys.py` 读它。
-- 用到密钥的只有备课程序和本地服务；网页里没有。任何时候不打印、不进日志和报错、不放命令行参数（CLAUDE.md 红线）。
-- 以后接服务器：本地服务的三个接口挪到服务器上，做一个网关，密钥统一放服务器（owner 2026-09-22）。
+- 模型凭据只能由 `pipeline/keys.py` 读取，不输出内容或键名。浏览器只向应用服务请求结果。配置、密钥和账号资料均不进 Git。
+- 本机与正式版的放置与隔离按[三版手册](copies-and-release.md)。备课、点词和口语实验用到的服务端凭据不得出现在日志、报错或命令行参数里。
 
 ## 运行环境
 
@@ -203,9 +211,3 @@
 - Python：conda 环境 pywork（路径在 CLAUDE.md「环境与命令」），用到的库：dashscope（百炼）、openai（调 DeepSeek 和百炼兼容接口）、pypdf（读讲稿）、numpy（算音量）、wordfreq（发音词典的词表）、imageio-ffmpeg、playwright。
 - 浏览器：播放器自动检查用 Playwright 自带的 chromium；验声音用真的 Chrome（和 owner 一样）。
 - 机器：Windows 11；不用显卡（识别和模型都在云上）。
-
-## 以后会怎么变
-
-- 家长上传材料、一条命令备课（SPEC-002 R1）：备课六步串起来，结构不变。
-- 网页加本机小服务，还是客户端：待 owner 定（决策 D20）。
-- 上服务器：本地服务的接口搬过去、加网关；播放器照旧只读课程文件、只连一个服务。

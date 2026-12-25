@@ -1,6 +1,6 @@
-# AGENTS.md —— ZCode 自动读到的入口
+# AGENTS.md　ListeningMaster 会话入口
 
-> 这个仓库真正的第一读物是 `CLAUDE.md`（规矩、环境、命令、干什么进哪，全在那里面）。本文件只保证一件事：哪个会话没有先读它，也不会踩红线、也知道开机干什么。一个事实只住一处，这里只放指针和红线摘录。
+> 规矩先读 [CLAUDE.md](CLAUDE.md)。本页保留开机顺序、回复格式和关键边界。场景路线统一放在[业务场景索引](docs/task-guide.md)。
 
 ## 回复格式
 
@@ -12,11 +12,15 @@
 
 ## 开机三步
 
-1. `CLAUDE.md` —— 第一读物
-2. `docs/debts.md` —— 「现在就能动手」
-3. `docs/handoff.md` —— 「现在在哪」
+1. [CLAUDE.md](CLAUDE.md) —— 第一读物
+2. [docs/debts.md](docs/debts.md) —— 「现在就能动手」
+3. [docs/handoff.md](docs/handoff.md) —— 「现在在哪」
 
 owner 一开口给新活就先干新活。
+
+## 按业务找文档
+
+完成开机三步后，从[业务场景索引](docs/task-guide.md)选一行，找到任务的现行规格、代码位置和验收方法。做下一阶段工作时读[执行计划](docs/slicing-and-learning-plan.md)。有明确新任务时按新任务选择入口。
 
 ## 基础设施收件箱（指针）
 

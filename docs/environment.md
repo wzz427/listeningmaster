@@ -1,7 +1,7 @@
 # 开发环境
 
 > 答什么：在这台电脑上开发要用到哪些环境和工具、各管什么、装在哪；换一台电脑从零搭起来按什么顺序；这台 Windows 上的命令行有哪些坑。
-> 谁何时读：第一次在这个仓库干活；换电脑；装包、升级包之前；命令行出了怪事（乱码、反斜杠丢了、包冲突）时。
+> 查本机版本和端口、换电脑、装包和修环境时读。找具体验收脚本看[开发流程](workflow.md)，查体验版用[三版手册](copies-and-release.md)。
 > 怎么变短：只写现在装着、用着的；换掉的工具写一句进 `docs/decisions.md`，这里删掉。踩坑的完整经过住 `docs/lessons.md`，这里只留一句和修法。
 
 ## 一张表看全
@@ -25,9 +25,9 @@
 | Gitee 备份 | 远端 `gitee`：私有库 `wzz427/listening-master-backup`（owner 2026-09-28 建），走 `~/.ssh/config` 里专门的 `gitee_wzz427` 钥匙（和服务器钥匙不共用） | 异地备份（双远端之一）：提交后顺手 `git push gitee master && git push github master`（/wrap 第 4 步含它）。密钥和 server-data 不在 git 里，推上去的不泄密 |
 | GitHub 备份 | 远端 `github`：**公开库** `wzz427/listeningmaster`（owner 2026-09-29 建，拍板公开：仓库里的 BBC 素材定位是 sample，D51），走专门的 `github_wzz` 钥匙（GitHub 上登记名 agent-access） | 异地备份（双远端之二）。owner 自建的听力材料库不进这个仓库（D51） |
 | 发音词典 | 仓库外并排的 `WordsAudio/`（和 `ListeningMaster/` 同在 `BayesAPP/` 下，2026-10-25 搬家后的大本营） | 5 万词的谷歌英音，备课时拷用（SPEC-007 R5）。分两层（D66）：`google_en-GB/` 是冻结的公共核心，本仓只读；`ListeningMaster/bailian_emily/` 是本仓自己的定制区，可以写。会往冻结核心里写的 `tts.py library` 不许擅跑——它自己也会拒绝，要带 `--allow-write`（`CLAUDE.md`「环境与命令」） |
-| 密钥文件 | 仓库根目录 `api-keys.txt`，不进仓库 | 百炼、DeepSeek 的密钥（`docs/architecture.md`「密钥」）。另有一份全机开发密钥总账 `开发密钥.md`（owner 2026-09-29 要的，第二版按平台重组：SSH 四把、OSS 两对、网关/哨兵凭证、恢复用私钥原文；大模型钥匙只记位置不收值；同在 .gitignore 第一区，不入仓库） |
-| 翻墙工具 | 这台电脑上有 | **只**在建发音词典时要用；别的一律不许依赖（SPEC-000 R1） |
-| ZCode | owner 用它和 AI 一起开发（2026-09-26 从 Claude Code 移交过来） | 自动读仓库根的 `AGENTS.md`（指针和红线，决策 D36）；收尾命令 `/wrap` 在 `.zcode/commands/wrap.md`；改界面按真正的前端设计标准做（CLAUDE.md） |
+| 运行凭据 | 项目根的 `api-keys.txt`，不进 Git | 只通过 `pipeline/keys.py` 读取，禁止展示内容或键名。详见[入口红线](../CLAUDE.md) |
+| 网络 | 备课使用国内可直连服务 | 学生端不依赖境外服务。英音库使用本地副本，冻结规则见 D66 |
+| Agent 入口 | [AGENTS.md](../AGENTS.md) 与 [CLAUDE.md](../CLAUDE.md) | 按业务查[场景索引](task-guide.md)。项目收尾步骤在 `.zcode/commands/wrap.md` |
 
 ## 端口
 
@@ -35,25 +35,25 @@
 |---|---|
 | 8790 | **体验版**的网站：双击桌面图标「听力体验版」（备用入口 `start-trial.bat`），owner 测新版本用（D55、D62）。登录和学习记录按 `localhost:8790` 存在浏览器里，不能换。开发版旁边有体验版时拿 8790 会被拒绝；服务器上也用这个端口（Caddy 反代过来） |
 | 8766 | claude 在开发版里自己看播放器：`pipeline/serve.py 8766`（本地模式，`tests/test_player.py` 同款） |
-| 8791 | claude 在开发版里自己看网站：`pipeline/serve.py --hosted`（读仓库根 gitignore 的 server-config.json，公共课就是仓库里的 lessons/） |
+| 8791 | 开发版网站用 `pipeline/serve.py --hosted --port 8791`。需开发版自己的本机配置，显式端口避免与体验版冲突 |
 | 8799 | `tests/test_player.py` 自己起的服务 |
 | 8798 | `tests/test_audio.py` 自己起的服务 |
 | 8770 | 口语实验页（`pipeline/speak_lab.py` 的 HTTP：页面、提示词），本地实验用，不进对外版 |
 | 8771 | 口语实验页的 WebSocket 桥（网页 ⇄ 百炼 Realtime） |
 | 随机空闲端口 | `tests/test_stable_copy.py`、`tests/test_hosted_frontend.py`，和换版本时试起新版本的那一次 |
 
-测试各用各的端口，owner 开着体验版时也能跑测试。owner 用的是体验版，claude 改开发版不影响他；新版本经页面上的「更新」过去（`specs/SPEC-008-stable-and-dev.md` 操作手册）。
+本机验证不要抢占体验版端口。换版本、关站和退版见[三版手册](copies-and-release.md)。
 
 ## 换一台电脑从零搭
 
 1. 装 Miniconda（或 Anaconda），建环境：`conda create -n pywork python=3.12`。
 2. 装包：`<pywork python> -m pip install dashscope openai pypdf numpy wordfreq imageio-ffmpeg playwright fonttools brotli websockets pillow`，再 `<pywork python> -m playwright install chromium`。装完 `<pywork python> -m pip check`，要显示没有冲突。
 3. 装 Google Chrome（验声音要用）。
-4. 拷仓库；在根目录放 `api-keys.txt`，里面 `#qwen` 下一行是百炼的密钥、`#deepseek` 下一行是 DeepSeek 的。只在程序里读，不许打印、不许 cat（CLAUDE.md 红线）。
+4. 拷贝仓库。私下配置本机需要的运行凭据，沿用[密钥保护规则](../CLAUDE.md)。不要从 Git 寻找或把凭据放进命令、输出和日志。
 5. 发音库：把 `WordsAudio/` 整个拷过来（旧电脑上那份；没有旧电脑就经收件箱向维护方 WordsStudy 要一份）。**不要跑 `pipeline/tts.py library` 重取**：它往冻结的公共核心 `google_en-GB/` 里写，不带 `--allow-write` 它会拒绝运行；真要动公共核心得维护方审阅加 owner 批准；本仓自己的定制区 `ListeningMaster/bailian_emily/` 随 `WordsAudio/` 一起拷过来（`CLAUDE.md`「环境与命令」）。
-6. 自检：`tests/test_docs.py`（不到 1 秒）→ `tests/test_player.py`（不到 1 分钟，全过）→ `tests/test_hosted_frontend.py`（约 20 秒）→ `tests/test_stable_copy.py`（约一分钟）。要验声音再跑 `tests/test_audio.py`。
-7. 建体验版：`<pywork python> pipeline/stable_copy.py setup`（要求上一步两份测试全过），再 `shortcut` 把「听力体验版」图标放到桌面。之后双击图标打开体验版网站（8790）。
-8. 本机网站的配置：仓库根放一份 `server-config.json`（照 `deploy/server-config.example.json`，gitignore 挡着）——claude 看网站（8791）用它，体验版那份 setup 自己建。
+6. 自检先跑 `tests/test_docs.py`。首次建体验版需要播放器和网站前端两份通过记录，详见[验证表](workflow.md)。只运行相关专项，全套需 owner 批准。
+7. 已具备两份通过记录后，用 `<pywork python> pipeline/stable_copy.py setup` 建体验版，再用 `<pywork python> pipeline/stable_copy.py shortcut` 放桌面图标。
+8. 开发网站配置参照 `deploy/server-config.example.json` 的结构，本机配置不进 Git。端口用 8791，公共课根目录按开发版设置。体验版由 setup 管理。收件箱绑定不随仓库复制，按 [AGENTS.md](../AGENTS.md) 指向的维护方手册重新接入。
 
 家长和孩子那边只要浏览器，用线上 https://listening.app.bayescode.com ，不用在他们电脑上装任何东西（D55：用户全用线上版）。
 
